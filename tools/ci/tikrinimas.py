@@ -561,6 +561,7 @@ def facts(key, ws, new, lost, freq, matas, sem, types, totals, dml=None, budget=
     d["sem"] = sum(1 for w in cw if w in sem) if sem is not None else None
     d["dml6"] = sum(1 for w in cw if w in dml["forms"]) if dml is not None else None
     d["dml6_stem"] = stem_of(key[1]) in dml["stems"] if dml is not None else None
+    d["stem_lost"] = stem_of(key[1]) in changed
     d["where"] = where(ws, types, totals) if types is not None else None
     d["top"] = sorted(ws, key=lambda w: -(f(w) or 0))[:4]
     d["risky"] = []
@@ -647,8 +648,8 @@ def verdict_rem(d):
     # Be MATAS ar DLKŽ6 nežinome, ar retas žodis tikras, todėl šalinimo nesiūlome.
     if d["matas"] is None or d["dml6_stem"] is None:
         return "⚠️", "patikrinti", "trūksta žodynų", ""
-    # Kalibruota: kai DLKŽ6 žodynas priima įtartiną šaknį, 88 % tokių šaknų yra DLKŽ ar BLKŽ žodžiai.
-    if d["dml6_stem"]:
+    # Kalibruota: kai DLKŽ6 priima dingstančią šaknį, 88 % tokių šaknų yra DLKŽ ar BLKŽ žodžiai.
+    if d["dml6_stem"] and d.get("stem_lost", True):
         return "❌", "atmesti", "DLKŽ6 turi", ""
     # Žodyno tikslas yra praktiškas tikrinimas: retas žodis, kuris slepia dažno žodžio klaidas, daugiau kenkia nei padeda.
     if d["risky"]:
