@@ -384,6 +384,7 @@ antikonstitucinis/BUN
 antikorozinis/BUN
 antikorupcinis/BU
 antikvarinis/BUN
+antilenkiškas/BQN
 antimikrobinis/BU
 antinas/D
 antinkstinis/BUN
@@ -986,6 +987,7 @@ banda/D
 bandelė/D
 banditas/D
 banditėlis/D
+banditiškas/BQN
 banga/D
 bangelė/D
 bankas/D
@@ -1247,6 +1249,7 @@ brangus/BQN
 braškė/D
 brastinis/BUN
 brauningas/D
+bravūriškas/BQN
 brazilas/DN
 brazilė/DN
 brazilinis/BUN
@@ -1654,6 +1657,7 @@ depiliacija/DN
 depiliacinis/BUN
 depresija/D
 depresinis/BUN
+depresiškas/BQN
 deputatas/D
 derinys/D
 derybininkas/D
@@ -1720,6 +1724,7 @@ diametrinis/BUN
 diapazonas/D
 diaterminis/BUN
 dichromatinis/BUN
+didaktiškas/BQN
 #didelis/BN
 #didis/BN
 didmena/D
@@ -2285,6 +2290,7 @@ fasoninis/BUN
 fatališkas/BQN
 fatalistinis/BUN
 fatalus/BQN
+faustiškas/BQN
 fazanas/D
 fazė/D
 fazinis/BUN
@@ -2404,6 +2410,7 @@ frankas/D
 frazė/D
 frazeologinis/BUN
 frazinis/BUN
+frigidiškas/BQN
 frikatyvinis/BUN
 frikcinis/BUN
 frontalinis/BUN
@@ -2604,6 +2611,7 @@ gėrybė/D
 gėrybinis/BUN
 gerklė/D
 gerklos/D
+germaniškas/BQN
 gerovė/DN
 gertuvė/D
 gerutė/D
@@ -2797,6 +2805,7 @@ griūtis/MI
 griuvėsis/D
 grybas/D
 grybelinis/BUN
+grybingas/BQN
 grynas/BQN
 grobikas/D
 grobis/D
@@ -2846,6 +2855,7 @@ hakeris/D
 haliucinacinis/BUN
 haliucinogeninis/BUN
 halogeninis/BUN
+hamletiškas/BQN
 harmonija/D
 harmoningas/BQN
 harmoninis/BUN
@@ -3413,6 +3423,7 @@ jūrininkas/D
 jurinis/BUN
 jutiklis/D
 jutiminis/BUN
+jutimiškas/BQN
 juvelyras/D
 juvelyrė/D
 juvelyrinis/BU
@@ -3701,7 +3712,9 @@ kategoriškas/BQN
 kateris/D
 katilas/D
 katinas/D
+kaubojiškas/BQN
 kaučiukas/D
+kaukazietiškas/BQN
 kaukė/D
 kaukolė/D
 kaukolinis/BUN
@@ -3709,6 +3722,7 @@ kaulas/D
 kauliukas/D
 kaunietė/D
 kaunietis/D
+kaunietiškas/BQN
 kaupas/D
 kaupiklis/D
 kaustinis/BUN
@@ -4044,6 +4058,7 @@ komitetas/D
 komjaunimas/D
 komjaunuolė/DN
 komjaunuolis/DN
+komjaunuoliškas/BQN
 kompaktinis/BU
 kompaktiškas/BQN
 kompanija/D
@@ -4147,6 +4162,7 @@ konteinerinis/BUN
 konteineris/D
 kontekstas/D
 kontekstinis/BUN
+kontekstualus/BQN
 kontinentas/D
 kontingentas/D
 kontora/D
@@ -4491,6 +4507,7 @@ labas/D
 labdara/D
 labdaringas/BQN
 labialinis/BUN
+labilus/BQN
 labiodentalinis/BUN
 laboratorija/D
 laboratorinis/BU
@@ -5268,6 +5285,7 @@ modeminis/BUN
 moderatorė/D
 moderatorius/D
 modernistinis/BUN
+moderniškas/BQN
 modernizacija/D
 modernus/BQN
 modifikacija/D
@@ -5295,6 +5313,7 @@ mokslininkė/D
 mokslinis/BU
 moksliukas/D
 moksliukė/D
+moldaviškas/BQN
 molekulė/D
 molėtiškė/D
 molėtiškis/D
@@ -5411,6 +5430,7 @@ namukas/D
 namutis/D
 naras/D
 narcizas/D
+narciziškas/BQN
 narė/D
 narys/D
 narystė/D
@@ -6869,6 +6889,7 @@ procesas/D
 procesorius/D
 prodekanas/D
 prodekanė/D
+prodemokratiškas/BQN
 prodiuserė/D
 prodiuseris/D
 produkcija/D
@@ -6910,6 +6931,7 @@ prokuratūra/D
 prokuroras/D
 prokurorė/D
 prologas/D
+prometėjiškas/BQN
 promilė/D
 propaganda/D
 propaguotoja/D
@@ -6941,6 +6963,7 @@ protoplazminis/BUN
 prototipas/D
 prototipinis/BUN
 provincija/D
+provokiškas/BQN
 prožektorius/D
 prozodija/D
 prozodinis/BUN
@@ -7205,6 +7228,7 @@ referencinis/BUN
 referendumas/D
 referentas/D
 refleksas/D
+refleksyvus/BQN
 reflektorius/D
 reforma/D
 reformatas/D
@@ -7311,6 +7335,7 @@ respondentas/D
 respondentė/D
 respublika/D
 respublikinis/BUN
+respublikoniškas/BQN
 restoranas/D
 restoranėlis/D
 resursas/D
@@ -7582,6 +7607,7 @@ salotinis/BU
 šaltkalvis/D
 šaltukas/D
 šalutinis/BUN
+šamaniškas/BQN
 samanė/D
 sąmata/D
 sąmatinis/BUN
@@ -7788,6 +7814,7 @@ seimas/D
 šeimyniškas/BQN
 šeivikaulinis/BUN
 šeivinis/BUN
+šekspyriškas/BQN
 seka/D
 sekcija/D
 sekcijinis/BUN
@@ -7805,6 +7832,7 @@ sekretorius/D
 seksas/D
 seksualinis/BUN
 seksualus/BQN
+sektantiškas/BQN
 sektorinis/BUN
 sektorius/D
 sekuliarinis/BUN
@@ -7881,6 +7909,7 @@ servetėlė/D
 servisas/D
 sesė/D
 seselė/D
+seseriškas/BQN
 šešėlinis/BU
 šešėlis/D
 šešiasdešimtinis/BUN
@@ -8477,6 +8506,7 @@ stačiakampis/BU
 stačias/BQN
 stačiatikė/D
 stačiatikis/D
+stačiatikiškas/BQN
 stacionaras/D
 stacionarus/BQN
 stadija/D
@@ -9467,6 +9497,7 @@ uviolinis/BUN
 uvuliarinis/BUN
 užantis/D
 uzbekas/D
+uzbekiškas/BQN
 uždaras/BQN
 uždarbis/D
 uždavinys/D
@@ -9960,6 +9991,7 @@ visapusiškas/BQN
 visata/D
 #visavertis/BUND			# bdv.
 visavertis/BUN
+visavertiškas/BQN
 visavertiškumas/DN
 visažinis/BUN
 vizažistas/D                    # vlkk: http://www.vlkk.lt/lit/3625
