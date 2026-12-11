@@ -18,7 +18,6 @@ dūšia/D
 dvidešimtkapeikis/D
 failiukas/D
 fotopinis/BUN
-fotošopas/D
 galeganė/DN
 galeganas/DN
 galeganiškas/BQN
@@ -136,8 +135,6 @@ BeOS
 berniokas/D
 beta/D
 Bezjė
-bičas/D
-biednas/BQN
 bile
 BIOS
 blokinys/D
@@ -161,10 +158,8 @@ Cc
 CD
 cedila/D
 cha
-chaltūra/D
 charset
 charsetas/D                     # XXX
-chebra/D
 ciceras/D
 Cyrix
 CJK
@@ -182,7 +177,6 @@ CPU
 CSS
 CUPS
 CVS
-čierka/D
 d
 daryklė/D
 daugiaabonentis/BUN
@@ -196,7 +190,6 @@ daugiaprogramis/BUN
 DBMS
 DBVS
 Debian
-dedovščina/D
 defragmentavimas/D
 dekompiliatorius/D
 dekompiliavimas/D
@@ -223,14 +216,12 @@ DogPile
 domenas/D
 doroklė/D
 DOS
-draivas/D
 draiveris/D
 draudiminis/BUN
 DSL
 DTML
 durnas/BQN
 durnius/D
-durnynas/D
 durnė/D
 durnelis/D
 #durnumas/D                     # yra durnas/.*Q
@@ -400,7 +391,6 @@ LaserJet
 LaTeX
 LDAP
 Lexmark
-libdemas/D
 liberalcentristas/D
 licenciaras/D
 liekšė/D
@@ -437,7 +427,6 @@ MathML
 MB
 MDMA
 mergiotė/D
-mersas/D
 mersedesas/D
 mėn
 metafailas/D
@@ -464,7 +453,6 @@ modifikatorius/D
 Mozilla/D
 MP
 MPAA
-multikas/D
 mutt
 Nautilus
 NBA
@@ -507,7 +495,6 @@ osciliuoja/ENX
 osciliavo/PNX
 Outlook
 pabičiui
-pacanas/D
 page
 pagelbiklis/D
 paišytojas/D
@@ -530,7 +517,6 @@ pažingsninis/BUN
 PC
 PCI
 PDF
-pekla/D
 pdf
 Pentium
 perfrazuoti/TNX
@@ -603,7 +589,6 @@ RŽM
 saistyklė/D
 saitas/D
 saitvietė/D
-samagonas/D
 sąlaja/D
 sąlajinis/BUN
 Samsung
@@ -750,7 +735,6 @@ vyr
 vyriokas/D
 VRK
 VU
-zacirka/D
 web
 Windows
 windowsai/D                     # XXX
@@ -767,7 +751,6 @@ ZODB
 Zope
 ŽPG
 ŽPGJ
-žulikas/D
 ZUnit
 žvalgiklis/D
 
