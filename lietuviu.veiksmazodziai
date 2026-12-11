@@ -737,7 +737,7 @@ debetuoti/TNX
 debiutavo/PNX
 debiutuoja/ENX
 debiutuoti/TNX
-deda/ERSXabcdefghijklmnopqrtuvwx
+deda/ERSXabcdefhijklmnopqrtuvwx
 #dedasi/E                       # sngr. deda/.*R
 dedikavo/PNX
 dedikuoja/ENX
@@ -752,7 +752,7 @@ deginti/TRSXacdefhijkmopqruvw
 #degintis/T                     # sngr. deginti/.*R
 degti/TNXacdefhijklopvx
 dejavo/PNXafijkpv
-dėjo/POSXabcdefghijklmnopqrtuvwx
+dėjo/POSXabcdefhijklmnopqrtuvwx
 #dėjosi/P                       # sngr. dėjo/.*O
 dejuoja/ENXafijkpv
 dejuoti/TNXafijkpv
