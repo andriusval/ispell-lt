@@ -149,6 +149,7 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
     vflags = set("TYEPRO")  # verb flags
     aflags = set("AB")      # adjective flags
     pflags = set(p for p, _ in prefixes)
+    nsx = set("NSX")
 
     _msg("\n--- %s %s\nReading ", sys.argv[0], '-' * (55 - len(sys.argv[0])))
 
@@ -207,6 +208,13 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
     #    lverbs = list(verbs); lverbs.sort()
     # nors problema išlieka: algoritmas ne visai korektiškai suskliaudžia
     # sudurtinių priešdėlių veiksmažodžius.
+    # Žodyno failuose įrašytos žymos, nes skliaudžiant žodžiai gauna ir naujų priešdėlio žymų.
+    orig = dict((w, set(f)) for w, f in items(verbs))
+
+    def chained(w):
+        # Ar priešdėlinis žodis turi trumpesnę šaknį žodyne, kaip pa|žino ir žino.
+        return any(w.startswith(pr) and w[len(pr):] in orig for _, pr in prefixes)
+
     for word in list(verbs):
         i += 1
         _progress(i)
@@ -244,6 +252,10 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
                 # (word without prefix)
                 wp_word = word[len(pref):]
                 wp_wflags = verbs.get(wp_word)
+
+                # Žodis su N/S/X neskliaudžiamas į grandinės žodį, kitaip dingtų nebe|at|pažino formos.
+                if wp_wflags is not None and wflags & nsx and orig.get(wp_word, set()) & pflags and chained(wp_word):
+                    break
 
                 if (wp_wflags is not None and wrp_word not in verbs):
                     # Skliaudžiant priešdėlinius veiksmažodžius su /N /S /X
