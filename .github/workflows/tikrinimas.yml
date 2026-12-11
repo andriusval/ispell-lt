@@ -21,3 +21,80 @@ jobs:
         env:
           BAZE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python3 tools/ci/tikrinimas.py failai --baze "$BAZE"
+
+  pakeitimai:
+    # Darbas vyksta ir nepavykus failų patikrai, kad senas komentaras būtų pažymėtas kaip pasenęs.
+    if: always() && github.event_name == 'pull_request'
+    needs: failai
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Ar reikia ataskaitos
+        id: zodynas
+        env:
+          BAZE: ${{ github.event.pull_request.base.sha }}
+          FAILAI: ${{ needs.failai.result }}
+          PR_NR: ${{ github.event.pull_request.number }}
+        run: |
+          mkdir -p ataskaita
+          echo "$PR_NR" > ataskaita/pr.txt
+          # Formas keičia ne tik žodyno failai, bet ir myspell žymių nustatymai bei konvertavimo įrankiai.
+          if [ "$FAILAI" != success ]; then
+            echo "Failų patikra nepavyko, todėl ataskaita neatnaujinta." | tee ataskaita/pasenusi.md
+          elif git diff --quiet "$BAZE" HEAD -- 'lietuviu.*' Makefile etc/myspell tools/ispell2myspell.py tools/sutrauka.py; then
+            echo "Žodyno failai nesikeitė, todėl ataskaitos nėra." | tee ataskaita/pasenusi.md
+          else
+            echo "keitesi=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Įrankiai
+        if: steps.zodynas.outputs.keitesi
+        run: sudo apt-get update && sudo apt-get install -y hunspell hunspell-tools
+      - name: Duomenys
+        if: steps.zodynas.outputs.keitesi
+        run: |
+          mkdir -p duomenys
+          cd duomenys
+          # Nepavykęs šaltinis PR neužblokuoja: failas pašalinamas, o ataskaita jo skilties neparodo.
+          get() {
+            curl -fsSL --retry 5 --retry-all-errors --connect-timeout 20 -o "$1" "$2" && echo "$3  $1" | sha256sum -c && return
+            echo "::warning::Nepavyko gauti $1"; rm -f "$1"
+          }
+          # MATAS v3: originalus CLARIN-LT failas iš viešos kopijos Hugging Face, prisegta versija.
+          get MATAS3.conllu.zip https://huggingface.co/datasets/andriusval/matas-v3/resolve/fe997c971bc667d5deb2e6e4eeab613960e64b37/original/MATAS3.conllu.zip 2fb910266fd6320c6f6ba615bf44c3dd9efd014f20b9bbc75ea202028479ee03
+          # BLKT dažniai su teksto tipais: viešas Hugging Face rinkinys, prisegta versija.
+          get blkt-freq.tsv.gz https://huggingface.co/datasets/andriusval/blkt-word-frequencies/resolve/9501b2350147cb8565e11d460842da9ace7beda1/data/blkt-freq.tsv.gz e5ac6c79426344a96a0a715b6c713320d6934def7a485359fa76be9c8926d4aa
+          S=https://raw.githubusercontent.com/UnicodeMan/hunspell-lt/c562272015f06e2f40c1bf94df64ec411f418e11
+          get lt_LT.aff $S/lt_LT.aff 49f0aa5e61ace7dbf5005b6e2011d856367992b21a8daec31600fa306d30e28a
+          get lt_LT.dic $S/lt_LT.dic 56207fe345f813621a522675b707e63263482824b133a68dd6db45a2b62c61c2
+          # DLKŽ6 Hunspell žodynas: nepakeistas CLARIN-LT failas iš viešos kopijos Hugging Face, prisegta versija.
+          get DML6_vs_JCL.zip https://huggingface.co/datasets/andriusval/dml6-hunspell/resolve/1ba5e8f0136be6af6e561002ca342fa0428e7587/original/DML6_vs_JCL.zip c31d642a98a8ab49aebed31994615a0ca9fe881d183c9890d3e613cd0708f8fe
+          if [ -f DML6_vs_JCL.zip ]; then unzip -oq DML6_vs_JCL.zip 'DML6_vs_JCL/lt_LT_DML6.*'; fi
+      - name: Ataskaita
+        if: steps.zodynas.outputs.keitesi
+        env:
+          BAZE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if ! python3 tools/ci/tikrinimas.py pakeitimai --baze "$BAZE" \
+              --matas duomenys/MATAS3.conllu.zip --semantika duomenys/lt_LT \
+              --dml6 duomenys/DML6_vs_JCL/lt_LT_DML6 \
+              --pr-url "$PR_URL" --head "$HEAD_SHA" --run-url "$RUN_URL" \
+              --pilna ataskaita/pilna.md --csv ataskaita/ataskaita.csv \
+              --blkt duomenys/blkt-freq.tsv.gz > ataskaita/ataskaita.md; then
+            rm -f ataskaita/ataskaita.md
+            echo "Ataskaitos sukurti nepavyko, žr. CI darbą." > ataskaita/pasenusi.md
+            exit 1
+          fi
+          if [ -f ataskaita/pilna.md ]; then cat ataskaita/pilna.md; else cat ataskaita/ataskaita.md; fi >> "$GITHUB_STEP_SUMMARY"
+      # PR iš fork'o token'as negali rašyti komentarų, todėl komentarą parašo workflow ataskaitos-komentaras.yml.
+      - name: Ataskaitos failai
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ataskaita
+          path: ataskaita/
