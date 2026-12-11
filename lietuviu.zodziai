@@ -124,6 +124,7 @@ aklinis/BUN
 akmenukas/D
 akmenuotas/BQN
 akmuo/V
+akreditacija/D
 akrobatinis/BUN
 akrobatiškas/BNQ
 akronimas/D
@@ -208,6 +209,7 @@ alkoholikė/D
 alkoholinis/BUN
 alkoholis/D
 alkoholizmas/D
+alkotesteris/D
 alksninis/BUN
 alksnis/D
 alkūnė/D
@@ -474,6 +476,8 @@ apeiginis/BUN
 apeigos/D
 apeliacija/D
 apeliacinis/BU
+apeliantas/D
+apeliantė/D
 apelsinas/D
 apelsininis/BUN
 apelsinmedis/D
@@ -1905,6 +1909,7 @@ driežas/D
 driskius/D
 drobė/D
 drobinis/BUN
+dronas/D
 droselinis/BUN
 drožlė/D
 drugelis/D
@@ -2061,6 +2066,7 @@ ekologiškas/BQN
 ekonomika/D
 ekonominis/BU
 ekonomiškas/BQN
+ekosistema/D
 ekonomistas/D
 ekonomistė/D
 ekranas/D
@@ -2891,6 +2897,7 @@ hipertonija/D
 hipnozė/D
 hipnozinis/BUN
 hipogastrinis/BUN
+hipoteka/D
 hipotezė/D
 hipsometrinis/BUN
 histerezė/D
@@ -3057,6 +3064,7 @@ informatyvus/BQN
 infragarsinis/BUN
 infrastruktūra/D
 infrastruktūrinis/BUN
+ingredientas/D
 inhaliacija/D
 inicialai/D
 iniciatyva/D
@@ -3411,6 +3419,7 @@ juridinis/BU
 juridiškas/B
 jūrininkas/D
 jurinis/BUN
+jurisprudencija/D
 jutiklis/D
 jutiminis/BUN
 juvelyras/D
@@ -3664,6 +3673,7 @@ karvedys/D
 karvelis/D
 karvutė/D
 kasa/D
+kasatorius/D
 kaselė/D
 kasdien
 kasdieninis/BUN
@@ -4205,6 +4215,7 @@ koridorius/D
 korintinis/BUN
 korys/D
 koronarinis/BUN
+koronavirusas/D
 korozinis/BUN
 korporacija/D
 korporacinis/BUN
@@ -4709,6 +4720,7 @@ ligonis/D
 ligotas/BQN
 likutis/D
 likvidacinis/BUN
+likvidumas/D
 limfa/D
 limfmazgis/D
 limitas/D
@@ -4807,6 +4819,7 @@ lobistas/D
 lobistė/D
 logika/D
 loginis/BUN
+logistika/D
 logiškas/BQN
 logopedas/D
 logopedė/D
@@ -5888,6 +5901,7 @@ palatalinis/BUN
 paleistis/MI
 paleistuvystė/D
 paleolitinis/BUN
+palestinietis/D
 palėpė/D
 paletė/D
 paliaubos/D
@@ -5921,6 +5935,7 @@ pamušalas/D
 pana/D
 panašus/BQN
 panchromatinis/BUN
+pandemija/D
 pandeminis/BUN
 pandžabas/D
 panegirinis/BUN
@@ -6716,6 +6731,7 @@ predikatas/D
 predikatinis/BUN
 preferencinis/BUN
 prefiksas/D
+prejudicinis/BUN
 prekė/D
 prekeivis/D
 prekiautojas/D
@@ -6846,6 +6862,7 @@ priteklius/DN
 privalomas/BQN
 privalumas/D
 privatizacija/D
+privatizavimas/D
 privatus/BQ
 priverstinis/BUN
 privilegija/D
@@ -6855,6 +6872,7 @@ prizininkė/D
 prizinis/BUN
 prižiūrėtoja/D
 prižiūrėtojas/D
+probacija/D
 problema/D
 problematika/D
 problematiškas/BQN
@@ -7191,6 +7209,7 @@ recenzentas/D
 recepcija/D
 receptas/D
 receptūra/D
+recesija/D
 recirkuliacija/D
 redakcija/D
 redaktorė/D
@@ -7313,6 +7332,7 @@ respublika/D
 respublikinis/BUN
 restoranas/D
 restoranėlis/D
+restruktūrizavimas/D
 resursas/D
 retas/BQN
 retkarčiais
@@ -7838,6 +7858,7 @@ seneliukas/D
 seniai/N
 seniokas/D
 senis/D
+seniūnaitis/D
 seniūnas/D
 seniūnė/D
 seniūnija/D
@@ -8502,6 +8523,7 @@ standartiškas/BNQ
 standartizacija/D
 startas/D
 startinis/BU
+startuolis/D
 statinė/D
 statinaitė/D
 statinis/D
@@ -8525,6 +8547,7 @@ statutinis/BUN
 stažas/D
 stažuotė/D
 stearininis/BUN
+stebėsena/D
 stebėtoja/D
 stebėtojas/D
 stebukladarė/D
@@ -8623,6 +8646,7 @@ subjektyvus/BNQ
 subsidiarinis/BUN
 subsidija/D
 substantyvinis/BUN
+subtiekėjas/D
 subtilybė/D
 subtilus/BQN
 sudarinėtoja/D
@@ -8944,6 +8968,7 @@ teikėjas/D
 teisė/D
 teisėja/D
 teisėjas/D
+teisėkūra/D
 teisėsauga/D
 teisėsaugininkas/D
 teisėsaugininkė/D
@@ -9587,6 +9612,7 @@ vakarykščias/BN
 vakarykštis/BUN
 vakaronė/D
 vakarop
+vakcinacija/D
 vakuumas/D
 valanda/D
 valandėlė/D
@@ -9816,6 +9842,8 @@ vėžlys/D
 vibratorius/D
 vicemeras/D
 vicemerė/D
+viceministras/D
+viceministrė/D
 vicepirmininkas/D			
 vicepirmininkė/D
 viceprezidentas/D			
