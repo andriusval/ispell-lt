@@ -34,6 +34,7 @@ actas/D
 adapteris/D
 adaptyvus/BQN
 adata/D
+adatėlė/D
 adatinis/BUN
 adekvatus/BQN
 administracija/D
@@ -117,6 +118,7 @@ akivaizda/D
 akivaizdinis/BUN
 akivaizdus/BQN
 akylas/BNQ
+akytė/D
 aklas/BQN
 aklavietė/D
 aklinas/BQN
@@ -264,6 +266,7 @@ amortizacija/D
 amortizacinis/BUN
 amplitudinis/BUN
 amūrinis/BUN
+amželis/D
 amžinas/BQN
 amžinatilsis/D
 amžininkas/D
@@ -322,6 +325,7 @@ anglingas/BNQ
 anglinis/BUN
 angliškas/BNQ
 angliškesnis/BWN
+angliukas/D
 anglis/MI
 anglosaksas/DN
 anglosaksiškas/BNQ
@@ -631,10 +635,12 @@ artritinis/BUN
 artumas/D
 asamblėja/D
 ašara/D
+ašarėlė/D
 ašarinis/BU
 asas/D
 asbestinis/BUN
 ąselė/D
+ąsotėlis/D
 asembleris/D
 aseptinis/BUN
 asfaltas/D
@@ -673,6 +679,7 @@ aštuntadalis/D
 aštuntainis/BU
 aštuntfinalis/D
 aštuntokas/D
+aštuntukas/D
 aštuonetainis/BU
 #aštuoniasdešimtmetė/D		# bdv.
 aštuoniasdešimtmetis/BUD
@@ -684,6 +691,7 @@ ataksinis/BUN
 ataskaita/D
 ataskaitinis/BUN
 atavistinis/BUN
+atbėgėlis/D
 atbulas/BQN
 atbulinis/BUN
 atbulyn
@@ -709,6 +717,7 @@ atitinkamas/BQN
 #atkaklumas/D                   # yra atkaklus/.*Q
 atkaklus/BQN
 atkarpa/D
+atkarpėlė/D
 atkrytis/D
 atlaidus/BQN
 atlantinis/BUN
@@ -759,6 +768,7 @@ atšiaurus/BQN
 atsiskyrėlis/D
 atsitiktinis/BUN
 atsitiktinumas/D
+atsivertėlis/D
 atskiras/BQN
 atskyrėjas/D
 atspalvis/D
@@ -796,11 +806,13 @@ auditorius/D
 audra/D
 audringas/BQN
 augalas/D
+augalėlis/D
 augalinis/BUN
 augalotas/BQN
 augintinė/D
 augintinis/D
 augintojas/D
+augliukas/D
 auglys/D
 auka/D
 aukcionas/D
@@ -809,9 +821,11 @@ auklėtinė/D
 auklėtinis/D
 auklėtoja/D
 auklėtojas/D
+auklytė/D
 auksakalė/D
 auksakalys/D
 auksas/D
+aukselis/D
 auksinis/BUN
 aukštaitis/D
 aukštakulnis/BUN
@@ -835,6 +849,7 @@ ausis/MK
 ausytė/D
 auskaras/D
 aušra/D
+aušrelė/D
 australas/DN
 australė/DN
 australiškas/BQN
@@ -902,6 +917,7 @@ aviganė/D
 aviganis/D
 avilys/D
 avinas/D
+avinukas/D
 avis/MI
 aviža/D
 avokadas/D
@@ -918,6 +934,7 @@ azotinis/BUN
 ąžuolinis/BU
 ąžuoliukas/D
 ąžuolynas/D
+babytė/D
 badas/D
 bagažas/D
 bagažinė/D
@@ -955,6 +972,7 @@ baletas/D
 balionas/D
 balionėlis/D
 balioninis/BUN
+baliukas/D
 balius/D
 balkonas/D
 balnas/D
@@ -1010,6 +1028,7 @@ barokas/D
 barokinis/BUN
 barometrinis/BUN
 barzda/D
+barzdelė/D
 basas/B
 baseinas/D
 baseinėlis/D
@@ -1039,6 +1058,7 @@ bažnytinis/BU
 beasmenis/BU
 bebras/D
 bėda/DN
+bėdelė/D
 bedarbė/D
 bedarbis/D
 bedugnė/D
@@ -1110,6 +1130,7 @@ berods
 beržas/D
 berželis/D
 beržinis/BU
+beržynėlis/D
 besaikis/BU
 besąlygiškas/BQN
 besarmatė/D
@@ -1133,9 +1154,11 @@ bevizis/BU
 beždžionė/D
 beždžionėlė/D
 beždžioninis/BUN
+beždžioniukas/D
 biblija/D
 bibliografija/D
 biblioteka/D
+bibliotekėlė/D
 bibliotekinis/BUN
 bičiulė/D
 bičiulis/D
@@ -1171,11 +1194,13 @@ biseksualinis/BUN
 biskvitas/D
 biskvitinis/BUN
 bitas/D
+bitelė/D
 bitė/D
 bitinas/D
 bitininkas/D
 bitynas/D
 bituminis/BUN
+bitutė/D
 biudžetas/D
 biudžetinis/BUN
 biuletenis/D
@@ -1183,6 +1208,7 @@ biuras/D
 biurokratinis/BUN
 bizantinis/BUN
 biznis/D
+bizniukas/D
 byla/D
 bylutė/D
 bjaurus/BQN
@@ -1201,8 +1227,10 @@ blizgutis/D
 blyksnis/D
 blykstė/D
 blynas/D
+blynelis/D
 blogas/BQN
 blogis/D
+blogiukas/D
 blogybė/D
 blokas/D
 blokinis/BUN
@@ -1211,6 +1239,7 @@ blužninis/BUN
 blužnis/MI
 boba/D
 bobkalniškė/D
+bobulytė/D
 bobutė/D
 bodas/D
 bohema/D
@@ -1261,11 +1290,13 @@ britė/DN
 britiškas/BQN
 broileris/D
 brokas/D
+brolelis/D
 brolienė/D
 brolija/D
 brolis/D
 broliškas/BQN
 broliukas/D
+brolytis/D
 bronchinis/BUN
 bronza/D
 bronzinis/BU
@@ -1306,17 +1337,21 @@ buldozeris/D
 bulgaras/DN
 bulgarė/DN
 bulgariškas/BQN
+buliukas/D
 bulius/D
 bulvė/D
 bulvinis/BUN
 burbulas/D
+burbuliukas/D
 burė/D
 būrėja/D
 būrelis/D
 būrys/D
 burlentė/D
 burna/D
+burnelė/D
 burninis/BUN
+burnytė/D
 burtas/D
 burtininkas/D
 būsena/D
@@ -1327,11 +1362,13 @@ butas/D
 butelinis/BUN
 butelis/D
 buteliukas/D
+butukas/D
 būtent
 būtinas/BQN
 būtinybė/D
 būtis/MIN
 būtybė/D
+caraitis/D
 buveinė/D
 čarterinis/BUN
 čečėnas/D
@@ -1353,6 +1390,7 @@ centras/D
 centrinis/BUN
 centristas/D
 centristinis/BUN
+centriukas/D
 cenzūrinis/BUN
 cepelinas/D
 cerebrinis/BUN
@@ -1433,12 +1471,14 @@ citrina/D
 citrininis/BU
 citrusinis/BU
 čiulbesys/D
+čiulpinukas/D
 čiuožėjas/D
 čiuožėja/D
 čiuožykla/D
 čiurna/D
 čiurninis/BUN
 čiužinys/D
+čiužinukas/D
 civilinis/BUN
 civilis/D
 civilizuotas/BQN
@@ -1451,6 +1491,7 @@ dabartinis/BUN
 dabartis/MI
 dabišė/D
 dabišius/D
+dagilėlis/D
 dagtinis/BUN
 daigelis/D
 daiktas/D
@@ -1623,10 +1664,12 @@ delegatas/D
 delfinas/D
 deliktinis/BUN
 dėlionė/D
+dėmelė/D
 deliuvinis/BUN
 delnas/D
 delninis/BUN
 delninukas/D
+delniukas/D
 delsa/D
 delspinigiai/D
 deltinis/BUN
@@ -1732,6 +1775,7 @@ dieglinis/BUN
 dielektrikas/D
 dielektrinis/BUN
 diena/D
+dienelė/D
 dieninis/BUN
 dienoraštis/D
 dienotvarkė/D
@@ -1743,6 +1787,7 @@ dievaitis/D
 dievas/D
 dievingas/BQN
 dievukas/D
+dievulis/D
 diferenciacija/D
 difrakcinis/BUN
 difterinis/BUN
@@ -1772,6 +1817,7 @@ dipolis/D
 dirbinys/D
 dirbtinis/BUN
 dirbtuvė/D
+dirbtuvėlė/D
 direkcija/D
 direktyva/D
 direktorė/D
@@ -1781,6 +1827,7 @@ dirigentė/D
 dirva/D
 dirvonas/D
 diržas/D
+dirželis/D
 diržiukas/D
 disbakteriozė/D
 disciplina/D
@@ -1889,6 +1936,7 @@ draugė/D
 draugija/D
 draugiškas/BQN
 draugystė/D
+draugužis/D
 drausmė/D
 drausmingas/BNQ
 drausminis/BUN
@@ -1903,9 +1951,11 @@ driblingas/D
 dribsnis/D
 driežas/D
 driskius/D
+dryželis/D
 drobė/D
 drobinis/BUN
 droselinis/BUN
+droselis/D
 drožlė/D
 drugelis/D
 drugys/D
@@ -1934,10 +1984,12 @@ dukterėčia/D
 dulkelė/D
 dulkė/D
 dūmas/D
+dūmelis/D
 dumblas/D
 dumblis/D
 dūmtraukis/D
 dundesys/D
+duobelė/D
 duobė/D
 duodecimalinis/BUN
 duodeninis/BUN
@@ -1947,6 +1999,7 @@ duona/D
 duonelė/D
 durelės/D
 dūris/D
+dūšelė/D
 durys/MK
 durklas/D
 durpė/D
@@ -1966,6 +2019,7 @@ dvejetainis/BU
 dvelksmas/D
 dvidešimtmetė/D
 dvidešimtmetis/D
+dvidešimtukas/D
 dviese
 dvigubas/B
 dvikova/D
@@ -2007,6 +2061,7 @@ džinsinis/BU
 džipas/D
 džiugus/BQN
 džiūtinis/BUN
+džiūvėsėlis/D
 ėdalas/D
 ėdesys/D
 edukacinis/BU
@@ -2043,6 +2098,7 @@ egzotiškas/BQN
 eiga/D
 eilė/D
 eilėraštis/D
+eilėraštukas/D
 eilinis/BUN
 eilinis/D
 eiliškumas/D
@@ -2193,6 +2249,7 @@ epilepsija/D
 epilogas/D
 epistemologinis/BUN
 epistolinis/BUN
+epitelis/D
 epitetas/D
 epizodas/D
 epizodinis/BUN
@@ -2254,9 +2311,11 @@ europinis/BUN
 evoliucija/D
 evoliucinis/BUN
 ežeras/D
+ežerėlis/D
 ežeriukas/D
 ezoterika/D
 fabrikas/D
+fabrikėlis/D
 failas/D
 faksas/D
 faksimilė/D
@@ -2305,6 +2364,7 @@ feroplastas/D
 festivalis/D
 fibrilinis/BUN
 figūracinis/BUN
+figūrėlė/D
 figūra/D
 fiktyvus/BQN
 filantropinis/BUN
@@ -2354,6 +2414,7 @@ flavonoidas/D
 fleita/D
 fleksija/D
 fleksinis/BUN
+fligelis/D
 florinis/BUN
 fojė/D
 fokusas/D
@@ -2366,9 +2427,11 @@ fonetika/D
 foninis/BUN
 fonologinis/BUN
 fontanas/D
+fontanėlis/D
 forma/D
 formalus/BQN
 formatas/D
+formelė/D
 formulė/D
 formulynas/D
 fortepijonas/D
@@ -2453,6 +2516,7 @@ gaisrininkas/D
 gaiva/D
 gaivus/BNQ
 galas/D
+galelis/D
 galerija/D
 galia/DN
 galiausiai
@@ -2465,12 +2529,14 @@ galiūnas/D
 galybė/D
 galop
 galūnė/D
+galūnėlė/D
 galutinas/BN
 galutinis/BUN
 galva/D
 galvelė/D
 galvijas/D
 galvinis/BUN
+galvytė/D
 galvosūkis/D
 galvūgalis/D
 galvutė/D
@@ -2503,12 +2569,14 @@ garbingas/BQN
 garbintojas/D
 garbintoja/D
 garbus/BQN
+gardelis/D
 gardėsis/D
 gardus/BQN
 garinis/BU
 garnyras/D
 garsajuostė/D
 garsas/D
+garselis/D
 garsenybė/D
 garsiakalbis/D
 garsinis/BUN
@@ -2547,6 +2615,7 @@ gegužinė/D
 geidžiamas/BQN
 geismas/D
 gėjus/D
+gėlelė/D
 gelbėtoja/D
 gelbėtojas/D
 gelda/D
@@ -2567,6 +2636,7 @@ gelsvas/BQ
 geltonas/BQ
 gemalinis/BUN
 genas/D
+genelis/D
 generalinis/BU
 generalizacija/D
 generatorius/D
@@ -2613,6 +2683,7 @@ gervuogė/D
 gesintuvas/D
 gidas/D
 giedras/BQ
+giesmelė/D
 giesmė/D
 giesmininkas/D
 gigabaitas/D
@@ -2660,6 +2731,7 @@ gintaras/D
 gipsas/D
 gipsinis/BU
 gira/D
+giraitė/D
 girelė/D
 giria/D
 girininkas/D
@@ -2667,6 +2739,7 @@ girininkė/D
 girininkija/D
 giroskopinis/BUN
 girtumas/D
+girtuoklėlis/D
 girtuoklis/D
 gitara/D
 gitaristas/D
@@ -2683,6 +2756,7 @@ gyslinis/BUN
 gyvas/BQN
 gyvatė/D
 gyvatukas/D
+gyvenimėlis/D
 gyvenimiškas/BQN
 gyvensena/D
 gyventoja/D
@@ -2693,7 +2767,9 @@ gyvybė/D
 gyvybingas/BQN
 gyvybiškas/BQN
 gyvsidabris/D
+gyvulėlis/D
 gyvulininkystė/D
+gyvuliukas/D
 gyvulys/D
 gyvūnas/D
 gyvūnėlis/D
@@ -2701,6 +2777,7 @@ gyvūnija/D
 glamonė/D
 glaudus/BQN
 glaustas/BQ
+glaustinukė/D
 glėbys/D
 gleivinė/D
 gleivinis/BUN
@@ -2779,6 +2856,7 @@ gretimas/BN
 griaučiai/D
 grietinė/D
 grietinėlė/D
+griežinėlis/D
 griežtas/BQN
 #griežtumas/D                   # yra griežtas/.*Q
 grikis/D
@@ -2811,6 +2889,7 @@ grožis/D
 grožybė/D
 grubus/BQN
 grūdas/D
+grūdelis/D
 grūdinis/BUN
 grumstas/D
 grumtynės/D
@@ -2828,17 +2907,26 @@ gudrybė/D
 gudrus/BQN
 gūdus/BQ
 gulbė/D
+gulbiukas/D
 gulsčias/BQN
 gulstainis/BUN
 guma/D
+gumbelis/D
 gumburinis/BUN
+gumelė/D
 guminis/BU
+guminukas/D
+gumytė/D
+gumulėlis/D
+gumuliukas/D
 gundytojas/D
 gundytoja/D
 guolis/D
+gurkšnelis/D
 gurkšnis/D
 gurmanas/D
 gūsis/D
+gvazdikėlis/D
 guvus/BQN
 habilitacija/D
 habilitacinis/BUN
@@ -2967,6 +3055,7 @@ ikivedybinis/BUN
 ikona/D
 ikonėlė/D
 ikras/D
+ikrelis/D
 įkrova/D
 įkroviklis/D
 įkūrėja/D
@@ -2996,6 +3085,7 @@ imitacinis/BUN
 impedansas/D
 įmoka/DN
 įmonė/D
+įmonėlė/D
 imperatorius/D
 imperija/D
 imperinis/BUN
@@ -3067,6 +3157,7 @@ iniciatorius/D
 įniršis/D
 inkarinis/BUN
 inkarnacija/D
+inkilėlis/D
 inkapsuliacija/D
 inkstas/D
 inkstinis/BUN
@@ -3287,6 +3378,7 @@ išvestinis/BU
 išvestis/MI
 išvirkščias/B
 išvyka/D
+išvykėlis/D
 įtaisas/D
 įtaka/D
 įtakingas/BQN
@@ -3362,6 +3454,7 @@ jausmas/D
 jautis/D
 #jautrumas/D                    # yra jautrus/.*Q
 jautrus/BQN
+jautukas/D
 javinis/BUN
 javas/D
 jėga/D
@@ -3400,6 +3493,7 @@ juodkartis/BUN
 juodraštis/D
 juodukas/D
 juokas/D
+juokelis/D
 juokingas/BQN
 juokinis/BU
 juolab
@@ -3510,6 +3604,7 @@ kalva/D
 kalvė/D
 kalvis/D
 kalvotas/BQN
+kamarėlė/D
 kambarėlis/D
 kambarinė/D
 kambarinis/BU
@@ -3521,6 +3616,7 @@ kamerinis/BU
 kamienas/D
 kamieninis/BUN
 kaminas/D
+kaminėlis/D
 kampanija/D
 kamparinis/BUN
 kampas/D
@@ -3550,6 +3646,7 @@ kandidatas/D
 kandidatė/D
 kandidatūra/D
 kandis/DMI
+kanelė/D
 # kandis/DMI - sujungti du žodžiai. kand`is (vabaliukas) ir ka~ndis (įkandimas)
 kanibalas/D
 kanibalė/D
@@ -3570,6 +3667,7 @@ kapavietė/D
 kapeika/D
 kapela/D
 kapelionas/D
+kapelis/D
 kapiliaras/D
 kapinaitės/D
 kapinės/D
@@ -3645,6 +3743,7 @@ kart
 karta/D
 kartas/D
 kartelė/D
+kartelis/D
 kartėlis/D
 kartinis/BUN
 kartografinis/BUN
@@ -3672,14 +3771,17 @@ kasdienybė/D
 kasetė/D
 kasininkė/D
 kasyklinis/BUN
+kasytė/D
 kaskadininkas/D
 kaskadininkė/D
 kaskart
 kasmet
+kaspinėlis/D
 kąsnelis/D
 kąsnis/D
 kaštas/D
 kastuvas/D
+kastuvėlis/D
 kataklizminis/BUN
 katalepsinis/BUN
 katalikiškas/BQN
@@ -3700,7 +3802,10 @@ kategoriškas/BQN
 #kategoriškumas/D               # yra kategoriškas/.*Q
 kateris/D
 katilas/D
+katiliukas/D
 katinas/D
+katinėlis/D
+kauburėlis/D
 kaučiukas/D
 kaukė/D
 kaukolė/D
@@ -3782,6 +3887,7 @@ kemsėtas/BNQ
 kenkėjas/D
 kenksmingas/BQN
 kepalas/D
+kepaliukas/D
 kepenys/MK
 kepenėlės/D
 kepykla/D
@@ -3797,6 +3903,7 @@ keraminis/BU
 keršinis/BUN
 kerštas/D
 kerštingas/BQN
+kertelė/D
 ketureilis/D
 keturiasdešimtmetis/D
 keturkojis/BU
@@ -3805,6 +3912,7 @@ keturmetis/D
 #keturvietis/BUD			# bdv.
 keturvietis/BU
 ketus/D
+ketveriukė/D
 ketvirtadalis/D
 ketvirtadienis/D
 ketvirtakursė/D
@@ -3880,6 +3988,7 @@ kiras/D
 kirilica/D
 kiriliškas/BNQ
 kirminas/D
+kirminėlis/D
 kirpėja/D
 kirpėjas/D
 kirpykla/D
@@ -3887,11 +3996,14 @@ kirstinis/BU
 kirtavietė/D
 kirtėjas/D
 kirtis/D
+kirvelis/D
 kirvis/D
 kišenė/D
+kišenėlė/D
 kišeninis/BUN
 kisielius/D
 kiškis/D
+kiškutis/D
 kištukinis/BUN
 kita/D
 kitaip
@@ -3969,6 +4081,7 @@ knyga/D
 knygelė/D
 knyginis/BU
 knygynas/D
+knygynėlis/D
 knygotyra/D
 knygutė/D
 koalicija/D
@@ -4242,6 +4355,7 @@ kostiumas/D
 kostiumėlis/D
 kostiuminis/BUN
 kosulys/D
+košelė/D
 kotedžas/D
 kova/D
 kovas/D
@@ -4253,6 +4367,7 @@ krabas/D
 kraiginis/BUN
 krakmolinis/BUN
 kranas/D
+kranelis/D
 kranialinis/BUN
 krantas/D
 kraštas/D
@@ -4298,6 +4413,7 @@ krepšininkas/D
 krepšinis/D
 krepšys/D
 krėslinis/BUN
+kriauklelė/D
 krešulys/D
 krevetė/D
 kriauklė/D
@@ -4328,6 +4444,7 @@ kritika/D
 kritikas/D
 kritinis/BUN
 kritiškas/BQN
+krivulė/D
 krizė/D
 krizinis/BUN
 kryptis/MI
@@ -4354,11 +4471,13 @@ krūmas/D
 krūmelis/D
 krūmynas/D
 kruopa/D
+kruopelė/D
 kruopelytė/D
 kruopštus/BQN
 krupinis/BUN
 kruša/D
 krūtinė/D
+krūtinėlė/D
 krūtininis/BUN
 krūtis/MK
 krūva/D
@@ -4371,6 +4490,7 @@ kubietis/D
 kubietiškas/BQN
 kubilas/D
 kubilėlis/D
+kubiliukas/D
 kubilius/D
 kubinis/BU
 kūdikis/D
@@ -4410,11 +4530,14 @@ kūnas/D
 kūnelis/D
 kunigaikštis/D
 kunigas/D
+kunigėlis/D
 kunigiškas/BQN
 kunigystė/D
 kūniškas/BQN
 kuokštas/D
+kuokštelis/D
 kuolas/D
+kuoliukas/D
 kuopa/D
 kupė
 kupinas/BQN
@@ -4424,6 +4547,7 @@ kupra/D
 kupranugaris/D
 kuprinė/D
 kupstas/D
+kupstelis/D
 kurapka/D
 kuras/D
 kurdas/D
@@ -4472,6 +4596,7 @@ kvaišalas/D
 kvalifikacija/D
 kvalifikacinis/BU
 kvapas/D
+kvapelis/D
 kvapnus/BQN
 kvartalas/D
 kvartalinis/BUN
@@ -4495,6 +4620,7 @@ labiodentalinis/BUN
 laboratorija/D
 laboratorinis/BU
 lagaminas/D
+lagaminėlis/D
 laida/D
 laidas/D
 laidelis/D
@@ -4510,8 +4636,11 @@ laikinis/BUN
 laikmatis/D
 laikmena/D
 laikotarpis/D
+laikraštėlis/D
 laikraštinis/BU
 laikraštis/D
+laikraštukas/D
+laikrodėlis/D
 laikrodinis/BUN
 laikrodis/D
 laikrodukas/D
@@ -4559,6 +4688,7 @@ lankytoja/D
 lankytojas/D
 lankstinis/BUN
 lankstinukas/D
+lankstukas/D
 lankstus/BQN
 lapas/D
 lapė/D
@@ -4595,10 +4725,12 @@ lauras/D
 laureatas/D
 laureatė/D
 laužas/D
+lauželis/D
 laužtinis/BUN
 laužtuvas/D
 lavina/D
 lavonas/D
+lavonėlis/D
 lazda/D
 lazdelė/D
 lazdynas/D
@@ -4610,6 +4742,7 @@ lėbautojas/D
 ledas/D
 ledinis/BUN
 ledinukas/D
+ledukas/D
 legalus/BQN
 legenda/D
 legionierė/D
@@ -4636,10 +4769,12 @@ lėkštutė/D
 lektorė/D
 lektorius/D
 lėktuvas/D
+lėktuvėlis/D
 lėktuvnešis/D
 lėlė/D
 lelija/D
 lelijinis/BUN
+leliukas/D
 lėlininkas/D
 lėlininkė/D
 lėliukas/D
@@ -4660,11 +4795,14 @@ lenta/D
 lentelė/D
 lentelinis/BUN
 lentyna/D
+lentynėlė/D
+lepūnėlis/D
 lerva/D
 lervinis/BUN
 lervutė/D
 lėšos/D
 letalinis/BUN
+letenėlė/D
 lėtas/BQN
 lėtinis/BU
 liaudiškas/BQN
@@ -4687,6 +4825,7 @@ liemuo/V
 liepa/D
 liepsna/D
 liepsnelė/D
+lieptelis/D
 liesas/BQN
 lietingas/BNQ
 lietus/D
@@ -4696,6 +4835,7 @@ lietuvaitis/DN
 lietuvė/DN
 lietuvis/DN
 lietuviškas/BQN
+lietuviukas/D
 lietuvybė/D
 lietvamzdis/D
 liežuvėlis/D
@@ -4706,6 +4846,7 @@ liga/D
 ligonė/D
 ligoninė/D
 ligonis/D
+ligoniukas/D
 ligotas/BQN
 likutis/D
 likvidacinis/BUN
@@ -4768,6 +4909,7 @@ lizdelis/D
 lizdinis/BU
 lizdukas/D
 lizingas/D
+lydekaitė/D
 lyderė/D
 lyderis/D
 lyderystė/D
@@ -4836,6 +4978,8 @@ luomas/D
 luošas/BQ
 luošys/D
 lūpa/D
+lūpytė/D
+lūšnelė/D
 lupena/D
 lustas/D
 lūžis/D
@@ -4867,7 +5011,9 @@ mainas/D
 maišas/D
 maišatis/IM
 maišelis/D
+maišiukas/D
 maistas/D
+maistelis/D
 maištas/D
 maištininkas/D
 maištininkė/D
@@ -4890,6 +5036,7 @@ malaizietė/D
 malaizietis/D
 malda/D
 maldaknygė/D
+maldelė/D
 malka/D
 malonė/DN
 maloninis/BU
@@ -4898,6 +5045,7 @@ malonus/BQN
 malūnas/D
 mama/D
 mamytė/D
+mamulė/D
 mandagus/BQN
 mandatas/D
 manekenas/D
@@ -4984,7 +5132,9 @@ mažametė/D
 mažas/BQN
 mažens
 mazgas/DN
+mazgelis/D
 mažiukas/D
+mažiukė/D
 mažybinis/BUN
 mažylė/D
 mažylis/D
@@ -4996,6 +5146,7 @@ mazochistė/D
 mazochistinis/BU
 mazochistiškas/BQN
 mažulis/BUD
+mažulytis/D
 mažulė/D
 mažuma/D
 mažumėlė/D
@@ -5027,6 +5178,7 @@ medunešis/D
 meduolinis/BUN
 meduolis/D
 medus/D
+medutis/D
 medūza/D
 medvilnė/D
 medvilninis/BUN
@@ -5095,6 +5247,7 @@ mėnulis/D
 #mėnuo/V
 meras/D
 merga/D
+mergaičiukė/D
 mergaitė/D
 mergelė/D
 mergina/D
@@ -5102,10 +5255,12 @@ mergininkas/D
 mergišius/D
 mergystė/D
 mergytė/D
+mergužėlė/D
 meridianinis/BUN
 merystė/D
 merkantilinis/BUN
 mėsa/D
+mėsytė/D
 mesijas/D
 meška/D
 meškėnas/D
@@ -5163,6 +5318,7 @@ miestas/D
 miestelis/D
 miestietė/D
 miestietis/D
+miestukas/D
 miežis/D
 miežiškietė/D
 miežiškietis/D
@@ -5181,6 +5337,7 @@ mikroelementas/D
 mikrokontroleris/D
 mikrometrinis/BUN
 mikroorganizmas/D
+mikropasaulis/D
 mikroprocesorius/D
 mikroprograma/D
 mikrorajonas/D
@@ -5234,6 +5391,7 @@ mirtingas/BQN
 mirtis/MI
 misija/D
 mišinys/D
+mišinukas/D
 mišios/D
 miškas/D
 miškelis/D
@@ -5248,6 +5406,7 @@ mistikas/D
 mistikė/D
 mistinis/BU
 mistiškas/BQN
+mišinėlis/D
 mitas/D
 mitingas/D
 mityba/D
@@ -5353,6 +5512,7 @@ mugė/D
 muilas/D
 muilinė/D
 muilinis/BUN
+muiliukas/D
 muitas/D
 muitinė/D
 muitinis/BUN
@@ -5391,10 +5551,13 @@ nafta/D
 naftinis/BUN
 naftotiekis/D
 nagas/D
+nagelis/D
 naginis/BUN
+nagutis/D
 naivuolė/D
 naivuolis/D
 naivus/BQN
+naktelė/D
 naktinis/BU
 naktis/KM
 nakvynė/D
@@ -5426,6 +5589,7 @@ narsus/BQN
 narvas/D
 narvelis/D
 našlaitė/D
+našlaitėlis/D
 našlaitis/D
 našlė/D
 našlys/D
@@ -5512,6 +5676,7 @@ nėštumas/D
 nešvankybė/D
 netikėlis/D
 netikėtumas/D
+netyčiukas/D
 netoliese
 neuralginis/BUN
 neurochirurgas/D
@@ -5531,6 +5696,7 @@ neutralitetas/D
 neutralus/BQ
 #neveiklus/BQN                  # yra veiklus/.*N
 nevykėlis/D
+nežiniukas/D
 nežinomybė/D
 niekad
 niekada
@@ -5539,6 +5705,7 @@ niekalas/D
 niekam
 niekas/D
 niekis/D
+niekšelis/D
 niekuo
 niekuomet
 niekur
@@ -5573,6 +5740,7 @@ norminis/BUN
 norvegas/D
 norvegė/D
 norvegiškas/BQN
+noselė/D
 nosiaryklė/D
 nosinė/D
 nosis/MI
@@ -5589,6 +5757,7 @@ nugalėtojas/D
 nugara/D
 nugarėlė/D
 nugarinis/BUN
+nugarytė/D
 nukreipėjas/D
 nulinis/BUN
 nulis/D
@@ -5678,6 +5847,7 @@ objektyvas/D
 objektyvus/BQN
 objektukas/D
 obstrukcinis/BUN
+obuoliukas/D
 obuolys/D
 oda/D
 odė/D
@@ -5779,6 +5949,8 @@ ožiaragis/D
 ožiukas/D
 ožys/D
 ožka/D
+ožkelė/D
+ožkytė/D
 paakys/D
 paantraštė/D
 paauglė/D
@@ -5788,6 +5960,7 @@ pabaiga/D
 pabaisa/D
 pabaltijietė/D
 pabaltijietis/D
+pabirutis/D
 pabrolys/D
 pacientas/D
 pačiūža/D
@@ -5797,6 +5970,7 @@ padalyvis/D
 padanga/D
 padangė/D
 padaras/D
+padarėlis/D
 padarinys/D
 padas/D
 padavėja/D
@@ -5817,6 +5991,7 @@ pagaliau
 pagalys/D
 pagaliukas/D
 pagalvė/D
+pagalvėlė/D
 pagarba/DN
 pagarbus/BQN
 pagieža/D
@@ -5901,12 +6076,14 @@ palydovinis/BU
 palmė/D
 palminis/BUN
 paltas/D
+paltukas/D
 palūkanos/D
 pamaina/D
 pamaldos/D
 pamatas/D
 pamatinis/BU
 pamažu
+pametinukas/D
 paminklas/D
 paminklinis/BU
 paminklosauga/D
@@ -5947,6 +6124,7 @@ paprastutis/BUN
 paprogramė/D
 paprotys/D
 papuošalas/D
+papūgėlė/D
 parabolė/D
 para/D
 paradas/D
@@ -6013,15 +6191,18 @@ parsidavėlis/D
 parsidavėliškas/BQN
 parteris/D
 partija/D
+partijėlė/D
 partizanas/D
 partizanė/D
 partnerė/D
 partneris/D
 partnerystė/D
 paruoštumas/D
+pasaitėlis/D
 pašaipa/D
 pašaipus/BQN
 pasaka/D
+pasakėlė/D
 pasakorė/D
 pasakorius/D
 pasala/D
@@ -6035,6 +6216,7 @@ pasąmoninis/BUN
 pašaras/D
 pasas/D
 pasatas/D
+pasaulėlis/D
 pasaulietė/D
 pasaulietinis/BUN
 pasaulietis/D
@@ -6049,6 +6231,7 @@ pasienietė/D
 pasienietis/D
 pasienis/D
 pasirinktis/IM
+pasiuntinukas/D
 pasiūla/DN
 pašiūrė/D
 pasyvus/BQN
@@ -6081,6 +6264,7 @@ pastangos/D
 pastaras/BQN
 paštas/D
 pastatas/D
+pastatėlis/D
 pastelinis/BUN
 paštetas/D
 pastilė/D
@@ -6097,6 +6281,7 @@ pataisa/D
 patalas/D
 patalynė/D
 patalpa/D
+patalpėlė/D
 patarėja/D
 patarėjas/D
 patarlė/D
@@ -6128,6 +6313,7 @@ patriotė/D
 patrulis/D
 patvorinis/BUN
 patvorys/D
+paukštelis/D
 paukštė/D
 paukštinis/BU
 paukštis/D
@@ -6183,6 +6369,7 @@ pažintinis/BUN
 pažintis/MI
 pažyma/D
 pažymys/D
+pečiukas/D
 pėda/D
 pedagogas/D
 pedagogė/D
@@ -6222,6 +6409,7 @@ penketukas/D
 #penkiametis/BUND		# bdv.	
 penkiametis/BU
 penkiasdešimtmetis/D
+penkiasdešimtukas/D
 #penkiolikmetis/D		# bdv.	
 penkiolikmetis/BU
 penktadalis/D
@@ -6267,6 +6455,7 @@ perkrova/D
 perkūnas/D
 perkūnija/D
 perkūninis/BUN
+perliukas/D
 perkusinis/BUN
 permaina/D
 permoka/DN
@@ -6313,11 +6502,14 @@ pianinas/D
 pica/D
 picerija/D
 piečiausias/BQ
+piemenėlis/D
+piemenukas/D
 piemuo/V
 pienas/D
 pienė/D
 pienelis/D
 pieniškas/B
+pienukas/D
 piešėjas/D
 piešinėlis/D
 piešinys/D
@@ -6351,6 +6543,7 @@ piktybinis/BUN
 piktybiškas/BQN
 piktograma/D
 piktžolė/D
+pilaitė/D
 piliakalnis/D
 pilietė/D
 pilietinis/BUN
@@ -6374,6 +6567,8 @@ pilnutinis/BUN
 pilotas/D
 pilotė/D
 pilstymas/DN
+pilstukas/D
+piltuvėlis/D
 pilvas/D
 pilvukas/D
 pingvinas/D
@@ -6391,6 +6586,7 @@ piratas/D
 piratė/D
 piratinis/BUN
 piritinis/BUN
+pirkelė/D
 pirkia/D
 pirkėja/D
 pirkėjas/D
@@ -6410,6 +6606,7 @@ pirmininkė/D
 pirminis/BUN
 pirmyn
 pirmokė/D
+pirmokėlis/D
 pirmtakas/D
 pirmtakė/D
 pirotechnika/D
@@ -6427,6 +6624,7 @@ pyktis/D
 pyla/D
 pylimas/D
 pypkė/D
+pypliukas/D
 pyragaitis/D
 pyragas/D
 pyragėlis/D
@@ -6498,6 +6696,7 @@ plius
 pliusiukas/D
 pliušinis/BU
 plynas/BQ
+plyšelis/D
 plyšys/D
 plyta/D
 plytelė/D
@@ -6515,9 +6714,12 @@ ploviklis/D
 plūdinis/BUN
 plūduras/D
 plunksna/D
+plunksnelė/D
 plunžerinis/BUN
 pluoštas/D
+pluoštelis/D
 pluta/D
+plutelė/D
 plutokratinis/BUN
 plutoninis/BUN
 pneumoninis/BUN
@@ -6581,7 +6783,9 @@ ponas/D
 ponia/D
 ponis/D
 poodinis/BU
+popierėlis/D
 popierinis/BUN
+popieriukas/D
 popierius/D
 popierizmas/D
 popiet
@@ -6669,6 +6873,7 @@ pragmatiškas/BQN
 pragula/D
 prakaitas/D
 prakalba/D
+prakartėlė/D
 praktika/D
 praktikantas/D
 praktinis/BUN
@@ -6757,6 +6962,7 @@ prieblanda/D
 priedanga/D
 priedanginis/BUN
 priedas/D
+priedelis/D
 prieglauda/D
 prieglobstis/D
 prieiga/D
@@ -6804,6 +7010,7 @@ prieškaris/D
 prieskonis/D
 priešleidybinis/BUN
 priešmenstruacinis/BUN
+priešnugarėlė/D
 priešoperacinis/BUN
 priešpaskutinis/BUN
 priešpiečiai/D
@@ -6980,6 +7187,9 @@ puikus/BQN
 pūkas/D
 pūkelis/D
 pūkuotas/BQN
+pūkuotukas/D
+pūlinukas/D
+pūslelė/D
 pulkas/D
 pulkelis/D
 pulkininkas/D
@@ -6988,6 +7198,7 @@ pulsas/D
 pultas/D
 pultelis/D
 pumpuras/D
+pumpurėlis/D
 punktas/D
 punktyrinis/BU
 #punktualumas/DN                # yra punktualus/.*Q
@@ -7019,6 +7230,7 @@ pusdalyvinis/BUN
 pusdalyvis/D
 pusdienis/D
 pusdubenis/D
+puselė/D
 pusė/D
 pusėn
 pusėtinas/B
@@ -7060,6 +7272,8 @@ pustulinis/BUN
 pusvalandis/D
 pusžalis/BU
 pusžmogis/D
+pušaitė/D
+pušelė/D
 puta/D
 puvėsinis/BUN
 rachitinis/BUN
@@ -7121,6 +7335,7 @@ ramunė/D
 ramunėlė/D
 ramus/BQN
 randas/D
+randelis/D
 randomizacija/D
 rangas/D
 rangovas/D
@@ -7133,6 +7348,7 @@ rankininkas/D
 rankininkė/D
 rankinis/BU
 rankinukas/D
+rankytė/D
 rankovė/D
 rankraštis/D
 rankšluostėlis/D
@@ -7169,6 +7385,7 @@ raukšlė/D
 raukšlelė/D
 raukšlėtas/BQN
 raumeninis/BUN
+raumenukas/D
 raumuo/V
 raundas/D
 raupinis/BUN
@@ -7360,6 +7577,7 @@ riedlentė/D
 riedulininkas/D
 riedulininkė/D
 riedutis/D
+riekelė/D
 riešas/D
 riešinis/BUN
 riestainis/D
@@ -7401,10 +7619,12 @@ rizika/D
 rizikingas/BQN
 ryklė/D
 rykštė/D
+ryšelis/D
 rykštelė/D
 ryšininkas/D
 ryšys/D
 ryškus/BQN
+ryšulėlis/D
 ryšulys/D
 rytas/D
 rytdiena/D
@@ -7472,10 +7692,12 @@ rūgštingumas/D
 rūgštis/MI
 rūgštus/BQN
 ruja/D
+rulonėlis/D
 rūkalius/D
 rūkas/D
 rūkykla/D
 rūmas/D
+rūpestėlis/D
 rumba/D
 rumunas/D
 rumunė/D
@@ -7483,17 +7705,20 @@ rumuniškas/BQN
 rungtis/IM
 rungtynės/D
 ruonis/D
+ruoniukas/D
 ruoša/D
 ruožas/D
 ruoželis/D
 ruožtu
 rūpestingas/BQN
 rūpestis/D
+rūpintojėlis/D
 rupija/D
 rūpyba/D
 ruporinis/BUN
 rusakalbis/BUN
 rusas/D
+ruselis/D
 rusė/DN
 rusiškas/BNQ
 rūšis/MI
@@ -7546,6 +7771,7 @@ sala/D
 saldainis/D
 saldainiukas/D
 šaldytuvas/D
+šalelė/D
 saldumynas/D
 saldūninis/BUN
 saldus/BQN
@@ -7556,6 +7782,7 @@ salietrinis/BUN
 šaligatvis/D
 šalikas/D
 šalikelė/D
+šalikėlis/D
 šalimais
 šalininkas/D
 šalininkė/D
@@ -7565,6 +7792,7 @@ sąlyga/D
 sąlyginis/BU
 salynas/D
 salytė/D
+salmonelė/D
 sąlytis/D
 šalmas/D
 salonas/D
@@ -7595,6 +7823,7 @@ sąmoningas/BQN
 šampanas/D
 šampaninis/BUN
 samplovinis/BUN
+samtelis/D
 samtis/D
 samurajus/D
 sąnarys/D
@@ -7619,6 +7848,7 @@ sankirta/D
 sankloda/D
 sankryža/D
 šansas/D
+šapelis/D
 santaika/DN
 santarvė/DN
 santaupos/D
@@ -7637,6 +7867,7 @@ sąrašas/D
 sąrašiukas/D
 sąrėmis/D
 sargas/D
+sargelis/D
 sargė/D
 sargienė/D
 sargyba/D
@@ -7697,6 +7928,7 @@ sauna/D
 šaunuolis/D
 šaunus/BQN
 sausainis/D
+sausainiukas/D
 sausakimšas/BQN
 sausas/BQN
 sausgyslinis/BUN
@@ -7714,6 +7946,7 @@ savaime
 savaiminis/BU
 savaip
 savaitė/D
+savaitėlė/D
 savaitgalis/D
 savaitgalinis/BU
 savaitinis/BU
@@ -7792,6 +8025,7 @@ seka/D
 sekcija/D
 sekcijinis/BUN
 sėkla/D
+sėklelė/D
 sėklinis/BUN
 seklyčia/D
 seklys/D
@@ -7852,6 +8086,7 @@ sensacinis/BUN
 sentencinis/BUN
 sentimentalus/BQN
 sentimentas/D
+senučiukė/D
 senukas/D
 senukė/D
 senutė/D
@@ -7860,6 +8095,7 @@ senvagė/D
 sepsinis/BUN
 septintokas/D
 septyniolikmetis/D
+septyniukė/D
 septynmetis/D
 serbas/D
 serbė/D
@@ -7939,12 +8175,14 @@ signatarė/D
 signatūra/D
 sijonas/D
 sijonėlis/D
+sijonukas/D
 šįkart
 šikna/D
 šilė/D                          # šilas; tik LKŽ
 šildytuvas/D
 šilelis/D
 silicinis/BUN
+silikagelis/D
 šilkas/D
 silkė/D
 šilkinis/BU
@@ -8019,6 +8257,7 @@ situacinis/BUN
 šiukšlinė/D
 šiukšlynas/D
 siūlas/D
+siūlelis/D
 siūlė/D
 siūlymas/D
 siunta/D
@@ -8131,9 +8370,11 @@ skersmeninis/BUN
 skersmuo/V
 skėtinis/BUN
 skėtis/D
+skiautelė/D
 skiautė/D
 skiedalas/D
 skiepinis/BUN
+skiltelė/D
 skiltinis/BUN
 skiltis/IM
 skiltuvinis/BUN
@@ -8191,6 +8432,7 @@ skraidyklė/D
 skraistė/D
 skrajutė/D
 skrandis/D
+skrandukas/D
 skrebutis/D
 skriauda/D
 skriaudėja/D
@@ -8210,10 +8452,12 @@ skruzdėlynas/D
 skuba/D
 skubus/BQN
 skuduras/D
+skudurėlis/D
 skudurinis/BUN
 skulptorė/D
 skulptorius/D
 skulptūra/D
+skulptūrėlė/D
 skundas/D
 skundikas/D
 skundikė/D
@@ -8223,8 +8467,10 @@ skutas/D
 skutelis/D
 skuteris/D
 skverbtis/MI
+skverelis/D
 šlaitas/D
 šlakas/D
+šlakelis/D
 šlakinis/BUN
 šlamštas/D
 šlamštinis/BUN
@@ -8274,7 +8520,9 @@ slovakė/D
 slovėnas/D
 slovėnė/D
 slovėniškas/BQN
+sluoksnelis/D
 sluoksnis/D
+smagumėlis/D
 šluota/D
 smagus/BQN
 smaigalys/D
@@ -8298,15 +8546,19 @@ smegenys/MK
 šmeižtas/D
 šmėkla/D
 smėlis/D
+smėliukas/D
 smetoninis/BUN
 smilga/D
+smilgelė/D
 smilkininis/BUN
 smilkinys/D
+smiltelė/D
 smiltinis/BUN
 smūgis/D
 smuklė/D
 smuklininkas/D
 smulkmena/D
+smulkmenėlė/D
 smulkus/BQN
 smulkutis/BUD
 smurtas/D
@@ -8344,6 +8596,7 @@ sodelis/D
 sodininkas/D
 sodininkė/D
 sodyba/D
+sodybėlė/D
 #sodrumas/D                     # yra sodrus/.*Q
 sodrus/BQN
 sodžius/D
@@ -8354,6 +8607,7 @@ sofistinis/BUN
 šokis/D
 šokoladas/D
 šokoladinis/BU
+šokoladukas/D
 soldas/D
 soliariumas/D
 solidas/D
@@ -8364,6 +8618,7 @@ solistė/D
 somatinis/BUN
 somatotropinis/BUN
 šonas/D
+šonelis/D
 sonata/D
 sonetas/D
 šoninis/BU
@@ -8379,6 +8634,7 @@ sovietmetis/D
 šovinys/D
 špagatas/D
 spalis/D
+spaliukas/D
 spalva/D
 spalvingas/BQN
 #spalvingumas/D                 # yra spalvingas/.*Q
@@ -8467,7 +8723,9 @@ srautas/D
 šriftas/D
 sritis/MI
 sriuba/D
+srovelė/D
 srovė/D
+sruogelė/D
 srutos/D
 štabas/D
 stabdis/D
@@ -8487,6 +8745,7 @@ staigmena/D
 staigus/BQN
 staklės/D
 stalas/D
+stalčiukas/D
 stalčius/D
 stalelis/D
 stalinis/BUN
@@ -8519,6 +8778,7 @@ statytinė/D
 statytinis/D
 statmenas/BN
 statula/D
+statulėlė/D
 status/BQN
 statusas/D
 statutinis/BUN
@@ -8543,7 +8803,9 @@ stereotipinis/BUN
 sterlingas/D
 stichinis/BUN
 stiebas/D
+stiebelis/D
 stigma/D
+stiklainėlis/D
 stiklainis/D
 stiklainiukas/D
 stiklas/D
@@ -8585,6 +8847,7 @@ storulė/D
 storulis/D
 stotelė/D
 stotis/IM
+stovelis/D
 stovis/D
 stovykla/D
 straipsnelis/D
@@ -8597,12 +8860,14 @@ strazdas/D
 streikas/D
 streikininkas/D
 strėlė/D
+strimėlė/D
 streptokokinis/BUN
 stresas/D
 štrichinis/BUN
 striptizas/D
 striukė/D
 strypas/D
+strypelis/D
 strofinis/BUN
 struktūra/D
 struktūrinis/BUN
@@ -8641,6 +8906,7 @@ sugėrovas/D
 sugėrovė/D
 sugyventinė/D
 sugyventinis/D
+sugrįžėlis/D
 suinteresuotumas/DN
 suirutė/D
 sukaktis/MI
@@ -8651,6 +8917,7 @@ sukilėlė/D
 sukilėlis/D
 suknelė/D
 suknia/D
+suknytė/D
 šukos/D
 šūksnis/D
 sukte
@@ -8659,6 +8926,7 @@ suktinukas/D
 sūkurys/D
 sukutis/D
 šulas/D
+šulinėlis/D
 sulfanilamidinis/BUN
 sulfatinis/BUN
 šulinys/D
@@ -8677,6 +8945,7 @@ sūnelis/D
 sūnėnas/D
 šuniukas/D
 šunybė/D
+šunytis/D
 sunkiasvoris/BUN
 sunkus/BQN
 sunkvežimis/D
@@ -8691,6 +8960,7 @@ suolelis/D
 suoliukas/D
 suomė/D
 suomis/D
+supermodelis/D
 #šuo/V
 superpozicija/D
 supirkėja/D
@@ -8740,6 +9010,7 @@ svajonė/D
 švara/D
 svarba/D
 svarbus/BQN
+svarelis/D
 švarkas/D
 švarkelis/D
 svarstis/D
@@ -8810,6 +9081,7 @@ svorinis/BUN
 svoris/D
 tabakas/D
 tabakinis/BUN
+tabernakulis/D
 tabletė/D
 tabu
 tada
@@ -8846,6 +9118,7 @@ talonas/D
 talonėlis/D
 talpa/D
 talpykla/D
+tamponėlis/D
 tamprus/BQN
 tamsa/D
 tamsiaodis/BUN
@@ -8904,11 +9177,13 @@ tarpuniversitetinis/BUN
 tarpusavis/D
 tarpvietė/D
 tarša/D
+tašelis/D
 tąsyk
 taškas/D
 taškelis/D
 taškinis/BU
 taškiukas/D
+taškutis/D
 tatuiruotė/D
 taukas/D
 taupyklė/D
@@ -9067,11 +9342,13 @@ tėtukas/D
 tėvas/D
 tėvelis/D
 tėvinis/BU
+tėviškėlė/D
 tėvynė/D
 tėvyninis/BUN
 tėvystė/D
 tėvoninis/BUN
 tėvukas/D
+tėvulis/D
 tezė/D
 tibetietiškas/BQN
 tiek
@@ -9127,6 +9404,7 @@ tinklas/D
 tinklelis/D
 tinklinis/BUN
 tipas/D
+tipelis/D
 tipinis/BUN
 tipiškas/BQN
 tipizuotas/BN
@@ -9178,6 +9456,7 @@ toloka
 toluma/D
 tolus/BQN
 tomas/D
+tomelis/D
 tomograma/D
 tonacinis/BUN
 tona/D
@@ -9185,6 +9464,7 @@ tonas/D
 toninis/BUN
 tonusas/D
 topinis/BUN
+topmodelis/D
 topologija/D
 topologinis/BU
 torakalinis/BUN
@@ -9260,6 +9540,7 @@ trečiadienis/D
 trečiakursis/BU
 trečiokas/D
 trečiokė/D
+trečiukas/D
 trejybė/D
 tremtinė/D
 tremtinys/D
@@ -9274,6 +9555,7 @@ treti/N
 triatlonininkas/D
 triatlonininkė/D
 tribunolas/D
+trichinelė/D
 trigeris/D
 trigubas/B
 trijulė/D
@@ -9325,6 +9607,7 @@ trupinėlis/D
 trupinys/D
 trupmena/D
 trupmeninis/BUN
+trupučiukas/D
 truputėlis/D
 truputis/D
 tualetas/D
@@ -9395,11 +9678,14 @@ tvirtas/BQN
 tvirtovė/D
 tvirtybė/D
 tvora/D
+tvorelė/D
 ubagas/D
 ubagė/D
 ugdymas/DN
 ugdytinis/D
+ugnelė/D
 ūgis/D
+ūkelis/D
 ugniagesys/D
 ugniasienė/D
 ugnikalnis/D
@@ -9422,6 +9708,7 @@ ultravioletinis/BUN
 ūmus/BQN
 undinė/D
 undinėlė/D
+unguriukas/D
 uniforma/D
 uniformuotas/BQN
 unija/D
@@ -9433,6 +9720,8 @@ universitetas/D
 uodas/D
 uodė/D
 uodega/D
+uodegėlė/D
+uodegytė/D
 uoduotas/BQN                    # tik LKŽ
 uoga/D
 uogienė/D
@@ -9462,7 +9751,10 @@ urologinis/BUN
 urugvajietė/DN
 urugvajietis/DN
 urvas/D
+urvelis/D
 ūsas/D
+vabalėlis/D
+vabaliukas/D
 uviolinis/BUN
 uvuliarinis/BUN
 užantis/D
@@ -9516,6 +9808,7 @@ užtvanka/D
 užtvara/D
 užuojauta/D
 užuolaida/D
+užuolaidėlė/D
 užuolaidinis/BUN
 užuomazga/D
 užuomina/D
@@ -9551,6 +9844,7 @@ vaikinas/D
 vaikinukas/D
 vaikis/D
 vaikiškas/BQN
+vaikiukas/D
 vaikystė/D
 vaikutis/D
 vainikas/D
@@ -9588,12 +9882,15 @@ vakarykštis/BUN
 vakaronė/D
 vakarop
 vakuumas/D
+valančiukas/D
 valanda/D
 valandėlė/D
+valandžiukė/D
 valda/D
 valdiklis/D
 valdininkas/D
 valdininkė/D
+valdininkėlis/D
 valdiškas/BNQ
 valdyba/D
 valdyklė/D
@@ -9630,12 +9927,14 @@ vamzdelis/D
 vamzdis/D
 vamzdynas/D
 vandalas/D
+vandenėlis/D
 vandenilis/D
 vandeningas/BQN
 vandeninis/BUN
 vandenynas/D
 vandentiekis/D
 vandentvarka/D
+vandenukas/D
 vandenvežys/D
 vanduo/V
 vangus/BQN
@@ -9645,11 +9944,13 @@ vardan
 vardas/D
 vardininkas/D
 vargas/D
+vargelis/D
 vargingas/BQN
 vargonai/D
 vargšas/D
 vargšelė/D
 vargšelis/D
+vargšiukas/D
 variacija/D
 variantas/D
 variklis/D
@@ -9690,10 +9991,12 @@ vaškas/D
 vaškinis/BUN
 vatas/D
 vaza/D
+vazelė/D
 važiuoklė/D
 važiuote
 vazomotorinis/BUN
 vazonas/D
+vazonėlis/D
 vėdaras/D
 vedėja/D
 vedėjas/D
@@ -9734,6 +10037,7 @@ vėjas/D
 vėjelis/D
 vėjuotas/BQN
 vektorinis/BUN
+velenėlis/D
 vėlai
 vėlgi
 veliarinis/BUN
@@ -9748,12 +10052,14 @@ vėlyvas/BQN
 velnias/D
 velniop
 velniškas/BQ
+velniukas/D
 vėlokai
 vėluma/D
 vėlus/BQN
 velžietė/DN
 velžietis/DN
 vėmalas/D
+vėrinėlis/D
 vena/D
 venerologinis/BUN
 vengras/D
@@ -9812,6 +10118,7 @@ vezikulinis/BUN
 vežimėlis/D
 vėžinis/BUN
 vėžys/D
+vėžliukas/D
 vėžlys/D
 vibratorius/D
 vicemeras/D
@@ -9884,7 +10191,9 @@ vienutė/D
 vienvietis/BUD			# LKŽ pateikia ir dkt. formą
 vienvietė/D
 viešas/BQN
+viešbutėlis/D
 viešbutis/D
+viešbutukas/D
 vieškelis/D
 viešnagė/D
 viešnamis/D
@@ -9903,11 +10212,13 @@ vietnamietė/DN
 vietnamietis/DN
 vietnamietiškas/BQN
 vietovė/D
+vieversėlis/D
 vijoklis/D
 vijūnas/D
 vikaras/D
 vikarinis/BUN
 vikrus/BQN
+vikšrelis/D
 vila/D
 vilioklis/D
 vilionė/D
@@ -9917,6 +10228,7 @@ vilkikas/D
 vilkikė/D
 vilkstinė/D
 vilna/D
+vilnelė/D
 vilnietė/DN
 vilnietis/DN
 vilnonis/BU
@@ -9936,6 +10248,7 @@ viršugalvinis/BUN
 viršugalvis/D
 viršun
 viršūnė/D
+viršūnėlė/D
 viršus/D
 viršutinis/BU
 viršvalandis/D
@@ -9992,9 +10305,11 @@ vizualus/BQN
 vykdytoja/D
 vykdytojas/D
 vynas/D
+vynelis/D
 vynininkas/D
 vyniotinis/BUD			# LKŽ pateikia ir bdv. formą
 vyras/D
+vyrelis/D
 vyresnybė/D
 vyriausias/BQ
 vyriausybė/D
@@ -10003,6 +10318,7 @@ vyris/D
 vyriškas/BQN
 vyriškis/D
 vyrukas/D
+vyrutis/D
 vyskupas/D
 vyskupija/D
 vyskupystė/D
@@ -10017,6 +10333,7 @@ vokalinis/BU
 vokalistas/D
 vokalistė/D
 vokas/D
+vokelis/D
 vokietė/DN
 vokietis/DN
 vokiškas/BNQ
@@ -10028,9 +10345,12 @@ vonia/D
 vora/D
 voratinklis/D
 vorienė/D
+voriukas/D
 voveraitė/D
 voverė/D
+voverytė/D
 vožtuvas/D
+vožtuvėlis/D
 vulgarus/BQN
 žabangai/D
 žabangos/D
@@ -10108,7 +10428,9 @@ zenitas/D
 žibintas/D
 žibintuvėlis/D
 žiburėlis/D
+žiburiukas/D
 žiburys/D
+židinėlis/D
 židinys/D
 žiebtuvėlis/D
 žiedas/D
@@ -10143,12 +10465,14 @@ zenitas/D
 žirgynas/D
 žirklės/D
 žirnis/D
+žiupsnelis/D
 žiurkė/D
 žiurkinis/BUN
 žiūronas/D
 žiūrovas/D
 žiūrovė/D
 žydas/D
+žydelis/D
 žydraakis/BUN
 žydras/BQN
 žygeivė/D
@@ -10166,12 +10490,15 @@ zylutė/D
 zlotas/D
 žlugdymas/D
 žmogelis/D
+žmogeliukas/D
 žmogėnas/D
 žmogiškas/BQN
+žmogiukas/D
 žmogus/D
 žmogutis/D
 žmogžudystė/D
 žmona/D
+žmonelis/D
 žmonės/D
 žmonija/D
 žmoniškas/BQN
@@ -10201,11 +10528,13 @@ zuikis/D
 žurnalistė/D
 žurnalistika/D
 žurnalistinis/BU
+žurnaliukas/D
 žūtis/MI
 žuvelė/D
 žuvininkystė/D
 žuvis/MK
 žuvivaisa/D
+žuvytė/D
 žvaigždė/D
 žvaigždelė/D
 žvaigždėtas/BQN
@@ -10225,11 +10554,13 @@ zuikis/D
 žvejys/D
 žvėrelis/D
 žvėriškas/BQN
+žvėriukas/D
 žvėris/VI
 žvėriūkštis/D
 žvilgsnis/D
 žvirblelis/D
 žvirblis/D
 žvirbliukas/D
+žvynelis/D
 žvyras/D
 žvyrkelis/D
