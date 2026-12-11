@@ -99,9 +99,9 @@ aktyvuoti/TRSX
 aktualina/ENX
 aktualino/PNX
 aktualinti/TNX
-aktualizuoti/T
-aktualizuoja/E
-aktualizavo/P
+aktualizuoti/TRS
+aktualizuoja/ERS
+aktualizavo/POS
 akumuliavo/POSX
 #akumuliavosi/P                 # sngr. akumuliavo/.*O
 akumuliuoja/ERSX
@@ -490,11 +490,11 @@ bitininkavo/POSXdfinqrtv
 byra/ENXabcdefjk
 byrėjo/PNXabcdefjk
 byrėti/TNXabcdefjk
-blaškė/YOSXdpu
+blaškė/YOSXdipu
 #blaškėsi/Y                     # sngr. blaškė/.*O
 blaškyti/TRSXdpu
 #blaškytis/T                    # sngr. blaškyti/.*R
-blaško/ERSXdpu
+blaško/ERSXdipu
 #blaškosi/E                     # sngr. blaško/.*R
 blėso/PNXdeij
 blėsta/ENXdeij
@@ -894,8 +894,8 @@ dirbti/TRSXabcdefhijklmopqrtvwx
 diskreditavo/PNX
 diskredituoja/ENX
 diskredituoti/TNX
-diskutavo/PNXf
-diskutuoja/ENXf
+diskutavo/PNXdf
+diskutuoja/ENXdf
 diskutuoti/TNXf
 dygo/PNXdjk
 dygsta/ENXdjk
@@ -940,11 +940,11 @@ draudžia/ERSXahklmtvwx
 drausti/TRSXahklmtvwx
 #draustis/T                     # sngr. drausti/.*R
 dreba/ENXbdfko
-drėbė/PRSXacdefjlmoqrv
+drėbė/PRSXacdefjlmopqrv
 drebėjo/PNXbdfko
 #drėbėsi/P                      # sngr. drėbė/.*R
 drebėti/TNXbdfko
-drebia/ERSXacdefjlmoqrv
+drebia/ERSXacdefjlmopqrv
 #drebiasi/E                     # sngr. drebia/.*R
 drebina/ERSXfk
 #drebinasi/E                    # sngr. drebina/.*R
@@ -1103,9 +1103,9 @@ eksponuoti/TRSXd
 eksportavo/PNXd
 eksportuoja/ENXd
 eksportuoti/TNXd
-eliminavo/PSXfkw
-eliminuoja/ESXfkw
-eliminuoti/TSXfkw
+eliminavo/PSXdfkw
+eliminuoja/ESXdfkw
+eliminuoti/TSXdfkw
 ėmė/PRSXabcdefghijklmnopqrstuvwx
 #ėmėsi/P                        # sngr. ėmė/.*R
 emigravo/PNX
@@ -1369,9 +1369,9 @@ ginčijo/SPOeXfpruvw
 ginčyti/STReXfpruvw
 #ginčytis/T                     # sngr. ginčyti/.*R
 ginė/PNXbdkl
-ginklavo/POSXaemq
+ginklavo/POSXaemqt
 #ginklavosi/P                   # sngr. ginklavo/.*O
-ginkluoja/ERSXaemq
+ginkluoja/ERSXaemqt
 #ginkluojasi/E                  # sngr. ginkluoja/.*R
 ginkluoti/TRSXaemq
 #ginkluotis/T                   # sngr. ginkluoti/.*R
@@ -1412,12 +1412,12 @@ gyrė/PRSXcdfjnoprtv
 #gyrėsi/P                       # sngr. gyrė/.*R
 gyti/TUNXabcdefjklo
 gyvavo/PSXfo
-gyvena/ERSXabdfhijkmoquvw
+gyvena/ERSXabcdfhijkmoquvw
 #gyvenasi/E                     # sngr. gyvena/.*R
 gyvendina/ENXabcd
 gyvendino/PNXabcd
 gyvendinti/TNXabcd
-gyveno/POSXabdfhijkmoquvw
+gyveno/POSXabcdfhijkmoquvw
 #gyvenosi/P                     # sngr. gyveno/.*O
 gyventi/TRSXabdfhijkmoquvw
 #gyventis/T                     # sngr. gyventi/.*R
@@ -1622,8 +1622,8 @@ ilginti/TNXfiru
 ilgo/PNXipr
 ilgsta/ENXipr
 ilgti/TNXipr
-iliustravo/PNXd
-iliustruoja/ENXd
+iliustravo/PNXdf
+iliustruoja/ENXdf
 iliustruoti/TNXd
 ilsėjo/POSXfnprv
 #ilsėjosi/P                     # sngr. ilsėjo/.*O
@@ -1727,7 +1727,7 @@ izoliuoti/TNX
 yra
 yrė/PRSXbejqv
 #yrėsi/P                        # sngr. yrė/.*R
-jaučia/ERSXbefjlor
+jaučia/ERSXbdefjlor
 #jaučiasi/E                     # sngr. jaučia/.*R
 jaukina/ENXejv
 jaukino/PNXejv
@@ -1740,7 +1740,7 @@ jauninti/TRNSXbefnqr
 #jaunintis/T                    # sngr. jauninti/.*R
 jausti/TRSXbefjlor
 #jaustis/T                      # sngr. jausti/.*R
-jautė/PRSXbefjlor
+jautė/PRSXbdefjlor
 #jautėsi/P                      # sngr. jautė/.*R
 joja/ESXabcdefghijkl
 jojo/PSXabcdefghijkl
@@ -1854,9 +1854,9 @@ kapituliuoti/TNXfkqv
 kapoja/ENXabcdefjklrvwx
 kapojo/PNXabcdefjklrvwx
 kapoti/TNXabcdefjklrvwx
-kariauja/ENXbdeflnv
+kariauja/ENXbdeflnvx
 kariauti/TNXbdeflnv
-kariavo/PNXbdeflnv
+kariavo/PNXbdeflnvx
 karksėjo/PNXdfjkv
 karksėti/TNXdfjkv
 karksi/ENXdfjkv
@@ -2112,9 +2112,9 @@ komponuoja/ERSXchkow
 #komponuojasi/E                 # sngr. komponuoja/.*R
 komponuoti/TRSXchkow
 #komponuotis/T                  # sngr. komponuoti/.*R
-komunikavo/PNXfijkrvw
-komunikuoja/ENXfijkrvw
-komunikuoti/TNXfijkrvw
+komunikavo/PNXdfijkrvw
+komunikuoja/ENXdfijkrvw
+komunikuoti/TNXdfijkrvw
 komutavo/PNX
 komutuoja/ENX
 komutuoti/TNX
@@ -2774,8 +2774,8 @@ mėtė/YOSXadefjkmpqruvw
 metė/PRSXabcdefhijklmoqrtwx
 #mėtėsi/Y                       # sngr. mėtė/.*O
 #metėsi/P                       # sngr. metė/.*R
-metinėja/ENXabdefhimq
-metinėjo/PNXabdefhimq
+metinėja/ENXabdefhijmq
+metinėjo/PNXabdefhijmq
 metinėti/TNXabdefhimq
 mėtyti/TRWSXadefjkmpqruvw
 #mėtytis/T                      # sngr. mėtyti/.*R
@@ -2915,9 +2915,9 @@ naršo/ENXdfvx
 našauja/ENXi
 našauti/TNXi
 našavo/PNXi
-naudoja/ERSXdfkprvw
+naudoja/ERSXdfhkprvw
 #naudojasi/E                    # sngr. naudoja/.*R
-naudojo/POSXdfkprvw
+naudojo/POSXdfhkprvw
 #naudojosi/P                    # sngr. naudojo/.*O
 naudoti/TRSXdfkprvw
 #naudotis/T                     # sngr. naudoti/.*R
@@ -2987,8 +2987,8 @@ norėti/TRSXfovx
 #norėtis/T                      # sngr. norėti/.*R
 nori/EOSXfovx
 #norisi/E                       # sngr. nori/.*O
-normalizavo/PNX
-normalizuoja/ENX
+normalizavo/PNXOS
+normalizuoja/ENXRS
 normalizuoti/TNX
 nuliūdo/PNX
 nuliūsta/ENX
@@ -3032,8 +3032,8 @@ oksidavo/POSm
 okupavo/PNXv
 okupuoja/ENXv
 okupuoti/TNXv
-operavo/PNXdfp
-operuoja/ENXdfp
+operavo/PNXOSdfp
+operuoja/ENXRSdfp
 operuoti/TNXdfp
 optimizavo/POSXfk
 #optimizavosi/P                 # sngr. optimizavo/.*O
@@ -3406,8 +3406,8 @@ prisivaipė/YNX
 privalėjo/PNX
 privalėti/TNX
 privalo/ENX
-prognozavo/PNXd
-prognozuoja/ENXd
+prognozavo/PNXdk
+prognozuoja/ENXdk
 prognozuoti/TNXd
 programavo/POSXfhjklnrvwx
 #programavosi/P                 # sngr. programavo/.*O
@@ -3415,9 +3415,9 @@ programuoja/ERSXfhjklnrvwx
 #programuojasi/E                # sngr. programuoja/.*R
 programuoti/TRSXfhjklnrvwx
 #programuotis/T                 # sngr. programuoti/.*R
-projektavo/POSX
+projektavo/POSXhw
 #projektavosi/P                 # sngr. projektavo/.*O
-projektuoja/ERSX
+projektuoja/ERSXhw
 #projektuojasi/E                # sngr. projektuoja/.*R
 projektuoti/TRSX
 #projektuotis/T                 # sngr. projektuoti/.*R
@@ -3581,8 +3581,8 @@ registruoja/ERSXcdfhjkloptvx
 #registruojasi/E                # sngr. registruoja/.*R
 registruoti/TRSXcdfhjkloptvx
 #registruotis/T                 # sngr. registruoti/.*R
-reglamentavo/NPX
-reglamentuoja/ENX
+reglamentavo/NPXk
+reglamentuoja/ENXk
 reglamentuoti/NTX
 reguliavo/POSXdefhkqrw
 #reguliavosi/P                  # sngr. reguliavo/.*O
@@ -3852,9 +3852,9 @@ sėdėti/TSXbdfinopqrvx
 sėdi/ESXbdfinopqrvx
 sėdo/POSXacdefhjklnovx
 #sėdosi/P                       # sngr. sėdo/.*O
-sega/ERSXabcdejklnopqvwx
+sega/ERSXabcdeijklnopqvwx
 #segasi/E                       # sngr. sega/.*R
-segė/PRSXabcdejklnopqvwx
+segė/PRSXabcdeijklnopqvwx
 #segėsi/P                       # sngr. segė/.*R
 segti/TRSXabcdejklnopqvwx
 #segtis/T                       # sngr. segti/.*R
@@ -3901,8 +3901,8 @@ sieja/ERSXbknw
 #siejasi/E                      # sngr. sieja/.*R
 siejo/POSXbknw
 #siejosi/P                      # sngr. siejo/.*O
-siekė/PNXfjw
-siekia/ENXfjw
+siekė/PNXbfjw
+siekia/ENXbfjw
 siekinėja/ENXfjw
 siekinėjo/PNXfjw
 siekinėti/TNXfjw
@@ -3962,7 +3962,7 @@ skaidyti/TRWSXdkpw
 #skaidytis/T                    # sngr. skaidyti/.*R
 skaido/ERSXdkpw
 #skaidosi/E                     # sngr. skaido/.*R
-skaitė/SYOXcdefhjklmnoqrtvx
+skaitė/SYOXacdefhjklmnoqrtvx
 #skaitėsi/Y                     # sngr. skaitė/.*O
 skaitinėja/ERSXabcdefhijklmnopqrtvx
 #skaitinėjasi/E                 # sngr. skaitinėja/.*R
@@ -3972,7 +3972,7 @@ skaitinėti/TRSXabcdefhijklmnopqrtvx
 #skaitinėtis/T                  # sngr. skaitinėti/.*R
 skaityti/TRWSXacdefhjklmnoqrtvx
 #skaitytis/T                    # sngr. skaityti/.*R
-skaito/ERSXcdefhjklmnoqrtvx
+skaito/ERSXacdefhjklmnoqrtvx
 #skaitosi/E                     # sngr. skaito/.*R
 skalbė/PRSXabdefhijkmnopqtvx
 #skalbėsi/P                     # sngr. skalbė/.*R
@@ -4089,8 +4089,8 @@ skolino/POSXdfimoruv
 #skolinosi/P                    # sngr. skolino/.*O
 skolinti/TRSXdfimoruv
 #skolintis/T                    # sngr. skolinti/.*R
-skraidina/ENXbef
-skraidino/PNXbef
+skraidina/ENXbefg
+skraidino/PNXbefg
 skraidinti/TNXbef
 skrenda/ENXabcdefghijkl
 skriaudė/PNXe
@@ -4206,8 +4206,8 @@ sotino/POSXcfhjortv
 #sotinosi/P                     # sngr. sotino/.*O
 sotinti/TRSXcfhjortv
 #sotintis/T                     # sngr. sotinti/.*R
-spalvina/ENXef
-spalvino/PNXef
+spalvina/ENXefq
+spalvino/PNXefq
 spalvinti/TNXef
 spalvoja/ENeXf
 spalvojo/NPeXf
@@ -4224,7 +4224,7 @@ spartino/O
 #spartinosi/P                   # sngr. spartino/O
 spartinti/TRSXfr
 #spartintis/T                   # sngr. spartinti/.*R
-spaudė/PRSXbcdefhjklnopqrtvwx
+spaudė/PRSXabcdefhjklnopqrtvwx
 #spaudėsi/PY                    # sngr. spaudė/.*R
 spaudinėja/ENXabcdefjklmqrvwx
 spaudinėjo/PNXabcdefjklmqrvwx
@@ -4233,7 +4233,7 @@ spaudyti/TRWSXfkpv
 #spaudytis/T                    # sngr. spaudyti/.*R
 spaudo/ERSXfkpv
 #spaudosi/E                     # sngr. spaudo/.*R
-spaudžia/ERSXbcdefhjklnopqrtvwx
+spaudžia/ERSXabcdefhjklnopqrtvwx
 #spaudžiasi/E                   # sngr. spaudžia/.*R
 spausdina/ERSXbcdhjnoptv
 #spausdinasi/E                  # sngr. spausdina/.*R
@@ -4753,8 +4753,8 @@ taisyti/TRWSXabcdefjklmnorvwx
 #taisytis/T                     # sngr. taisyti/.*R
 taiso/ERSXabcdefjklmnorvwx
 #taisosi/E                      # sngr. taiso/.*R
-talpina/ENXfkrw
-talpino/PNXfkrw
+talpina/ENXcfkrw
+talpino/PNXcfkrw
 talpinti/TNXfkrw
 tampa/ENXfjk
 tampė/YOSXabdefijkmpruvw
@@ -4772,7 +4772,7 @@ tapatino/POSXkw
 #tapatinosi/P                   # sngr. tapatino/.*O
 tapatinti/TRSXkw
 #tapatintis/T                   # sngr. tapatinti/.*R
-tapo/PNXfjk
+tapo/PNXdfjk
 tapti/TNXfjk
 tarė/PRSXabcdefhijklmpqrtuvwx
 #tarėsi/P                       # sngr. tarė/.*R
@@ -5116,9 +5116,9 @@ turtinti/TNXfiv
 tuštėja/ENXadfi
 tuštėjo/PNXadfi
 tuštėti/TNXadfi
-tuština/ERSXadfp
+tuština/ERSXadfpr
 #tuštinasi/E                    # sngr. tuština/.*R
-tuštino/POSXadfp
+tuštino/POSXadfpr
 #tuštinosi/P                    # sngr. tuštino/.*O
 tuštinti/TRSXadfp
 #tuštintis/T                    # sngr. tuštinti/.*R
@@ -5293,9 +5293,9 @@ vaškuoja/ERSXacdfhijkmoprtuvw
 vaškuoti/TRSXacdfhijkmoprtuvw
 #vaškuotis/T                    # sngr. vaškuoti/.*R
 važiavo/PSXabcdefghijklmoquv
-važinėja/ERSXabdfijklnruv
+važinėja/ERSXabdfijklnpruv
 #važinėjasi/E                   # sngr. važinėja/.*R
-važinėjo/POSXabdfijklnruv
+važinėjo/POSXabdfijklnpruv
 #važinėjosi/P                   # sngr. važinėjo/.*O
 važinėti/TRSXabdfijklnruv
 #važinėtis/T                    # sngr. važinėti/.*R
