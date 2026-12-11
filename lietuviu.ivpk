@@ -14649,8 +14649,6 @@ dūlėja/ENX
 dūlėjo/PNX
 dūlėti/TNX
 dūliavo/PNX
-dūlija/ENX
-dūlijo/PNX
 dūlina/ENX
 dūlinėja/ENX
 dūlinėjo/PNX
@@ -32071,7 +32069,6 @@ kažin
 kažkada
 kažkaip
 kažkiek
-kažkodul
 kažkur
 kebeklis/D
 kebėkšt
@@ -34919,7 +34916,6 @@ kodifikacija/D
 kodifikavo/PNX
 kodifikuoja/ENX
 kodifikuoti/TNX
-kodul
 koduoja/ENX
 koduoti/TNX
 koeficientas/D
@@ -49921,7 +49917,6 @@ pagydė/YNX
 pagydyti/TWNX
 pagydo/ENX
 pagyja/ENX
-pagyla/ENX
 pagynėjo/PNX
 pagynėti/TNX
 pagyni/ENX
@@ -52739,8 +52734,6 @@ parieti/TNX
 parimo/PNX
 parimsta/ENX
 parimti/TNX
-parininkas/D
-parininkė/D
 parinko/PNX
 parinkti/TNX
 parioglina/ENX
@@ -92363,7 +92356,6 @@ ujujuoti/TNX
 ūkiskaitinis/BUN
 ūkiškas/BQN
 #ūkiškumas/D                    # yra ūkiškas/.*Q
-ūkyti/R
 #ūkytis/T                       # sngr. ūkyti/R
 ukmergiškė/D
 ukmergiškis/D
@@ -101333,8 +101325,6 @@ tebesižaimyti/TW
 žemažiūrė/D
 žemažiūris/D
 žemažiūrystė/D
-žembė/PNX
-žembėja/ENX
 žembėjo/PONX
 žembėjo/POSX
 #žembėjosi/P                    # sngr. žembėjo/.*O
