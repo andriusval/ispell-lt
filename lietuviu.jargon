@@ -18,6 +18,7 @@ dūšia/D
 dvidešimtkapeikis/D
 failiukas/D
 fotopinis/BUN
+fotošopas/D
 galeganė/DN
 galeganas/DN
 galeganiškas/BQN
@@ -132,8 +133,11 @@ bajeris/D                       # XXX
 Balsa
 bendraašis/BUN
 BeOS
+berniokas/D
 beta/D
 Bezjė
+bičas/D
+biednas/BQN
 bile
 BIOS
 blokinys/D
@@ -157,8 +161,10 @@ Cc
 CD
 cedila/D
 cha
+chaltūra/D
 charset
 charsetas/D                     # XXX
+chebra/D
 ciceras/D
 Cyrix
 CJK
@@ -176,6 +182,7 @@ CPU
 CSS
 CUPS
 CVS
+čierka/D
 d
 daryklė/D
 daugiaabonentis/BUN
@@ -189,6 +196,7 @@ daugiaprogramis/BUN
 DBMS
 DBVS
 Debian
+dedovščina/D
 defragmentavimas/D
 dekompiliatorius/D
 dekompiliavimas/D
@@ -215,12 +223,14 @@ DogPile
 domenas/D
 doroklė/D
 DOS
+draivas/D
 draiveris/D
 draudiminis/BUN
 DSL
 DTML
 durnas/BQN
 durnius/D
+durnynas/D
 durnė/D
 durnelis/D
 #durnumas/D                     # yra durnas/.*Q
@@ -251,6 +261,7 @@ FAQ
 FAT
 FIXME
 flagas/D                        # XXX
+fliusas/D
 Fortran
 formatuoklis/D
 Foundation                      # XXX
@@ -292,6 +303,7 @@ hipertekstas/D
 hipertekstinis/BUN
 hiragana/D
 hmm
+holas/D
 hostas/D                        # XXX
 HotBot
 HOWTO
@@ -347,6 +359,8 @@ JPM
 JT
 juodraštinis/BUN
 jutiklinis/BUN
+kadilakas/D
+kagėbistas/D
 kandidatinis/BUN
 katakana/D
 kB
@@ -368,6 +382,7 @@ klientserverinis/BUN
 kliringas/D
 kliringinis/BUN
 KOffice
+kokakola/D
 kompas/D
 komponentinis/BUN
 konclageris/D
@@ -377,6 +392,7 @@ konsolė/D
 konsolinis/BUN
 koprocesorius/D
 kredencialai/D
+krikdemas/D
 KTU
 kvantavimas/D
 LAN
@@ -384,6 +400,8 @@ LaserJet
 LaTeX
 LDAP
 Lexmark
+libdemas/D
+liberalcentristas/D
 licenciaras/D
 liekšė/D
 ligatūra/D
@@ -418,6 +436,9 @@ marketinginis/BUN                # http://www.vlkk.lt/lit/5676
 MathML
 MB
 MDMA
+mergiotė/D
+mersas/D
+mersedesas/D
 mėn
 metafailas/D
 metagairė/D
@@ -443,6 +464,7 @@ modifikatorius/D
 Mozilla/D
 MP
 MPAA
+multikas/D
 mutt
 Nautilus
 NBA
@@ -485,6 +507,7 @@ osciliuoja/ENX
 osciliavo/PNX
 Outlook
 pabičiui
+pacanas/D
 page
 pagelbiklis/D
 paišytojas/D
@@ -507,6 +530,7 @@ pažingsninis/BUN
 PC
 PCI
 PDF
+pekla/D
 pdf
 Pentium
 perfrazuoti/TNX
@@ -538,6 +562,7 @@ PowerPoint
 PPP
 pr
 pribambasas/D
+prichvatizacija/D
 priešsąlygis/D
 prioritetizuoti/TN
 prioritetizuoja/EN
@@ -578,6 +603,7 @@ RŽM
 saistyklė/D
 saitas/D
 saitvietė/D
+samagonas/D
 sąlaja/D
 sąlajinis/BUN
 Samsung
@@ -610,6 +636,7 @@ SLIP
 SMB
 SMP
 SMTP
+socdemas/D
 socketas/D
 software
 soketas/D
@@ -661,6 +688,7 @@ TCP
 telekonferencija/D
 teleportacija/D
 teleportuoti/TRN
+teletabis/D
 teleportuoja/ERN
 teleportavo/PON
 telnetas/D
@@ -674,6 +702,7 @@ TODO
 tranzas/D                       # XXX
 treniruoklė/D
 trečiaatskyrininkis/D
+trendas/D
 trečiaatskyrininkė/D
 triggers                        # XXX
 troff
@@ -718,8 +747,10 @@ vynioti/Tr
 vynioja/Er
 vyniojo/Pr
 vyr
+vyriokas/D
 VRK
 VU
+zacirka/D
 web
 Windows
 windowsai/D                     # XXX
@@ -736,6 +767,7 @@ ZODB
 Zope
 ŽPG
 ŽPGJ
+žulikas/D
 ZUnit
 žvalgiklis/D
 
