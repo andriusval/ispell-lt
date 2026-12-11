@@ -585,6 +585,15 @@ def facts(key, ws, new, lost, freq, matas, sem, types, totals, dml=None, budget=
     return d
 
 
+def hide_cost(d):
+    return sum(n for _, n, _, _ in d["risky"])
+
+
+def too_costly(cost, d):
+    # Klaidingas įspėjimas pigesnis už praleistą klaidą, todėl kaina lyginama su trečdaliu naudos, kaip ir rankinėje peržiūroje.
+    return cost and 3 * cost >= (d["blkt"] or 0) or (cost == 0 and d["blkt"] == 0)
+
+
 def known(d):
     # Kalibruota: tikrų įrašų MATAS turi 79 %, Semantika priima 97 %, o dirbtinių klaidų mažiau nei 1 %.
     return (d["matas"] or 0) > 0 or (d["sem"] is not None and d["n"] and d["sem"] * 4 >= d["n"])
@@ -592,7 +601,9 @@ def known(d):
 
 REASONS = {
     "nėra formų": "įrašas neduoda nė vienos formos; patikrinkite žymes.",
-    "panašu į klaidą": "kuri nors forma BLKT pasitaiko < 50 kartų, per vieną raidę nuo jos yra ≥ 100 kartų dažnesnis žodis, o MATAS ir Semantika šio žodžio neturi.",
+    "slepia daugiau, nei duoda": "formos, kurios gali būti dažno žodžio klaidos, BLKT pasitaiko ne rečiau nei trečdalis visų įrašo formų, o MATAS ir Semantika žodžio nepatvirtina.",
+    "slepia, bet žinomas": "formos, kurios gali būti dažno žodžio klaidos, BLKT pasitaiko ne rečiau nei trečdalis visų įrašo formų, bet MATAS ar Semantika žodį turi; spręskite pagal kontekstą.",
+    "dingsta esami žodžiai": "su šiuo įrašu žodyno surinkimas kitaip skaido esamus žodžius, o jų dingstančios formos BLKT pasitaiko ne rečiau nei trečdalis įrašo formų.",
     "nėra BLKT": "BLKT dažnių nėra, todėl botas nesiūlo.",
     "paieška nebaigta": "slepiamų klaidų paieška pasiekė laiko ar formų ribą prieš šį įrašą.",
     "trūksta žodynų": "sprendimui reikia MATAS, Semantikos ar DLKŽ6, bet jie neįkelti.",
@@ -617,9 +628,18 @@ def verdict_add(d):
     # Grąžina ženklą, žodį, priežasties raktą (REASONS) ir papildomą tekstą; ⚠️ lieka tik tada, kai trūksta duomenų.
     if not d["total"]:
         return "⚠️", "patikrinti", "nėra formų", ""
-    if d["risky"] and not known(d):
+    lb = d.get("lost_blkt", 0)
+    if lb and too_costly(lb, d):
+        ex = ", ".join(f"*{w}*" for w in d["lost_by"][:3])
+        return "❌", "atmesti", "dingsta esami žodžiai", f"{ex} (formų {len(d['lost_by'])}, BLKT {lb}, nauda {d['blkt']})"
+    cost = hide_cost(d)
+    if d["risky"] and too_costly(cost, d):
         w, n, nb, m = d["risky"][0]
-        return "❌", "atmesti", "panašu į klaidą", f"*{w}* ({n}) → *{nb}* ({m})"
+        ex = f"*{w}* ({n}) → *{nb}* ({m}); slepiamų formų BLKT {cost}, nauda {d['blkt']}"
+        # Kai žodį patvirtina MATAS ar Semantika, slepiamos formos dažnai yra tikri žodžiai, todėl sprendžia žmogus.
+        if known(d) and cost < (d["blkt"] or 0):
+            return "⚠️", "patikrinti", "slepia, bet žinomas", ex
+        return "❌", "atmesti", "slepia daugiau, nei duoda", ex
     if d["blkt"] is None:
         return "⚠️", "patikrinti", "nėra BLKT", ""
     if not d["changed"]:
@@ -669,7 +689,7 @@ def verdict_pair(old, nw):
         return "✅", "priimti", "niekas nesikeičia", ""
     va = verdict_add(nw)
     # Jei senas formas vis tiek priima kiti įrašai, tai ne taisymas, o tik pridėjimas.
-    if va[0] == "⚠️" or (va[0] == "❌" and nw["risky"]) or not old["changed"]:
+    if va[0] == "⚠️" or va[2] in ("slepia daugiau, nei duoda", "dingsta esami žodžiai") or not old["changed"]:
         return va
     # Jei naujas įrašas naujų formų neprideda (pvz., išimta žymė), tai ne taisymas, o formų pašalinimas.
     if not nw["changed"]:
@@ -702,6 +722,9 @@ DOWN = "$\\color{red}{\\downarrow}$"
 
 
 MAX_MATH = 470
+# Veiksmažodžių PR turi šimtus tūkstančių formų, o pilna paieška jiems trunka kelias minutes, todėl riba didelė.
+RISK_LIMIT = 400000
+RISK_SECONDS = 900
 
 
 def math_count(text):
@@ -755,7 +778,7 @@ def signals(kind, d, old=None):
             s["sem"] = -1 if d["sem"] else 1
         return s
     if d["blkt"] is not None:
-        s["blkt"] = -1 if d["risky"] and not known(d) else (1 if d["blkt"] >= 10 else (-1 if d["blkt"] < 3 else 0))
+        s["blkt"] = -1 if d["risky"] and too_costly(hide_cost(d), d) else (1 if d["blkt"] >= 10 else (-1 if d["blkt"] < 3 else 0))
     # Kaip ir šalinant, kiekvienas žodynas balsuoja: formų buvimas palaiko pridėjimą, nebuvimas jam prieštarauja.
     if d["n"]:
         for k in ("matas", "sem", "dml6"):
@@ -777,6 +800,34 @@ def marked(v, value):
     return f"$\\color{{{c}}}{{{a}\\ \\text{{{value}}}}}$"
 
 
+def blame(D, ef, lost, freq):
+    # Nauja bazė gali pakeisti esamų žodžių skaidymą, todėl dingusią formą priskiriame įrašui, kurio forma yra jos galas.
+    idx = collections.defaultdict(list)
+    for k, ws in ef.items():
+        if k[0] == "+":
+            for w in ws:
+                idx[w.lower()].append(k)
+    own = {w for k, ws in ef.items() if k[0] == "-" for w in ws}
+    for w in lost:
+        if w in own:
+            continue
+        lw = w.lower()
+        ks = set()
+        for i in range(1, len(lw) - 3):
+            ks.update(idx.get(lw[i:], ()))
+        for k in ks:
+            D[k].setdefault("lost_by", []).append(w)
+    for k, d in D.items():
+        if d.get("lost_by"):
+            f = (lambda x: freq.get(x.lower(), 0)) if freq is not None else (lambda x: 0)
+            d["lost_by"].sort(key=lambda x: -f(x))
+            d["lost_blkt"] = sum(f(x) for x in d["lost_by"])
+
+
+def risk_ratio(d):
+    return max(hide_cost(d), d.get("lost_blkt", 0)) / ((d["blkt"] or 0) + 1)
+
+
 def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None, dml=None):
     # Žymė leidžia komentarų workflow rasti ir atnaujinti būtent šį komentarą.
     L = ["<!-- ispell-lt-ataskaita -->", "## Žodyno pakeitimų ataskaita", ""]
@@ -786,9 +837,10 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
         src.append("[Semantika 1.0.70](https://github.com/UnicodeMan/hunspell-lt)")
     if dml is not None:
         src.append("[DLKŽ6 žodynas (DML6)](https://huggingface.co/datasets/andriusval/dml6-hunspell)")
-    budget = {"n": getattr(a, "risk_limit", 20000), "until": time.time() + getattr(a, "risk_seconds", 300), "cut": False}
+    budget = {"n": getattr(a, "risk_limit", RISK_LIMIT), "until": time.time() + getattr(a, "risk_seconds", RISK_SECONDS), "cut": False}
     # Paieškos riba bendra, todėl mažus įrašus tikriname pirmus: didelės veiksmažodžių šeimos neturi suvalgyti visos ribos.
     D = {k: facts(k, ws, new, lost, freq, matas, sem, types, totals, dml, budget) for k, ws in sorted(ef.items(), key=lambda kv: len(kv[1]))}
+    blame(D, ef, lost, freq)
     pr = pairs([e for s, e in D if s == "+"], [e for s, e in D if s == "-"])
     paired = {("-", r) for r, x in pr} | {("+", x) for r, x in pr}
     lines = getattr(a, "lines", {}) or {}
@@ -827,7 +879,8 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
         else:
             rows.append((verdict_rem(D[k]), link('-', k[1]), D[k], None, hidden(D[k], None), signals("-", D[k]), k[1], ("-", k[1])))
     order = {"❌": 0, "⚠️": 1, "✅": 2}
-    rows.sort(key=lambda x: (order[x[0][0]], -(x[2]["blkt"] or 0)))
+    # Rizikingiausi įrašai eina pirmi, nes netilpusi lentelės dalis komentare nerodoma.
+    rows.sort(key=lambda x: (order[x[0][0]], -risk_ratio(x[2]), -(x[2]["blkt"] or 0)))
     a.csv_rows = [["veiksmas", "įrašas", "naujas įrašas", "sprendimas", "priežastis", "slepia", "atidengia", "formų", "BLKT", "BLKT buvo", "MATAS", "Semantika", "DLKŽ6", "DLKŽ6 šaknis"]]
     for (icon, word, label, extra), what, d, old, hid, sg, entry, (kind, first) in rows:
         # Taisymo eilutė be senojo įrašo yra tik formų pašalinimas, todėl jos formos atidengia klaidas.
@@ -902,7 +955,7 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
             L += ["", f"⚠️ Lentelė netilpo į komentarą: parodyta {shown} iš {len(rows)} įrašų, pirmiausia ❌ ir ⚠️. "
                   f"Nerodyta: ✅ {rest['✅']}, ⚠️ {rest['⚠️']}, ❌ {rest['❌']}; {full}."]
         if budget["cut"]:
-            L += ["", f"⚠️ Slepiamų klaidų paieška sustojo po {getattr(a, 'risk_limit', 20000)} formų, todėl dalies įrašų stulpelis *Slepia* neišsamus."]
+            L += ["", f"⚠️ Slepiamų klaidų paieška sustojo po {getattr(a, 'risk_limit', RISK_LIMIT)} formų, todėl dalies įrašų stulpelis *Slepia* neišsamus."]
         reasons = [f"- **{u}**: {REASONS[u]}" for u in used if u in REASONS]
         L += ["", f"Rodyklės: {UP} šaltinis palaiko pakeitimą, {DOWN} prieštarauja, be rodyklės: sprendimo nelemia. "
               f"*Slepia*: {DOWN} +N: tiek formų paslėps dažno žodžio klaidą, {UP} −N: tiek klaidų Hunspell vėl pažymės. "
@@ -942,10 +995,10 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
             L.append(f"| {'+' if k[0] == '+' else '−'} `{k[1]}` | {w1} | {w2} | {', '.join(d['top'])} |")
         L += ["", "</details>"]
     L += ["", "<details><summary>Kaip botas siūlo</summary>", "",
-          "- Pridėti: ❌, kai forma slepia dažno žodžio klaidą ir MATAS bei Semantika žodžio neturi, kai įrašas nieko nekeičia arba kai formos retos (BLKT < 10) ir nepatvirtintos; kitaip ✅.",
+          "- Pridėti: ❌, kai slepiamų klaidų formos ar dingstantys esami žodžiai BLKT pasitaiko ne rečiau nei trečdalis įrašo formų, kai įrašas nieko nekeičia arba kai formos retos (BLKT < 10) ir nepatvirtintos; kitaip ✅. Jei slepiamos formos retesnės už įrašo formas, o žodį turi MATAS ar Semantika, ⚠️.",
           "- Pašalinti: ❌, kai formos vartojamos (BLKT ≥ 100), jas turi MATAS, šaknį priima DLKŽ6 arba retą žodį priima Semantika, o klaidų jis neslepia; kitaip ✅.",
           "- Taisyti (šaknys skiriasi ≤ 2 raidėmis, o trumpos iki 4 raidžių ≤ 1): ✅, kai naujos formos BLKT dažnesnės už senas; kitaip ❌.",
-          "- ⚠️ lieka tik tada, kai trūksta duomenų (nėra formų, BLKT ar žodynų).",
+          "- Kitais atvejais ⚠️ lieka tik tada, kai trūksta duomenų (nėra formų, BLKT ar žodynų).",
           "- Visi skaičiai skaičiuojami tik toms formoms, kurias įrašas prideda arba atima.",
           "- Slepiama klaida: forma, kuri BLKT pasitaiko < 50 kartų ir kurios MATAS neturi, o per vieną raidės pakeitimą nuo jos yra žodis, kuris pasitaiko ≥ 1000 kartų ir ≥ 100 kartų dažniau.",
           "- Kalibravimas: 500 tikrų įrašų pridėjimas gauna ✅ 98,4 %; 500 dirbtinių klaidų pridėjimas gauna ❌ 99,4 %. Iš 1 812 retų įtartinų šaknų pašalinimas gauna ✅ 44 iš 49 nežinomų, 154 iš 251 tik LKŽ ir 732 iš 1 512 DLKŽ ar BLKŽ žodžių.",
@@ -987,9 +1040,9 @@ def main():
     c.add_argument("--run-url", dest="run_url", help="CI darbo adresas, kur yra visa ataskaita ir CSV")
     c.add_argument("--pilna", help="kur įrašyti visą ataskaitą (darbo santraukai)")
     c.add_argument("--csv", help="kur įrašyti visų įrašų CSV")
-    c.add_argument("--risk-seconds", dest="risk_seconds", type=int, default=300)
+    c.add_argument("--risk-seconds", dest="risk_seconds", type=int, default=RISK_SECONDS)
     c.add_argument("--rows", type=int, default=40)
-    c.add_argument("--risk-limit", type=int, default=20000)
+    c.add_argument("--risk-limit", type=int, default=RISK_LIMIT)
     a = p.parse_args()
     sys.exit(cmd_files(a) if a.cmd == "failai" else cmd_changes(a))
 
