@@ -586,12 +586,13 @@ def facts(key, ws, new, lost, freq, matas, sem, types, totals, dml=None, budget=
 
 
 def hide_cost(d):
-    return sum(n for _, n, _, _ in d["risky"])
+    # BLKT nerasta forma vis tiek gali paslėpti klaidą, todėl ji kainuoja bent vieną pavartojimą.
+    return sum(max(n, 1) for _, n, _, _ in d["risky"])
 
 
 def too_costly(cost, d):
     # Klaidingas įspėjimas pigesnis už praleistą klaidą, todėl kaina lyginama su trečdaliu naudos, kaip ir rankinėje peržiūroje.
-    return cost and 3 * cost >= (d["blkt"] or 0) or (cost == 0 and d["blkt"] == 0)
+    return bool(cost) and 3 * cost >= (d["blkt"] or 0)
 
 
 def known(d):
@@ -637,7 +638,7 @@ def verdict_add(d):
         w, n, nb, m = d["risky"][0]
         ex = f"*{w}* ({n}) → *{nb}* ({m}); slepiamų formų BLKT {cost}, nauda {d['blkt']}"
         # Kai žodį patvirtina MATAS ar Semantika, slepiamos formos dažnai yra tikri žodžiai, todėl sprendžia žmogus.
-        if known(d) and cost < (d["blkt"] or 0):
+        if known(d):
             return "⚠️", "patikrinti", "slepia, bet žinomas", ex
         return "❌", "atmesti", "slepia daugiau, nei duoda", ex
     if d["blkt"] is None:
@@ -814,7 +815,9 @@ def blame(D, ef, lost, freq):
         lw = w.lower()
         ks = set()
         for i in range(1, len(lw) - 3):
-            ks.update(idx.get(lw[i:], ()))
+            # Kitaip skaidomi tik žodžiai su priešdėliais, todėl kitokios pradžios (pvz. vie-namas) įrašui nepriskiriame.
+            if PREFIX_RE.fullmatch(lw[:i]):
+                ks.update(idx.get(lw[i:], ()))
         for k in ks:
             D[k].setdefault("lost_by", []).append(w)
     for k, d in D.items():
@@ -822,6 +825,9 @@ def blame(D, ef, lost, freq):
             f = (lambda x: freq.get(x.lower(), 0)) if freq is not None else (lambda x: 0)
             d["lost_by"].sort(key=lambda x: -f(x))
             d["lost_blkt"] = sum(f(x) for x in d["lost_by"])
+
+
+PREFIX_RE = re.compile(r"(ne|nebe|be|te|tebe)?(ap|api|at|ati|į|iš|nu|pa|par|per|pra|pri|su|už)?(si)?")
 
 
 def risk_ratio(d):
@@ -995,7 +1001,7 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
             L.append(f"| {'+' if k[0] == '+' else '−'} `{k[1]}` | {w1} | {w2} | {', '.join(d['top'])} |")
         L += ["", "</details>"]
     L += ["", "<details><summary>Kaip botas siūlo</summary>", "",
-          "- Pridėti: ❌, kai slepiamų klaidų formos ar dingstantys esami žodžiai BLKT pasitaiko ne rečiau nei trečdalis įrašo formų, kai įrašas nieko nekeičia arba kai formos retos (BLKT < 10) ir nepatvirtintos; kitaip ✅. Jei slepiamos formos retesnės už įrašo formas, o žodį turi MATAS ar Semantika, ⚠️.",
+          "- Pridėti: ❌, kai slepiamų klaidų formos ar dingstantys esami žodžiai BLKT pasitaiko ne rečiau nei trečdalis įrašo formų, kai įrašas nieko nekeičia arba kai formos retos (BLKT < 10) ir nepatvirtintos; kitaip ✅. Jei žodį turi MATAS ar Semantika, vietoj ❌ dėl slepiamų klaidų ⚠️.",
           "- Pašalinti: ❌, kai formos vartojamos (BLKT ≥ 100), jas turi MATAS, šaknį priima DLKŽ6 arba retą žodį priima Semantika, o klaidų jis neslepia; kitaip ✅.",
           "- Taisyti (šaknys skiriasi ≤ 2 raidėmis, o trumpos iki 4 raidžių ≤ 1): ✅, kai naujos formos BLKT dažnesnės už senas; kitaip ❌.",
           "- Kitais atvejais ⚠️ lieka tik tada, kai trūksta duomenų (nėra formų, BLKT ar žodynų).",
