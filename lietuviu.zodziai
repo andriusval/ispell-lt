@@ -250,6 +250,7 @@ ambulatorinis/BUN
 ambulatoriškas/BNQ
 amerikietė/DN
 amerikietis/DN
+amerikietiškas/BQN
 amerikinis/BUN
 amerikoniškas/BNQ
 amfetaminas/D
@@ -572,6 +573,7 @@ arbatpinigiai/D
 arbatžolės/D
 arbitražinis/BUN
 arbūzas/D
+archaiškas/BQN
 archajiškas/BQ
 archeologinis/BUN
 archeozojinis/BUN
@@ -597,6 +599,7 @@ ariergardas/D
 ariergardinis/BUN
 arimas/D
 aristokratinis/BUN
+aristokratiškas/BQN
 aritmetika/D
 aritmetinis/BU
 arkadinis/BUN
@@ -641,6 +644,7 @@ asfaltas/D
 asfaltbetonis/D
 asilas/D
 asimetrinis/BUN
+asimetriškas/BQN
 asimiliacija/D
 asinchroninis/BUN
 asinchroniškas/BNQ
@@ -868,6 +872,7 @@ automatizmas/D
 automobilinis/BU
 automobilis/D
 autonominis/BUN
+autonomiškas/BQN
 autopilotas/D
 autorė/D
 autorinis/BUN
@@ -1082,12 +1087,14 @@ bendraturtė/D
 bendraturtis/D
 bendražygė/D
 bendražygis/D
+bendražmogiškas/BQN
 bendrija/D
 bendrininkas/D
 bendrininkė/D
 bendrinis/BUN
 bendrovė/D
 bendruomenė/D
+bendruomeniškas/BQN
 bene
 bengalinis/BUN
 bengališkas/BQN
@@ -1168,6 +1175,7 @@ birželis/D
 biržietė/D
 biržietis/D
 biseksualinis/BUN
+biseksualus/BQN
 biskvitas/D
 biskvitinis/BUN
 bitas/D
@@ -1411,6 +1419,7 @@ cigaretinis/BUN
 čigoniškas/BQN
 ciklas/D
 ciklinis/BUN
+cikliškas/BQN
 ciklonas/D
 cikloninis/BUN
 čilietė/DN
@@ -1997,6 +2006,7 @@ dvynukas/D
 dvynukė/D
 dvokas/D
 džemperis/D
+džentelmeniškas/BQN
 džiaugsmas/D
 džiaugsmingas/BQN
 džiazas/D
@@ -2025,6 +2035,7 @@ eglinis/BU
 eglišakė/D
 eglynas/D
 eglutė/D
+egocentriškas/BQN
 egoistinis/BUN
 egoistiškas/BQN
 #egoistiškumas/D                # yra egoistiškas/.*Q
@@ -2205,6 +2216,7 @@ erdvė/D
 erdvinis/BUN
 erdvus/BNQ
 eretiškas/BQ
+ergonomiškas/BQN
 ėriukas/D
 erkė/D
 erkinis/BUN
@@ -2256,6 +2268,7 @@ evoliucinis/BUN
 ežeras/D
 ežeriukas/D
 ezoterika/D
+ezoteriškas/BQN
 fabrikas/D
 failas/D
 faksas/D
@@ -2899,6 +2912,7 @@ hitas/D
 hitlerinis/BU
 hobis/D
 homeopatinis/BUN
+homogeniškas/BQN
 homologinis/BUN
 homoniminis/BUN
 homoseksualinis/BUN
@@ -2994,6 +3008,7 @@ imigrantas/D
 imitacija/D
 imitacinis/BUN
 impedansas/D
+imperatyvus/BQN
 įmoka/DN
 įmonė/D
 imperatorius/D
@@ -3028,6 +3043,7 @@ indėnas/D
 indikacija/D
 indikatorinis/BUN
 indikatorius/D
+indiškas/BQN
 individas/D
 individualinis/BUN
 individualistas/D
@@ -3055,6 +3071,7 @@ informacinis/BUN
 informatika/D
 informatyvus/BQN
 infragarsinis/BUN
+infraraudonas/BQN
 infrastruktūra/D
 infrastruktūrinis/BUN
 inhaliacija/D
@@ -3073,6 +3090,7 @@ inkstinis/BUN
 inkvizicinis/BUN
 įnoringas/BQN
 inovacija/D
+inovatyvus/BQN
 inovatoriškas/BQN
 insekticidinis/BUN
 insinuacija/D
@@ -4033,6 +4051,7 @@ komentaras/D
 komercializuotas/BN
 komercija/D
 komercinis/BUN
+komfortiškas/BQN
 komiksas/D
 kominis/BUN
 komisaras/D
@@ -4101,6 +4120,7 @@ konferencija/D
 konfigūracija/D
 konfliktas/D
 konfliktinis/BUN
+konfliktiškas/BQN
 konformistas/D
 konformistė/D
 konformistinis/BUN
@@ -4165,6 +4185,7 @@ kontrolė/D
 kontrolierė/D
 kontrolierius/D
 kontrolinis/BUN
+kontroversiškas/BQN
 kontrrevoliucinis/BUN
 kontūras/D
 konvejerinis/BUN
@@ -4237,6 +4258,7 @@ kosmonautas/D
 kosmonautė/D
 kosmonautinis/BUN
 kosmopolitinis/BUN
+kosmopolitiškas/BQN
 kosmosas/D
 kostiumas/D
 kostiumėlis/D
@@ -4709,6 +4731,7 @@ ligonis/D
 ligotas/BQN
 likutis/D
 likvidacinis/BUN
+likvidus/BQN
 limfa/D
 limfmazgis/D
 limitas/D
@@ -4872,6 +4895,7 @@ maištas/D
 maištininkas/D
 maištininkė/D
 majonezas/D
+makabriškas/BQN
 makaronas/D
 makedonas/D
 maketas/D
@@ -5233,6 +5257,7 @@ mirtingas/BQN
 #mirtingumas/DN                 # yra mirtingas/.*Q
 mirtis/MI
 misija/D
+misionieriškas/BQN
 mišinys/D
 mišios/D
 miškas/D
@@ -5486,6 +5511,7 @@ nekonfesinis/BUN
 nektaras/D
 nelaimėlė/D
 nelaimėlis/D
+nelikvidus/BQN
 nelyginys/D
 nemiga/D
 nenaudėlė/D
@@ -5512,6 +5538,7 @@ nėštumas/D
 nešvankybė/D
 netikėlis/D
 netikėtumas/D
+netoksiškas/BQN
 netoliese
 neuralginis/BUN
 neurochirurgas/D
@@ -5578,6 +5605,7 @@ nosinė/D
 nosis/MI
 nosytė/D
 nostalgija/D
+nostalgiškas/BQN
 notaras/D
 notarė/D
 novatoriškas/BQN
@@ -6561,6 +6589,7 @@ poligrafija/D
 poligrafinis/BUN
 poliklinika/D
 polimerinis/BUN
+polinesotus/BQN
 polinis/BUN
 polinkis/D
 polisemantinis/BUN
@@ -6685,6 +6714,7 @@ pranašautojas/D
 pranašumas/D
 pranciškonas/D
 pranciškonė/D
+pranciškoniškas/BQN
 prancūzas/D
 prancūzė/D
 prancūziškas/BNQ
@@ -6940,6 +6970,7 @@ protokolas/D
 protoplazminis/BUN
 prototipas/D
 prototipinis/BUN
+provakarietiškas/BQN
 provincija/D
 prožektorius/D
 prozodija/D
@@ -9161,6 +9192,7 @@ toiterjerė/D
 tokia/ND
 toksinas/D
 toksinis/BUN
+toksiškas/BQN
 tolėliau
 tolerantiškas/BQN
 tolesnis
