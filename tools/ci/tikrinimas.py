@@ -786,7 +786,8 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
     if dml is not None:
         src.append("[DLKŽ6 žodynas (DML6)](https://huggingface.co/datasets/andriusval/dml6-hunspell)")
     budget = {"n": getattr(a, "risk_limit", 20000), "until": time.time() + getattr(a, "risk_seconds", 300), "cut": False}
-    D = {k: facts(k, ws, new, lost, freq, matas, sem, types, totals, dml, budget) for k, ws in ef.items()}
+    # Paieškos riba bendra, todėl mažus įrašus tikriname pirmus: didelės veiksmažodžių šeimos neturi suvalgyti visos ribos.
+    D = {k: facts(k, ws, new, lost, freq, matas, sem, types, totals, dml, budget) for k, ws in sorted(ef.items(), key=lambda kv: len(kv[1]))}
     pr = pairs([e for s, e in D if s == "+"], [e for s, e in D if s == "-"])
     paired = {("-", r) for r, x in pr} | {("+", x) for r, x in pr}
     lines = getattr(a, "lines", {}) or {}
