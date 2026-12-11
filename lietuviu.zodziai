@@ -403,6 +403,7 @@ antis/IM
 antisocialinis/BUN
 antitarybinis/BUN
 antitezinis/BUN
+antivakarietiškas/BQN
 antivandeninis/BUN
 antivisuomeninis/BUN
 antytė/D
@@ -757,6 +758,7 @@ atsarginis/BU
 atsargus/BQN
 atšiaurus/BQN
 atsiskyrėlis/D
+atsiskyrėliškas/BQN
 atsitiktinis/BUN
 atsitiktinumas/D
 atskiras/BQN
@@ -857,6 +859,7 @@ autografinis/BUN
 autoimuninis/BUN
 autoironija/D
 autokratinis/BUN
+autokratiškas/BQN
 automagistralė/D
 automagnetola/D
 automanija/D
@@ -872,6 +875,7 @@ autopilotas/D
 autorė/D
 autorinis/BUN
 autoritarinis/BUN
+autoritariškas/BQN
 autoritetas/D
 autoritetingas/BQN
 autorius/D
@@ -1298,6 +1302,7 @@ buhalteriškas/BN
 buhalteris/D
 buitinis/BUN
 buitis/MI
+buitiškas/BQN
 bukinis/BUN
 būklė/D
 buksyrinis/BUN
@@ -1418,6 +1423,7 @@ cikloninis/BUN
 čilietiškas/BQN
 cilindras/D
 cilindrinis/BUN
+cilindriškas/BQN
 cinamonas/D
 cinkas/D
 čiobrelis/D
@@ -1645,6 +1651,7 @@ demokratija/D
 demokratinis/BUN
 demokratiškas/BQN
 demonas/D
+demoniškas/BQN
 demonstracija/D
 demonstracinis/BUN
 dendritinis/BUN
@@ -2677,6 +2684,7 @@ gymis/D
 gynėja/D
 gynėjas/D
 gynyba/D
+gynybiškas/BQN
 gysla/D
 gyslelė/D
 gyslinis/BUN
@@ -2714,6 +2722,7 @@ globalizacija/D
 globalizmas/D
 globalus/BQN
 globėjas/D
+globėjiškas/BQN
 globotinis/D
 glodus/BQN
 gluosnis/D
@@ -2944,6 +2953,7 @@ ieškovė/D
 iešmininkas/D
 iešmininkė/D
 ieva/D
+ikikrikščioniškas/BQN
 įgaliotinis/BUD
 įgaliotojas/D
 įgeidis/D
@@ -2994,6 +3004,7 @@ imigrantas/D
 imitacija/D
 imitacinis/BUN
 impedansas/D
+imperatoriškas/BQN
 įmoka/DN
 įmonė/D
 imperatorius/D
@@ -3025,6 +3036,8 @@ indėlininkė/D
 indelis/D
 indėlis/D
 indėnas/D
+indėniškas/BQN
+indiferentiškas/BQN
 indikacija/D
 indikatorinis/BUN
 indikatorius/D
@@ -3210,6 +3223,7 @@ iškilmingas/BQN
 iškilus/BQN
 iškirptė/D
 išklotinė/D
+iškrypėliškas/BQN
 išlaidos/D
 išlaikytinė/D
 išlaikytinis/D
@@ -3454,6 +3468,7 @@ kairė/D
 kairėn
 kairiarankis/D
 kairinis/BU
+kairuoliškas/BQN
 #kairys/BQ
 kaištinis/BUN
 kaita/D
@@ -3981,6 +3996,7 @@ koduotė/D
 koeficientas/D
 kofeinas/D
 kognityvinis/BUN
+kognityvus/BQN
 koherentinis/BUN
 koherentiškas/BNQ
 koja/D
@@ -3989,6 +4005,7 @@ kojinė/D
 kojinaitė/D
 kojytė/D
 kokainas/D
+koketiškas/BQN
 kokybė/D
 kokybinis/BUN
 kokybiškas/BQN
@@ -4402,6 +4419,7 @@ kultūrologija/D
 kūlvirstis/D
 kumelė/D
 kumeliukas/D
+kumpas/BQN
 kumpis/D
 kumštis/D
 kumštynės/D
@@ -4759,6 +4777,7 @@ liūdynietė/D
 liūdynietis/D
 liudytoja/D
 liudytojas/D
+liuteroniškas/BQN
 liūdnas/BQN
 liūnas/D
 liūtas/D
@@ -4912,6 +4931,7 @@ manija/D
 manikiūras/D
 manikiūrininkė/D
 manipuliacinis/BUN
+manipuliatyvus/BQN
 manipuliatorius/D
 mankšta/D
 manometrinis/BUN
@@ -5096,6 +5116,7 @@ mėnulis/D
 meras/D
 merga/D
 mergaitė/D
+mergaitiškas/BQN
 mergelė/D
 mergina/D
 mergininkas/D
@@ -5317,6 +5338,7 @@ monologas/D
 monopolistinis/BUN
 monoteistinis/BUN
 monotoniškas/BQN
+monstriškas/BQN
 montažinis/BUN
 montuotoja/D
 montuotojas/D
@@ -5669,6 +5691,7 @@ nusikaltėlis/D
 nusikaltimas/D
 nusilpimas/DN
 nutartis/MI
+nutrūktgalviškas/BQN
 oazė/D
 obelis/MK
 objektas/D
@@ -5931,6 +5954,7 @@ panevėžietiškas/BQN
 panieka/D
 panika/D
 paniškas/BQ
+pankiškas/BQN
 panorama/D
 panoraminis/BUN
 panosė/D
@@ -6621,6 +6645,7 @@ posmelis/D
 posrautis/D
 postas/D
 postfiksinis/BU
+postmodernus/BQN
 postnatalinis/BUN
 postpozicinis/BUN
 postulatas/D
@@ -6682,6 +6707,7 @@ pramonė/D
 pramoninis/BUN
 pranašas/D
 pranašautojas/D
+pranašingas/BQN
 pranašumas/D
 pranciškonas/D
 pranciškonė/D
@@ -7205,6 +7231,7 @@ referencinis/BUN
 referendumas/D
 referentas/D
 refleksas/D
+reflektyvus/BQN
 reflektorius/D
 reforma/D
 reformatas/D
@@ -7550,6 +7577,7 @@ saldumynas/D
 saldūninis/BUN
 saldus/BQN
 salė/D
+saliamoniškas/BQN
 salelė/D
 salieras/D
 salietrinis/BUN
@@ -7744,6 +7772,7 @@ savitarpis/BU			# LKŽ pateikia ir bdv. formą
 savitas/BQ
 savivalda/D
 savivaldybė/D
+savivaldus/BQN
 savivalė/D
 saviveikla/D
 saviveiklinis/BUN
@@ -8412,6 +8441,7 @@ specialus/BQN
 specifikacija/D
 specifika/D
 specifinis/BUN
+specifiškas/BQN
 speiguotas/BQN
 spektaklis/D
 spektras/D
@@ -8814,6 +8844,7 @@ tabletė/D
 tabu
 tada
 taika/D
+taikdariškas/BQN
 taikiklis/D
 taikinys/D
 taikliarankė/D
@@ -9416,6 +9447,7 @@ ukrainietiškas/BQN
 ultimatyvus/BQN
 ultimatumas/D
 ultratriatlonas/D
+ultratrumpas/BQN
 ultravioletinis/BUN
 ūminis/BUN
 #ūmumas/D                       # yra ūmus/.*Q
