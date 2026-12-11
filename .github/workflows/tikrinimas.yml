@@ -3,7 +3,7 @@ name: Tikrinimas
 on:
   pull_request:
   push:
-    branches: [master]
+    branches: [master, dev]
 
 permissions:
   contents: read
@@ -80,17 +80,44 @@ jobs:
           PR_URL: ${{ github.event.pull_request.html_url }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          mkdir -p saknys
           if ! python3 tools/ci/tikrinimas.py pakeitimai --baze "$BAZE" \
               --matas duomenys/MATAS3.conllu.zip --semantika duomenys/lt_LT \
               --dml6 duomenys/DML6_vs_JCL/lt_LT_DML6 \
               --pr-url "$PR_URL" --head "$HEAD_SHA" --run-url "$RUN_URL" \
-              --pilna ataskaita/pilna.md --csv ataskaita/ataskaita.csv \
-              --blkt duomenys/blkt-freq.tsv.gz > ataskaita/ataskaita.md; then
-            rm -f ataskaita/ataskaita.md
+              --pilna ataskaita/pilna.md --csv ataskaita/ataskaita.csv --sakniu-csv saknys/saknys.csv \
+              --blkt duomenys/blkt-freq.tsv.gz > ataskaita/ataskaita.md.tmp; then
+            rm -f ataskaita/ataskaita.md.tmp
             echo "Ataskaitos sukurti nepavyko, žr. CI darbą." > ataskaita/pasenusi.md
             exit 1
           fi
+          # Komentarų workflow skaito tik ataskaita.md, todėl nutrauktas darbas nepaskelbia pusės ataskaitos.
+          mv ataskaita/ataskaita.md.tmp ataskaita/ataskaita.md
+      - name: Šaknų CSV
+        id: saknys
+        if: steps.zodynas.outputs.keitesi && hashFiles('saknys/saknys.csv') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: saknys
+          path: saknys/saknys.csv
+      - name: Šaknų CSV nuoroda
+        if: steps.zodynas.outputs.keitesi
+        env:
+          URL: ${{ steps.saknys.outputs.artifact-url }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          # Ataskaita turi žymę vietoj nuorodos, nes artefakto adresas žinomas tik po įkėlimo.
+          for f in ataskaita/ataskaita.md ataskaita/pilna.md; do
+            [ -f "$f" ] && sed -i "s|SAKNYS_URL|${URL:-$RUN_URL}|g" "$f"
+          done
           if [ -f ataskaita/pilna.md ]; then cat ataskaita/pilna.md; else cat ataskaita/ataskaita.md; fi >> "$GITHUB_STEP_SUMMARY"
+      - name: Pasenusi ataskaita
+        # Nepavykus bet kuriam žingsniui senas komentaras turi būti pažymėtas kaip pasenęs.
+        if: failure() || cancelled()
+        run: |
+          mkdir -p ataskaita
+          rm -f ataskaita/ataskaita.md
+          [ -f ataskaita/pasenusi.md ] || echo "Ataskaitos sukurti nepavyko, žr. CI darbą." > ataskaita/pasenusi.md
       # PR iš fork'o token'as negali rašyti komentarų, todėl komentarą parašo workflow ataskaitos-komentaras.yml.
       - name: Ataskaitos failai
         if: always()
