@@ -1,3 +1,4 @@
+abdominalinis/BUN
 karvedė/D
 gigantė/D
 gurmanė/D
@@ -30,6 +31,7 @@ abstraktus/BQN
 absurdas/D
 absurdiškas/BQN
 ačiū
+adaptacinis/BUN
 actas/D
 adapteris/D
 adaptyvus/BQN
@@ -52,7 +54,9 @@ aerobika/D
 aerodinaminis/BU
 aerodromas/D
 aerouostas/D
+aerozolinis/BUN
 afazija/D
+afektinis/BUN
 afera/D
 aferistas/D
 aferistė/D
@@ -67,6 +71,7 @@ afroamerikietis/D
 afroamerikietė/D
 agentas/D
 agentūra/D
+agentūrinis/BUN
 agitacija/D
 agitacinis/BUN
 aglomeracija/D
@@ -76,7 +81,9 @@ agregatinis/BUN
 agreguotas/B
 agresija/D
 agresyvus/BQN
+agrocheminis/BUN
 agrofirma/D
+agrotechninis/BUN
 aguona/D
 agurkas/D
 aibė/D
@@ -124,6 +131,7 @@ aklinis/BUN
 akmenukas/D
 akmenuotas/BQN
 akmuo/V
+akrilinis/BUN
 akrobatinis/BUN
 akrobatiškas/BNQ
 akronimas/D
@@ -143,6 +151,7 @@ aktorius/D
 aktorystė/D
 aktualija/D
 aktualus/BQN
+akumuliacinis/BUN
 akumuliatorinis/BUN
 akumuliatorius/D
 akuotuotas/BNQ
@@ -317,6 +326,7 @@ anglas/D
 anglė/D
 angliarūgštė/D
 angliarūgštinis/BUN
+angliavandenilinis/BUN
 angliavandenis/D
 anglingas/BNQ
 anglinis/BUN
@@ -367,11 +377,14 @@ antenatalinis/BUN
 antgamtinis/BUN
 antgamtiškas/BNQ
 antialkoholinis/BUN
+antibakterinis/BUN
+antibalistinis/BUN
 antibiotikas/D
 anticiklonas/D
 antidemokratinis/BUN
 antidemokratiškas/BNQ
 antifašistinis/BUN
+antigrybelinis/BUN
 antihistamininis/BUN
 antihitlerinis/BUN
 antiinfliacinis/BUN
@@ -383,10 +396,13 @@ antikomunistinis/BUN
 antikonstitucinis/BUN
 antikorozinis/BUN
 antikorupcinis/BU
+antikrizinis/BUN
 antikvarinis/BUN
 antimikrobinis/BU
+antimonopolinis/BUN
 antinas/D
 antinkstinis/BUN
+antioksidacinis/BUN
 antioksidantas/D
 antipatiškas/BNQ
 antipodinis/BUN
@@ -401,10 +417,12 @@ antisemitiškas/BNQ
 antiseptinis/BUN
 antis/IM
 antisocialinis/BUN
+antisovietinis/BUN
 antitarybinis/BUN
 antitezinis/BUN
 antivandeninis/BUN
 antivisuomeninis/BUN
+antivyriausybinis/BUN
 antytė/D
 antjutiminis/BUN
 antkainis/D
@@ -435,7 +453,9 @@ antrinis/BU
 antrokas/D
 antrokė/D
 antropocentrinis/BUN
+antropogeninis/BUN
 antropologinis/BUN
+antropometrinis/BUN
 antropomorfinis/BUN
 antsėlinis/BUN
 antspaudas/D
@@ -458,6 +478,7 @@ apačion
 aparatas/D
 aparatinis/BUN
 aparatūra/D
+aparatūrinis/BUN
 apartamentas/D
 apaštalinis/BUN
 apaštališkas/BQN
@@ -499,6 +520,7 @@ apipavidalintoja/D
 apipavidalintojas/D
 apygarda/D
 apykaita/DN
+apykaitinis/BUN
 apylinkė/D
 apylinkės/D
 apylygis/BU
@@ -526,6 +548,7 @@ aplinkkelis/D
 aplinkosauga/D
 aplinkosaugininkas/D
 aplinkosaugininkė/D
+aplinkosauginis/BUN
 aplinkraštinis/BUN
 aplinkui
 apmaudas/D
@@ -650,6 +673,7 @@ asla/D
 asmeninis/BU
 asmeniškas/BQN
 asmenybė/D
+asmenybinis/BUN
 asmuo/V
 asociacija/D
 asociacinis/BUN
@@ -691,7 +715,9 @@ atdaras/BQN
 ateitis/MI
 ateivis/D
 aterosklerozė/D
+aterosklerozinis/BUN
 atestacija/D
+atestacinis/BUN
 atgaila/D
 atgaiva/D
 atgal
@@ -735,6 +761,7 @@ atokvėpis/D
 atomas/D
 atomazga/D
 atominis/BU
+atopinis/BUN
 atoslūgis/D
 atostogos/D
 atotrūkis/D
@@ -811,6 +838,7 @@ auklėtoja/D
 auklėtojas/D
 auksakalė/D
 auksakalys/D
+auksarankis/BUN
 auksas/D
 auksinis/BUN
 aukštaitis/D
@@ -888,6 +916,7 @@ avangardinis/BUN
 avangardistinis/BUN
 avansas/D
 avansceninis/BUN
+avansinis/BUN
 avantiūra/D
 avantiūrizmas/D
 avarija/D
@@ -936,11 +965,13 @@ baitas/D
 bajoras/D
 bakalauras/D
 bakalaurė/D
+bakalaurinis/BUN
 bakas/D
 bakelis/D
 baklažanas/D
 bakst
 baktericidas/D
+baktericidinis/BUN
 bakterija/D
 bakteriologinis/BUN
 bala/D
@@ -949,7 +980,9 @@ balaganinis/BUN
 balandis/D
 balansas/D
 balansinis/BUN
+balastinis/BUN
 baldas/D
+baldinis/BUN
 baldžius/D
 baletas/D
 balionas/D
@@ -1038,6 +1071,7 @@ bažnytėlė/D
 bažnytinis/BU
 beasmenis/BU
 bebras/D
+becukris/BUN
 bėda/DN
 bedarbė/D
 bedarbis/D
@@ -1055,6 +1089,7 @@ bėgte
 beisbolas/D
 beisbolininkas/D
 bejėgis/BU
+bekontaktis/BUN
 bekvapis/BU
 belaisvė/D
 belaisvis/D
@@ -1095,9 +1130,12 @@ benzininis/BU
 bepigu
 beprasmis/BU
 beprasmiškas/BQN
+beprecedentinis/BUN
+beprocentinis/BUN
 beprotė/D
 beprotis/D
 beprotiškas/BQN
+berankovis/BUN
 berčiūnietė/D
 berčiūnietis/D
 beribis/BU
@@ -1111,6 +1149,7 @@ beržas/D
 berželis/D
 beržinis/BU
 besaikis/BU
+besaitis/BUN
 besąlygiškas/BQN
 besarmatė/D
 besarmatis/D
@@ -1133,7 +1172,9 @@ bevizis/BU
 beždžionė/D
 beždžionėlė/D
 beždžioninis/BUN
+bežodis/BUN
 biblija/D
+biblijinis/BUN
 bibliografija/D
 biblioteka/D
 bibliotekinis/BUN
@@ -1154,12 +1195,14 @@ bilingvistinis/BUN
 bimetalinis/BUN
 binarinis/BUN
 binokulinis/BUN
+biocheminis/BUN
 biogenetinis/BUN
 biografija/D
 biokuras/D
 biologija/D
 biomechanika/D
 biomedicina/D
+biotechninis/BUN
 biotinis/BUN
 biotualetas/D
 bipolinis/BUN
@@ -1286,6 +1329,7 @@ budėtojas/D
 būdingas/BQN
 budinti/D
 budintis/D
+budistinis/BUN
 budrus/BQN
 būdvardis/D
 buferis/D
@@ -1302,6 +1346,7 @@ bukinis/BUN
 būklė/D
 buksyrinis/BUN
 buldogas/D
+buldozerinis/BUN
 buldozeris/D
 bulgaras/DN
 bulgarė/DN
@@ -1355,6 +1400,7 @@ centristas/D
 centristinis/BUN
 cenzūrinis/BUN
 cepelinas/D
+cerebralinis/BUN
 cerebrinis/BUN
 ceremonialinis/BUN
 ceremonija/D
@@ -1389,6 +1435,7 @@ chloridas/D
 chloritinis/BUN
 cholerinis/BUN
 cholesterolis/D
+choralinis/BUN
 choras/D
 chorėjinis/BUN
 choreografija/D
@@ -1441,6 +1488,7 @@ citrusinis/BU
 čiužinys/D
 civilinis/BUN
 civilis/D
+civilizacinis/BUN
 civilizuotas/BQN
 colis/D
 cukinija/D
@@ -1542,14 +1590,22 @@ daug
 daugelis/D
 #daugiaaukštis/BUD		# bdv.
 daugiaaukštis/BU
+daugiabriaunis/BUN
 daugiabutis/BUD
+daugiadalykis/BUN
 daugiadienis/BU
+daugiafazis/BUN
+daugiafunkcis/BUN
 daugiakalbystė/D
 daugiakampis/D
+daugiakriterinis/BUN
+daugiakultūris/BUN
 #daugiametis/BUD			# bdv.
 daugiametis/BU
 daugianacionalinis/BU
 daugiapartinis/BUN
+daugiaplanis/BUN
+daugiaprofilinis/BUN
 daugiau
 daugiausia
 daugiausiai
@@ -1557,6 +1613,7 @@ daugiausiai
 daugiavaikis/BU
 #daugiavaikis/D			# bdv.
 daugiavartotojiškas/BQN
+daugiaveidis/BUN
 daugiklis/D
 daugiskaita/D
 daugiskaitinis/BUN
@@ -1578,6 +1635,8 @@ debesėlis/D
 debesis/VK
 debesuotas/BQN
 debetas/D
+debetinis/BUN
+debitorinis/BUN
 debiutantas/D
 debiutas/D
 dėdė/D
@@ -1652,6 +1711,7 @@ dentalinis/BUN
 departamentas/D
 depiliacija/DN
 depiliacinis/BUN
+depozitinis/BUN
 depresija/D
 depresinis/BUN
 deputatas/D
@@ -1688,7 +1748,9 @@ detekcija/D
 detektyvas/D
 detektyvė/D
 detektorius/D
+deterministinis/BUN
 detoksikacija/D
+detoksikacinis/BUN
 detonacinis/BUN
 dėtuvė/D
 devizas/D
@@ -1718,6 +1780,7 @@ dialogas/D
 dialoginis/BUN
 diametrinis/BUN
 diapazonas/D
+diastolinis/BUN
 diaterminis/BUN
 dichromatinis/BUN
 #didelis/BN
@@ -2007,6 +2070,7 @@ džinsinis/BU
 džipas/D
 džiugus/BQN
 džiūtinis/BUN
+echoskopinis/BUN
 ėdalas/D
 ėdesys/D
 edukacinis/BU
@@ -2025,6 +2089,7 @@ eglinis/BU
 eglišakė/D
 eglynas/D
 eglutė/D
+egocentrinis/BUN
 egoistinis/BUN
 egoistiškas/BQN
 #egoistiškumas/D                # yra egoistiškas/.*Q
@@ -2061,6 +2126,7 @@ ekologiškas/BQN
 ekonomika/D
 ekonominis/BU
 ekonomiškas/BQN
+ekosisteminis/BUN
 ekonomistas/D
 ekonomistė/D
 ekranas/D
@@ -2086,6 +2152,7 @@ eksponentinis/BUN
 eksponentiškas/BN
 eksportas/D
 ekspozicija/D
+ekspresionistinis/BUN
 ekspresyvus/BQN
 eksprezidentas/D
 ekspromtas/D
@@ -2119,6 +2186,7 @@ elektrikas/D
 elektrinis/BU
 elektrocheminis/BUN
 elektrodinaminis/BUN
+elektrofiziologinis/BUN
 elektrolitinis/BUN
 elektromagnetinis/BUN
 elektromagnetizmas/D
@@ -2127,6 +2195,7 @@ elektronika/D
 elektroninis/BU
 elektrostatinis/BUN
 elektrotechnika/D
+elektrotechninis/BUN
 elementarus/BQN
 elementas/D
 elevatorius/D
@@ -2166,7 +2235,9 @@ emuliacija/D
 emuliatorius/D
 enciklopedija/D
 endeminis/BUN
+endogeninis/BUN
 endokrininis/BUN
+endoskopinis/BUN
 endoterminis/BUN
 energetika/D
 energetikas/D
@@ -2174,6 +2245,7 @@ energetikė/D
 energetinis/BU
 energija/D
 energingas/BQN
+energinis/BUN
 enharmoninis/BUN
 enklitinis/BUN
 entomologinis/BUN
@@ -2196,6 +2268,7 @@ epistolinis/BUN
 epitetas/D
 epizodas/D
 epizodinis/BUN
+epizootinis/BUN
 epocha/D
 epoksidas/D
 epoksidinis/BUN
@@ -2208,6 +2281,7 @@ eretiškas/BQ
 ėriukas/D
 erkė/D
 erkinis/BUN
+erogeninis/BUN
 erotika/D
 erotinis/BUN
 erotiškas/BQN
@@ -2220,6 +2294,7 @@ ešerys/D
 esybė/D
 eskadrinis/BUN
 eskalatorinis/BUN
+eskizinis/BUN
 esmė/DN
 esminis/BUN
 esperantiškas/BQN
@@ -2235,6 +2310,7 @@ estradinis/BUN
 etalonas/D
 etaloninis/BUN
 etapas/D
+etapinis/BUN
 etatas/D
 etatinis/BUN
 eteris/D
@@ -2243,10 +2319,12 @@ etiketas/D
 etiketė/D
 etimologija/D
 etnokultūra/D
+etnokultūrinis/BUN
 eucharistinis/BU
 euras/D
 euristika/D
 euristinis/BUN
+eurointegracinis/BUN
 europietė/D
 europietis/D
 europietiškas/BQN
@@ -2256,6 +2334,7 @@ evoliucinis/BUN
 ežeras/D
 ežeriukas/D
 ezoterika/D
+ezoterinis/BUN
 fabrikas/D
 failas/D
 faksas/D
@@ -2265,14 +2344,17 @@ faktas/D
 faktelis/D
 faktinis/BUN
 faktiškas/BNQ
+faktorinis/BUN
 faktorius/D
 faktūra/D
+fakultatyvinis/BUN
 fakultetas/D
 falsifikatas/D
 familiarus/BQN
 fanas/D
 fanatikas/D
 fanatiškas/BQN
+fanfarinis/BUN
 fantastika/D
 fantastiškas/BQN
 fantazija/D
@@ -2281,6 +2363,7 @@ farmacija/D
 farmakologinis/BUN
 faršas/D
 fasadas/D
+fasadinis/BUN
 fasoninis/BUN
 fatališkas/BQN
 fatalistinis/BUN
@@ -2298,9 +2381,14 @@ felčerė/D
 feministė/D
 feministinis/BUN
 feminizmas/D
+femtosekundinis/BUN
 feniksas/D
+fenolinis/BUN
 fenomenas/D
+fenomenologinis/BUN
 ferma/D
+fermentinis/BUN
+feromoninis/BUN
 feroplastas/D
 festivalis/D
 fibrilinis/BUN
@@ -2328,6 +2416,7 @@ filosofė/DN
 filosofija/D
 filosofinis/BUN
 filosofiškas/BQN
+filtracinis/BUN
 filtras/D
 filtratas/D
 finalas/D
@@ -2343,6 +2432,7 @@ firma/D
 firmelė/D
 firminis/BUN
 fiskalinis/BU
+fitosanitarinis/BUN
 fizika/D
 fizinis/BUN
 fizionominis/BUN
@@ -2357,6 +2447,7 @@ fleksinis/BUN
 florinis/BUN
 fojė/D
 fokusas/D
+folinis/BUN
 folkloras/D
 fonas/D
 fondas/D
@@ -2373,6 +2464,7 @@ formulė/D
 formulynas/D
 fortepijonas/D
 fortepijoninis/BUN
+fortifikacinis/BUN
 forumas/D
 fosilinis/BUN
 fotoalbumas/D
@@ -2394,6 +2486,7 @@ fotosesija/D
 fototechnika/D
 fototipinis/BUN
 fototranzistorius/D
+fotovoltinis/BUN
 fototranzistorinis/BUN
 fragmentacija/D
 fragmentas/D
@@ -2521,6 +2614,7 @@ garvežys/D
 gastritas/D
 gastroenterologas/D
 gastroenterologė/D
+gastroezofaginis/BUN
 gastrolės/D
 gastrolierius/D
 gastrolinis/BUN
@@ -2569,6 +2663,7 @@ gemalinis/BUN
 genas/D
 generalinis/BU
 generalizacija/D
+generatyvinis/BUN
 generatorius/D
 generolas/D
 generolė/D
@@ -2580,14 +2675,19 @@ genys/D
 gentainis/D
 gentis/IM
 geodezija/D
+geodinaminis/BUN
 geofizinis/BUN
 geografija/D
 geografinis/BU
 geografiškas/BQN
+geoinformacinis/BUN
 geologas/D
 geomagnetinis/BUN
 geometrija/D
 geometrinis/BUN
+geomorfologinis/BUN
+geopolitinis/BUN
+georeferencinis/BUN
 geotechnika/D
 geoterminis/BUN
 geradarys/D
@@ -2751,6 +2851,7 @@ grandinė/D
 grandinėlė/D
 grandis/MI
 granitas/D
+granuliometrinis/BUN
 graudus/BQN
 graužatis/MI
 graužikas/D
@@ -2855,8 +2956,11 @@ hedonistinis/BUN
 hektaras/D
 helenistinis/BUN
 hematogeninis/BUN
+hematologinis/BUN
+hemolizinis/BUN
 hemoraginis/BUN
 heraldinis/BUN
+hermeneutinis/BUN
 hermetizavimas/D
 heroinas/D
 herojė/D
@@ -2865,8 +2969,10 @@ heterogeninis/BUN
 heteroniminis/BUN
 hibridas/D
 hidraulinis/BU
+hidrodinaminis/BUN
 hidrofilinis/BUN
 hidrofobinis/BUN
+hidrogeologinis/BUN
 hidrografija/D
 hidrografinis/BUN
 hidrologija/D
@@ -2885,9 +2991,12 @@ higiena/D
 higieninis/BUN
 higienistas/D
 himnas/D
+hinduistinis/BUN
+hiperbarinis/BUN
 hiperbolinis/BUN
 hiperbolizuotas/BN
 hipertonija/D
+hipertoninis/BUN
 hipnozė/D
 hipnozinis/BUN
 hipogastrinis/BUN
@@ -2898,6 +3007,8 @@ histograma/D
 hitas/D
 hitlerinis/BU
 hobis/D
+holistinis/BUN
+holivudinis/BUN
 homeopatinis/BUN
 homologinis/BUN
 homoniminis/BUN
@@ -2925,6 +3036,7 @@ idėjinis/BUN
 įdėklinis/BUN
 įdėmus/BQN
 identifikacija/D
+identifikacinis/BUN
 identifikatorius/D
 identiškas/BNQ
 identitetas/D
@@ -2934,6 +3046,7 @@ ideologija/D
 idilė/D
 idilinis/BUN
 idiliškas/BN
+idiopatinis/BUN
 įdirbis/D
 įdomus/BQN
 įeiga/D
@@ -3005,12 +3118,14 @@ implozinis/BUN
 importas/D
 importuotojas/D
 impresionistinis/BUN
+improvizacinis/BUN
 impulsas/D
 impulsinis/BU
 imtynės/D
 imtuvas/D
 imuninis/BU
 imunodeficitas/D
+imunologinis/BUN
 įnagis/D
 įnamis/D
 įnašas/D
@@ -3039,6 +3154,7 @@ indoeuropietiškas/BQN
 induktyvinis/BUN
 industrija/D
 inercija/D
+inercinis/BUN
 inertiškumas/D
 infantilinis/BUN
 infantilus/BQN
@@ -3057,6 +3173,7 @@ informatyvus/BQN
 infragarsinis/BUN
 infrastruktūra/D
 infrastruktūrinis/BUN
+infuzinis/BUN
 inhaliacija/D
 inicialai/D
 iniciatyva/D
@@ -3064,15 +3181,18 @@ iniciatyvinis/BUN
 iniciatyvus/BQN
 iniciatorė/D
 iniciatorius/D
+injekcinis/BUN
 įniršis/D
 inkarinis/BUN
 inkarnacija/D
+inkliuzinis/BUN
 inkapsuliacija/D
 inkstas/D
 inkstinis/BUN
 inkvizicinis/BUN
 įnoringas/BQN
 inovacija/D
+inovacinis/BUN
 inovatoriškas/BQN
 insekticidinis/BUN
 insinuacija/D
@@ -3081,12 +3201,14 @@ inspekcinis/BUN
 inspektorė/D
 inspektorius/D
 instaliacija/D
+instaliacinis/BUN
 instancija/D
 instinktas/D
 institucija/D
 institucinis/BUN
 institutas/D
 instrukcija/D
+instrukcinis/BUN
 instruktažinis/BUN
 instruktyvinis/BUN
 instruktorė/D
@@ -3125,6 +3247,7 @@ internetinis/BU
 interpeliacija/D
 interpoliacija/D
 interpretacija/D
+interpretacinis/BUN
 interpretatorius/D
 intervalas/D
 intervencinis/BUN
@@ -3158,6 +3281,7 @@ inžinerija/D
 inžinerinis/BUN
 inžineriškas/BN
 inžinierė/D
+inžinierinis/BUN
 inžinierius/D
 įprastas/BQN
 įprastinis/BU
@@ -3235,6 +3359,7 @@ ispaninis/BUN
 ispaniškas/BQN
 įspaudas/D
 išpažinėjas/D
+išpažintinis/BUN
 išpažinėja/D
 išpirka/D
 išpjova/D
@@ -3270,6 +3395,7 @@ ištisas/BN
 istorija/D
 istoriografija/D
 istoriografinis/BUN
+istoristinis/BUN
 istorikas/D
 istorikė/D
 istorinis/BU
@@ -3403,6 +3529,7 @@ juokas/D
 juokingas/BQN
 juokinis/BU
 juolab
+juosmeninis/BUN
 juosmuo/V
 juosta/D
 juostelė/D
@@ -3538,6 +3665,7 @@ kanadietė/DN
 kanadietis/DN
 kanadietiškas/BQN
 kanalas/D
+kanalinis/BUN
 kanalizacija/D
 kanalizacinis/BUN
 kanapė/D
@@ -3608,6 +3736,8 @@ kardiochirurgas/D
 kardiologas/D
 kardiologė/D
 kardiologija/D
+kardiologinis/BUN
+kardiovaskulinis/BUN
 kareivėlis/D
 kareivinės/D
 kareivis/D
@@ -3629,6 +3759,8 @@ karjeristė/D
 karkasas/D
 karkasinis/BUN
 karklas/D
+karminis/BUN
+karnavalinis/BUN
 karolis/D
 karoliukas/D
 karotinas/D
@@ -3645,6 +3777,7 @@ kart
 karta/D
 kartas/D
 kartelė/D
+kartelinis/BUN
 kartėlis/D
 kartinis/BUN
 kartografinis/BUN
@@ -3830,6 +3963,7 @@ kibirėlis/D
 kibiriukas/D
 kibirkštėlė/D
 kibirkštis/MI
+kičinis/BUN
 kiekinis/BUN
 kiekis/D
 kiekybė/D
@@ -3913,8 +4047,10 @@ klajokliškas/BQN
 klampus/BQN
 klanas/D
 klasė/D
+klasicistinis/BUN
 klasicizmas/D
 klasifikacija/D
+klasifikacinis/BUN
 klasifikatorius/D
 klasikas/D
 klasikinis/BUN
@@ -3964,6 +4100,7 @@ klounas/D
 klubas/D
 klubietė/D
 klubietis/D
+klubinis/BUN
 klusnus/BQN
 knyga/D
 knygelė/D
@@ -3974,6 +4111,7 @@ knygutė/D
 koalicija/D
 kobaltas/D
 kobra/D
+kochlearinis/BUN
 kodas/D
 kodeksas/D
 kodinis/BUN
@@ -4028,6 +4166,7 @@ kombinatas/D
 kombinatorika/D
 kombinatorinis/BUN
 komedija/D
+komedijinis/BUN
 komendantinis/BU
 komentaras/D
 komercializuotas/BN
@@ -4098,6 +4237,7 @@ konduktorė/D
 konduktorius/D
 konfederacinis/BUN
 konferencija/D
+konfesinis/BUN
 konfigūracija/D
 konfliktas/D
 konfliktinis/BUN
@@ -4198,9 +4338,11 @@ korekcija/D
 korekcinis/BUN
 korektiškas/BNQ
 korektūra/D
+koreliacinis/BUN
 korespondencija/D
 korespondentas/D
 korespondentė/D
+korespondentinis/BUN
 koridorius/D
 korintinis/BUN
 korys/D
@@ -4210,6 +4352,7 @@ korporacija/D
 korporacinis/BUN
 korporatyvinis/BUN
 korpusas/D
+korpusinis/BUN
 korpuskulinis/BUN
 korsikietė/D
 korsikietis/D
@@ -4221,6 +4364,7 @@ kortelinis/BUN
 kortikalinis/BUN
 korumpuotas/BQN
 korupcija/D
+korupcinis/BUN
 košė/D
 košerinis/BUN
 košmaras/D
@@ -4259,6 +4403,7 @@ kraštas/D
 kraštelis/D
 kraštinis/BUN
 kraštotyra/D
+kraštotyrinis/BUN
 kraštovaizdis/D
 kraštutinis/BUN
 kraštutinumas/D
@@ -4313,6 +4458,8 @@ kriminalas/D
 kriminalinis/BUN
 kriminalistas/D
 kriminalistė/D
+kriminogeninis/BUN
+kriminologinis/BUN
 krioklys/D
 kriptografija/D
 kriptografinis/BUN
@@ -4485,6 +4632,7 @@ kvietinis/BU
 kvietys/D
 kvitas/D
 kvota/D
+kvotinis/BUN
 labanakt
 labas/BQN
 labas/D
@@ -4560,6 +4708,7 @@ lankytojas/D
 lankstinis/BUN
 lankstinukas/D
 lankstus/BQN
+laparoskopinis/BUN
 lapas/D
 lapė/D
 lapelis/D
@@ -4569,6 +4718,7 @@ lapkritis/D
 lapukas/D
 laringalinis/BUN
 lašas/D
+lašelinis/BUN
 lašelis/D
 lašinys/D
 lašiniai/D
@@ -4651,6 +4801,7 @@ lemtingas/BQN
 lengvas/BQN
 lengvata/D
 lengvatinis/BUN
+lenininis/BUN
 lenkas/D
 lenkiškas/BQN
 lenktynės/D
@@ -4707,6 +4858,7 @@ ligonė/D
 ligoninė/D
 ligonis/D
 ligotas/BQN
+likutinis/BUN
 likutis/D
 likvidacinis/BUN
 limfa/D
@@ -4881,6 +5033,7 @@ makleris/D
 makroekonominis/BUN
 makrokomanda/D
 makroskopinis/BUN
+maksimalistinis/BUN
 maksimalus/BQN
 maksimumas/D
 makštinis/BUN
@@ -4898,6 +5051,7 @@ malonus/BQN
 malūnas/D
 mama/D
 mamytė/D
+mamografinis/BUN
 mandagus/BQN
 mandatas/D
 manekenas/D
@@ -4922,7 +5076,9 @@ maratonas/D
 margarinas/D
 margas/BNQ
 margaspalvis/BU
+marginalinis/BUN
 marinistika/D
+marinistinis/BUN
 marionetinis/BUN
 marios/D
 markė/D
@@ -4942,6 +5098,7 @@ maršrutizatorius/D
 marti/D
 martinis/BUN
 masažas/D
+masažinis/BUN
 masažistas/D
 masažistė/D
 masė/D
@@ -4973,12 +5130,15 @@ materija/D
 matyt
 matmuo/V
 matomumas/D
+matriarchatinis/BUN
 matrica/D
+matricinis/BUN
 matuoklis/D
 maudynės/D
 mauras/DN
 mauriškas/BQN
 mažakraujystė/D
+mažalapis/BUN
 mažametis/D
 mažametė/D
 mažas/BQN
@@ -4991,6 +5151,7 @@ mažylis/D
 mažytis/BUD
 mažmena/D
 mažmeninis/BU
+mažoritarinis/BUN
 mazochistas/D
 mazochistė/D
 mazochistinis/BU
@@ -5089,6 +5250,7 @@ menkas/BQN
 menkutis/BUN
 menkniekis/D
 menstruacinis/BUN
+mentalinis/BUN
 mentalitetas/D
 mentė/D
 mėnulis/D
@@ -5114,6 +5276,7 @@ meškinas/D
 meškinis/BUN
 meškiukas/D
 meškutė/D
+metabolinis/BUN
 mėšlas/D
 mėta/D
 metaduomenys/VK
@@ -5125,6 +5288,7 @@ metalinis/BUN
 metalistas/D
 metalurginis/BUN
 metamfetaminas/D
+metamorfinis/BUN
 metas/D
 metastazė/D
 meteorologija/D
@@ -5300,6 +5464,7 @@ molėtiškė/D
 molėtiškis/D
 molinis/BU
 molis/D
+moliūginis/BUN
 momentas/D
 momentinis/BU
 monarchas/D
@@ -5314,6 +5479,7 @@ monochromatinis/BUN
 monochromatiškumas/D
 monogaminis/BUN
 monologas/D
+monopolinis/BUN
 monopolistinis/BUN
 monoteistinis/BUN
 monotoniškas/BQN
@@ -5338,6 +5504,7 @@ moters
 motina/D
 motinystė/D
 motyvacija/D
+motyvacinis/BUN
 motyvas/D
 motyvuotumas/D
 motociklas/D
@@ -5360,10 +5527,12 @@ mulas/D
 muliažas/D
 mulkė/D
 mulkis/D
+multifunkcinis/BUN
 multimedija/D
 multiplatforminis/BUN
 munduras/D
 mūrinis/BU
+mūsiškis/BUN
 murmesys/D
 murzinas/BQN
 musė/D
@@ -5374,6 +5543,7 @@ muskatas/D
 muskatinis/BU
 muštinis/BUN
 muštynės/D
+mutageninis/BUN
 musulmonas/D
 musulmonė/D
 musulmoniškas/BQN
@@ -5386,6 +5556,7 @@ muzikantė/D
 muzikinis/BUN
 nacionalinis/BU
 nacionalizacija/D
+nacionalsocialistinis/BUN
 nacistinis/BUN
 nafta/D
 naftinis/BUN
@@ -5410,10 +5581,12 @@ namudinis/BUN
 namukas/D
 namutis/D
 naras/D
+naratyvinis/BUN
 narcizas/D
 narė/D
 narys/D
 narystė/D
+narkologinis/BUN
 narkomanas/D
 narkomanė/D
 narkomanija/D
@@ -5472,6 +5645,7 @@ nedimensinis/BUN
 nedorėlė/D
 nedorėlis/D
 nefritas/D
+nefrologinis/BUN
 negalais
 neganda/D
 negatyvas/DN
@@ -5495,11 +5669,13 @@ nendrė/D
 nenuorama/D
 neolitinis/BUN
 neoninis/BUN
+neoromantinis/BUN
 nerimas/D
 nėrinys/D
 nervas/D
 nervingas/BNQ
 nervinis/BUN
+nesavanaudis/BUN
 nėščia/DN			# bdv., bet mot. gim., tad /D tinka labiau
 #nėščias/BN
 nešėja/D
@@ -5516,19 +5692,23 @@ netoliese
 neuralginis/BUN
 neurochirurgas/D
 neurochirurgija/D
+neurochirurginis/BUN
 neurologas/D
 neurologė/D
 neurologija/D
 #neurologinis/BUN                # yra urologinis/.*N
 neuronas/D
+neuroninis/BUN
 neuropatija/D
 neuropatinis/BUN
+neurotinis/BUN
 neurotiškas/BQN
 neurotoksiškas/BQN
 neurozė/D
 neurozinis/BUN
 neutralitetas/D
 neutralus/BQ
+neutroninis/BUN
 #neveiklus/BQN                  # yra veiklus/.*N
 nevykėlis/D
 nežinomybė/D
@@ -5684,10 +5864,12 @@ odė/D
 odelė/D
 #odinė/D			# bdv.
 odinis/BU
+odiozinis/BUN
 odontologinis/BUN
 oficialus/BQN
 oficinalinis/BUN
 ofisas/D
+ofšorinis/BUN
 okazinis/BUN
 okeaninis/BUN
 okeanografinis/BUN
@@ -5697,6 +5879,7 @@ ola/D
 olandas/D
 olandė/D
 olandiškas/BQN
+oligopolinis/BUN
 olimpiada/D
 olimpinis/BUN
 omletas/D
@@ -5709,6 +5892,7 @@ ontologinis/BUN
 opaligė/D
 opalinis/BUN
 opiatas/D
+opinis/BUN
 operacija/D
 operacinė/D
 operacinis/BU
@@ -5763,6 +5947,7 @@ ornitologas/D
 ornitologinis/BUN
 ortochromatinis/BUN
 ortodoksinis/BUN
+ortodontinis/BUN
 ortografija/D
 ortografinis/BUN
 ortopedas/D
@@ -5960,6 +6145,7 @@ paralyžiuotas/BQN
 paralyžius/D
 parama/D
 parametras/D
+parametrinis/BUN
 paranoja/D
 paranojinis/BUN
 paranojiškas/BQN
@@ -6035,6 +6221,7 @@ pasąmoninis/BUN
 pašaras/D
 pasas/D
 pasatas/D
+pasaulėžiūrinis/BUN
 pasaulietė/D
 pasaulietinis/BUN
 pasaulietis/D
@@ -6116,6 +6303,7 @@ patinas/D
 patinėlis/D
 patirtis/MI
 patyčia/D
+patyriminis/BUN
 patogus/BQN
 patologija/D
 patologinis/BUN
@@ -6259,6 +6447,7 @@ periodinis/BUN
 periodiškas/BQN
 peripetija/D
 peristaltika/D
+peritoninis/BUN
 perjungiklis/D
 perkainojimas/D
 perkamumas/D
@@ -6282,6 +6471,7 @@ personalas/D
 personalinis/BUN
 perspektyva/D
 perspektyvus/BQN
+perstemplinis/BUN
 persvara/D
 perteklingas/BN
 perteklingumas/D
@@ -6360,6 +6550,7 @@ pilis/IM
 pilkapis/D
 pilkas/BQ
 pilkuma/D
+pilnakraujis/BUN
 pilnametis/D
 pilnametė/D
 pilnametystė/DN
@@ -6373,6 +6564,7 @@ pilnutėlis/BUN
 pilnutinis/BUN
 pilotas/D
 pilotė/D
+pilotinis/BUN
 pilstymas/DN
 pilvas/D
 pilvukas/D
@@ -6545,6 +6737,7 @@ pokaris/D
 pokeris/D
 pokytis/D
 poklasis/D
+pokomunistinis/BUN
 pokštas/D
 polaidis/D
 poledinis/BUN
@@ -6553,6 +6746,7 @@ poliarizacija/D
 policija/D
 policininkas/D
 policininkė/D
+policistinis/BUN
 polietilenas/D
 polietileninis/BUN
 polifoninis/BUN
@@ -6601,6 +6795,7 @@ poreikis/D
 porelė/D
 porininkas/D
 porinis/BUN
+porinkiminis/BUN
 poryt
 pornografija/D
 portalas/D
@@ -6618,9 +6813,13 @@ posistemė/D
 poskyris/D
 poslinkis/D
 posmelis/D
+posovietinis/BUN
 posrautis/D
 postas/D
 postfiksinis/BU
+postindustrinis/BUN
+postkomunistinis/BUN
+postmodernistinis/BUN
 postnatalinis/BUN
 postpozicinis/BUN
 postulatas/D
@@ -6708,6 +6907,7 @@ praviras/BQN
 pražanga/D
 pražūtingas/BQN
 pražūtis/MI
+precedentinis/BUN
 pražuvėlė/D
 pražuvėlis/D
 preciziškas/BQN
@@ -6728,6 +6928,7 @@ prekyvietė/D
 preliminarus/BQN
 premija/D
 premjeras/D
+premjerinis/BUN
 prenatalinis/BUN
 prenumerata/D
 preparatas/D
@@ -6806,6 +7007,7 @@ priešleidybinis/BUN
 priešmenstruacinis/BUN
 priešoperacinis/BUN
 priešpaskutinis/BUN
+priešpensinis/BUN
 priešpiečiai/D
 priešrūkinis/BUN
 prieššventinis/BUN
@@ -6886,9 +7088,12 @@ profilaktika/D
 profilaktinis/BUN
 profilinis/BU
 profilis/D
+profsąjunginis/BUN
 proga/D
 proginis/BUN
+prognostinis/BUN
 prognozė/D
+prognozinis/BUN
 prognozuojamumas/DN
 prognozuotojas/D
 programa/D
@@ -6954,6 +7159,10 @@ psichinis/BUN
 psichiškas/BQN
 psichoanalitinis/BUN
 psichodelinis/BUN
+psichoemocinis/BUN
+psichofizinis/BUN
+psichofiziologinis/BUN
+psichografinis/BUN
 psicholingvistika/D
 psichologas/D
 psichologija/D
@@ -6962,6 +7171,7 @@ psichologiškas/BQN
 psichologizmas/D
 psichomotorinis/BUN
 psichopatinis/BUN
+psichosocialinis/BUN
 psichosomatinis/BUN
 psichoterapeutė/D
 psichoterapeutas/D
@@ -7124,6 +7334,7 @@ randas/D
 randomizacija/D
 rangas/D
 rangovas/D
+rangovinis/BUN
 ranka/D
 rankdarbis/D
 rankelė/D
@@ -7182,6 +7393,7 @@ reakcija/D
 reakcinis/BUN
 reaktyvinis/BUN
 realizacija/D
+realizacinis/BUN
 realizuotojas/D
 realizuotoja/D
 realybė/D
@@ -7204,11 +7416,13 @@ referatinis/BUN
 referencinis/BUN
 referendumas/D
 referentas/D
+referentinis/BUN
 refleksas/D
 reflektorius/D
 reforma/D
 reformatas/D
 reformatė/D
+reforminis/BUN
 reformistinis/BUN
 refrižeratorinis/BUN
 rega/D
@@ -7224,6 +7438,7 @@ registras/D
 registratūra/D
 reglamentacija/D
 reglamentas/D
+reglamentinis/BUN
 regresija/D
 reguliarus/BQN
 reidas/D
@@ -7246,6 +7461,7 @@ reketininkas/D
 reketininkė/D
 reklama/D
 reklaminis/BUN
+rekombinantinis/BUN
 rekomendacija/D
 rekonstrukcija/D
 rekordas/D
@@ -7266,6 +7482,7 @@ rekuperacija/D
 rekursija/D
 rekursinis/BUN
 rekvizitas/D
+relaksacinis/BUN
 reliacinis/BUN
 relevantiškas/BN
 reliatyvus/BQN
@@ -7279,8 +7496,10 @@ rėmėja/D
 rėmėjas/D
 rėmelis/D
 remisinis/BUN
+remontantinis/BUN
 remontas/D
 remontininkas/D
+remontinis/BUN
 renesansas/D
 renesansinis/BUN
 rengėja/D
@@ -7320,6 +7539,7 @@ retorinis/BUN
 retrofleksinis/BUN
 retrogradinis/BUN
 retrospekcinis/BUN
+retrospektyvinis/BUN
 reumatas/D
 reumatinis/BUN
 reumatoidinis/BUN
@@ -7334,6 +7554,7 @@ revoliucija/D
 revoliucinis/BU
 revolveris/D
 rezervas/D
+rezervatinis/BUN
 rezervinis/BU
 rezginys/D
 rezidentinis/BUN
@@ -7343,6 +7564,7 @@ režisierė/D
 režisierinis/BUN
 režisierius/D
 rezistencija/D
+rezistencinis/BUN
 režisūra/D
 rezoliucija/D
 rezonansas/D
@@ -7445,6 +7667,7 @@ ropė/D
 ropinis/BUN
 roplinis/BUN
 rotanginis/BUN
+rotavirusinis/BUN
 rotušė/D
 rožė/D
 rožinis/BU
@@ -7472,6 +7695,7 @@ rūgštingumas/D
 rūgštis/MI
 rūgštus/BQN
 ruja/D
+ruloninis/BUN
 rūkalius/D
 rūkas/D
 rūkykla/D
@@ -7496,6 +7720,7 @@ rusakalbis/BUN
 rusas/D
 rusė/DN
 rusiškas/BNQ
+rutininis/BUN
 rūšis/MI
 rūšiuotoja/D
 rūšiuotojas/D
@@ -7624,6 +7849,7 @@ santarvė/DN
 santaupos/D
 santechnika/D
 santechnikas/D
+santechninis/BUN
 santykinai
 santykinis/BUN
 santykis/D
@@ -7660,6 +7886,7 @@ sąskrydis/D
 sąsparinis/BUN
 sąstingis/D
 satanistinis/BUN
+satelitinis/BUN
 satisfakcija/D
 šaudyklė/D
 šaudyklinis/BUN
@@ -7856,6 +8083,7 @@ senukas/D
 senukė/D
 senutė/D
 senvagė/D
+separatistinis/BUN
 šepetys/D
 sepsinis/BUN
 septintokas/D
@@ -7957,6 +8185,7 @@ silpnybė/D
 šiltnamis/D
 siluetas/D
 šiluma/D
+šilumamėgis/BUN
 šiluminis/BUN
 šilumvežis/D
 simbiozinis/BUN
@@ -7983,6 +8212,7 @@ sinchronizacija/D
 sinchronizmas/D
 sindromas/D
 sinergetinis/BUN
+sinerginis/BUN
 singenetinis/BUN
 sinkretinis/BUN
 sinodinis/BUN
@@ -7997,6 +8227,7 @@ sintezatorinis/BUN
 sintezatorius/D
 sintezė/D
 sintoninis/BUN
+sinusinis/BUN
 šiokiadieninis/BUN
 šiol
 sionistinis/BUN
@@ -8010,6 +8241,7 @@ sirgalius/D
 sistema/D
 sisteminis/BUN
 sistemiškas/BQN
+sistolinis/BUN
 sistematiškas/BQN
 šita/D
 šitaip
@@ -8336,6 +8568,8 @@ socialliberalas/D
 socialliberalė/D
 socializacija/D
 socialus/BQN
+socioekonominis/BUN
+sociokultūrinis/BUN
 sociologas/D
 sociologinis/BUN
 soda/D
@@ -8489,6 +8723,7 @@ staklės/D
 stalas/D
 stalčius/D
 stalelis/D
+stalininis/BUN
 stalinis/BUN
 staliniškas/BQN
 staliukas/D
@@ -8599,6 +8834,7 @@ streikininkas/D
 strėlė/D
 streptokokinis/BUN
 stresas/D
+stresinis/BUN
 štrichinis/BUN
 striptizas/D
 striukė/D
@@ -8619,7 +8855,10 @@ stulpelis/D
 šturmas/D
 subatominis/BUN
 subjektas/D
+subjektinis/BUN
 subjektyvus/BNQ
+subkultūrinis/BUN
+subregioninis/BUN
 subsidiarinis/BUN
 subsidija/D
 substantyvinis/BUN
@@ -8762,6 +9001,7 @@ sveikuolė/D
 sveikuolis/D
 sveikuoliškas/BQN
 sveikutėlis/BU
+svertinis/BUN
 švelnus/BQN
 šventadienis/DN
 šventas/BQN
@@ -8834,8 +9074,10 @@ taksistas/D
 taksistė/D
 taksofonas/D
 taksonomija/D
+taksonominis/BUN
 taktas/DN
 taktika/D
+taktilinis/BUN
 taktinis/BU
 talentas/D
 talentingas/BQN
@@ -8860,6 +9102,7 @@ tankis/D
 #tankumas/D                     # yra tankus/.*Q
 tankus/BQN
 tantjema/D
+tantrinis/BUN
 tapatybė/D
 tapetas/D
 tapyba/D
@@ -8883,7 +9126,9 @@ tarnystė/D
 taromatas/D
 tarpas/D
 tarpasmeninis/BUN
+tarpbankinis/BUN
 tarpbibliotekinis/BUN
+tarpdalykinis/BUN
 tarpdantinis/BUN
 tarpdisciplininis/BUN
 tarpduris/D
@@ -8891,11 +9136,16 @@ tarpelis/D
 tarpininkas/D
 tarpininkė/D
 tarpinis/BU
+tarpinstitucinis/BUN
 tarpkolūkinis/BU
+tarpkryptinis/BUN
+tarpkultūrinis/BUN
 tarppirštinis/BUN
+tarpregioninis/BUN
 tarpskilvelinis/BUN
 tarpsnis/D
 tarpstotė/D
+tarpšakinis/BUN
 tarptautinis/BUN
 tarpueilinis/BUN
 tarpukaris/D
@@ -8936,6 +9186,7 @@ tebūnie
 technika/D
 techninis/BUN
 techniškas/BQN
+technogeninis/BUN
 technologija/D
 technologinis/BUN
 teiginys/D
@@ -9037,6 +9288,7 @@ terminologinis/BUN
 terminuotas/BN
 termoelektrinis/BUN
 termofikacinis/BUN
+termoizoliacinis/BUN
 termokarstinis/BUN
 termometras/D
 termoplastinis/BUN
@@ -9159,6 +9411,7 @@ todėl
 toiterjeras/D
 toiterjerė/D
 tokia/ND
+toksikologinis/BUN
 toksinas/D
 toksinis/BUN
 tolėliau
@@ -9274,6 +9527,7 @@ treti/N
 triatlonininkas/D
 triatlonininkė/D
 tribunolas/D
+trifazis/BUN
 trigeris/D
 trigubas/B
 trijulė/D
@@ -9316,6 +9570,7 @@ trūkis/D
 trukmė/D
 trūkumas/D
 trumpalaikis/BU
+trumpametražis/BUN
 trumparegė/D
 trumparegis/BUD			# LKŽ pateikia ir dkt. formą
 trumpas/BQN
@@ -9456,6 +9711,7 @@ urėdas/D
 urėdė/D
 urėdija/D
 urna/D
+urogenitalinis/BUN
 urologas/D
 urologė/D
 urologinis/BUN
@@ -9525,6 +9781,7 @@ vadas/D
 vadyba/D
 vadybininkas/D
 vadybininkė/D
+vadybinis/BUN
 vadovas/D
 vadovė/D
 vadovėlis/D
@@ -9533,6 +9790,7 @@ vaduotoja/D
 vaduotojas/D
 vaga/D
 vagilė/D
+vaginalinis/BUN
 vagišė/D
 vagišius/D
 vagis/VI
@@ -9761,6 +10019,7 @@ vengrė/D
 vengriškas/BQN
 veninis/BUN
 ventiliacija/D
+ventiliacinis/BUN
 ventiliatorius/D
 ventilis/D
 veranda/D
@@ -9856,12 +10115,14 @@ vienis/D
 vienybė/DN
 vienkartinis/BUN
 vienkiemis/D
+vienmandatis/BUN
 #vienmarškinis/DN		# bdv.
 vienmarškinis/BUN
 vienmintis/DN
 vienodas/BQN
 vienuoliktokas/D
 vienpartinis/BUN
+vienpolis/BUN
 #vienpusis/DN			# bdv.
 vienpusis/BUN
 vienpusiškas/BQN
@@ -9924,6 +10185,7 @@ viltis/IMN
 vingis/D
 vingrybė/D
 vinis/MI
+vintažinis/BUN
 violetinis/BU
 virėja/D
 virėjas/D
@@ -10040,6 +10302,7 @@ vulgarus/BQN
 žaibinis/BUN
 žaidėja/D
 žaidėjas/D
+žaidybinis/BUN
 žaidynės/D
 žaislas/D
 žaisliukas/D
@@ -10190,6 +10453,7 @@ zlotas/D
 zona/D
 zoologija/D
 zoomorfinis/BUN
+zootechninis/BUN
 žudikas/D
 žudikė/D
 zuikelis/D
