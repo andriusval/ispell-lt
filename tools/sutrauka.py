@@ -148,6 +148,7 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
     # Skliaudžiamųjų žodžių klasės (pagal afiksų žymų rinkinius):
     vflags = set("TYEPRO")  # verb flags
     aflags = set("AB")      # adjective flags
+    pflags = set(p for p, _ in prefixes)
 
     _msg("\n--- %s %s\nReading ", sys.argv[0], '-' * (55 - len(sys.argv[0])))
 
@@ -212,6 +213,10 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
 
         # Žodžio afiksų žymų rinkinys.
         wflags = verbs[word]
+
+        # Priešdėlio žyma tinka tik visam žodžiui, todėl tokio žodžio neskliaudžiame: kitaip įpratinti virstų įtinti.
+        if wflags & pflags:
+            continue
 
         # Kiekvienam žodyno žodžiui derinami/tikrinami visi priešdėliai.
         for pflag, pref in prefixes:
