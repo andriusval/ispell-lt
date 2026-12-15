@@ -1,0 +1,38 @@
+name: Į pagrindinį projektą
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Fork'o užklausos numeris
+        required: true
+        type: number
+      bandymas:
+        description: Tik patikrinti, nieko nestumti ir nekurti
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: i-pagrindini-${{ inputs.pr }}
+
+jobs:
+  siuntimas:
+    # Failas patenka ir į privačią saugyklą, bet siųsti galima tik iš fork'o.
+    if: github.repository == 'andriusval/ispell-lt'
+    runs-on: ubuntu-24.04
+    steps:
+      # Perbazuota šaka stumiama į fork'ą, todėl reikia PAT su teise rašyti ir workflow failams.
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.SINCHRONIZACIJA_TOKEN }}
+      - name: Siuntimas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAGRINDINIS_TOKEN: ${{ secrets.PAGRINDINIS_TOKEN }}
+          BANDYMAS: ${{ inputs.bandymas && '1' || '0' }}
+          PR: ${{ inputs.pr }}
+        run: bash tools/ci/i_pagrindini.sh "$PR"
