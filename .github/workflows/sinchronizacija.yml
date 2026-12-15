@@ -1,0 +1,33 @@
+name: Sinchronizacija
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+    - cron: '47 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sinchronizacija
+
+jobs:
+  # Privati saugykla ima fork'o dev, todėl ji sinchronizuojama pusvalandžiu vėliau nei fork'as.
+  sinchronizacija:
+    if: >-
+      (github.repository == 'andriusval/ispell-lt' && github.event.schedule != '47 2 * * *') ||
+      (github.repository == 'andriusval/ispell-lt-dev' && github.event.schedule != '17 2 * * *')
+    runs-on: ubuntu-24.04
+    steps:
+      # GITHUB_TOKEN negali stumti .github/workflows pakeitimų, todėl naudojamas PAT.
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.SINCHRONIZACIJA_TOKEN }}
+      - name: Sinchronizacija
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REZIMAS: ${{ github.repository == 'andriusval/ispell-lt' && 'fork' || 'privati' }}
+        run: bash tools/ci/sinchronizacija.sh "$REZIMAS"
