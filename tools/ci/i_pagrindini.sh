@@ -43,11 +43,13 @@ SENAS=$(git rev-parse "forkas/$SAKA")
 [ "$(git rev-list --count pagrindinis/master.."$SENAS")" -gt 0 ] || stop "Pagrindinis projektas jau turi visus šakos $SAKA commit'us."
 
 # Perbazuoti commit'ai turi kitą SHA, todėl užklausos turinį lyginame pagal patch-id.
-pid() { git log -p --no-merges --format='commit %H' "$@" | git patch-id --stable | cut -d' ' -f1 | sort -u; }
+pid() { git log -p --no-merges --format='commit %H' "$@" | git patch-id --stable; }
 mapfile -t PR_COMMITAI < <(gh api --paginate "repos/$FORKAS/pulls/$PR/commits" --jq '.[].sha')
 [ "${#PR_COMMITAI[@]}" -gt 0 ] || stop "Užklausa $PR neturi commit'ų."
 # Kiti commit'ai reikštų, kad šaka pradėta nuo dev, ir pagrindinis projektas gautų svetimas temas.
-SVETIMI=$(comm -23 <(pid pagrindinis/master.."$SENAS") <(pid --no-walk "${PR_COMMITAI[@]}"))
+PR_PID=$(pid --no-walk "${PR_COMMITAI[@]}" | cut -d' ' -f1 | sort -u) || stop "Nepavyko perskaityti užklausos $PR commit'ų."
+# Pranešime rodomi commit'ų SHA, nes patch-id naudotojui nieko nesako.
+SVETIMI=$(pid pagrindinis/master.."$SENAS" | awk 'NR == FNR { pr[$1] = 1; next } !($1 in pr) { print $2 }' <(echo "$PR_PID") -)
 [ -z "$SVETIMI" ] || stop "Šakoje $SAKA yra commit'ų, kurių nėra užklausoje $PR: $(echo "$SVETIMI" | head -5 | tr '\n' ' ')"
 
 if git merge-base --is-ancestor pagrindinis/master "$SENAS"; then
