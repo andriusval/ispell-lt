@@ -2154,9 +2154,13 @@ def evidence_lines(E):
     elif kind == "įrašai":
         dn = a0 - b0
         L.append(f"Švarumas: pakeistų įrašų formų nevartojama {pc(b0, b1)} → {pc(a0, a1)} ({'+' if dn >= 0 else '−'}{spaced(abs(dn))} {kiek(abs(dn), 'forma', 'formos', 'formų')}).")
+    elif not b1 and not a1:
+        L.append("Švarumas: priimamos formos nesikeitė.")
     else:
         parts = ([f"dingusių {pc(b0, b1)} ({spaced(b0)} iš {spaced(b1)})"] if b1 else []) + ([f"naujų {pc(a0, a1)} ({spaced(a0)} iš {spaced(a1)})"] if a1 else [])
         L.append(f"Švarumas (įrašai nevertinti, todėl pagal formas): nevartojama {', '.join(parts)}.")
+    if E.get("size_line"):
+        L.append(E["size_line"])
     if E["risk"]:
         n = E["risk"]
         what = kiek(n, "nauja nevartojama forma panaši", "naujos nevartojamos formos panašios", "naujų nevartojamų formų panašios")
@@ -2443,10 +2447,8 @@ def overall_lines(d, freq, run_url=None, roots_link=None):
     return L
 
 
-def size_lines(sz):
-    if not sz:
-        return []
-
+def size_rows(sz):
+    # Ta pati apvalinimo tvarka tinka lentelei ir santraukos eilutei, kad jų skaičiai sutaptų.
     def dec(x, n):
         return f"{x:,.{n}f}".replace(",", " ").replace(".", ",")
 
@@ -2461,19 +2463,38 @@ def size_lines(sz):
 
     rows = [("Formos", 1, 0, "forms"), ("Žodyno eilutės (.dic)", 1, 0, "roots"),
             (".dic failas, MB", 1e6, 2, "dic"), ("Hunspell atmintis, MB", 1e6, 1, "mem")]
-    L = ["#### 📦 Žodyno dydis", "", "| | Prieš | Po | Pokytis | Pokytis % |", "|---|--:|--:|--:|--:|"]
     for name, div, n, k in rows:
-        b, h = sz.get(k) or (None, None)
+        b, h = (sz or {}).get(k) or (None, None)
         if b is None or h is None:
             continue
         # Pokytis skaičiuojamas iš rodomų suapvalintų reikšmių, kad lentelė sutaptų (ne 14,7 → 14,6 ir −0,0).
         rb, rh = round(b / div, n), round(h / div, n)
         # Atmintis tarp CI paleidimų svyruoja ±0,3 MB net tam pačiam žodynui, todėl mažesnis pokytis nėra tikras.
         if k == "mem" and round(abs(rh - rb), n) <= MEM_NOISE_MB:
-            L.append(f"| {name} | {dec(rb, n)} | {dec(rh, n)} | ≈0 | ≈0 % |")
+            yield k, name, dec(rb, n), dec(rh, n), "≈0", "≈0 %"
             continue
-        L.append(f"| {name} | {dec(rb, n)} | {dec(rh, n)} | {'+' if rh >= rb else '−'}{dec(abs(rh - rb), n)} | {pct(rb, rh) if div != 1 else pct(b, h)} |")
+        yield k, name, dec(rb, n), dec(rh, n), f"{'+' if rh >= rb else '−'}{dec(abs(rh - rb), n)}", (pct(rb, rh) if div != 1 else pct(b, h))
+
+
+def size_lines(sz):
+    if not sz:
+        return []
+    L = ["#### 📦 Žodyno dydis", "", "| | Prieš | Po | Pokytis | Pokytis % |", "|---|--:|--:|--:|--:|"]
+    for _k, name, rb, rh, d, p in size_rows(sz):
+        L.append(f"| {name} | {rb} | {rh} | {d} | {p} |")
     return L + [""]
+
+
+def size_summary(sz):
+    # Kai formos nesikeičia, pakeitimo nauda yra mažesnis žodynas, todėl dydžio pokytį rodome santraukoje.
+    names = {"roots": (".dic eilučių", ""), "dic": (".dic failas", " MB"), "mem": ("Hunspell atmintis", " MB")}
+    parts = []
+    for k, _name, _rb, _rh, d, p in size_rows(sz):
+        # Nulinis pokytis po apvalinimo (ir atminties triukšmas ≈0) nieko nesako, todėl jo nerašome.
+        if k not in names or d == "≈0" or not d.strip("+−0,"):
+            continue
+        parts.append(f"{names[k][0]} {d}{names[k][1]}" + (f" ({p})" if p else ""))
+    return "Žodyno dydis: " + ", ".join(parts) + "." if parts else None
 
 
 def risk_ratio(d):
@@ -2516,7 +2537,8 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
     sem_rej, dml_rej = getattr(a, "sem_rej", None), getattr(a, "dml_rej", None)
     lines = getattr(a, "lines", {}) or {}
     pr_url = getattr(a, "pr_url", None)
-    ov = overall(new, lost, freq, matas, sem_rej, dml_rej, getattr(a, "checked", None), getattr(a, "hmap", None)) if (new or lost) else None
+    # Santrauka rodoma ir be formų pokyčio, nes tada sprendimas yra ⚪, o įrašai be pasikeitusių formų yra tvarka.
+    ov = overall(new, lost, freq, matas, sem_rej, dml_rej, getattr(a, "checked", None), getattr(a, "hmap", None))
     E = evidence(ov, ef, new, lost, totals, D) if ov else None
     if ov:
         ov["size"] = getattr(a, "size", None)
@@ -2634,6 +2656,9 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
     a.santrauka_md = "Priimamų formų aibė nepasikeitė."
     if E:
         E["tidy_n"] = (cnt["⚪"], len(rows))
+        sz1 = ov.get("size") or {}
+        if not new and not lost and any(sz1.get(k) and sz1[k][0] != sz1[k][1] for k in ("roots", "dic")):
+            E["size_line"] = size_summary(sz1)
         top, ex_line = evidence_lines(E)
         L += top + [""]
         a.santrauka_md = "\n".join(top + ([ex_line] if ex_line else []))
@@ -2650,21 +2675,25 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
     elif ov:
         # Kai įrašų siūlymų nėra (pvz., pakeistas žodyno surinkimas ar .aff), sprendimą rodo bendras formų įvertinimas.
         why = "Įrašai nesikeitė" if not add and not rem else "Įrašų per daug, kad būtų vertinami po vieną"
-        L.append(f"{why}, todėl vertinamos visos pasikeitusios formos. Botas tik siūlo; sprendžia žmogus.")
+        how = "todėl vertinamos visos pasikeitusios formos" if new or lost else "o priimamos formos nesikeitė"
+        L.append(f"{why}, {how}. Botas tik siūlo; sprendžia žmogus.")
     if ex_line:
         L += ["", ex_line]
     sz = getattr(a, "size", None) or {}
     # Kai įrašai tie patys, o surinkto žodyno šaknys kitos, skaitytojui reikia žinoti, iš kur pokytis.
     rebuilt = " Surinktas žodynas vis tiek pasikeitė (žodyno surinkimo įrankiai ar .aff)." if not add and not rem and any(sz.get(k) and sz[k][0] != sz[k][1] for k in ("roots", "dic")) else ""
     L += ["", f"Bazė `{a.base[:12]}`. Įrašų pridėta {spaced(len(add) - len(flag_pairs))}, pašalinta {spaced(len(rem) - len(flag_pairs))}{f', pakeistos žymos {spaced(len(flag_pairs))}' if flag_pairs else ''}; priimamų formų atsirado {spaced(len(new))}, dingo {spaced(len(lost))}.{rebuilt}", ""]
-    if ov:
+    if ov and (new or lost):
         # Artefakto adresas žinomas tik po įkėlimo, todėl workflow pakeičia šią žymę tikru adresu.
         L += overall_lines(ov, freq, getattr(a, "run_url", None), "SAKNYS_URL" if getattr(a, "sakniu_csv", None) else None)
+    elif ov:
+        # Be formų pokyčio formų lentelė tuščia, bet dydžio lentelė rodo pakeitimo poveikį.
+        L += size_lines(ov.get("size"))
     cut = len(add) > MAX_ENTRIES or len(rem) > MAX_ENTRIES
     run_url = getattr(a, "run_url", None)
     full = f"[visa ataskaita ir CSV]({run_url})" if run_url else "visa ataskaita darbo santraukoje"
     if cut:
-        L += [f"⚠️ Įrašų daugiau nei {MAX_ENTRIES}, todėl siūlymų kiekvienam įrašui nėra; žemiau tik formų pokyčiai. Tokį PR verta skaidyti.", ""]
+        L += [f"⚠️ Įrašų daugiau nei {MAX_ENTRIES}, todėl siūlymų kiekvienam įrašui nėra" + ("; žemiau tik formų pokyčiai" if new or lost else "") + ". Tokį PR verta skaidyti.", ""]
         if freq is not None and new:
             hm = getattr(a, "hmap", None) or hide_map(new, freq)
             hits = [(w, freq.get(w.lower(), 0)) + hm[w.lower()] for w in new if w.lower() in hm and wt(w, freq) < 50 and not is_real(w, *known_flags(a, w))]
