@@ -972,10 +972,32 @@ def neighbour(w, freq):
     best = None
     cands = (set(strip_index(top).get(w.translate(STRIP), ())) | edits1(w)) - {w}
     for c in cands:
+        if ending_pair(w, c):
+            continue
         n = top.get(c, 0)
         if n >= HIDE_MIN and n >= 100 * max(own, 1) and (best is None or n > best[1]):
             best = (c, n)
     return best
+
+
+# Linksnių, asmenų ir dalyvių galūnės; jų galai leidžia atskirti kaitymą (nespecialistė – nespecialistų) nuo rašybos klaidos.
+ENDINGS = ("a", "as", "ą", "ai", "ais", "am", "ams", "ame", "ė", "ės", "ę", "ėje", "ėms", "ėmis", "ėse", "ei", "ėmė", "ėme", "ėte",
+           "i", "į", "is", "ys", "io", "iu", "ių", "iai", "iais", "iam", "iams", "iame", "ioje", "iose", "iumi", "imi", "ims", "yje", "yse",
+           "u", "ų", "ui", "us", "uje", "uose", "ums", "umis", "umi", "o", "os", "oms", "omis", "oje", "ose", "ojo", "oji", "e", "es", "y",
+           "ti", "tis", "si", "s", "au", "ate", "ome", "ote", "iau", "siu", "sime", "site", "tų", "tum", "čiau", "kime", "kite",
+           "ąs", "ęs", "usi", "ęsi", "ųsi", "ąją", "ąjį", "ųjų", "ieji", "osios", "ajam", "ojoje", "uoju", "ąsias", "iesiems")
+END_TAILS = {e[-i:] for e in ENDINGS for i in range(1, min(len(e), 3) + 1)} | {""}
+
+
+def ending_pair(a, b):
+    # Bendra ≥ 4 raidžių pradžia ir skirtingi tik galūnių galai rodo kitą tos pačios lemos formą, o ne rašybos klaidą.
+    # Skirtumas vien diakritikuose (galėtu – galėtų) yra dažna rašybos klaida, todėl tokia pora niekada nelaikoma kaitymu.
+    if a.translate(STRIP) == b.translate(STRIP):
+        return False
+    i, n = 0, min(len(a), len(b))
+    while i < n and a[i] == b[i]:
+        i += 1
+    return i >= 4 and a[i:] in END_TAILS and b[i:] in END_TAILS
 
 
 def edits1(w, letters=None):
@@ -1026,7 +1048,7 @@ def hide_map(words, freq):
             near[w] = cs
     out = {}
     for w, cs in near.items():
-        cs = (cs | set(sidx.get(w.translate(STRIP), ()))) - {w}
+        cs = {c for c in (cs | set(sidx.get(w.translate(STRIP), ()))) - {w} if not ending_pair(w, c)}
         # Retumo ribą (svoris < 50) taiko skaitytojai, nes tekstynų svoriai dar neapskaičiuoti; čia tik santykis su kaimynu.
         own = all_count(w, freq)
         best = max(((c, top[c]) for c in cs if top[c] >= 100 * max(own, 1)), key=lambda x: (x[1], x[0]), default=None)
@@ -1718,14 +1740,16 @@ def ekalba(stem):
             f"[DLKŽ](https://ekalba.lt/dabartines-lietuviu-kalbos-zodynas/?paieska={q})")
 
 
-UP = "$\\color{green}{\\uparrow}$"
-DOWN = "$\\color{red}{\\downarrow}$"
+# Rodyklė aukštyn prie mažėjančio skaičiaus klaidina, todėl reikšmę žymime žodžiu, o šaltinio balsą – varnele ar kryželiu.
+GOOD = "$\\color{green}{\\text{geriau}}$"
+WORSE = "$\\color{red}{\\text{blogiau}}$"
+YES = "$\\color{green}{\\checkmark}$"
+NO = "$\\color{red}{\\times}$"
 
 
 MAX_MATH = 470
 # Veiksmažodžių PR turi šimtus tūkstančių formų, o pilna paieška jiems trunka kelias minutes, todėl riba didelė.
 RISK_LIMIT = 400000
-MEM_NOISE_MB = 0.3
 SIZE_LIMIT_PCT = 10
 RISK_SECONDS = 900
 
@@ -1738,7 +1762,7 @@ def plain(text):
     # Kai formulių per daug, GitHub jų neatvaizduoja, todėl paliekame tik jų tekstą ir paprastas rodykles.
     def one(m):
         t = m.group(1)
-        t = t.replace("\\uparrow", "↑").replace("\\downarrow", "↓").replace("\\ ", " ")
+        t = t.replace("\\checkmark", "✓").replace("\\times", "✗").replace("\\ ", " ")
         t = re.sub(r"\\color\{\w+\}", "", t)
         t = re.sub(r"\\text(?:sf)?", "", t)
         t = re.sub(r"\\([\\{}$%#&_^~])", r"\1", t.replace("{", "").replace("}", "")) if "\\" in t else t.replace("{", "").replace("}", "")
@@ -1760,16 +1784,16 @@ def hidden(old, nw):
     c = rel(round(sum(max(wt(w, FREQ[0] or {}), 1) for w in came - gone))) + f" ({len(came - gone)})"
     g = rel(round(sum(max(wt(w, FREQ[0] or {}), 1) for w in gone - came))) + f" ({len(gone - came)})"
     if came - gone and not gone - came:
-        return marked(-1, f"+{c}")
+        return valued(-1, f"+{c}")
     if gone - came and not came - gone:
-        return marked(1, f"−{g}")
+        return valued(1, f"−{g}")
     if gone or came:
         return f"+{c} / −{g}" if came != gone else ""
     return ""
 
 
 def signals(kind, d, old=None):
-    # Rodyklė rodo, ar šaltinis palaiko pakeitimą (žalia) ar jam prieštarauja (raudona); be rodyklės šaltinis sprendimo nelemia.
+    # Ženklas rodo, ar šaltinis palaiko pakeitimą (žalia varnelė) ar jam prieštarauja (raudonas kryželis); be ženklo šaltinis sprendimo nelemia.
     s = {"blkt": 0, "matas": 0, "sem": 0, "dml6": 0}
     if kind == "-":
         if not d["changed"]:
@@ -1805,7 +1829,7 @@ def signals(kind, d, old=None):
     return s
 
 
-# Šaltinių kriterijai, kurie gali lemti ❌ ar ⚠️; raudona rodyklė rodoma tik tada, nes vien retumas viename šaltinyje sprendimo nelemia.
+# Šaltinių kriterijai, kurie gali lemti ❌ ar ⚠️; raudonas kryželis rodomas tik tada, nes vien retumas viename šaltinyje sprendimo nelemia.
 TRIGGERS = {
     "blkt": {"labai retas", "retas, vienas šaltinis", "slepia daugiau, nei duoda", "slepia, bet žinomas", "taisymas klaidingas"},
     "matas": {"retas, vienas šaltinis", "vartojamas, vienas šaltinis", "vartojamas žodis", "tikros formos, vienas šaltinis"},
@@ -1819,10 +1843,17 @@ def shown_signals(sg, v):
 
 
 def marked(v, value):
-    # Formulėje tik rodyklė, o skaičius yra paprastas tekstas, kuris laužiasi, todėl siaurame stulpelyje nėra slinkties juostos.
+    # Formulėje tik ženklas, o tekstas lieka paprastas ir laužiasi, todėl siaurame stulpelyje nėra slinkties juostos.
     if not v:
         return value
-    return f"{UP if v > 0 else DOWN} {value}"
+    return f"{YES if v > 0 else NO} {value}"
+
+
+def valued(v, value):
+    # Reikšmė lieka paprastu tekstu, o spalvotas žodis pasako kryptį, todėl formulių mažiau ir jos nesilaužia.
+    if not v:
+        return value
+    return f"{value} {GOOD if v > 0 else WORSE}"
 
 
 def blame(D, ef, lost, freq):
@@ -1982,6 +2013,8 @@ REG_NAMES = {GEN: "Bendrinė kalba", LEGAL: "Kanceliarinė kalba"}
 TEISE = "lietuviu.teise"
 # Nevartojamų formų šuolis rodo žymas, kurios kuria kalboje nesančias formas; jos didina žodyną ir gali paslėpti klaidas, todėl sprendžia žmogus.
 BLOAT_PP, BLOAT_FORMS = 20, 1000
+# Mažiau nei maždaug vienas pavartojimas 100 mln. žodžių: tekstynai tokio pokyčio neatskiria nuo atsitiktinumo.
+NEZYMU_PPM = 0.01
 KITI_REG, KITI_REG_TOT = {}, {GEN: 0, LEGAL: 0}
 USE = {}
 
@@ -2025,8 +2058,8 @@ def known_errors():
 
 
 def measure_verdict(benefit, cost):
-    # Klaidingas įspėjimas pigesnis už praleistą klaidą, todėl kaina lyginama su trečdaliu naudos.
-    if cost and 3 * cost >= benefit:
+    # Klaidingas įspėjimas pigesnis už praleistą klaidą, todėl kaina lyginama su trečdaliu naudos; nežymi kaina viena ❌ nelemia.
+    if cost >= NEZYMU_PPM and 3 * cost >= benefit:
         return "❌", "pablogėjimas"
     if benefit:
         return "✅", "pagerėjimas"
@@ -2072,6 +2105,7 @@ def evidence(ov, ef, new, lost, totals, D=None):
     (b0, b1), (a0, a1) = E["svar"][1:]
     # Kai vienoje pusėje formų nėra (vien pridėjimas), dalies pokytis nieko nesako, todėl tada lieka tik naujų formų skaičiaus riba.
     pp = (a0 / a1 - b0 / b1) * 100 if a1 and b1 else 0
+    E["pp"], E["shares"] = pp, ((b0 * 100 / b1 if b1 else 0), (a0 * 100 / a1 if a1 else 0))
     E["new_unused"] = sum(1 for w in set(new) if not u(w)[2])
     E["bloat"] = E["new_unused"] > BLOAT_FORMS or pp > BLOAT_PP
     E["risk"] = sum(1 for w in hit_nb if not u(w)[2])
@@ -2093,8 +2127,30 @@ def final_verdict(E, reg):
     m = E[reg]
     b, c = m["fa_pries"] + m["kl_pries"], m["fa_po"] + m["kl_po"]
     E["nauda"], E["kaina"], E["reg"] = b, c, reg
+    pp, (sb, sa) = E["pp"], E["shares"]
+    bloat = ([f"atsirado {spaced(E['new_unused'])} naujų nevartojamų formų (riba {spaced(BLOAT_FORMS)})"] if E["new_unused"] > BLOAT_FORMS else []) + \
+            ([f"nevartojamų formų dalis išaugo {fppm(sb)} → {fppm(sa)} % (+{fppm(pp)} p. p., riba {BLOAT_PP})"] if pp > BLOAT_PP else [])
+    E["why"] = None
+    if b < NEZYMU_PPM and c < NEZYMU_PPM:
+        small = f"nauda {fppm(b)} ppm ir kaina {fppm(c)} ppm mažesnės už {fppm(NEZYMU_PPM)} ppm"
+        # Pripūtimas tikrinamas pirmas, nes daug naujų nevartojamų formų nusveria mažesnę nevartojamų formų dalį.
+        if E["bloat"]:
+            E["verdict"], E["why"] = ("⚠️", "pripūtimas"), "; ".join(bloat)
+        elif -pp > BLOAT_PP:
+            E["verdict"] = ("✅", "švaresnis žodynas")
+            E["why"] = f"kalbos pokytis nežymus ({small}), o nevartojamų formų dalis sumažėjo {fppm(sb)} → {fppm(sa)} % (−{fppm(-pp)} p. p., riba {BLOAT_PP})"
+        elif b or c:
+            E["verdict"], E["why"] = ("⚪", "kalbos pokytis nežymus"), small
+        else:
+            E["verdict"] = ("⚪", "vartojamų formų pokyčio nėra")
+        return
     v = measure_verdict(b, c)
-    E["verdict"] = ("⚠️", "pripūtimas") if v[0] != "❌" and E["bloat"] else v
+    if v[0] == "❌":
+        E["verdict"], E["why"] = v, f"kaina {fppm(c)} ppm ≥ trečdalis naudos ({fppm(b)} ppm / 3 = {fppm(b / 3)} ppm)"
+    elif E["bloat"]:
+        E["verdict"], E["why"] = ("⚠️", "pripūtimas"), "; ".join(bloat)
+    else:
+        E["verdict"] = v
 
 
 def row_measures(E, gained, lost_, reg, totals):
@@ -2109,10 +2165,10 @@ def row_measures(E, gained, lost_, reg, totals):
 
 
 def delta_cell(x, unit=""):
-    # Mažėjantys klaidingi įspėjimai ir praleistos klaidos gerina žodyną, todėl neigiamam pokyčiui žalia rodyklė.
+    # Mažėjantys klaidingi įspėjimai ir praleistos klaidos gerina žodyną, todėl neigiamas pokytis yra „geriau“.
     if abs(x) < 1e-12:
         return "0"
-    return marked(1 if x < 0 else -1, f"{'−' if x < 0 else '+'}{fppm(abs(x))}{unit}")
+    return valued(1 if x < 0 else -1, f"{'−' if x < 0 else '+'}{fppm(abs(x))}{unit}")
 
 
 def share_cell(p, bent="bent "):
@@ -2131,24 +2187,36 @@ def evidence_lines(E):
     else:
         money = f"nauda {fppm(b)} ppm, kainos nėra"
     L = [f"{colored(icon.replace(chr(0xFE0F), '') + ' ' + word, icon)} · {money}", ""]
+    # Skaitytojas turi matyti, kuri taisyklė ir kokie skaičiai lėmė sprendimą, kad galėtų jį patikrinti.
+    if E.get("why"):
+        L += [f"Kodėl: {E['why']}.", ""]
     keys = ("fa_pries", "fa_po", "dok_pries", "dok_po", "kl_pries", "kl_po")
     zero = {reg: not any(E[reg][k] for k in keys) for reg in (GEN, LEGAL)}
     if all(zero.values()):
         # Nulių lentelės nieko nesako, todėl vietoje jų rašome vieną eilutę.
         L += ["Klaidingi įspėjimai ir praleistos klaidos nesikeičia nei bendrinėje, nei kanceliarinėje kalboje (0 ppm).", ""]
+    def delta(reg, k):
+        return E[reg][k + "_po"] - E[reg][k + "_pries"]
+
+    # Kanceliarinė lentelė atvira tik tada, kai ji lemia sprendimą arba rodo priešingą kryptį; kitaip ji tik detalė.
+    # Nežymus skirtumas nėra priešinga kryptis, o vien kanceliarinės kalbos pokytis be bendrinės yra svarbus, todėl tada lentelė atvira.
+    legal_open = E["reg"] == LEGAL or (zero[GEN] and not zero[LEGAL]) or any(
+        delta(GEN, k) * delta(LEGAL, k) < 0 and min(abs(delta(GEN, k)), abs(delta(LEGAL, k))) >= NEZYMU_PPM for k in ("fa", "kl"))
     for reg in (GEN, LEGAL):
         m = E[reg]
         if all(zero.values()):
             break
-        # Lentelės antraštė pasako, kuris registras lemia sprendimą, nes kitas tik rodomas.
         if reg == GEN:
             note = " (tik rodoma)" if E["reg"] == LEGAL else ""
+        elif E["reg"] == LEGAL:
+            note = " (lemia sprendimą)"
         else:
-            note = " (lemia sprendimą: visi pakeisti įrašai yra lietuviu.teise)" if E["reg"] == LEGAL else " (tik rodoma; lemia sprendimą, kai visi pakeisti įrašai yra lietuviu.teise)"
-        L += [f"| {REG_NAMES[reg]}{note} | Prieš | Po | Pokytis |", "|---|--:|--:|--:|",
-              f"| Klaidingi įspėjimai | {fppm(m['fa_pries'])} ppm | {fppm(m['fa_po'])} ppm | {delta_cell(m['fa_po'] - m['fa_pries'], ' ppm')} |",
-              f"| dokumentų su jais | {share_cell(m['dok_pries'])} | {share_cell(m['dok_po'])} | |",
-              f"| Praleistos klaidos | {fppm(m['kl_pries'])} ppm | {fppm(m['kl_po'])} ppm | {delta_cell(m['kl_po'] - m['kl_pries'], ' ppm')} |", ""]
+            note = " (kryptis kitokia nei bendrinėje)" if legal_open else ""
+        tab = [f"| {REG_NAMES[reg]}{note} | Prieš | Po | Pokytis |", "|---|--:|--:|--:|",
+               f"| Klaidingi įspėjimai | {fppm(m['fa_pries'])} ppm | {fppm(m['fa_po'])} ppm | {delta_cell(delta(reg, 'fa'), ' ppm')} |",
+               f"| dokumentų su jais | {share_cell(m['dok_pries'])} | {share_cell(m['dok_po'])} | |",
+               f"| Praleistos klaidos | {fppm(m['kl_pries'])} ppm | {fppm(m['kl_po'])} ppm | {delta_cell(delta(reg, 'kl'), ' ppm')} |", ""]
+        L += tab if reg == GEN or legal_open else ["<details><summary>Kanceliarinė kalba</summary>", ""] + tab + ["</details>", ""]
     kind, (b0, b1), (a0, a1) = E["svar"]
 
     def pc(n, t):
@@ -2424,7 +2492,7 @@ def overall_lines(d, freq, run_url=None, roots_link=None):
         return round(sum(wt(w, freq) for w in ws))
 
     def cell(v, value):
-        return marked(v, str(value))
+        return valued(v, str(value))
 
     def n(k):
         # Kai dalis formų netikrinta, skaičius apytikris, todėl žymimas ~.
@@ -2449,7 +2517,7 @@ def overall_lines(d, freq, run_url=None, roots_link=None):
         hx = ", ".join(f"*{w}* → *{nb}*" for w, _, nb, _ in sorted(d["hits"], key=lambda x: -x[3])[:6])
         approx = "" if d["scale"] <= 1 else "~"
         L.append(f"| ⚠️ naujos formos gali paslėpti klaidą | {approx}{spaced(d['hide_n'])} | {cell(-1 if d['hide'] else 0, approx + rel(d['hide']))} | {hx} |")
-    L += ["", f"Rodyklės: {UP} pokytis gerina žodyną, {DOWN} blogina, be rodyklės: verdikto nelemia. *~*: apytikriai, pagal atsitiktinę imtį.", "", "</details>", ""]
+    L += ["", f"{GOOD}: pokytis gerina žodyną, {WORSE}: blogina, be žodžio: verdikto nelemia. *~*: apytikriai, pagal atsitiktinę imtį.", "", "</details>", ""]
     L += size_lines(d.get("size"))
     return L
 
@@ -2476,9 +2544,8 @@ def size_rows(sz):
             continue
         # Pokytis skaičiuojamas iš rodomų suapvalintų reikšmių, kad lentelė sutaptų (ne 14,7 → 14,6 ir −0,0).
         rb, rh = round(b / div, n), round(h / div, n)
-        # Atmintis tarp CI paleidimų svyruoja ±0,3 MB net tam pačiam žodynui, todėl mažesnis pokytis nėra tikras.
-        if k == "mem" and round(abs(rh - rb), n) <= MEM_NOISE_MB:
-            yield k, name, dec(rb, n), dec(rh, n), "≈0", "≈0 %"
+        # Atmintis tarp paleidimų svyruoja 14,4–14,6 MB net be .dic pokyčio, todėl ją rodome tik pasikeitus daugiau nei 1 %.
+        if k == "mem" and abs(h - b) * 100 <= b:
             continue
         yield k, name, dec(rb, n), dec(rh, n), f"{'+' if rh >= rb else '−'}{dec(abs(rh - rb), n)}", (pct(rb, rh) if div != 1 else pct(b, h))
 
@@ -2643,6 +2710,10 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
         grow = [k for k in ("dic", "mem") if sz0.get(k) and sz0[k][0] and (sz0[k][1] - sz0[k][0]) * 100 > SIZE_LIMIT_PCT * sz0[k][0]]
         if grow and E["verdict"][0] in ("✅", "⚪"):
             E["verdict"] = ("⚠️", f"dydis auga daugiau nei {SIZE_LIMIT_PCT} %")
+            names = {"dic": ".dic failas", "mem": "Hunspell atmintis"}
+            size_why = "; ".join(f"{names[k]} išaugo {fppm((sz0[k][1] - sz0[k][0]) * 100 / sz0[k][0])} % (riba {SIZE_LIMIT_PCT} %)" for k in grow)
+            # Ankstesnė priežastis (pvz., nežymus kalbos pokytis) lieka, kad skaitytojas matytų visą sprendimo kelią.
+            E["why"] = "; ".join(x for x in (E.get("why"), size_why) if x)
     order = {"❌": 0, "⚠️": 1, "✅": 2, "⚪": 3}
     # Rizikingiausi įrašai eina pirmi, nes netilpusi lentelės dalis komentare nerodoma.
     rows.sort(key=lambda x: (order[x[0][0]], -risk_ratio(x[2]), -(x[2]["blkt"] or 0)))
@@ -2725,7 +2796,7 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
                      f"{delta_cell(RM[rk]['fa'])} | {delta_cell(RM[rk]['kl'])} | {why} |")
         L += ["", ("Įrašui priskiriamos ir kitų įrašų formos, kurių galas yra jo forma (pvz., nebe|at|pažino → pažino); *savų*: paties įrašo formos. "
               "Tikra forma: ją priima DLKŽ6, ji yra ≥ 2 nepriklausomuose tekstynuose (BLKT be teisės ir kanceliarijos tekstų, knygos, KLASIUS, LKI ir DLKT, MATAS ir Semantika kartu kaip vienas) arba viename tekstyne nėra labai reta ir kartojasi (≥ 0,01 ppm ir ≥ 2 pavartojimai; BLKT ir knygose ≥ 2 tekstuose, DLKT ≥ 10 pavartojimų). "
-              f"Klaidingi įspėjimai ir praleistos klaidos: pokytis ppm kaip santraukoje ({UP} mažėja, {DOWN} daugėja)."), ""]
+              "Klaidingi įspėjimai ir praleistos klaidos: pokytis ppm kaip santraukoje (*geriau* – mažėja, *blogiau* – daugėja)."), ""]
     if mrows:
         hdr = "| Įrašas | Sprendimas | Kodėl | Klaidingi įspėjimai, ppm | Praleistos klaidos, ppm | Dokumentų dalis, bent % | Šaltiniai |" + (" DLKŽ6 turi, aff |" if dml is not None else "")
         L += [hdr, "|" + "---|" * (hdr.count("|") - 1)]
@@ -2785,9 +2856,12 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
             # Kodėl langelyje paliekame tik priežastį ir nuorodas: skaičiai yra kituose stulpeliuose.
             why_short = re.sub(r"\s+", " ", why).strip()
             rm = RM[rk]
-            # Dažnio rodyklė dedama prie dokumentų dalies, nes ji vertina, kiek žodis vartojamas.
-            L.append(f"| {what} | {word} | {why_short} | {delta_cell(rm['fa'])} | {delta_cell(rm['kl'])} | {marked(sg['blkt'], share_cell(rm['dok'], ''))} | "
-                     f"{marked(sg['matas'], m)} |{dm}")
+            # Dokumentų dalis rodo, kiek tekstų paliečia įrašo klaidingų įspėjimų pokytis, todėl ją spalviname to pokyčio kryptimi.
+            fa_dir = 0 if abs(rm["fa"]) < 1e-12 or not rm["dok"] else (1 if rm["fa"] < 0 else -1)
+            # BLKT ir tekstynų balsai yra apie tą patį vartojimą, todėl langelyje rodome vieną ženklą, o prieštaravimas svarbesnis.
+            src_sig = min(sg["blkt"], sg["matas"]) if min(sg["blkt"], sg["matas"]) < 0 else max(sg["blkt"], sg["matas"])
+            L.append(f"| {what} | {word} | {why_short} | {delta_cell(rm['fa'])} | {delta_cell(rm['kl'])} | {valued(fa_dir, share_cell(rm['dok'], ''))} | "
+                     f"{marked(src_sig, m)} |{dm}")
             more.append(f"| {what} | {hid} | {formu} | {marked(sg['sem'], s)} | {pp('ppm_groz')} | {pp('ppm_kita')} | {laikas} |")
         table = L[head_len:]
         # Darbo santrauka talpina iki 1 MiB, todėl visa lentelė eina ten, o komentarui lentelei paliekame 40 000 baitų.
@@ -2808,8 +2882,8 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
                        f"Nerodyta: ✅ {rest['✅']}, ⚠️ {rest['⚠️']}, ❌ {rest['❌']}, ⚪ {rest['⚪']}; {full}.")]
         if budget["cut"]:
             L += ["", f"⚠️ Slepiamų klaidų paieška sustojo po {getattr(a, 'risk_limit', RISK_LIMIT)} formų, todėl dalies įrašų stulpelis *Slepia* neišsamus."]
-        # Įrašų lentelėje rodyklė reiškia šaltinio balsą, o ne žodyno pokytį, todėl ją paaiškiname atskirai.
-        L += ["", f"Įrašų lentelėje ppm stulpelių rodyklė rodo žodyno pokytį ({UP} gerina, {DOWN} blogina); šaltinių rodyklė rodo, ar šaltinis palaiko pakeitimą ({UP}) ar jo kriterijus lėmė ❌ ar ⚠️ ({DOWN})."]
+        # Reikšmių žodžiai ir šaltinių ženklai reiškia skirtingus dalykus, todėl juos paaiškiname atskirai.
+        L += ["", f"Įrašų lentelėje *geriau* ir *blogiau* rodo žodyno pokytį (dokumentų dalis – pagal klaidingų įspėjimų kryptį); {YES} – šaltinis palaiko pakeitimą, {NO} – jo kriterijus lėmė ❌ ar ⚠️."]
         # Antrinė lentelė įterpiama pabaigoje, kai žinomas viso komentaro dydis, kad ji neišstumtų kriterijų.
         more_at, more_rows = len(L), more[:min(shown, a.rows)]
     own_new = {w for k, ws in ef.items() if k[0] == "+" for w in ws} | {w for d in flag_rows for w in d["g"]}
@@ -2904,14 +2978,15 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
           "**Taisyti** (šaknys skiriasi ≤ 2 raidėmis): ✅, kai naujos formos dažnesnės už senas; kitaip ❌. Sugadinta eilutė (be /): ✅, jei naujas įrašas neslepia klaidų.",
           "",
           ("**Bendras pokytis** (ir žymų keitimas) matuoja tik du dalykus. *Klaidingi įspėjimai*: tikrų žodžių formos, kurių žodynas nepriima. "
-           "*Praleistos klaidos*: priimamos formos, kurios gali būti dažno žodžio klaida (artimas dažnesnis kaimynas) arba yra sąraše tools/ci/klaidingi.txt. "
+           "*Praleistos klaidos*: priimamos formos, kurios gali būti dažno žodžio klaida (artimas dažnesnis kaimynas, bet ne kita tos pačios lemos forma, kuri skiriasi tik galūne) arba yra sąraše tools/ci/klaidingi.txt. "
            "*Prieš* ir *Po* yra pasikeitusių formų dažnis bazėje ir PR šakoje. "
            "Bendrinė kalba: trijų šaltinių ppm vidurkis (BLKT be teisės ir kanceliarijos tekstų; knygos; DLKT, KLASIUS, MATAS ir LKI be dokumentų). "
            "Kanceliarinė kalba: BLKT teisės ir kanceliarijos tekstų ir kitų tekstynų dokumentų ppm vidurkis. Formos, kurių nėra nė viename tekstyne, yra 0 ppm."),
           "",
-          (f"Nauda – sumažėję klaidingi įspėjimai ir praleistos klaidos, kaina – padidėję. ❌, kai kaina × 3 ≥ naudai; "
+          (f"Nauda – sumažėję klaidingi įspėjimai ir praleistos klaidos, kaina – padidėję. ❌, kai kaina × 3 ≥ naudai ir kaina ≥ {fppm(NEZYMU_PPM)} ppm; "
            f"⚠️ pripūtimas, kai pakeistų įrašų nevartojamų formų dalis išauga daugiau nei {BLOAT_PP} procentinių punktų arba atsiranda daugiau nei {spaced(BLOAT_FORMS)} naujų nevartojamų formų; "
            f"⚠️, kai žodynas auga > {SIZE_LIMIT_PCT} %; ✅, kai nauda > 0; ⚪, kai vartojamų formų pokyčio nėra. "
+           f"Kai nauda ir kaina abi < {fppm(NEZYMU_PPM)} ppm, kalbos pokytis nežymus: ✅ švaresnis žodynas, kai nevartojamų formų dalis sumažėja daugiau nei {BLOAT_PP} p. p.; ⚠️ pripūtimas pagal tą pačią taisyklę; kitaip ⚪. "
            "Sprendimą lemia bendrinė kalba; kai visi pakeisti įrašai yra lietuviu.teise, – kanceliarinė. "
            "Įrašų lentelėje lietuviu.teise įrašų ppm stulpeliai rodo kanceliarinę kalbą; įrašų taisyklių (pridėti, pašalinti, taisyti) kriterijai nesikeičia."),
           "",
