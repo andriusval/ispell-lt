@@ -16,12 +16,17 @@ if [ "$SHA" = "$SENAS" ] && [ "$PRIVERSTI" != 1 ]; then
 fi
 
 rm -rf "$D" && mkdir -p "$D/rel" "$D/leidimas"
-VERSIJA="$(sed -n 's/^VERSION *:= *//p' Makefile).$(date -u +%Y%m%d)"
+REL=$(gh release view -R "$PAGRINDINIS" --json tagName --jq .tagName)
+# Nightly yra kito leidimo bandymas, todėl jau išleista versija padidinama vienetu.
+VERSIJA=$(sed -n 's/^VERSION *:= *//p' Makefile)
+if [ "$(printf '%s\n' "$VERSIJA" "${REL#rel-}" | sort -V | tail -1)" = "${REL#rel-}" ]; then
+  VERSIJA=$(echo "${REL#rel-}" | awk -F. -v OFS=. '{ if (NF < 3) $3 = 0; $NF++; print }')
+fi
+VERSIJA="$VERSIJA.$(date -u +%Y%m%d)"
 make -s VERSION="$VERSIJA" myspell dist-oxt > /dev/null
 cp build/myspell/lt_LT.dic build/myspell/lt_LT.aff dist/openoffice/*.oxt "$D/leidimas/"
 
 # Seni leidimai surenkami kitais įrankiais, todėl lyginame su paskelbtu myspell paketu, o ne su žyma.
-REL=$(gh release view -R "$PAGRINDINIS" --json tagName --jq .tagName)
 gh release download "$REL" -R "$PAGRINDINIS" --pattern 'myspell-lt-*.zip' -D "$D/rel"
 unzip -oq -j "$D"/rel/myspell-lt-*.zip '*.dic' '*.aff' -d "$D/rel"
 
