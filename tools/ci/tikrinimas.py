@@ -2131,8 +2131,15 @@ def evidence_lines(E):
     else:
         money = f"nauda {fppm(b)} ppm, kainos nėra"
     L = [f"{colored(icon.replace(chr(0xFE0F), '') + ' ' + word, icon)} · {money}", ""]
+    keys = ("fa_pries", "fa_po", "dok_pries", "dok_po", "kl_pries", "kl_po")
+    zero = {reg: not any(E[reg][k] for k in keys) for reg in (GEN, LEGAL)}
+    if all(zero.values()):
+        # Nulių lentelės nieko nesako, todėl vietoje jų rašome vieną eilutę.
+        L += ["Klaidingi įspėjimai ir praleistos klaidos nesikeičia nei bendrinėje, nei kanceliarinėje kalboje (0 ppm).", ""]
     for reg in (GEN, LEGAL):
         m = E[reg]
+        if all(zero.values()):
+            break
         # Lentelės antraštė pasako, kuris registras lemia sprendimą, nes kitas tik rodomas.
         if reg == GEN:
             note = " (tik rodoma)" if E["reg"] == LEGAL else ""
