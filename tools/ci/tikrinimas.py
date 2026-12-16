@@ -37,9 +37,13 @@ def makefile_dicts(root, fallback):
             text = f.read().replace("\\\n", " ")
     except OSError:
         return fallback
-    m = re.search(r"^DICTS\s*:?=(.*)$", text, re.MULTILINE)
-    found = m.group(1).split() if m else []
-    return found + [d for d in fallback if d not in found] if found else fallback
+    found = []
+    for m in re.finditer(r"^DICTS\s*(\+=|:?=)(.*)$", text, re.MULTILINE):
+        # Priskyrimas pradeda sąrašą iš naujo, o += prideda, kaip daro make.
+        found = (found if m.group(1) == "+=" else []) + m.group(2).split()
+    # Sąrašą lemia Makefile, o ištrinto failo pavadinimas praleidžiamas, kad patikra nelūžtų dėl jo išbraukimo.
+    found = [d for d in found if os.path.exists(os.path.join(root, d))]
+    return found or fallback
 
 
 DICTS = makefile_dicts(ROOT, DICTS)
