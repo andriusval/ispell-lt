@@ -2760,7 +2760,10 @@ def report(a, add, rem, new, lost, ef, freq, matas, sem, types=None, totals=None
     sz = getattr(a, "size", None) or {}
     # Kai įrašai tie patys, o surinkto žodyno šaknys kitos, skaitytojui reikia žinoti, iš kur pokytis.
     rebuilt = " Surinktas žodynas vis tiek pasikeitė (žodyno surinkimo įrankiai ar .aff)." if not add and not rem and any(sz.get(k) and sz[k][0] != sz[k][1] for k in ("roots", "dic")) else ""
-    L += ["", f"Bazė `{a.base[:12]}`. Įrašų pridėta {spaced(len(add) - len(flag_pairs))}, pašalinta {spaced(len(rem) - len(flag_pairs))}{f', pakeistos žymos {spaced(len(flag_pairs))}' if flag_pairs else ''}; priimamų formų atsirado {spaced(len(new))}, dingo {spaced(len(lost))}.{rebuilt}", ""]
+    # Tas pats įrašas gali būti dviejuose failuose, o porose jis vienas, todėl žymų pakeitimus skaičiuojame pagal pakeistas eilutes.
+    ca, cr = collections.Counter(add), collections.Counter(rem)
+    n_f = sum(min(ca[x], cr[r]) for r, x in flag_pairs)
+    L += ["", f"Bazė `{a.base[:12]}`. Įrašų pridėta {spaced(len(add) - n_f)}, pašalinta {spaced(len(rem) - n_f)}{f', pakeistos žymos {spaced(n_f)} eilutėse' if flag_pairs else ''}; priimamų formų atsirado {spaced(len(new))}, dingo {spaced(len(lost))}.{rebuilt}", ""]
     if ov and (new or lost):
         # Artefakto adresas žinomas tik po įkėlimo, todėl workflow pakeičia šią žymę tikru adresu.
         L += overall_lines(ov, freq, getattr(a, "run_url", None), "SAKNYS_URL" if getattr(a, "sakniu_csv", None) else None)
