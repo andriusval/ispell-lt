@@ -23,8 +23,12 @@ if [ "$(printf '%s\n' "$VERSIJA" "${REL#rel-}" | sort -V | tail -1)" = "${REL#re
   VERSIJA=$(echo "${REL#rel-}" | awk -F. -v OFS=. '{ if (NF < 3) $3 = 0; $NF++; print }')
 fi
 VERSIJA="$VERSIJA.$(date -u +%Y%m%d)"
-make -s VERSION="$VERSIJA" myspell dist-oxt > /dev/null
-cp build/myspell/lt_LT.dic build/myspell/lt_LT.aff dist/openoffice/*.oxt "$D/leidimas/"
+# Leidime tie patys paketai kaip pagrindinio projekto leidimuose.
+rm -rf dist
+make -s VERSION="$VERSIJA" dists > /dev/null
+# Be aspell Makefile paketą praleidžia tyliai, todėl jo nebuvimas turi sustabdyti leidimą.
+ls dist/aspell/aspell6-lt-*.tar.bz2 > /dev/null
+cp dist/*/* "$D/leidimas/"
 
 # Seni leidimai surenkami kitais įrankiais, todėl lyginame su paskelbtu myspell paketu, o ne su žyma.
 gh release download "$REL" -R "$PAGRINDINIS" --pattern 'myspell-lt-*.zip' -D "$D/rel"
@@ -39,8 +43,6 @@ formos "$D/rel/$(basename "$D"/rel/*.dic .dic)" > "$D/rel.txt"
 formos build/myspell/lt_LT > "$D/dev.txt"
 LC_ALL=C comm -13 "$D/rel.txt" "$D/dev.txt" > "$D/naujos-formos.txt"
 LC_ALL=C comm -23 "$D/rel.txt" "$D/dev.txt" > "$D/dingusios-formos.txt"
-gzip -c "$D/naujos-formos.txt" > "$D/leidimas/naujos-formos.txt.gz"
-gzip -c "$D/dingusios-formos.txt" > "$D/leidimas/dingusios-formos.txt.gz"
 
 irasai() { head -1 "$1"; }
 {
@@ -53,7 +55,7 @@ irasai() { head -1 "$1"; }
   echo "| Įrašai | $(irasai "$D"/rel/*.dic) | $(irasai build/myspell/lt_LT.dic) |"
   echo "| Formos | $(wc -l < "$D/rel.txt") | $(wc -l < "$D/dev.txt") |"
   echo
-  echo "Naujos formos: $(wc -l < "$D/naujos-formos.txt"), dingusios formos: $(wc -l < "$D/dingusios-formos.txt"). Visi sąrašai yra prisegtuose failuose."
+  echo "Naujos formos: $(wc -l < "$D/naujos-formos.txt"), dingusios formos: $(wc -l < "$D/dingusios-formos.txt")."
   echo
   echo "Šis leidimas nėra oficialus ir kas naktį perrašomas."
 } > "$D/aprasas.md"
