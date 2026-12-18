@@ -45,6 +45,8 @@ jobs:
     if: always() && github.event_name == 'pull_request'
     needs: failai
     runs-on: ubuntu-24.04
+    # Didžiausia ataskaita (te- formos, 6,6 mln. formų) truko apie 80 min., o be ribos GitHub laukia 6 val.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v6
         with:
