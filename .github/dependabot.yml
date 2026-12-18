@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Workflow'ai naudoja actions pagal žymas, todėl naujos versijos atkeliauja užklausomis į dev.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    target-branch: "dev"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "ci"

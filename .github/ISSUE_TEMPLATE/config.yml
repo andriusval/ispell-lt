@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Saugumo klaida
+    url: https://github.com/andriusval/ispell-lt/security/advisories/new
+    about: Saugumo klaidas praneškite privačiai, ne viešame klausime.
