@@ -430,16 +430,15 @@ dist-oxt: myspell
 
 
 
+# Sąrašas sudaromas kiekvieną kartą, kad nauji failai patektų į paketą.
+.PHONY: MANIFEST
 MANIFEST:
 	mkdir -p $(D_BUILD)
-	python3 -c \
-	'from distutils.core import setup; \
-	 setup(name = "-", version = "-", url = "-", \
-	       author = "-", author_email = "-")' \
-	sdist --no-defaults \
-	      --manifest-only \
-	      --template $(D_CONF)/MANIFEST.in --manifest $(D_BUILD)/MANIFEST
-	sed -i -e '1d' $(D_BUILD)/MANIFEST
+# distutils nebėra nuo Python 3.12, todėl sąrašas sudaromas pagal etc/MANIFEST.in taisykles be jo.
+	{ ls -1d AUTHORS ChangeLog COPYING README* Makefile lietuviu.*; \
+	  $(FIND) etc tools -type f; } \
+	| grep -vE '\.(hash|dict|cnt|stat|pyc)$$|~$$|\.swp$$|__pycache__' \
+	| LC_ALL=C sort > $(D_BUILD)/MANIFEST
 ifdef MSWIN
 	sed -i -e 's/\\/\//g' $(D_BUILD)/MANIFEST
 	$(call dos2unix,$(D_BUILD)/MANIFEST)
