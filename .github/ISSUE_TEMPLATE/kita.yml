@@ -1,0 +1,19 @@
+name: Kitas klausimas ar pasiūlymas
+description: Žymų pakeitimas, klausimas ar pasiūlymas, kuris netinka kitoms formoms.
+body:
+  - type: markdown
+    attributes:
+      value: Prieš rašydami paieškokite tarp atvirų ir uždarytų klausimų. Jei toks klausimas jau yra, papildykite jį. Nepridėkite tekstų, kurių licencija neleidžia jų skelbti.
+  - type: checkboxes
+    id: paieska
+    attributes:
+      label: Paieška
+      options:
+        - label: Ieškojau tarp atvirų ir uždarytų klausimų, tokio paties neradau.
+          required: true
+  - type: textarea
+    id: aprasas
+    attributes:
+      label: Aprašymas
+    validations:
+      required: true

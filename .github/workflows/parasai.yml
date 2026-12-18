@@ -1,0 +1,33 @@
+name: Parašai
+
+on:
+  pull_request:
+    # Aprašymas gali pasikeisti ir be naujo commit'o, todėl tikrinama ir jį redagavus.
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  parasai:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: AI įrankių parašai
+        env:
+          BAZE: ${{ github.event.pull_request.base.sha }}
+          VIRSUS: ${{ github.event.pull_request.head.sha }}
+          KUNAS: ${{ github.event.pull_request.body }}
+        run: |
+          # Užklausos autorius yra žmogus, todėl AI įrankių parašai commit'uose ir aprašyme neleidžiami.
+          RASTAS='^(assisted-by|generated-by):|^co-authored-by:.*(\b(claude (code|opus|sonnet|haiku)|chatgpt|copilot|gemini|cursor ?agent|codex|aider)\b|noreply@(anthropic\.com|openai\.com|aider\.chat))|generated with \[?(claude|chatgpt|copilot|cursor|gemini|codex|aider)\b|noreply@anthropic\.com'
+          RASTA=$({ git log --format=%B "$BAZE..$VIRSUS"; printf '%s\n' "$KUNAS"; } | grep -inE "$RASTAS" || true)
+          if [ -n "$RASTA" ]; then
+            echo "::error::Rasti AI įrankių parašai. Pašalinkite juos iš commit'ų ir užklausos aprašymo."
+            echo "$RASTA"
+            exit 1
+          fi
+          echo "AI įrankių parašų nerasta."

@@ -23,6 +23,8 @@ jobs:
     # Failas patenka ir į privačią saugyklą, bet siųsti galima tik iš fork'o.
     if: github.repository == 'andriusval/ispell-lt'
     runs-on: ubuntu-24.04
+    # Aplinka laukia savininko patvirtinimo, todėl siuntimas į pagrindinį projektą be jo nepradedamas.
+    environment: pagrindinis
     steps:
       # Perbazuota šaka stumiama į fork'ą, todėl reikia PAT su teise rašyti ir workflow failams.
       - uses: actions/checkout@v6
