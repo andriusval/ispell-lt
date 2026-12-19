@@ -1,0 +1,47 @@
+name: Surinkimas
+
+# Tikrina, ar žodyną ir paketus galima surinkti MS Windows ir macOS vien su sistemos Python, ir ar jie sutampa su Linux.
+on:
+  workflow_call:
+  pull_request:
+    paths:
+      - Makefile
+      - lietuviu.aff
+      - 'etc/**'
+      - 'tools/*.py'
+      - tools/ci/surinkimas.py
+      - .github/workflows/surinkimas.yml
+
+permissions:
+  contents: read
+
+jobs:
+  surinkimas:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      # Naudojamas runner'io Python be setup-python ir be make; aspell paketas neprivalomas ir ne visur surenkamas, todėl jo nėra.
+      - name: Surinkimas
+        run: ${{ runner.os == 'Windows' && 'python' || 'python3' }} tools/surinkti.py myspell dist-src dist-myspell dist-hyph dist-xpi dist-oxt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: surinkimas-${{ matrix.os }}
+          path: |
+            build/myspell
+            dist
+          retention-days: 7
+
+  palyginimas:
+    needs: surinkimas
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: surinkimas-*
+      - name: Palyginimas su Linux
+        run: python3 tools/ci/surinkimas.py surinkimas-ubuntu-24.04 surinkimas-windows-latest surinkimas-macos-latest
