@@ -26,7 +26,7 @@ VERSIJA="$VERSIJA.$(date -u +%Y%m%d)"
 # Leidime tie patys paketai kaip pagrindinio projekto leidimuose.
 rm -rf dist
 make -s VERSION="$VERSIJA" dists > /dev/null
-# Be aspell Makefile paketą praleidžia tyliai, todėl jo nebuvimas turi sustabdyti leidimą.
+# Be aspell surinkti.py paketą praleidžia tyliai, todėl jo nebuvimas turi sustabdyti leidimą.
 ls dist/aspell/aspell6-lt-*.tar.bz2 > /dev/null
 cp dist/*/* "$D/leidimas/"
 
