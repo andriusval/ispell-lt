@@ -64,7 +64,7 @@ jobs:
           # Formas keičia ne tik žodyno failai, bet ir myspell žymių nustatymai bei konvertavimo įrankiai.
           if [ "$FAILAI" != success ]; then
             echo "Failų patikra nepavyko, todėl ataskaita neatnaujinta." | tee ataskaita/pasenusi.md
-          elif git diff --quiet "$BAZE" HEAD -- 'lietuviu.*' Makefile etc/myspell tools/ispell2myspell.py tools/sutrauka.py; then
+          elif git diff --quiet "$BAZE" HEAD -- 'lietuviu.*' Makefile etc/myspell tools/ispell2myspell.py tools/sutrauka.py tools/surinkti.py; then
             echo "Žodyno failai nesikeitė, todėl ataskaitos nėra." | tee ataskaita/pasenusi.md
           else
             echo "keitesi=1" >> "$GITHUB_OUTPUT"
