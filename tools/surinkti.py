@@ -37,8 +37,8 @@ DICTS = makefile_var("DICTS")
 
 
 def run(*args, out=None, **kw):
-    print(" ".join(str(a) for a in args), flush=True)
-    r = subprocess.run([str(a) for a in args], check=True,
+    print(*args, flush=True)
+    r = subprocess.run(args, check=True,
                        stdout=subprocess.PIPE if out else None, **kw)
     if out:
         # MS Windows Python eilutes baigia CRLF, o žodyno failuose turi būti LF.
@@ -58,7 +58,7 @@ def versija(path):
 def zipas(path, files):
     print("zip", path, flush=True)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(str(path), "w", zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for name, src in files.items():
             if isinstance(src, bytes):
                 z.writestr(name, src)
@@ -72,7 +72,7 @@ def lietuviu_dict():
 
 
 def myspell():
-    make("lietuviu.dict")
+    lietuviu_dict()
     d = BUILD / "myspell"
     d.mkdir(parents=True, exist_ok=True)
     words = Path("lietuviu.dict").read_bytes()
@@ -83,21 +83,21 @@ def myspell():
 
 def lietuviu_hash():
     need("buildhash")
-    make("lietuviu.dict")
+    lietuviu_dict()
     run("buildhash", "lietuviu.dict", "lietuviu.aff", "lietuviu.hash")
 
 
 def install():
     need("ispell")
-    make("lietuviu.hash")
+    lietuviu_hash()
     vv = subprocess.run(["ispell", "-vv"], stdout=subprocess.PIPE, text=True, check=True).stdout
     libdir = re.search(r'LIBDIR = "(.*)"', vv).group(1)
     dst = Path(os.environ.get("DESTDIR", "") + libdir)
     dst.mkdir(parents=True, exist_ok=True)
     for f in ("lietuviu.hash", "lietuviu.aff"):
         print("install", f, dst, flush=True)
-        shutil.copyfile(f, str(dst / f))
-        os.chmod(str(dst / f), 0o644)
+        shutil.copyfile(f, dst / f)
+        os.chmod(dst / f, 0o644)
 
 
 ASPELL_TOOLS = ("aspell", "perl", "make", "sh")
@@ -106,20 +106,20 @@ ASPELL_TOOLS = ("aspell", "perl", "make", "sh")
 def aspell():
     for p in ASPELL_TOOLS:
         need(p)
-    make("lietuviu.dict")
+    lietuviu_dict()
     d = BUILD / "aspell"
     d.mkdir(parents=True, exist_ok=True)
-    shutil.copy("etc/aspell/lt.dat", str(d))
+    shutil.copy("etc/aspell/lt.dat", d)
     words = Path("lietuviu.dict").read_text(encoding="utf-8")
     (d / "lt.wl").write_bytes(words.encode("iso-8859-13"))
     run(PY, "tools/ispell2myspell.py", "-c", MY_AFF, "-e", "ISO-8859-13", "-s", "lietuviu.aff",
         out=d / "lt_affix.dat")
     (d / "info").write_bytes(versija("etc/aspell/info.in"))
-    shutil.copy("tools/proc.pl", str(d))
-    shutil.copy("COPYING", str(d / "Copyright"))
-    run("perl", "./proc.pl", cwd=str(d), env=dict(os.environ, LC_ALL="C"))
-    run("sh", "./configure", cwd=str(d))
-    run("make", "lt.rws", cwd=str(d))
+    shutil.copy("tools/proc.pl", d)
+    shutil.copy("COPYING", d / "Copyright")
+    run("perl", "./proc.pl", cwd=d, env=dict(os.environ, LC_ALL="C"))
+    run("sh", "./configure", cwd=d)
+    run("make", "lt.rws", cwd=d)
     (d / "proc.pl").unlink()
 
 
@@ -130,7 +130,7 @@ def sort():
 
 def clean():
     for d in (BUILD, DIST, TMP):
-        shutil.rmtree(str(d), ignore_errors=True)
+        shutil.rmtree(d, ignore_errors=True)
     for f in [Path("lietuviu.dict"), Path("lietuviu.stat"), Path("lietuviu.hash")] + list(Path().glob("liet-utf8.*")):
         if f.exists():
             f.unlink()
@@ -148,13 +148,13 @@ def dist_src():
     path = DIST / "src" / f"ispell-lt-{VERSION}.tar.gz"
     print("tar", path, flush=True)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with tarfile.open(str(path), "w:gz") as t:
+    with tarfile.open(path, "w:gz") as t:
         for f in sources():
-            t.add(str(f), f"ispell-lt-{VERSION}/{f.as_posix()}")
+            t.add(f, f"ispell-lt-{VERSION}/{f.as_posix()}")
 
 
 def dist_myspell():
-    make("myspell")
+    myspell()
     p = f"myspell-lt-{VERSION}/"
     zipas(DIST / "myspell" / f"myspell-lt-{VERSION}.zip", {
         p + "lt_LT.dic": BUILD / "myspell/lt_LT.dic",
@@ -175,7 +175,7 @@ def dist_hyph():
 
 
 def dist_xpi():
-    make("myspell")
+    myspell()
     zipas(DIST / "mozilla" / f"mozilla-spellcheck-lt-{VERSION}.xpi", {
         "dictionaries/lt.dic": BUILD / "myspell/lt_LT.dic",
         "dictionaries/lt.aff": BUILD / "myspell/lt_LT.aff",
@@ -187,7 +187,7 @@ def dist_xpi():
 
 
 def dist_oxt():
-    make("myspell")
+    myspell()
     zipas(DIST / "openoffice" / f"openoffice-spellcheck-lt-{VERSION}.oxt", {
         "lt.dic": BUILD / "myspell/lt_LT.dic",
         "lt.aff": BUILD / "myspell/lt_LT.aff",
@@ -203,33 +203,36 @@ def dist_oxt():
 
 
 def dist_aspell():
-    make("aspell")
+    aspell()
     t = TMP / "aspell"
-    shutil.rmtree(str(t), ignore_errors=True)
-    shutil.copytree(str(BUILD / "aspell"), str(t))
+    shutil.rmtree(t, ignore_errors=True)
+    shutil.copytree(BUILD / "aspell", t)
     (t / "doc").mkdir()
-    shutil.copy("README.EN", str(t / "doc/README"))
+    shutil.copy("README.EN", t / "doc/README")
     for f in ("AUTHORS", "ChangeLog"):
-        shutil.copy(f, str(t))
-    run("make", "dist-nogen", cwd=str(t))
+        shutil.copy(f, t)
+    run("make", "dist-nogen", cwd=t)
     (DIST / "aspell").mkdir(parents=True, exist_ok=True)
     for f in t.glob("*.tar.bz2"):
-        shutil.move(str(f), str(DIST / "aspell" / f.name))
-    shutil.rmtree(str(t))
+        shutil.move(f, DIST / "aspell" / f.name)
+    shutil.rmtree(t)
 
 
 def dists():
-    for name in ("dist-src", "dist-myspell", "dist-hyph", "dist-xpi", "dist-oxt"):
-        make(name)
+    dist_src()
+    dist_myspell()
+    dist_hyph()
+    dist_xpi()
+    dist_oxt()
     # aspell paketas neprivalomas, todėl be jo įrankių jis praleidžiamas.
     if all(shutil.which(p) for p in ASPELL_TOOLS):
-        make("dist-aspell")
+        dist_aspell()
 
 
 def all_():
     if shutil.which("buildhash"):
-        make("lietuviu.hash")
-    make("myspell")
+        lietuviu_hash()
+    myspell()
 
 
 TARGETS = {
@@ -239,15 +242,6 @@ TARGETS = {
     "dist-hyph": dist_hyph, "dist-xpi": dist_xpi, "dist-oxt": dist_oxt,
     "dist-aspell": dist_aspell,
 }
-DONE = set()
-
-
-def make(name):
-    if name not in DONE:
-        DONE.add(name)
-        TARGETS[name]()
-
-
 if __name__ == "__main__":
     names = []
     for arg in sys.argv[1:]:
@@ -258,4 +252,4 @@ if __name__ == "__main__":
         else:
             sys.exit(f"Nežinomas tikslas {arg}. Galimi: {', '.join(TARGETS)}.")
     for name in names or ["all"]:
-        make(name)
+        TARGETS[name]()
