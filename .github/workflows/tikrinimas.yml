@@ -18,7 +18,7 @@ jobs:
   ruff:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2
       # Mūsų skriptai tikrinami ta pačia ruff versija ir ruff.toml taisyklėmis, kaip ir vietoje.
       - name: Ruff
@@ -27,7 +27,7 @@ jobs:
   failai:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Įrankiai
@@ -48,7 +48,7 @@ jobs:
     # Didžiausia ataskaita (te- formos, 6,6 mln. formų) truko apie 80 min., o be ribos GitHub laukia 6 val.
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           persist-credentials: false

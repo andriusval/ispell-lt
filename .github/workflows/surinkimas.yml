@@ -23,7 +23,7 @@ jobs:
         os: [ubuntu-24.04, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # Naudojamas runner'io Python be setup-python ir be make; aspell paketas neprivalomas ir ne visur surenkamas, todėl jo nėra.
       - name: Surinkimas
         run: ${{ runner.os == 'Windows' && 'python' || 'python3' }} tools/surinkti.py myspell dist-src dist-myspell dist-hyph dist-xpi dist-oxt
@@ -39,7 +39,7 @@ jobs:
     needs: surinkimas
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with:
           pattern: surinkimas-*
