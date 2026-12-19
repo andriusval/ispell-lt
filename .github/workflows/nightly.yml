@@ -35,3 +35,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PRIVERSTI: ${{ inputs.priversti && '1' || '0' }}
         run: bash tools/ci/nightly.sh
+
+  surinkimas:
+    if: github.repository == 'andriusval/ispell-lt' || github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/surinkimas.yml
