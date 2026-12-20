@@ -15524,8 +15524,8 @@ geležiavo/POSX
 #geležiavosi/P                  # sngr. geležiavo/.*O
 geležingas/BQN
 geležinis/D
-geležinkelietė/D
-geležinkelietis/D
+geležinkelietė/DL
+geležinkelietis/DL
 geležinkelininkė/D
 geležiuoja/ERSX
 #geležiuojasi/E                 # sngr. geležiuoja/.*R
@@ -18081,8 +18081,8 @@ gvaldyti/TWNX
 gvaldo/ENX
 #gvaldumas/D                    # yra gvaldus/.*Q
 gvaldus/BQN
-gvardietė/D
-gvardietis/D
+gvardietė/DL
+gvardietis/DL
 gvardija/D
 gvardininkas/D
 gvardininkė/D
@@ -31498,8 +31498,8 @@ koloritas/D
 #kolosalumas/D                  # yra kolosalus/.*Q
 kolosalus/BQN
 kolosas/D
-kolūkietė/D
-kolūkietis/D
+kolūkietė/DL
+kolūkietis/DL
 kolūkinis/BUN
 komandavo/PNX
 komandiravo/PNX
@@ -32080,8 +32080,8 @@ krasčioja/ENX
 krasčiojo/PNX
 krasčioti/TNX
 kraštavo/PNX
-kraštietė/D
-kraštietis/D
+kraštietė/DL
+kraštietis/DL
 kraštinė/D
 kraštotyrininkas/D
 kraštotyrininkė/D
@@ -47208,8 +47208,8 @@ parankus/BQN
 parantė/YNX
 parantyti/TWNX
 paranto/ENX
-parapijietė/D
-parapijietis/D
+parapijietė/DL
+parapijietis/DL
 parapinis/BUN
 parašė/YNZ
 parašiutas/D
@@ -47688,8 +47688,8 @@ paršuoti/TNX
 partempė/PNX
 partempia/ENX
 partempti/TNX
-partietė/D
-partietis/D
+partietė/DL
+partietis/DL
 partikuliarizmas/D
 partinė/DL
 partinis/BUN
@@ -56633,8 +56633,8 @@ prasunkia/ENX
 prasunkti/TNX
 prašalaitė/D
 prašalaitis/D
-prašalietė/D
-prašalietis/D
+prašalietė/DL
+prašalietis/DL
 prašalina/ENX
 prašalino/PNX
 prašalinti/TNX
@@ -67762,8 +67762,8 @@ sociologija/D
 sociologizavo/PNX
 sociologizuoja/ENX
 sociologizuoti/TNX
-sodietė/D
-sodietis/D
+sodietė/DL
+sodietis/DL
 sodietiškas/BQN
 #sodietiškumas/D                # yra sodietiškas/.*Q
 sodiklis/D
@@ -81482,8 +81482,8 @@ tėviškė/D
 #tėviškumas/D                   # yra tėviškas/.*Q
 tėvynainė/D
 tėvynainis/D
-tėvynietė/D
-tėvynietis/D
+tėvynietė/DL
+tėvynietis/DL
 tėvynininkas/D
 tėvynininkė/D
 tėvonija/D
@@ -92058,9 +92058,9 @@ tebesižaimyti/TW
 žemiagriaužė/D
 žemiavo/PONX
 #žemiavosi/P                    # sngr. žemiavo/.*O
-žemietė/D
+žemietė/DL
 žemietija/D
-žemietis/D
+žemietis/DL
 žemina/ERSX
 žeminas/BQN
 #žeminasi/E                     # sngr. žemina/.*R
