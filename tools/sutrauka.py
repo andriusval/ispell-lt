@@ -4,7 +4,7 @@
 # Autorius: Albertas Agejevas, 2003
 # Koregavo: Laimonas Vėbra, 2010-2016
 #
-# Veikia su Python v2.3+, v3.0+
+# Veikia su Python v2.4+, v3.0+
 #
 """
 ispell-lt projekto/žodyno įrankis.
@@ -138,6 +138,21 @@ def _sort(wlist):
         wlist.sort(key=cmp_to_key(locale.strcoll))
 
 
+TENSES = set("TEPY")
+
+
+def _match(entries, wflags):
+    # Tas pats laiko žymų (T, E, P, Y) rinkinys yra tik euristika: šaltinyje homografai kartais jau sujungti (PY), tokios eilutės lieka atskiros.
+    t = wflags & TENSES
+    same = [e for e in entries if e & TENSES == t]
+    if same:
+        return same[0]
+    # Eilutė be laiko žymos (ar į tokią eilutę) jungiama tik tada, kai antraštė turi vienintelę eilutę, kitaip neaišku, kurio veiksmažodžio ji yra.
+    if len(entries) == 1 and (not t or not (entries[0] & TENSES)):
+        return entries[0]
+    return None
+
+
 def sutrauka(lines, outfile=sys.stdout, myspell=True):
     i = 0
     adjes = {}
@@ -179,6 +194,11 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
         else:
             d = words
 
+        # Veiksmažodžio eilutės kaupiamos atskirai, nes ta pati antraštė gali būti dviejų veiksmažodžių forma (traukė: traukti ir traukyti).
+        if d is verbs:
+            verbs.setdefault(word, []).append(wflags)
+            continue
+
         # Žodis pridedamas į dict arba jei jau yra -- suliejamos žymos
         swflags = d.get(word) # stored word flags
         if swflags is not None:
@@ -187,6 +207,21 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
         else:
             d[word] = wflags
 
+
+    # Veiksmažodžio eilutės suliejamos tik su tos pačios laiko žymos eilutėmis, kitaip homografų žymos susimaišo (įtraukius, žinimo).
+    vidx = {}
+    for word, wlines in list(items(verbs)):
+        del verbs[word]
+        # Pirmiausia imamos eilutės su laiko žyma, kad eilutė be jos prisijungtų prie jau esamos.
+        for wflags in sorted(wlines, key=lambda f: not (f & TENSES)):
+            e = _match([verbs[k] for k in vidx.get(word, [])], wflags)
+            if e is None:
+                key = (word, len(vidx.get(word, [])))
+                verbs[key] = set(wflags)
+                vidx.setdefault(word, []).append(key)
+            else:
+                _stats(word, wflags, e)
+                e.update(wflags)
 
     _msg("\nProcessing ")
 
@@ -207,12 +242,13 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
     #    lverbs = list(verbs); lverbs.sort()
     # nors problema išlieka: algoritmas ne visai korektiškai suskliaudžia
     # sudurtinių priešdėlių veiksmažodžius.
-    for word in list(verbs):
+    for key in list(verbs):
         i += 1
         _progress(i)
+        word = key[0]
 
         # Žodžio afiksų žymų rinkinys.
-        wflags = verbs[word]
+        wflags = verbs[key]
 
         # Priešdėlio žyma tinka tik visam žodžiui, todėl tokio žodžio neskliaudžiame: kitaip įpratinti virstų įtinti.
         if wflags & pflags:
@@ -243,13 +279,14 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
                 # Žodis be priešdėlio, pvz.: per|šoko -> šoko.
                 # (word without prefix)
                 wp_word = word[len(pref):]
-                wp_wflags = verbs.get(wp_word)
+                # Skliaudžiama tik į tos pačios laiko žymos šaknies eilutę, kitaip pažino (pažinti) taptų žino (žinoti) forma.
+                wp_wflags = _match([verbs[k] for k in vidx.get(wp_word, [])], wflags)
 
                 if wp_wflags is not None and "Z" in wp_wflags:
                     # Į žodį su Z neskliaudžiame, nes jis lieka žodyne ir kitaip dingtų ilgesnio žodžio be- ir te- formos (besupastovėti).
                     break
 
-                if wp_wflags is not None and wrp_word not in verbs and "Z" in wflags:
+                if wp_wflags is not None and wrp_word not in vidx and "Z" in wflags:
                     # Žodis su Z lieka žodyne, nes Hunspell negali kartu pritaikyti be-, te- ir priešdėlio; šaknis gauna tas pačias žymas kaip skliaudžiant, kad nedingtų nė viena forma.
                     wp_wflags.update(wflags - set("Z"))
                     wp_wflags.add("X")
@@ -258,7 +295,7 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
                     wflags.difference_update(f for f, _p in prefixes)
                     break
 
-                if (wp_wflags is not None and wrp_word not in verbs):
+                if (wp_wflags is not None and wrp_word not in vidx):
                     # Skliaudžiant priešdėlinius veiksmažodžius su /N /S /X
                     # afiksų žymomis, dėl ispell apribojimo jungiant afiksus,
                     # prarandamos kelios priešdėlinės formos, pvz:
@@ -286,19 +323,23 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
                     # priešdėlinį žodį iš 'verbs' dict ir baigiame
                     # priešdėlių ciklą, nes priešdėliai unikalūs ir žodžio
                     # pradžia nebegali sutapti su jokiu kitu priešdėliu.
-                    del verbs[word]
+                    del verbs[key]
+                    vidx[word].remove(key)
+                    if not vidx[word]:
+                        del vidx[word]
                     break
 
     # beafiksinių žodžių pašalinimas, jei jie yra kitose afiksinių klasėse
     for word, flags in items(words.copy()):
-        if (not flags and (word in verbs or word in adjes)):
+        if (not flags and (word in vidx or word in adjes)):
             _stats(word, flags, set())
             # _msg("Deleting %s\n", word)
             del words[word]
     
     wlist = []
     NS = set('NS')
-    for word, flags in chain(items(words), items(verbs), items(adjes)):
+    vlist = [(k[0], f) for k, f in items(verbs)]
+    for word, flags in chain(items(words), vlist, items(adjes)):
         if flags:
             # /S perdengia /N, todėl abiejų nereikia
             if NS < flags:
