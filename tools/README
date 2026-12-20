@@ -63,4 +63,7 @@ utils/  kataloge yra įvairios parankinės, papildomos programėlės, kurios
 
 * sutrauka.py   ispell-lt žodynų sutraukimo/glaudinimo programa -- priešdėlinės
                 formos sutraukiamos prie šakninio žodžio pridedant atitinkamą
-                priešdėlio afikso žymą.
+                priešdėlio afikso žymą. Veiksmažodžių homografai (skirtingos
+                laiko žymos) paliekami atskirose eilutėse; Hunspell jas laiko
+                atskirai, o ispell buildhash tos pačios antraštės žymas vėl
+                sujungia, todėl ispell žodyne homografų formos maišosi.
