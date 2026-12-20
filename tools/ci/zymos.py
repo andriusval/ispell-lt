@@ -283,7 +283,7 @@ def toggle_n(c):
         return None
     for e in c:
         h, _, fl = e.partition("/")
-        if not fl or not set(fl) & set("BDQU"):
+        if not fl or not set(fl) & (set("BQU") | NOUN):
             out.append(e)
         elif set(fl) & set("NL"):
             rest = fl.replace("N", "").replace("L", "")
