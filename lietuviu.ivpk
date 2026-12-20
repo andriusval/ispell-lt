@@ -458,7 +458,6 @@ alavavo/PNX
 alavijas/D
 alavo/PNX
 alavuoja/ENX
-alavuotas/BQN
 alavuoti/TNX
 albanė/D
 albatrosas/D
@@ -485,7 +484,6 @@ aliejinė/D
 #aliejingumas/D                 # yra aliejingas/.*Q
 aliejuoja/ERNX
 #aliejuojasi/E                  # sngr. aliejuoja/.*R
-aliejuotas/BQN
 aliejuoti/TRNX
 #aliejuotis/T                   # sngr. aliejuoti/.*R
 alijošius/D
@@ -1255,7 +1253,6 @@ apeiti/TNX
 apeivė/D
 apeivis/D
 apėjo/PNX
-apelsinmedis/D
 apėmė/PNZ
 apendicitas/D
 apendiksas/D
@@ -1292,7 +1289,6 @@ apgaudė/YNX
 apgaudyti/TWNX
 apgaudo/ENX
 #apgaulingumas/D                # yra apgaulingas/.*Q
-apgaulus/BQN
 apgauna/ENX
 #apgautė/MI
 apgauti/TNX
@@ -1594,7 +1590,6 @@ apilsta/ENX
 apilsti/TNX
 apima/ENZ
 apimti/TNZ
-apimtis/MI
 apipasakoja/ENX
 apipasakojo/PNX
 apipasakoti/TNX
@@ -1718,7 +1713,6 @@ apyilgis/BUN
 apyjaunis/BUN
 apyjuodis/BUN
 apyjuoka/D
-apykaita/D
 apykaklė/D
 apykaklinis/BUN
 apykanta/D
@@ -2110,7 +2104,6 @@ aplandžioja/ENX
 aplandžiojo/PNX
 aplandžioti/TNX
 aplankalas/D
-aplankas/D
 aplankė/YNZ
 aplankyti/TWNZ
 aplanko/ENZ
@@ -3995,8 +3988,6 @@ armatūrinis/BUN
 armazavo/PNX
 armazuoja/ENX
 armazuoti/TNX
-armėnas/D
-armėnė/D
 armonikėlė/D
 armonikininkas/D
 armonikininkė/D
@@ -4299,7 +4290,6 @@ ateistė/D
 ateistinis/BUN
 ateistiškas/BQN
 ateiti/TNZ
-ateitis/MI
 ateivė/D
 ateivija/D
 ateizmas/D
@@ -4340,7 +4330,6 @@ atgamus/BQN
 atganė/YNX
 atganyti/TWNX
 atgano/ENX
-atgarsis/D
 atgauna/ENZ
 atgauti/TNZ
 atgavo/PNZ
@@ -4557,9 +4546,7 @@ atitiesinti/TNX
 atitiesti/TNX
 atitiko/PNZ
 atitikti/TNZ
-atitiktis/MI
 atitinka/ENZ
-atitinkamas/BQN
 atitoko/PNX
 atitoksta/ENX
 atitokti/TNX
@@ -5168,7 +5155,6 @@ atrakino/PNX
 atrakinti/TNX
 atraminis/BUN
 atranda/ENZ
-atranka/D
 atrankinis/BUN
 atrankus/BQN
 atrasti/TNZ
@@ -5261,7 +5247,6 @@ atsainus/BQN
 atsaja/D
 #atsajumas/D                    # yra atsajus/.*Q
 atsajus/BQN
-atsakas/D
 atsakė/YNZ
 atsakinėja/ENX
 atsakinėjo/PNX
@@ -5886,7 +5871,6 @@ atsitiko/PNZ
 atsitikti/TNZ
 atsitiktinai
 atsitiktinybė/D
-atsitiktinumas/D
 atsitinka/ENZ
 atsitokėja/ENX
 atsitokėjo/PNX
@@ -6037,7 +6021,6 @@ atskilėlė/D
 atskilėlis/D
 atskilo/PNX
 atskilti/TNX
-atskiras/BQN
 atskiria/ENZ
 atskirybė/D
 atskirti/TNZ
@@ -6338,7 +6321,6 @@ atvirto/PNX
 #atvirumas/D                    # yra atviras/.*Q
 atviruolė/D
 atviruolis/D
-atvykėlis/D
 atvyko/PNZ
 atvyksta/ENZ
 atvykti/TNZ
@@ -6575,9 +6557,6 @@ austinis/BUN
 #austis/T                       # sngr. austi/.*R
 austyti/TWNX
 austo/ENX
-australas/DL
-austras/D
-austrė/D
 austuvas/D
 ausūnis/D
 ausuoja/ERNX
@@ -7691,7 +7670,6 @@ beletristas/D
 beletristė/D
 beletristika/D
 beletristinis/BUN
-belgas/DL
 belgė/DL
 belytis/BUN
 belstelėja/ENX
@@ -8814,8 +8792,6 @@ brązgino/PONX
 #brązginosi/P                   # sngr. brązgino/.*O
 brązginti/TRNX
 #brązgintis/T                   # sngr. brązginti/.*R
-brazilas/DL
-brazilė/DL
 #bražkė/YNX
 #bražko/ENX
 breikšti/TNX
@@ -8897,8 +8873,6 @@ brįsta/ENX
 brįsti/TNX
 bristi/TRNXacedihlu
 #bristis/T                      # sngr. bristi/.*R
-britas/DL
-britė/DL
 brizas/D
 brizgalas/D
 brizgilas/D
@@ -9238,10 +9212,6 @@ buksuoti/TNX
 bukti/TNX
 #bukumas/D                      # yra bukas/.*Q
 bukutis/D
-buldozeris/D
-bulgaras/DL
-bulgarė/DL
-bulius/D
 buljonas/D
 bulvaras/D
 bulvarinis/BUN
@@ -9675,7 +9645,6 @@ cipulis/D
 cirkininkas/D
 cirkininkė/D
 cirkonis/D
-cirkuliacija/D
 cirkuliaras/D
 cirozė/D
 cirpauja/ENX
@@ -10966,7 +10935,6 @@ decibelas/D
 decimetras/D
 deda/ERNX
 #dedasi/E                       # sngr. deda/.*R
-dedeklė/D
 dedervinė/D
 dedervinėtas/BQN
 dederviniavo/PNX
@@ -14014,7 +13982,6 @@ eksteritorialus/BQN
 eksterjeras/D
 eksternas/D
 eksternė/D
-ekstraktas/D
 ekstravagancija/D
 #ekstravagantiškumas/D          # yra ekstravagantiškas/.*Q
 #ekstremalumas/D                # yra ekstremalus/.*Q
@@ -14523,9 +14490,6 @@ filmuoti/TNX
 filmuotoja/D
 filmuotojas/D
 filodendras/D
-filosofas/DL
-filosofė/DL
-filosofija/D
 filosofuotoja/D
 filosofuotojas/D
 filtravo/PNX
@@ -15996,7 +15960,6 @@ nebesigiminiavo/P
 tesigiminiavo/P
 tebesigiminiavo/P
 giminina/ENX
-giminingas/BQN
 #giminingumas/D                 # yra giminingas/.*Q
 gimininis/BUN
 giminino/PNX
@@ -16022,9 +15985,6 @@ gimnastė/D
 gimnastikavo/PNX
 gimnastikuoja/ENX
 gimnastikuoti/TNX
-gimnazija/D
-gimnazistas/DL
-gimnazistė/DL
 gimsta/ERNX
 gimsta/ERNXabln
 gimsta/ERNXacbedfhjmlonqprx
@@ -17213,7 +17173,6 @@ gretabaris/BUN
 gretasienis/D
 gretavo/PNX
 gretimais
-gretimas/BQN
 gretiminis/BUN
 gretimybė/D
 #gretimumas/D                   # yra gretimas/.*Q
@@ -18754,7 +18713,6 @@ idiotybė/D
 įdvoklinti/TNX
 įėda/ENX
 įėdė/PNX
-įeiga/D
 įeina/ENZ
 įeiti/TNZ
 įėjo/PNZ
@@ -19029,7 +18987,6 @@ ik
 įkabino/PNX
 įkabinti/TNX
 įkaičia/ENZ
-įkainis/D
 įkainoja/ENX
 įkainojo/PNX
 įkainoti/TNX
@@ -19042,7 +18999,6 @@ ik
 įkaišioti/TNX
 įkaištis/D
 įkaita/D
-įkaitas/D
 įkaitė/PNZ
 įkaitina/ENX
 įkaitinis/BUN
@@ -19496,7 +19452,6 @@ imanentinis/BUN
 įmaningas/BQN
 įmanyti/TWNZ
 įmano/ENZ
-įmanomas/BQN
 #įmanomumas/D                   # yra įmanomas/.*Q
 įmantrybė/D
 #įmantrumas/D                   # yra įmantrus/.*Q
@@ -26072,7 +26027,6 @@ ištirpsta/ENX
 ištirpti/TNX
 ištirti/TNX
 #ištis/T
-ištisas/BQN
 ištįsėlė/D
 ištįsėlis/D
 ištisinis/BUN
@@ -26114,7 +26068,6 @@ ištraiško/ENX
 ištratina/ENX
 ištratino/PNX
 ištratinti/TNX
-ištrauka/D
 ištraukė/YNZ
 ištraukė/PNZ
 ištraukia/ENZ
@@ -26208,7 +26161,6 @@ ištvatijo/PNX
 ištvatyti/TWNX
 ištvėrė/PNZ
 ištveria/ENZ
-ištvermė/D
 #ištvermingumas/D               # yra ištvermingas/.*Q
 ištverti/TNZ
 ištvilkė/YNX
@@ -26485,9 +26437,7 @@ išvynioti/TNX
 išvypo/PNX
 išvypsta/ENX
 išvypti/TNX
-išvysta/ENZ
 išvystė/YNX
-išvysti/TNZ
 išvystyti/TWNX
 išvysto/ENZ
 išvyti/TWNZ
@@ -26632,7 +26582,6 @@ italikė/D
 įtikti/TNZ
 įtilpo/PNX
 įtilpti/TNX
-itin
 įtinka/ENZ
 įtiško/PNX
 įtyška/ENX
@@ -26807,7 +26756,6 @@ itris/D
 įvykdė/YNX
 įvykdyti/TWNX
 įvykdo/ENX
-įvykis/D
 įvyko/PNZ
 įvyksta/ENZ
 įvykti/TNZ
@@ -26914,7 +26862,6 @@ ižti/TNX
 ižus/BQN
 įžvalga/D
 #įžvalgumas/D                   # yra įžvalgus/.*Q
-įžvalgus/BQN
 įžvelgė/PNZ
 įžvelgia/ENZ
 įžvelgti/TNZ
@@ -26923,7 +26870,6 @@ ižus/BQN
 įžvilginti/TNX
 ybiškė/D
 yda/D
-ydingas/BQN
 #ydingumas/D                    # yra ydingas/.*Q
 ygzti/TNX
 ylaragis/BUN
@@ -27192,7 +27138,6 @@ nesijovyti/TW
 nebesijovyti/TW
 tesijovyti/TW
 tebesijovyti/TW
-jubiliejus/D
 juchtas/D
 judaizmas/D
 judamybė/D
@@ -28943,8 +28888,6 @@ kazuistinis/BUN
 kazuistiškas/BQN
 kazusas/D
 kaži
-kažkiek
-kažkur
 kebeklis/D
 kebėkšt
 kebėkštelėja/ENX
@@ -31664,9 +31607,6 @@ komisionierė/D
 komisionierius/D
 #komiškumas/D                   # yra komiškas/.*Q
 komizmas/D
-komjaunimas/D
-komjaunuolė/DL
-komjaunuolis/DL
 komoda/D
 kompanionas/D
 kompanionė/D
@@ -31885,7 +31825,6 @@ kooptacija/D
 kooptavo/PNX
 kooptuoja/ENX
 kooptuoti/TNX
-koordinacija/DL
 koordinavo/PNX
 koordinuoja/ENX
 koordinuoti/TNX
@@ -35088,9 +35027,6 @@ lietmatis/D
 lietpaltinis/BUN
 lietpaltis/D
 lietsargis/D
-lietus/D
-lietuvaitė/DL
-lietuvaitis/DL
 lietuvėja/ENX
 lietuvėjo/PNX
 lietuvėti/TNX
@@ -35215,7 +35151,6 @@ lingu
 lingvistė/D
 liniavo/PNX
 liniena/D
-linijiškas/BQN
 linininkas/D
 linininkė/D
 linininkystė/D
@@ -35235,8 +35170,6 @@ linksmėti/TNX
 #linksminasi/E                  # sngr. linksmina/.*R
 #linksminosi/P                  # sngr. linksmino/.*O
 #linksmintis/T                  # sngr. linksminti/.*R
-linksmintojas/D
-linksmybė/DL
 #linksmokas/BQN                 # yra linksmas/.*Q
 #linksmumas/D                   # yra linksmas/.*Q
 linksmuolė/D
@@ -36538,7 +36471,6 @@ mauna/ERNX
 #maunasi/E                      # sngr. mauna/.*R
 maunus/BQN
 maurabragis/D
-mauras/D
 maurė/D
 maurėja/ENX
 maurėjo/PNX
@@ -36567,7 +36499,6 @@ mauti/TRNX
 #mautis/T                       # sngr. mauti/.*R
 mauzeris/D
 mauzoliejus/D
-mazgas/D
 mazgė/YONX
 #mazgėsi/Y                      # sngr. mazgė/.*O
 mazgiklis/D
@@ -38640,8 +38571,6 @@ nedelsiant
 nederlius/D
 nedora/D
 #nedoras/BQN                    # yra doras/.*N
-nedorėlė/D
-nedorėlis/D
 nedorybė/D
 nedorovė/D
 #nedorumas/D                    # yra nedoras/.*Q
@@ -39892,7 +39821,6 @@ nudiegė/PNX
 nudiegia/ENX
 nudiegti/TNX
 nūdien
-nūdiena/DL
 nūdienis/BUN
 nudienoja/ENX
 nudienojo/PNX
@@ -41237,7 +41165,6 @@ nuosaikus/BQN
 nuosaka/D
 nuosakus/BQN
 nuosaulus/BQN
-nuosavas/BQN
 nuosavė/D
 nuosėdinis/BUN
 nuosėdis/D
@@ -41253,12 +41180,10 @@ nuosklemba/D
 nuoskriauda/D
 nuoslanka/D
 nuoslūgis/D
-nuosmukis/D
 nuospauda/D
 nuospaudas/D
 nuosproga/D
 nuosprūdis/D
-nuostaba/DL
 #nuostabumas/D                  # yra nuostabus/.*Q
 nuostovus/BQN
 nuosusa/D
@@ -43647,7 +43572,6 @@ optika/D
 optikas/D
 optikė/D
 #optimalumas/D                  # yra optimalus/.*Q
-optimalus/BQN
 optimistė/D
 #optimistiškumas/D              # yra optimistiškas/.*Q
 optimizavo/PNX
@@ -44343,7 +44267,6 @@ padangtė/D
 padantija/ENX
 padantijo/PNX
 padantyti/TWNX
-padaras/D
 padarė/YNZ
 padargas/D
 padarginė/D
@@ -44368,7 +44291,6 @@ padaužyti/TWNX
 padaužo/ENX
 padaužti/TNX
 padavė/PNZ
-padavėja/D
 padavimas/D
 padavinėja/ENX
 padavinėjo/PNX
@@ -44446,7 +44368,6 @@ padėrsta/ENX
 padėrti/TNX
 padespanas/D
 padėti/TNZ
-padėtis/MI
 padėvėjo/PNX
 padėvėti/TNX
 padėvi/ENX
@@ -44718,7 +44639,6 @@ paegzaminuoti/TNX
 paeiklina/ENX
 paeiklino/PNX
 paeiklinti/TNX
-paeiliui
 paeina/ENZ
 paeiti/TNZ
 paėjėja/ENX
@@ -45575,7 +45495,6 @@ pakeikti/TNX
 pakeisti/TNZ
 pakeitė/PNZ
 pakelčius/D
-pakelė/D
 pakėlė/PNZ
 pakeleivė/D
 pakeleivingas/BQN
@@ -45702,7 +45621,6 @@ pakitėja/ENX
 pakitėjo/PNX
 pakitėti/TNX
 pakito/PNX
-pakyla/D
 pakyla/ENZ
 pakylėjo/PNX
 pakylėti/TNX
@@ -45830,7 +45748,6 @@ pakomitetis/D
 pakoneveikė/PNX
 pakoneveikia/ENX
 pakoneveikti/TNX
-pakopa/D
 pakopė/PNZ
 pakopėja/ENX
 pakopėjo/PNX
@@ -46630,7 +46547,6 @@ paminėjo/PNX
 paminėti/TNX
 paminga/ENX
 pamini/ENZ
-paminklas/D
 paminkštėja/ENX
 paminkštėjo/PNX
 paminkštėti/TNX
@@ -46654,7 +46570,6 @@ pamirkti/TNX
 pamiršo/PNZ
 pamiršta/ENZ
 pamiršti/TNZ
-pamišėlė/D
 pamišėliškas/BQN
 pamiškė/D
 pamiškinė/D
@@ -47387,7 +47302,6 @@ paranto/ENX
 parapijietė/D
 parapijietis/D
 parapinis/BUN
-parašas/D
 parašė/YNZ
 parašiutas/D
 parašiutininkas/D
@@ -47402,7 +47316,6 @@ paraškė/YNX
 paraškyti/TWNX
 paraško/ENX
 parašo/ENZ
-paraštė/D
 parauda/ENX
 paraudo/PNX
 paraudojo/PNX
@@ -47698,8 +47611,6 @@ parkurti/TNX
 parlakina/ENX
 parlakino/PNX
 parlakinti/TNX
-parlamentaras/DL
-parlamentarė/DL
 parlamentarizmas/D
 parlamentinis/BUN
 parlėkė/PNX
@@ -47717,7 +47628,6 @@ parmušti/TNX
 parneša/ENX
 parnešė/PNX
 parnešti/TNX
-paroda/D
 parodė/YNZ
 parodija/D
 parodijavo/PNX
@@ -47985,7 +47895,6 @@ pasaginis/BUN
 pasagiškas/BQN
 pasagvinė/D
 pasaitas/D
-pasaka/D
 pasakė/YNZ
 pasakėčia/D
 pasakėtininkas/D
@@ -50684,8 +50593,6 @@ patapšnojo/PNX
 patapšnoti/TNX
 patapti/TNX
 patarė/PNZ
-patarėja/D
-patarėjas/D
 pataria/ENZ
 patarinėja/ENX
 patarinėjo/PNX
@@ -50748,7 +50655,6 @@ patekšnojo/PNX
 patekšnoti/TNX
 patėkšti/TNX
 patekti/TNZ
-patelė/D
 patelefonavo/PNX
 patelefonuoja/ENX
 patelefonuoti/TNX
@@ -50813,17 +50719,12 @@ patiesinti/TNX
 patiesti/TNX
 patikėjo/PNZ
 patikėti/TNZ
-patikėtinė/D
-patikėtinis/D
 patiki/ENZ
-patikimas/BQN
 #patikimumas/D                  # yra patikimas/.*Q
 patikina/ENX
 patikino/PNX
 patikinti/TNX
 #patiklumas/D                   # yra patiklus/.*Q
-patiklus/BQN
-patikra/D
 patikrina/ENX
 patikrino/PNX
 patikrinti/TNX
@@ -51199,7 +51100,6 @@ pavadina/ENZ
 pavadinimas/D
 pavadino/PNZ
 pavadinti/TNZ
-pavadis/D
 pavadovauja/ENX
 pavadovauti/TNX
 pavadovavo/PNX
@@ -55326,8 +55226,6 @@ portretistė/D
 portretuoja/ENX
 portretuoti/TNX
 portsigaras/D
-portugalas/DL
-portugalė/DL
 portveinas/D
 porūgštis/BUN
 poruoja/ERNX
@@ -55477,7 +55375,6 @@ prabalti/TNX
 prabaltina/ENX
 prabaltino/PNX
 prabaltinti/TNX
-prabanga/DL
 prabangiškas/BQN
 #prabangiškumas/D               # yra prabangiškas/.*Q
 #prabangumas/D                  # yra prabangus/.*Q
@@ -55701,7 +55598,6 @@ pradužo/PNX
 pradūžta/ENX
 pradužti/TNX
 pradžiamokslė/D
-pradžiamokslis/D
 pradžiovina/ENX
 pradžiovino/PNX
 pradžiovinti/TNX
@@ -55721,8 +55617,6 @@ praeina/ENZ
 praeinamas/BQN
 #praeinamumas/D                 # yra praeinamas/.*Q
 praeiti/TNZ
-praeitis/MI
-praeivis/D
 praėjo/PNZ
 praėmė/PNX
 praerdėja/ENX
@@ -56277,7 +56171,6 @@ prapūti/TUNX
 prapūva/ENX
 prapuvo/PNX
 prarado/PNZ
-praraja/D
 praraka/ENX
 prarakė/PNX
 prarako/PNX
@@ -57134,13 +57027,10 @@ pražiurti/TNX
 pražydina/ENX
 pražydino/PNX
 pražydinti/TNX
-pražydo/PNZ
 pražygiavo/PNX
 pražygiuoja/ENX
 pražygiuoti/TNX
 pražyla/ENX
-pražysta/ENZ
-pražysti/TNZ
 pražudė/YNX
 pražudyti/TWNX
 pražudo/ENX
@@ -57657,9 +57547,7 @@ priegatvis/D
 priegauda/D
 priegiesmis/D
 priegloba/D
-prieiga/D
 prieina/ENZ
-prieinamas/BQN
 #prieinamumas/D                 # yra prieinamas/.*Q
 prieiti/TNZ
 priejaujis/D
@@ -58369,7 +58257,6 @@ priklausė/YNZ
 priklausinys/D
 priklausyti/TWNZ
 priklauso/ENZ
-priklausomas/BQN
 #priklausomumas/D               # yra priklausomas/.*Q
 prikliaukė/PNX
 prikliaukia/ENX
@@ -60891,8 +60778,6 @@ prižirniavo/PNX
 prižįsti/TNX
 prižiūrėjo/PNZ
 prižiūrėti/TNZ
-prižiūrėtoja/D
-prižiūrėtojas/D
 prižiūri/ENZ
 prižygiavo/PNX
 prižygiuoja/ENX
@@ -63892,8 +63777,6 @@ rojiškas/BQN
 rokiravo/PNX
 rokiruoja/ENX
 rokiruoti/TNX
-rokiškėnas/DL
-rokiškėnė/DL
 rokiškietė/D
 rokiškietis/D
 rokokas/D
@@ -66855,7 +66738,6 @@ skliautinis/BUN
 skliautuoja/ENX
 skliautuotas/BQN
 skliautuoti/TNX
-sklidinas/BQN
 #sklidinumas/D                  # yra sklidinas/.*Q
 sklido/POSX
 #sklidosi/P                     # sngr. sklido/.*O
@@ -68216,9 +68098,6 @@ spaustuvininkas/D
 spaustuvininkė/D
 spaustuvinis/BUN
 spazmiškas/BQN
-specialistas/DL
-specialistė/DL
-specializacija/D
 specializavo/PONX
 #specializavosi/P               # sngr. specializavo/.*O
 specializuoja/ERNX
@@ -69029,7 +68908,6 @@ statyti/TRWNX
 #statytis/T                     # sngr. statyti/.*R
 statytoja/D
 statytojas/D
-statmenas/BQN
 statmeniškas/BQN
 #statmenumas/D                  # yra statmenas/.*Q
 statmuo/V
@@ -70484,7 +70362,6 @@ sudarinėja/ENX
 sudarinėjo/PNX
 sudarinėti/TNX
 sudaryti/TWNZ
-sudarytoja/D
 sudarkė/YNX
 sudarkyti/TWNX
 sudarko/ENX
@@ -73579,7 +73456,6 @@ supramonina/ENX
 supramonino/PNX
 supramoninti/TNX
 supranta/ENZ
-suprantamas/BQN
 #suprantamumas/D                # yra suprantamas/.*Q
 suprasmina/ENX
 suprasmino/PNX
@@ -76537,7 +76413,6 @@ sutelkia/ENX
 sutelkti/TNX
 sutelktinis/BUN
 sutelpa/ENZ
-sutema/D
 sutemdė/YNX
 sutemdyti/TWNX
 sutemdo/ENX
@@ -78549,8 +78424,6 @@ tebesišaipo/E
 šiauduoja/ENX
 šiauduotas/BQN
 šiauduoti/TNX
-šiaulietė/DL
-šiaulietis/DL
 šiauliškė/D
 šiauliškis/D
 šiauriau
@@ -81257,9 +81130,6 @@ tauškynė/D
 #tauškumas/D                    # yra tauškus/.*Q
 tauškus/BQN
 tauškutis/D
-tauta/D
-tautietė/DL
-tautietis/DL
 tautina/ENX
 tautininkas/D
 tautininkė/D
@@ -81628,7 +81498,6 @@ terminis/BUN
 terminologas/D
 terminologė/D
 terminuoja/ENX
-terminuotas/BQN
 terminuoti/TNX
 termitas/D
 termobranduolinis/BUN
@@ -82374,7 +82243,6 @@ trakinėjo/PNX
 trakinėti/TNX
 trakino/PNX
 trakinti/TNX
-trakiškis/D
 trakninis/BUN
 traknys/D
 #traknumas/D                    # yra traknus/.*Q
@@ -82765,7 +82633,6 @@ trigonometrija/D
 trigonometrinis/BUN
 trigraižtvis/BUN
 trigrašis/D
-trigubas/BQN
 trigubėja/ENX
 trigubėjo/PNX
 trigubėti/TNX
@@ -84079,7 +83946,6 @@ universalinė/D
 universalinis/BUN
 universalizmas/D
 #universalumas/D                # yra universalus/.*Q
-universalus/BQN
 universiada/D
 universitetinis/BUN
 unksmė/D
@@ -84686,7 +84552,6 @@ uždarbiauti/TNX
 uždarbiautoja/D
 uždarbiautojas/D
 uždarbiavo/PNX
-uždarbis/D
 uždarė/YNZ
 uždarinėja/ENX
 uždarinėjo/PNX
@@ -84878,7 +84743,6 @@ užėdė/PNX
 užeidinėja/ENX
 užeidinėjo/PNX
 užeidinėti/TNX
-užeiga/D
 užeina/ENZ
 užeiti/TNZ
 užėjo/PNZ
@@ -86271,7 +86135,6 @@ užplumpinti/TNX
 užplunka/ENX
 užplūsta/ENZ
 užplūsti/TNZ
-užporyt
 užpradavo/PNX
 užpraduoja/ENX
 užpraduoti/TNX
@@ -86610,7 +86473,6 @@ užsidriekti/TNX
 užsiduoda/ENX
 užsiduoti/TNX
 užsiėmė/PNZ
-užsienietė/D
 užsigabena/ENX
 užsigabeno/PNX
 užsigabenti/TNX
@@ -87801,9 +87663,7 @@ užuolanka/D
 užuomarša/D
 užuomarštis/MI
 užuomazginis/BUN
-užuomina/D
 užuosti/TNZ
-užuot
 ūžuoti/TNX
 užuovada/D
 užuovėjinis/BUN
@@ -88512,7 +88372,6 @@ vakarinė/D
 vakaris/BUN
 vakariškas/BQN
 vakarykščiai
-vakarykščias/BQN
 vakarynė/D
 vakaroja/ENX
 vakarojo/PNX
@@ -90294,7 +90153,6 @@ vienfazis/BUN
 viengalis/BUN
 viengentė/D
 viengentis/D
-viengubas/BQN
 viengulis/BUN
 viengungė/D
 viengungiauja/ENX
@@ -90343,7 +90201,6 @@ vienluomis/BUN
 vienmatis/BUN
 vienmetis/BUN
 vienmintė/DL
-vienmintis/DL
 vienmotoris/BUN
 viennytis/BUN
 vienodėja/ENX
@@ -90462,8 +90319,6 @@ viešniauja/ENX
 viešniauti/TNX
 viešniavo/PNX
 viešpatija/D
-viešpats
-viešuma/DL
 #viešumas/D                     # yra viešas/.*Q
 viešuomenė/D
 vietaženklis/D
@@ -91091,7 +90946,6 @@ viskozinis/BUN
 #vislumas/D                     # yra vislus/.*Q
 vislus/BQN
 viso/PNX
-visokeriopas/BQN
 #visokeriopumas/D               # yra visokeriopas/.*Q
 visovė/D
 vispusis/BUN
@@ -92279,7 +92133,6 @@ tebesižaimyti/TW
 žemaitiškas/BQN
 #žemaitiškumas/D                # yra žemaitiškas/.*Q
 žemaitybė/D
-žemaitukas/D
 žemakaktis/BUN
 žemakalnis/D
 žemakilmis/BUN
