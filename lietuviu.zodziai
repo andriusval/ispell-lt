@@ -1078,8 +1078,8 @@ bendrakeleivė/D
 bendrakeleivis/D
 bendraklasė/D
 bendraklasis/D
-bendramintė/D
-bendramintis/D
+bendramintė/DL
+bendramintis/DL
 bendras/BQN
 bendratis/MI
 bendraturtė/D
@@ -2583,7 +2583,7 @@ genialus/BQN
 genijus/D
 geninis/BUN
 genys/D
-gentainis/D
+gentainis/DL
 gentis/IM
 geodezija/D
 geofizinis/BUN
@@ -5384,8 +5384,8 @@ muskatas/D
 muskatinis/BU
 muštinis/BUN
 muštynės/D
-musulmonas/D
-musulmonė/D
+musulmonas/DL
+musulmonė/DL
 musulmoniškas/BQN
 muziejininkas/D
 muziejininkė/D
@@ -5421,8 +5421,8 @@ namukas/D
 namutis/D
 naras/D
 narcizas/D
-narė/D
-narys/D
+narė/DL
+narys/DL
 narystė/D
 narkomanas/D
 narkomanė/D
@@ -8485,8 +8485,8 @@ stabdys/D
 stabilus/BQN
 stačiakampis/BUN
 stačias/BQN
-stačiatikė/D
-stačiatikis/D
+stačiatikė/DL
+stačiatikis/DL
 stacionaras/D
 stacionarus/BQN
 stadija/D
@@ -8783,10 +8783,10 @@ svetainė/D
 svetimas/BQN
 svetimybė/D
 svetimkūnis/D
-svetimšalė/D
-svetimšalis/D
-svetimtautė/D
-svetimtautis/D
+svetimšalė/DL
+svetimšalis/DL
+svetimtautė/DL
+svetimtautis/DL
 svetingas/BQN
 sviedinys/D
 šviesa/D

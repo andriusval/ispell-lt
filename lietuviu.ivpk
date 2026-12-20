@@ -4290,8 +4290,8 @@ ateidinėja/ENX
 ateidinėjo/PNX
 ateidinėti/TNX
 ateina/ENZ
-ateistas/D
-ateistė/D
+ateistas/DL
+ateistė/DL
 ateistinis/BUN
 ateistiškas/BQN
 ateiti/TNZ
@@ -7234,8 +7234,8 @@ bankininkė/D
 bantas/D
 bantė/D
 baobabas/D
-baptistas/D
-baptistė/D
+baptistas/DL
+baptistė/DL
 baptizmas/D
 #barasi/E                       # sngr. bara/.*R
 baravykauja/ENX
@@ -7710,8 +7710,8 @@ bendramatis/BUN
 bendrapavardė/D
 bendrapavardis/D
 bendras/D
-bendratautė/D
-bendratautis/D
+bendratautė/DL
+bendratautis/DL
 bendrauja/ERNX
 #bendraujasi/E                  # sngr. bendrauja/.*R
 bendrauti/TRNX
@@ -9118,8 +9118,8 @@ būdinti/TNX
 budinti/TRNX
 #budintis/T                     # sngr. budinti/.*R
 budis/MI
-budistas/D
-budistė/D
+budistas/DL
+budistė/DL
 budizmas/D
 budyklė/D
 budo/PONX
@@ -14292,8 +14292,8 @@ evakuoja/ERSX
 evakuoti/TRSX
 #evakuotis/T                    # sngr. evakuoti/.*R
 evangelija/D
-evangelikas/D
-evangelikė/D
+evangelikas/DL
+evangelikė/DL
 evangelistas/D
 evenkas/D
 evenkė/D
@@ -15670,7 +15670,7 @@ geniojo/PNX
 genioti/TNX
 #genisi/E                       # sngr. geni/.*O
 genocidas/D
-gentainė/D
+gentainė/DL
 gentinasi/R
 besigentina/E
 nesigentina/E
@@ -27900,8 +27900,8 @@ kalvienė/D
 kalvilis/D
 kalvinas/D
 kalvinė/D
-kalvinistas/D
-kalvinistė/D
+kalvinistas/DL
+kalvinistė/DL
 kalvinizmas/D
 kalviškas/BQN
 kalviukas/D
@@ -28642,8 +28642,8 @@ kata/ENX
 katafalkas/D
 kataklizmas/D
 katalepsija/D
-katalikas/D
-katalikė/D
+katalikas/DL
+katalikė/DL
 katalikybė/D
 katalizatorius/D
 katalogavo/PNX
@@ -30076,12 +30076,12 @@ kitamanė/D
 kitamanis/D
 kitapus
 kitas/D
-kitašalė/D
-kitašalis/D
-kitatautė/D
-kitatautis/D
-kitatikė/D
-kitatikis/D
+kitašalė/DL
+kitašalis/DL
+kitatautė/DL
+kitatautis/DL
+kitatikė/DL
+kitatikis/DL
 kitavo/PNX
 kitėja/ENX
 kitėjo/PNX
@@ -35274,8 +35274,8 @@ liūtė/D
 liūtena/D
 liuterė/D
 liuteris/D
-liuteronas/D
-liuteronė/D
+liuteronas/DL
+liuteronė/DL
 liuteronizmas/D
 liuteronybė/D
 liūtingas/BQN
@@ -38415,8 +38415,8 @@ naujasėdė/D
 naujasėdija/D
 naujasėdys/D
 naujasidabris/D
-naujatikė/D
-naujatikis/D
+naujatikė/DL
+naujatikis/DL
 naujažodis/D
 naujėja/ENX
 naujėjo/PNX
@@ -44843,9 +44843,9 @@ pagnybia/ENX
 pagnybo/PNX
 pagnybti/TNX
 pagoda/D
-pagonė/D
+pagonė/DL
 pagonija/D
-pagonis/D
+pagonis/DL
 pagoniškas/BQN
 pagonybė/D
 pagonystė/D
@@ -60857,8 +60857,8 @@ protėkis/D
 protektoratas/D
 protektorė/D
 protektorius/D
-protestantas/D
-protestantė/D
+protestantas/DL
+protestantė/DL
 protestantiškas/BQN
 protestantizmas/D
 protestuotoja/D
@@ -81480,8 +81480,8 @@ tėvija/D
 tėviškas/BQN
 tėviškė/D
 #tėviškumas/D                   # yra tėviškas/.*Q
-tėvynainė/D
-tėvynainis/D
+tėvynainė/DL
+tėvynainis/DL
 tėvynietė/DL
 tėvynietis/DL
 tėvynininkas/D
@@ -89948,8 +89948,8 @@ vienalytiškas/BQN
 vienaluomis/BUN
 vienamatis/BUN
 vienametis/BUN
-vienamintė/D
-vienamintis/D
+vienamintė/DL
+vienamintis/DL
 vienamotis/BUN
 vienamotoris/BUN
 vienamžis/BUN
@@ -92332,8 +92332,8 @@ tebesižentinti/T
 žiemavietė/D
 žiemažydis/BUN
 žiemė/D
-žiemietė/D
-žiemietis/D
+žiemietė/DL
+žiemietis/DL
 žiemkelis/D
 žiemmitė/D
 žiemmitys/D
