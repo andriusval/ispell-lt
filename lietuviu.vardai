@@ -21861,10 +21861,12 @@ Beninas/D
 Bermuda/D
 Bisau
 Bolivija/D
+Boneras/D
 Bosnija/D
 Botsvana/D
 Brazilija/D
 Britanija/D
+Darusalamas/D                   # Brunėjaus Darusalamas
 Brunėjus/D
 Bulgarija/D
 Burkina
@@ -21883,12 +21885,14 @@ Egiptas/D
 Ekvadoras/D
 Eritrėja/D
 Estija/D
+Esvatinis/D                     # buvęs Svazilandas
 Etiopija/D
 Falklando
 Farerai/D
 Fasas/D
 Fidžis/D
 Filipinai/D
+Folklandas/D                    # Folklandas (Malvinai)
 Futuna/D
 Gabonas/D
 Gajana/D
@@ -21908,6 +21912,12 @@ Gviana/D
 Gvinėja/D
 Haitis/D
 Hercegovina/D
+Herdas/D                        # Herdas ir Makdonaldas
+Kazachija/D                     # ir Kazachstanas
+Kirgizstanas/D                  # ir Kirgizija
+Kiurasao
+Kilingas/D                      # Kokosų (Kilingo) Salos
+Makdonaldas/D                   # Herdas ir Makdonaldas
 Hondūras/D
 Honkongas/D
 Indija/D
@@ -21978,6 +21988,7 @@ Mauritanija/D
 Meksika/D
 Mianmaras/D
 Mikelonas/D
+Mikronezija/D
 Mikronezijos
 Moldavija/D
 Monakas/D
@@ -21985,6 +21996,7 @@ Mongolija/D
 Montseratas/D
 Mozambikas/D
 Namibija/D
+Naoeras/D                       # buvęs Nauru
 Nauru
 Nepalas/D
 Nevis/D
@@ -22004,6 +22016,10 @@ Palestina/D
 Panama/D
 Papua
 Paragvajus/D
+Reunjonas/D
+Sakartvelas/D                   # ir Gruzija
+Prinsipė/D                      # San Tomė ir Prinsipė
+Sandvičas/D                     # Pietų Džordžija ir Pietų Sandvičas
 Pitkernas/D
 Pjeras/D 
 Polinezija/D
@@ -22022,12 +22038,16 @@ Samoa
 Sandvičo
 Seišeliai/D
 Sen 
+Bartelemi                       # Sen Bartelemi, nekaitoma dalis
 Senegalas/D
 Sent 
 Serbija/D
 Siera 
 Sylendas/D
 Singapūras/D
+Sint                            # Sint Eustatijus, Sint Martenas, nekaitoma dalis
+Eustatijus/D                    # Sint Eustatijus ir Saba
+Saba/D                          # Sint Eustatijus ir Saba
 Sirija/D
 Slovakija/D
 Slovėnija/D
@@ -22037,7 +22057,11 @@ Sudanas/D
 Suomija/D
 Surinamas/D
 Svalbardas/D
+Janas/D                         # Svalbardas ir Janas Majenas
+Majenas/D                       # Svalbardas ir Janas Majenas
 Svazilandas/D
+Tristanas/D                     # Šv. Elenos, Dangun Žengimo ir Tristano da Kunjos
+Kunja/D                         # Šv. Elenos, Dangun Žengimo ir Tristano da Kunjos
 Švedija/D
 Šveicarija/D
 Tadžikija/D
@@ -22063,17 +22087,147 @@ Uzbekija/D
 Vanuatu
 Vatikanas/D
 Venesuela/D
+Bolivaras/D                     # Venesuelos Bolivaro Respublika
 Vengrija/D
 Vietnamas/D
 Vinsentas/D 
 Vokietija/D
 Volisas/D 
+Futūna/D                        # Volisas ir Futūna
 Zambija/D
 Zelandija/D
 Zimbabvė/D
 
 
 # Europos valstybių sostinės ir kt. miestai
+Abudža/D
+Adis                            # Adis Abeba (Etiopija), nekaitoma dalis
+Abeba/D                         # Adis Abeba (Etiopija)
+Akra/D
+Amanas/D
+Antananaryvas/D
+Apija/D
+Asmara/D
+Astana/D
+Asunsjonas/D
+Ašchabadas/D
+Bagdadas/D
+Bamakas/D
+Bandar                          # Bandar Seri Begavanas (Brunėjus), nekaitoma dalis
+Bandžulis/D
+Bangis/D
+Bankokas/D
+Basteras/D
+Beirutas/D
+Belmopanas/D
+Biškekas/D
+Bogota/D
+Brazavilis/D
+Bridžtaunas/D
+Buenos                          # Buenos Airės (Argentina), nekaitoma dalis
+Chartumas/D
+Daka/D
+Damaskas/D
+Delis/D
+Dilis/D
+Dodoma/D
+Doha/D
+Dušanbė/D
+Džakarta/D
+Džordžtaunas/D
+Džuba/D
+Fritaunas/D
+Funafutis/D
+Gaboronas/D
+Gitega/D
+Hanojus/D
+Hararė/D
+Havana/D
+Honiara/D
+Islamabadas/D
+Jamusukras/D
+Jaundė/D
+Jeruzalė/D
+Kabulas/D
+Kampala/D
+Kanbera/D
+Karakasas/D
+Kastris/D
+Katmandu
+Keiptaunas/D
+Kigalis/D
+Kyjivas/D                       # buvęs Kijevas
+Kingstaunas/D
+Kingstonas/D
+Kinšasa/D
+Konakris/D
+Kvala                           # Kvala Lumpūras (Malaizija), nekaitoma dalis
+Librevilis/D
+Lilongvė/D
+Lima/D
+Lobamba/D
+Lomė/D
+Luanda/D
+Lumpūras/D                      # Kvala Lumpūras (Malaizija)
+Lusaka/D
+Madžūras/D
+Managva/D
+Manila/D
+Maputu
+Maseru
+Mbabanė/D
+Melekeokas/D
+Mogadišas/D
+Monrovija/D
+Montevidėjas/D
+Moronis/D
+Nairobis/D
+Nasau
+Ndžamena/D
+Neipidas/D
+Niamėjus/D
+Nuakšotas/D
+Nukualofa/D
+Otava/D
+Palikyras/D
+Paramaribas/D
+Pchenjanas/D
+Pnompenis/D
+Port                            # Port Luisas, Port Morsbis, Port of Speinas ir kt. sostinės, nekaitoma dalis
+Luisas/D                        # Port Luisas (Mauricijus)
+Morsbis/D                       # Port Morsbis (Papua Naujoji Gvinėja)
+Speinas/D                       # Port of Speinas (Trinidadas ir Tobagas)
+Prensas/D                       # Port o Prensas (Haitis)
+Praja/D
+Pretorija/D
+Rabatas/D
+Ramala/D
+Rijadas/D
+Rozo
+Chosė/D                         # San Chosė (Kosta Rika)
+Sana/D
+Santo                           # Santo Domingas (Dominikos Respublika), nekaitoma dalis
+Domingas/D                      # Santo Domingas (Dominikos Respublika)
+Džonsas/D                       # Sent Džonsas (Antigva ir Barbuda)
+Džordžas/D                      # Sent Džordžas (Grenada)
+Seulas/D
+Siudad                          # Siudad de la Pasas (Pusiaujo Gvinėja), nekaitoma dalis
+Sukrė/D
+Suva/D
+Džajavardanapura                # Šri Džajavardanapura Kotė (Šri Lanka), nekaitoma dalis
+Kotė/D                          # Šri Džajavardanapura Kotė (Šri Lanka)
+Taškentas/D
+Tegusigalpa/D
+Teheranas/D
+Avivas/D                        # Tel Avivas (Izraelis)
+Timpu
+Tokijas/D
+Tomė/D                          # San Tomė (San Tomė ir Prinsipė)
+Tarava/D                        # Pietų Tarava (Kiribatis)
+Salamas/D                       # Dar es Salamas (Tanzanija)
+Seri                            # Bandar Seri Begavanas (Brunėjus), nekaitoma dalis
+Begavanas/D                     # Bandar Seri Begavanas (Brunėjus)
+Dabis/D                         # Abu Dabis (Jungtiniai Arabų Emyratai)
 Amsterdamas/D
 Ankara/D
 Atėnai/D
@@ -22112,10 +22266,18 @@ Stokholmas/D
 Talinas/D
 Tbilisis/D
 Tirana/D
+Tripolis/D
+Uagadugu
+Ulan                            # Ulan Batoras (Mongolija), nekaitoma dalis
+Batoras/D                       # Ulan Batoras (Mongolija)
 Vaducas/D
 Valeta/D
 Varšuva/D
+Vašingtonas/D
+Velingtonas/D
 Viena/D
+Vientianas/D
 Vilnius/D
+Vindhukas/D
 Zagrebas/D
 
