@@ -206,6 +206,15 @@ def key(c):
     return frozenset((e.partition("/")[0], frozenset(e.partition("/")[2])) for e in c)
 
 
+# Šių žymių neturintis įrašas su D yra daiktavardis.
+NOT_NOUN = set("BQUTPYEHCRWOXSZ")
+
+
+def neg_flag(fl):
+    # Daiktavardžiui L duoda tik ne-, nes nebe- su daiktavardžiais rašoma atskirai (rašybos taisyklės, 5.2.7 p.).
+    return "L" if "D" in fl and not set(fl) & NOT_NOUN else "N"
+
+
 def transfer(analog, entries, lemma):
     # Analogo šaknį keičiame kandidato šaknimi, o galūnes ir žymes paliekame, todėl perkeliama visa įrašų šeima.
     n = common_suffix(analog, lemma)
@@ -216,6 +225,9 @@ def transfer(analog, entries, lemma):
         # Mažąja raide rašomai lemai tikrinio vardo įrašas netinka, nes jis kuria tik didžiąja raide rašomas formas.
         if not h.startswith(a_root) or (h[:1].isupper() and not lemma[:1].isupper()):
             return None
+        # Senas daiktavardžio analogas dar gali turėti N, todėl kandidatui ją keičiame į L.
+        if "N" in fl and neg_flag(fl) == "L":
+            fl = fl.replace("N", "L")
         out.append(c_root + h[len(a_root):] + ("/" + fl if fl else ""))
     return tuple(sorted(out))
 
@@ -270,11 +282,11 @@ def toggle_n(c):
         h, _, fl = e.partition("/")
         if not fl or not set(fl) & set("BDQU"):
             out.append(e)
-        elif "N" in fl:
-            rest = fl.replace("N", "")
+        elif set(fl) & set("NL"):
+            rest = fl.replace("N", "").replace("L", "")
             out.append(h + ("/" + rest if rest else ""))
         else:
-            out.append(h + "/" + fl + "N")
+            out.append(h + "/" + fl + neg_flag(fl))
     out = tuple(sorted(out))
     return out if out != c else None
 
@@ -642,7 +654,7 @@ def score_all(src, lemmas, aff, corpora, exclude_self=False, extra=None, lemma_f
             ws = {w: weight(w, lem, heads, in_dml) for w in fs}
             att = sum(ws.values())
             # Būdvardžiui ir veiksmažodžiui šaltinių priešdėlinės formos yra įrodymas; daiktavardžiui jos tik neutralios, nes ne- daiktavardžiai reti.
-            adj = not all(set(e.partition("/")[2]) <= set("DN") for e in c)
+            adj = not all(set(e.partition("/")[2]) <= set("DNL") for e in c)
             src_ok = sum(1 for w in fs if not ws[w] and own_lemma(sst.get(w, ()), heads, separate=separate))
             norm = src_ok if adj else sum(1 for w in fs if not ws[w] and own_lemma(sst.get(w, ()), heads, pfx={""}))
             empty = len(fs) - att - src_ok
