@@ -1332,7 +1332,10 @@ apginti/TNX
 apgintis/MI
 apgirdė/YNX
 apgirdyti/TWNX
+apgirdo/PNX
 apgirdo/ENX
+apgirsta/ENX
+apgirsti/TNX
 apgižo/PNX
 apgižti/TNX
 apgydė/YNX
@@ -3539,6 +3542,9 @@ aptamsta/ENX
 aptamsti/TNX
 aptarė/PNX
 aptaria/ENX
+aptarinėja/ENX
+aptarinėjo/PNX
+aptarinėti/TNX
 aptarnauja/ENX
 aptarnauti/TNX
 aptarnavo/PNX
@@ -8542,8 +8548,6 @@ nesibodi/E
 nebesibodi/E
 tesibodi/E
 tebesibodi/E
-bodo/O
-#bodosi/P                       # sngr. bodo/O
 bodus/BQN
 bogina/ERNX
 #boginasi/E                     # sngr. bogina/.*R
@@ -8585,10 +8589,6 @@ bombonešis/D
 boras/D
 bortinis/BUN
 boružė/D
-bosta/R
-#bostasi/E                      # sngr. bosta/R
-bosti/R
-#bostis/T                       # sngr. bosti/R
 bostonas/D
 botagavo/PNX
 botaguoja/ENX
@@ -9940,9 +9940,6 @@ tebesičiaupyti/TW
 čimčiakas/D
 činčiberas/D
 #čink
-činksėjo/PNX
-činksėti/TNX
-činksi/ENX
 činkšėjo/PNX
 činkšėti/TNX
 činkši/ENX
@@ -12446,9 +12443,6 @@ drėgnuma/D
 drėgnuoja/ENX
 drėgnuolė/D
 drėgnuoti/TNX
-drėgo/PNX
-drėgsta/ENX
-drėgti/TNX
 dreifas/D
 dreifavo/PNX
 dreifuoja/ENX
@@ -45906,8 +45900,6 @@ palabina/ENX
 palabino/PNX
 palabinti/TNX
 paladis/D
-palaidavo/O
-#palaidavosi/P                  # sngr. palaidavo/O
 palaidinis/BUN
 palaidinis/D
 palaidinys/D
@@ -45918,10 +45910,6 @@ palaidoti/TNX
 #palaidumas/D                   # yra palaidas/.*Q
 palaidūnas/D
 palaidūnė/D
-palaiduoja/R
-#palaiduojasi/E                 # sngr. palaiduoja/R
-palaiduoti/R
-#palaiduotis/T                  # sngr. palaiduoti/R
 palaigė/YNX
 palaigyti/TWNX
 palaigo/ENX
@@ -60305,6 +60293,9 @@ pritapo/PNX
 pritapti/TNX
 pritarė/PNZ
 pritaria/ENZ
+pritarinėja/ENX
+pritarinėjo/PNX
+pritarinėti/TNX
 pritarkavo/PNX
 pritarkuoja/ENX
 pritarkuoti/TNX
