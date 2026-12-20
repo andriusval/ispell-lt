@@ -68,7 +68,6 @@ kitoks/C
 pati/D
 ta/C
 šita/C
-ana/C
 katra/C
 kažkatra/C
 kita/C
@@ -101,7 +100,7 @@ kiekvienas/B
 tūlas/B
 manas/B
 tavas/B
-savas/B
+savas/BN
 tamsta/D
 abejos/D
 abiejose
@@ -648,10 +647,9 @@ ant
 atseit
 aukščiau
 be
-dėka
+dėka/D
 dėl
 dėlei
-greta
 iš
 link
 netoli
@@ -707,7 +705,7 @@ už
 ai
 oi
 et
-deja
+deja/D
 ech
 mat
 dar
@@ -723,7 +721,7 @@ net
 netgi
 nagi
 vien
-ana
+ana/C
 antai
 štai
 šit
@@ -760,7 +758,7 @@ kaipgi
 regis
 
 # skaitvardžiai
-vienas/B
+vienas/BQ
 vieneri/H
 du
 dvi
@@ -901,8 +899,8 @@ penkiasdešimttūkstantas/H
 septyniasdešimttūkstantas/H
 aštuoniasdešimttūkstantas/H
 devyniasdešimttūkstantas/H
-milijoninis/BU
-milijardinis/BU
+milijoninis/BUN
+milijardinis/BUN
 trise
 keturiese
 penkiese
@@ -913,7 +911,6 @@ devyniese
 
 keleri/H
 keletą
-keletas
 keleto
 keletu
 keli/H
@@ -1147,7 +1144,6 @@ dirbantysis
 # kairys, -ė ir dešinys, -ė čia yra būdvardžiai: D kuria jų formas, o N tinka, nes nebe- su būdvardžiais rašoma kartu.
 kairus/BQN 
 kairys/DN
-kairė/DN
 kairįjį/N
 kairysis/N
 
@@ -1155,7 +1151,6 @@ dešinas/BN
 dešinesnis/BWN
 dešiniausias/BN
 dešinys/DN
-dešinė/DN
 dešiniųjų/N
 dešinįjį/N
 dešiniausiąjį/N
@@ -1276,7 +1271,6 @@ prieinamas/BQN
 sukalbamas/BQN
 suprantamas/BQN
 teigiamas/BQN
-įmanomas/BQN
 įtikimas/BQN
 įtikinamas/BQN
 žinomas/BQN
