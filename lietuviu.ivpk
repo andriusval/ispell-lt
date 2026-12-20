@@ -1,6 +1,6 @@
 abažūras/D
-abchazas/D
-abchazė/D
+abchazas/DL
+abchazė/DL
 abėcėliškas/BQN
 abejaip
 #abejingumas/D                  # yra abejingas/.*Q
@@ -53,11 +53,11 @@ acetatas/D
 acetatinis/BUN
 acetilenas/D
 acetonas/D
-achajas/D
-achajė/D
+achajas/DL
+achajė/DL
 achromatinis/BUN
-actekas/D
-actekė/D
+actekas/DL
+actekė/DL
 actinė/D
 adaptacija/D
 adaptavo/PONX
@@ -108,8 +108,8 @@ aerostatas/D
 aerošvyturys/D
 aerozolis/D
 afektas/D
-afganas/D
-afganė/D
+afganas/DL
+afganė/DL
 afišavo/PNX
 afišuoja/ENX
 afišuoti/TNX
@@ -381,8 +381,8 @@ akmengrąžtis/D
 akmeningas/BQN
 akmeninis/BUN
 akmeniškas/BQN
-akmeniškė/D
-akmeniškis/D
+akmeniškė/DL
+akmeniškis/DL
 akmenynas/D
 akmenynė/D
 akmenkalė/D
@@ -458,7 +458,7 @@ alavijas/D
 alavo/PNX
 alavuoja/ENX
 alavuoti/TNX
-albanė/D
+albanė/DL
 albatrosas/D
 albinizmas/D
 albinosas/D
@@ -501,8 +501,8 @@ alioti/TNX
 aliteracija/D
 aliuminis/D
 aliuzija/D
-alytietė/D
-alytietis/D
+alytietė/DL
+alytietis/DL
 alyvavo/PNX
 alyvuoja/ENX
 alyvuoti/TNX
@@ -541,8 +541,8 @@ alpuliuoti/TNX
 alpulys/D
 alpus/BQN
 alsas/D
-alsėdiškė/D
-alsėdiškis/D
+alsėdiškė/DL
+alsėdiškis/DL
 alsina/ERNX
 #alsinasi/E                     # sngr. alsina/.*R
 alsino/PONX
@@ -602,8 +602,8 @@ ambulatorija/D
 ameba/D
 amen
 americis/D
-amerikonas/D
-amerikonė/D
+amerikonas/DL
+amerikonė/DL
 amerikonėja/ENX
 amerikonėjo/PNX
 amerikonėti/TNX
@@ -715,7 +715,7 @@ aniek
 anilinas/D
 animizmas/D
 aniužė/D
-anykštietis/D
+anykštietis/DL
 anyžius/D
 anketavo/PNX
 anketuoja/ENX
@@ -3872,7 +3872,7 @@ apžvalgus/BQN
 apžvelgė/PNX
 apžvelgia/ENX
 apžvelgti/TNX
-arabė/D
+arabė/DL
 arabeska/D
 aranžavo/PNX
 aranžuoja/ENX
@@ -3939,10 +3939,10 @@ arinėjo/PONX
 #arinėjosi/P                    # sngr. arinėjo/.*O
 arinėti/TRNX
 #arinėtis/T                     # sngr. arinėti/.*R
-ariogalietė/D
-ariogalietis/D
-ariogališkė/D
-ariogališkis/D
+ariogalietė/DL
+ariogalietis/DL
+ariogališkė/DL
+ariogališkis/DL
 aristokratas/D
 aristokratė/D
 aristokratija/D
@@ -6720,8 +6720,8 @@ avižuolė/D
 avocetė/D
 avukas/D
 azalija/D
-azijietė/D
-azijietis/D
+azijietė/DL
+azijietis/DL
 azotas/D
 ąžuolynė/D
 ažūras/D
@@ -7072,7 +7072,7 @@ baltaveidis/BUN
 baltavo/PNX
 baltažiedė/D
 baltažiedis/BUD
-baltė/D
+baltė/DL
 balteglė/D
 baltėja/ENX
 baltėjo/PNX
@@ -7361,7 +7361,7 @@ basčiojo/PNX
 basčioti/TNX
 basė/D
 basius/D
-baskė/D
+baskė/DL
 basligalis/D
 baslys/D
 basnirčia
@@ -7397,8 +7397,8 @@ bastūnas/D
 bastūnė/D
 bastutis/D
 basutė/D
-baškiras/D
-baškirė/D
+baškiras/DL
+baškirė/DL
 batika/D
 batiskafas/D
 batistas/D
@@ -7476,8 +7476,8 @@ baugštus/BQN
 #baugumas/D                     # yra baugus/.*Q
 bausti/TRNX
 #baustis/T                      # sngr. bausti/.*R
-bavaras/D
-bavarė/D
+bavaras/DL
+bavarė/DL
 bazaltas/D
 bazavosi/O
 besibazavo/P
@@ -7536,7 +7536,7 @@ bedokumentis/BUN
 bėdoti/TRNX
 #bėdotis/T                      # sngr. bėdoti/.*R
 bedruskis/BUN
-beduinė/D
+beduinė/DL
 bėdulė/D
 bėdulis/D
 bedūmis/BUN
@@ -7738,8 +7738,8 @@ bendrybė/D
 bendrystė/D
 #bendrumas/D                    # yra bendras/.*Q
 bendruomeninis/BUN
-bengalas/D
-bengalė/D
+bengalas/DL
+bengalė/DL
 benzinas/D
 benzinuotas/BQN
 benzinvežis/D
@@ -7775,8 +7775,8 @@ bėras/BQN
 beraštė/D
 beraštis/BUN
 beraštis/D
-berberas/D
-berberė/D
+berberas/DL
+berberė/DL
 bėrė/D
 bėrė/PRNX
 beregint
@@ -8070,8 +8070,8 @@ biro/PNX
 birsnoja/ENX
 birsnojo/PNX
 birsnoti/TNX
-birštoniškė/D
-birštoniškis/D
+birštoniškė/DL
+birštoniškis/DL
 birti/TNX
 birulė/D
 #birumas/D                      # yra birus/.*Q
@@ -8092,11 +8092,12 @@ birzgino/PNX
 birzginti/TNX
 birzgynė/D
 biržė/D
-biržėnas/D
+biržėnas/DL
+biržėnė/DL
 biržija/ENX
 biržijo/PNX
-biržiškė/D
-biržiškis/D
+biržiškė/DL
+biržiškis/DL
 biržyti/TWNX
 biržytoja/D
 biržytojas/D
@@ -8799,8 +8800,8 @@ brėkštelėti/TNX
 brenda/ERNXacedihlu
 #brendasi/E                     # sngr. brenda/.*R
 brėtlingis/D
-bretonas/D
-bretonė/D
+bretonas/DL
+bretonė/DL
 brevijorius/D
 brezentas/D
 brėžė/PRNX
@@ -9359,8 +9360,8 @@ buržuazija/D
 buržuazinis/BUN
 busti/TRNX
 #bustis/T                       # sngr. busti/.*R
-bušmėnas/D
-bušmėnė/D
+bušmėnas/DL
+bušmėnė/DL
 butaforas/D
 butaforė/D
 butaforija/D
@@ -9502,8 +9503,8 @@ ceris/D
 cerkvė/D
 cezis/D
 cezūra/D
-chakasas/D
-chakasė/D
+chakasas/DL
+chakasė/DL
 chaldėjas/D
 chaldėjė/D
 chamas/D
@@ -9516,8 +9517,8 @@ chaotiškas/BQN
 #chaotiškumas/D                 # yra chaotiškas/.*Q
 charakteringas/BQN
 #charakteringumas/D             # yra charakteringas/.*Q
-chazaras/D
-chazarė/D
+chazaras/DL
+chazarė/DL
 chekas/D
 chemikas/D
 chemikė/D
@@ -9743,7 +9744,7 @@ cvingtelėti/TNX
 čardašas/D
 čarlstonas/D
 čeburekas/D
-čekė/D
+čekė/DL
 čeksėjo/PNX
 čeksena/ENX
 čekseno/PNX
@@ -10219,8 +10220,8 @@ tebesičiulpsto/E
 čiuška/ENX
 čiuškėjo/PNX
 čiuškėti/TNX
-čiuvašas/D
-čiuvašė/D
+čiuvašas/DL
+čiuvašė/DL
 čiuža/ENX
 čiūžauja/ENX
 čiūžauti/TNX
@@ -11679,8 +11680,8 @@ nesidievažyti/TW
 nebesidievažyti/TW
 tesidievažyti/TW
 tebesidievažyti/TW
-dieveniškietė/D
-dieveniškietis/D
+dieveniškietė/DL
+dieveniškietis/DL
 dieveris/MI
 dievina/ENX
 dievino/PNX
@@ -12169,8 +12170,8 @@ donžuanas/D
 dora/D
 dorėja/ENX
 dorėjo/PNX
-dorėnas/D
-dorėnė/D
+dorėnas/DL
+dorėnė/DL
 dorėti/TNX
 dorina/ENX
 doringas/BQN
@@ -12197,8 +12198,10 @@ dorovinti/TNX
 #dorumas/D                      # yra doras/.*Q
 doruoju
 #dosnumas/D                     # yra dosnus/.*Q
-dotnuvietis/D
-dotnuviškis/D
+dotnuvietė/DL
+dotnuvietis/DL
+dotnuviškė/DL
+dotnuviškis/DL
 dovanas/BQN
 dovaninis/BUN
 dovanom
@@ -12785,8 +12788,8 @@ druskingas/BQN
 #druskingumas/D                 # yra druskingas/.*Q
 druskininkas/D
 druskininkė/D
-druskininkietė/D
-druskininkietis/D
+druskininkietė/DL
+druskininkietis/DL
 druskinis/BUN
 druskius/D
 druskynas/D
@@ -12830,8 +12833,8 @@ dualizmas/D
 duba/D
 dubė/D
 dubeltas/D
-dubingiškė/D
-dubingiškis/D
+dubingiškė/DL
+dubingiškis/DL
 dublerė/D
 dubleris/D
 dubletas/D
@@ -13262,8 +13265,8 @@ dusas/D
 dūsėjo/PNX
 dusena/D
 dūsėti/TNX
-dusetiškė/D
-dusetiškis/D
+dusetiškė/DL
+dusetiškis/DL
 dūsi/ENX
 dusia/D
 dusina/ENX
@@ -13613,9 +13616,9 @@ dziudo
 dzyravo/PNX
 dzyruoja/ENX
 dzyruoti/TNX
-dzūkas/D
+dzūkas/DL
 dzūkavo/PNX
-dzūkė/D
+dzūkė/DL
 dzūkėja/ENX
 dzūkėjo/PNX
 dzūkėti/TNX
@@ -13863,8 +13866,8 @@ eisena/D
 eislus/BQN
 eismininkas/D
 eismininkė/D
-eišiškietė/D
-eišiškietis/D
+eišiškietė/DL
+eišiškietis/DL
 eižėja/ENX
 eižėjo/PNX
 eižena/D
@@ -14217,8 +14220,8 @@ eskadronas/D
 eskalacija/D
 eskalatorius/D
 eskalopas/D
-eskimas/D
-eskimė/D
+eskimas/DL
+eskimė/DL
 eskizas/D
 eskortas/D
 eskortavo/PNX
@@ -14262,8 +14265,8 @@ etimologizavo/PNX
 etimologizuoja/ENX
 etimologizuoti/TNX
 etinis/BUN
-etiopas/D
-etiopė/D
+etiopas/DL
+etiopė/DL
 etiškas/BQN
 etiudas/D
 etiudinė/D
@@ -14273,8 +14276,8 @@ etnografas/D
 etnografė/D
 etnografija/D
 etnografinis/BUN
-etruskas/D
-etruskė/D
+etruskas/DL
+etruskė/DL
 eucharistija/D
 eufemizmas/D
 eufonija/D
@@ -14494,8 +14497,8 @@ finansuoja/ENX
 finansuoti/TNX
 finansuotoja/D
 finansuotojas/D
-finas/D
-finė/D
+finas/DL
+finė/DL
 finišavo/PNX
 finišuoja/ENX
 finišuoti/TNX
@@ -14514,8 +14517,8 @@ fizionomija/D
 fizioterapija/D
 fizkultūra/D
 flagmanas/D
-flamandas/D
-flamandė/D
+flamandas/DL
+flamandė/DL
 flamingas/D
 flanelė/D
 flanelinis/BUN
@@ -14605,7 +14608,7 @@ frakas/D
 frakcininkas/D
 frakcininkė/D
 francis/D
-frankė/D
+frankė/DL
 frantas/D
 frazeologija/D
 frazeologizmas/D
@@ -14933,8 +14936,8 @@ galicizmas/D
 galimas/BQN
 #galimumas/D                    # yra galimas/.*Q
 galinčius/D
-galindas/D
-galindė/D
+galindas/DL
+galindė/DL
 #galingumas/D                   # yra galingas/.*Q
 galininkinis/BUN
 galionas/D
@@ -15205,8 +15208,8 @@ gargždėjo/PNX
 gargždenis/D
 gargždesys/D
 gargždėti/TNX
-gargždiškė/D
-gargždiškis/D
+gargždiškė/DL
+gargždiškis/DL
 gargždynas/D
 #gargždumas/D                   # yra gargždus/.*Q
 gargžduotas/BQN
@@ -15771,8 +15774,8 @@ gerklėti/TNX
 gerklinė/D
 gerklingas/BQN
 gerklinis/BUN
-germanas/D
-germanė/D
+germanas/DL
+germanė/DL
 germanis/D
 germanistas/D
 germanistė/D
@@ -16781,8 +16784,8 @@ gorila/D
 goslus/BQN
 goštautas/D
 goštautinis/BUN
-gotas/D
-gotė/D
+gotas/DL
+gotė/DL
 gotika/D
 gotiškas/BQN
 goža/D
@@ -16872,7 +16875,7 @@ graibsto/ERSXacbedfihkjmnqprwv
 graibštas/D
 #graibštumas/D                  # yra graibštus/.*Q
 graibštus/BQN
-graikė/D
+graikė/DL
 graikinis/BUN
 #graikštumas/D                  # yra graikštus/.*Q
 graikštus/BQN
@@ -17659,7 +17662,7 @@ gruzdino/PNX
 gruzdinti/TNX
 #gruzdumas/D                    # yra gruzdus/.*Q
 gruzdus/BQN
-gruzinė/D
+gruzinė/DL
 gruzti/TNXaf
 gružas/D
 gružė/D
@@ -17713,7 +17716,8 @@ gubti/TNX
 gūburiuotas/BQN
 gūburys/D
 gūdas/D
-gudė/D
+gudas/DL
+gudė/DL
 gudina/ERNX
 #gudinasi/E                     # sngr. gudina/.*R
 gudino/PONX
@@ -18146,7 +18150,7 @@ harpūnas/D
 hašišas/D
 haubica/D
 hebraistika/D
-hebrajė/D
+hebrajė/DL
 hedonizmas/D
 hegemonija/D
 hegzametras/D
@@ -18185,8 +18189,8 @@ herojiškas/BQN
 #herojiškumas/D                 # yra herojiškas/.*Q
 heroldas/D
 hetera/D
-hetitas/D
-hetitė/D
+hetitas/DL
+hetitė/DL
 hiacintas/D
 hiatas/D
 hibridinis/BUN
@@ -18260,8 +18264,8 @@ humanizuoti/TNX
 humoreska/D
 humoristika/D
 humusas/D
-hunas/D
-hunė/D
+hunas/DL
+hunė/DL
 husaras/D
 įaistrina/ENX
 įaistrino/PNX
@@ -18810,10 +18814,10 @@ ievynė/D
 įglūdina/ENX
 įglūdino/PNX
 įglūdinti/TNX
-ignalinietė/D
-ignalinietis/D
-ignaliniškė/D
-ignaliniškis/D
+ignalinietė/DL
+ignalinietis/DL
+ignaliniškė/DL
+ignaliniškis/DL
 įgnyba/ENX
 įgnybo/PNX
 įgnybti/TNX
@@ -19618,8 +19622,8 @@ imunus/BQN
 įnartino/PNX
 įnartinti/TNX
 indauja/D
-indė/D
-indėnė/D
+indė/DL
+indėnė/DL
 indeterminizmas/D
 indėvė/D
 indiferentas/D
@@ -19640,10 +19644,10 @@ individualybė/D
 indoeuropeistas/D
 indoeuropeistė/D
 indoeuropeistika/D
-indoiranėnas/D
-indoiranėnė/D
-indonezietė/D
-indonezietis/D
+indoiranėnas/DL
+indoiranėnė/DL
+indonezietė/DL
+indonezietis/DL
 indukavo/PNX
 indukcija/D
 indukcinis/BUN
@@ -19727,13 +19731,13 @@ injekcija/D
 injekuoja/ENX
 injekuoti/TNX
 inkaras/D
-inkas/D
+inkas/DL
 inkasatorė/D
 inkasatorius/D
 inkasavo/PNX
 inkasuoja/ENX
 inkasuoti/TNX
-inkė/D
+inkė/DL
 inkilas/D
 inkognito
 inkorporacija/D
@@ -19966,10 +19970,10 @@ iracionalus/BQN
 įraižyti/TWNX
 įraižo/ENX
 įrajis/D
-iranėnas/D
-iranėnė/D
-iranietė/D
-iranietis/D
+iranėnas/DL
+iranėnė/DL
+iranietė/DL
+iranietis/DL
 įrankininkas/D
 įrankininkė/D
 įrankinis/BUN
@@ -20989,7 +20993,7 @@ irzus/BQN
 įskvirbina/ENX
 įskvirbino/PNX
 įskvirbinti/TNX
-islandė/D
+islandė/DL
 įslaptina/ENX
 įslaptino/PNX
 įslaptinti/TNX
@@ -21051,7 +21055,7 @@ islandė/D
 įsotina/ENX
 įsotino/PNX
 įsotinti/TNX
-ispanė/D
+ispanė/DL
 įspauda/D
 įspaudavo/PNX
 įspauduoja/ENX
@@ -26482,7 +26486,7 @@ išžudo/ENX
 įtaiso/ENX
 #įtakingumas/D                  # yra įtakingas/.*Q
 įtakus/BQN
-italė/D
+italė/DL
 italikas/D
 italikė/D
 įtalpa/D
@@ -26741,8 +26745,8 @@ izoliuoja/ERSX
 izoliuoti/TRSX
 #izoliuotis/T                   # sngr. izoliuoti/.*R
 izotopas/D
-izraelitas/D
-izraelitė/D
+izraelitas/DL
+izraelitė/DL
 įžaboja/ENX
 įžabojo/PNX
 įžaboti/TNX
@@ -26882,12 +26886,12 @@ jachtininkė/D
 jachtklubas/D
 jacintas/D
 jaguaras/D
-jakutas/D
-jakutė/D
+jakutas/DL
+jakutė/DL
 jambas/D
 jankė/D
 jankis/D
-japonė/D
+japonė/DL
 jardas/D
 jarovizacija/D
 jarovizavo/PNX
@@ -27019,8 +27023,8 @@ jėgingas/BQN
 jėgomatis/D
 jerubė/D
 jidiš
-jiezniškė/D
-jiezniškis/D
+jiezniškė/DL
+jiezniškis/DL
 jodė/YNX
 jodė/PRSX
 #jodėsi/P                       # sngr. jodė/.*R
@@ -27053,15 +27057,15 @@ jojo/PNX
 jokeris/D
 jokūbinė/D
 jonas/D
-jonavietė/D
-jonavietis/D
-jonaviškė/D
-jonaviškis/D
+jonavietė/DL
+jonavietis/DL
+jonaviškė/DL
+jonaviškis/DL
 jonažolė/D
 jonėnas/D
 jonėnė/D
-joniškietė/D
-joniškietis/D
+joniškietė/DL
+joniškietis/DL
 jonizavo/PNX
 jonizuoja/ENX
 jonizuoti/TNX
@@ -27350,10 +27354,10 @@ juozažolė/D
 juozganas/BQN
 jūrasmiltė/D
 jūravo/PNX
-jurbarkietė/D
-jurbarkietis/D
-jurbarkiškė/D
-jurbarkiškis/D
+jurbarkietė/DL
+jurbarkietis/DL
+jurbarkiškė/DL
+jurbarkiškis/DL
 jūreivė/D
 jūreivis/D
 jūreiviškas/BQN
@@ -27614,10 +27618,10 @@ kaišeklis/D
 kaišena/D
 #kaišėsi/Y                      # sngr. kaišė/.*O
 kaišia/ENX
-kaišiadorietė/D
-kaišiadorietis/D
-kaišiadoriškė/D
-kaišiadoriškis/D
+kaišiadorietė/DL
+kaišiadorietis/DL
+kaišiadoriškė/DL
+kaišiadoriškis/DL
 kaišinėja/ENX
 kaišinėjo/PNX
 kaišinėti/TNX
@@ -27832,8 +27836,8 @@ kalkuliuoja/ENX
 kalkuliuoti/TNX
 kalkuliuotoja/D
 kalkuliuotojas/D
-kalmukas/D
-kalmukė/D
+kalmukas/DL
+kalmukė/DL
 kalnagūbris/D
 kalnakasė/D
 kalnakasyba/D
@@ -27845,8 +27849,8 @@ kalnasargis/D
 kalnatundrė/D
 kalnavertys/D
 kalnėliau
-kalnėnas/D
-kalnėnė/D
+kalnėnas/DL
+kalnėnė/DL
 kalningas/BQN
 kalninis/BUN
 kalniškė/D
@@ -27905,8 +27909,8 @@ kalvynas/D
 kalvystė/D
 kalvus/BQN
 kam
-kamajiškė/D
-kamajiškis/D
+kamajiškė/DL
+kamajiškis/DL
 kamanė/D
 kamanoja/ERNX
 #kamanojasi/E                   # sngr. kamanoja/.*R
@@ -28229,12 +28233,12 @@ kapvietė/D
 kar
 kąra/ENXcedfloqprtvx
 karabinas/D
-karačiajas/D
-karačiajė/D
-karaimas/D
-karaimė/D
-karakalpakas/D
-karakalpakė/D
+karačiajas/DL
+karačiajė/DL
+karaimas/DL
+karaimė/DL
+karakalpakas/DL
+karakalpakė/DL
 karakulinis/BUN
 karakulis/D
 karalaitė/D
@@ -28284,8 +28288,8 @@ kareiviauti/TNX
 kareiviavo/PNX
 kareivystė/D
 karėjo/PNX
-karelas/D
-karelė/D
+karelas/DL
+karelė/DL
 karetaitė/D
 karėti/TNX
 kargė/YNX
@@ -28632,8 +28636,8 @@ kaštonas/D
 kaštoninis/BUN
 kaštuoja/ENX
 kaštuoti/TNX
-kašubas/D
-kašubė/D
+kašubas/DL
+kašubė/DL
 kata/ENX
 katafalkas/D
 kataklizmas/D
@@ -28645,7 +28649,7 @@ katalizatorius/D
 katalogavo/PNX
 kataloguoja/ENX
 kataloguoti/TNX
-katalonė/D
+katalonė/DL
 katapulta/D
 katapultavo/PONX
 #katapultavosi/P                # sngr. katapultavo/.*O
@@ -28761,8 +28765,8 @@ kaulytojas/D
 kauna/ERNX
 kauna/ERSX
 #kaunasi/E                      # sngr. kauna/.*R
-kauniškė/D
-kauniškis/D
+kauniškė/DL
+kauniškis/DL
 kaupavietė/D
 kaupavo/PNX
 #kaupėsi/P                      # sngr. kaupė/.*R
@@ -28822,17 +28826,17 @@ kavalerija/D
 kavaleristas/D
 kavamalė/D
 kavamedis/D
-kavarskietė/D
-kavarskietis/D
+kavarskietė/DL
+kavarskietis/DL
 kaverna/D
 kavinis/BUN
 kavinis/D
-kazachas/D
-kazachė/D
+kazachas/DL
+kazachė/DL
 kazeinas/D
 kazematas/D
 kazlėkas/D
-kazokas/D
+kazokas/DL
 kazuistika/D
 kazuistinis/BUN
 kazuistiškas/BQN
@@ -28925,11 +28929,11 @@ kėbždino/POSX
 kėbždinti/TRSX
 #kėbždintis/T                   # sngr. kėbždinti/.*R
 kečia/ENX
-kečujas/D
-kečujė/D
+kečujas/DL
+kečujė/DL
 keda/ENX
-kėdainietė/D
-kėdainiškė/D
+kėdainietė/DL
+kėdainiškė/DL
 kedėjo/PNX
 kedena/ENX
 kedenė/D
@@ -29073,8 +29077,8 @@ kelmavo/POSX
 #kelmavosi/P                    # sngr. kelmavo/.*O
 kelminis/BUN
 kelmiškas/BQN
-kelmiškė/D
-kelmiškis/D
+kelmiškė/DL
+kelmiškis/DL
 kelmynas/D
 kelmynė/D
 kelmokšnis/D
@@ -29097,7 +29101,7 @@ kelninis/BUN
 kelrodis/BUN
 kelrodis/D
 keltas/BQN
-keltė/D
+keltė/DL
 keltininkas/D
 keltininkė/D
 keltis/D
@@ -29296,8 +29300,8 @@ keriogždinti/TNX
 #kerisi/E                       # sngr. keri/.*O
 kerynas/D
 kerynė/D
-kernaviškė/D
-kernaviškis/D
+kernaviškė/DL
+kernaviškis/DL
 kernezas/D
 kernoja/ENX
 kernojo/PNX
@@ -29824,7 +29828,7 @@ kimulys/D
 kimus/BQN
 #kina/D                         # ??
 kinda/ENX
-kinė/D
+kinė/DL
 kinematika/D
 kinematografas/D
 kinematografija/D
@@ -29872,8 +29876,8 @@ kinotyrininkas/D
 kinotyrininkė/D
 kinrožė/D
 #kintamumas/D                   # yra kintamas/.*Q
-kintiškė/D
-kintiškis/D
+kintiškė/DL
+kintiškis/DL
 kinvarpa/D
 kinžalas/D
 kioglina/ENX
@@ -29927,8 +29931,8 @@ kirdyti/TRWSXacbedgfihkjmlonqpsrutwvx
 kirdo/ERSXacbedgfihkjmlonqpsrutwvx
 kirdo/PNX
 #kirdosi/E                      # sngr. kirdo/.*R
-kirgizas/D
-kirgizė/D
+kirgizas/DL
+kirgizė/DL
 kirkauja/ENX
 kirkauti/TNX
 kirkavo/PNX
@@ -30181,10 +30185,10 @@ kivykščioja/ENX
 kivykščiojo/PNX
 kivykščioti/TNX
 kybaravo/PNX
-kybartietė/D
-kybartietis/D
-kybartiškė/D
-kybartiškis/D
+kybartietė/DL
+kybartietis/DL
+kybartiškė/DL
+kybartiškis/DL
 kybaruoja/ENX
 kybaruoti/TNX
 kybo/ENX
@@ -31941,8 +31945,8 @@ kraitinis/BUN
 kraitis/D
 #kraityti/TWNX
 kraitkubilis/D
-krakiškė/D
-krakiškis/D
+krakiškė/DL
+krakiškis/DL
 krakmolas/D
 krakmolija/ENX
 krakmolijo/PNX
@@ -32153,8 +32157,8 @@ krauti/TRNX
 krautuvas/D
 krautuvininkas/D
 krautuvininkė/D
-kražiškė/D
-kražiškis/D
+kražiškė/DL
+kražiškis/DL
 krebžda/ENX
 krebždėjo/PNX
 krebždena/ENX
@@ -32360,8 +32364,8 @@ kretenti/TNX
 kretėti/TNX
 krėtiklis/D
 kretilas/D
-kretingiškė/D
-kretingiškis/D
+kretingiškė/DL
+kretingiškis/DL
 kreveizoja/ENX
 kreveizojo/PNX
 kreveizoti/TNX
@@ -33236,10 +33240,10 @@ kūpi/ENX
 kupina/ENX
 kupino/PNX
 kupinti/TNX
-kupiškėnas/D
-kupiškėnė/D
-kupiškietė/D
-kupiškietis/D
+kupiškėnas/DL
+kupiškėnė/DL
+kupiškietė/DL
+kupiškietis/DL
 kupiūravo/PNX
 kupiūruoja/ENX
 kupiūruoti/TNX
@@ -33422,8 +33426,8 @@ kursto/ENX
 kursuoja/ENX
 kursuotė/D
 kursuoti/TNX
-kuršėniškė/D
-kuršėniškis/D
+kuršėniškė/DL
+kuršėniškis/DL
 kuršininkas/D
 kuršininkė/D
 kuršiškas/BQN
@@ -33684,8 +33688,8 @@ kvatoklė/D
 kvatoklis/D
 kvatoti/TRSX
 #kvatotis/T                     # sngr. kvatoti/.*R
-kvėdarniškė/D
-kvėdarniškis/D
+kvėdarniškė/DL
+kvėdarniškis/DL
 kvėkščia/ENX
 kvėkščioja/ENX
 kvėkščiojo/PNX
@@ -34389,8 +34393,8 @@ laukkelis/D
 laukti/TRNX
 #lauktis/T                      # sngr. laukti/.*R
 laukujis/BUN
-laukuviškė/D
-laukuviškis/D
+laukuviškė/DL
+laukuviškis/DL
 lauminėja/ENX
 lauminėjo/PNX
 lauminėti/TNX
@@ -34456,10 +34460,10 @@ lavus/BQN
 lazdavo/PNX
 lazdelinis/BUN
 lazdenis/D
-lazdijietė/D
-lazdijietis/D
-lazdijiškė/D
-lazdijiškis/D
+lazdijietė/DL
+lazdijietis/DL
+lazdijiškė/DL
+lazdijiškis/DL
 lazdynynas/D
 lazduoja/ENX
 lazduoti/TNX
@@ -34557,8 +34561,8 @@ leidžiamas/BQN
 #leidžiasi/E                    # sngr. leidžia/.*R
 leinas/BQN
 #leinumas/D                     # yra leinas/.*Q
-leipalingiškė/D
-leipalingiškis/D
+leipalingiškė/DL
+leipalingiškis/DL
 leipėja/ENX
 leipėjo/PNX
 leipėti/TNX
@@ -34671,7 +34675,7 @@ lengvinti/TRNX
 leninizmas/D
 lenkavo/PNX
 lenkčių
-lenkė/D
+lenkė/DL
 lenkė/PRNX
 lenkėja/ENX
 lenkėjo/PNX
@@ -34710,8 +34714,8 @@ lentpjovė/D
 lentpjovys/D
 lentpjūklis/D
 lentpjūvė/D
-lentvarietė/D
-lentvarietis/D
+lentvarietė/DL
+lentvarietis/DL
 leopardas/D
 leopardė/D
 lepečkojė/D
@@ -34827,8 +34831,8 @@ levanda/D
 levendra/D
 levomicetinas/D
 lezgelis/D
-lezginas/D
-lezginė/D
+lezginas/DL
+lezginė/DL
 liana/D
 liapsusas/D
 liaudėja/ENX
@@ -35097,8 +35101,8 @@ linkt
 linktelėja/ENX
 linktelėti/TNX
 linkuvė/D
-linkuvietė/D
-linkuvietis/D
+linkuvietė/DL
+linkuvietis/DL
 linkuvis/D
 linlapis/D
 linmarka/D
@@ -35731,8 +35735,8 @@ maišalienė/D
 maišė/D
 #maišėsi/Y                      # sngr. maišė/.*O
 maišgalys/D
-maišiagalietė/D
-maišiagalietis/D
+maišiagalietė/DL
+maišiagalietis/DL
 maišiklis/D
 maišininkas/D
 maišininkauja/ENX
@@ -35820,7 +35824,7 @@ makaruoti/TNX
 makas/D
 makasynė/D
 makaulė/D
-makedonė/D
+makedonė/DL
 maketuotoja/D
 maklena/ENX
 makleno/PNX
@@ -36104,8 +36108,8 @@ marguoti/TNX
 margutė/D
 margutis/D
 marihuana/D
-marijampolietė/D
-marijampolietis/D
+marijampolietė/DL
+marijampolietis/DL
 marina/ENX
 marinis/D
 marino/PNX
@@ -36384,7 +36388,7 @@ mauna/ERNX
 #maunasi/E                      # sngr. mauna/.*R
 maunus/BQN
 maurabragis/D
-maurė/D
+maurė/DL
 maurėja/ENX
 maurėjo/PNX
 maurenė/D
@@ -36471,8 +36475,8 @@ mažavertiškumas/D
 mažažemė/D
 mažažemis/D
 mažažemystė/D
-mažeikiškė/D
-mažeikiškis/D
+mažeikiškė/DL
+mažeikiškis/DL
 mažina/ERNX
 #mažinasi/E                     # sngr. mažina/.*R
 mažino/PONX
@@ -36901,8 +36905,8 @@ merkė/PRSX
 merkia/ERNX
 merkia/ERSX
 #merkiasi/E                     # sngr. merkia/.*R
-merkiniškė/D
-merkiniškis/D
+merkiniškė/DL
+merkiniškis/DL
 merkti/TRNX
 merkti/TRSX
 merktinis/BUN
@@ -37148,8 +37152,8 @@ miesčioniškas/BQN
 #miesčioniškumas/D              # yra miesčioniškas/.*Q
 miestėja/ENX
 miestėjo/PNX
-miestelėnas/D
-miestelėnė/D
+miestelėnas/DL
+miestelėnė/DL
 miestėti/TNX
 miestietiškas/BQN
 #miestietiškumas/D              # yra miestietiškas/.*Q
@@ -37677,8 +37681,8 @@ molakmenis/D
 molas/D
 molbertas/D
 molbetonis/D
-moldavas/D
-moldavė/D
+moldavas/DL
+moldavė/DL
 molduobė/D
 molė/D
 molėja/ENX
@@ -37720,8 +37724,8 @@ monarchistas/D
 monarchistė/D
 monarchizmas/D
 monažolė/D
-mongolas/D
-mongolė/D
+mongolas/DL
+mongolė/DL
 monistinis/BUN
 monizmas/D
 monogamija/D
@@ -37787,8 +37791,8 @@ mortyra/D
 mosčioja/ENX
 mosčiojo/PNX
 mosčioti/TNX
-mosėdiškė/D
-mosėdiškis/D
+mosėdiškė/DL
+mosėdiškis/DL
 mosikavo/PNX
 mosikuoja/ENX
 mosikuoti/TNX
@@ -37851,8 +37855,8 @@ movinėti/TNX
 mozaika/D
 mozaikininkas/D
 mozaikininkė/D
-mozūras/D
-mozūrė/D
+mozūras/DL
+mozūrė/DL
 mū
 mūdrauja/ENX
 mūdrauti/TNX
@@ -38436,10 +38440,10 @@ naujovinti/TNX
 naujui
 #naujumas/D                     # yra naujas/.*Q
 naujut
-naumiestietė/D
-naumiestietis/D
-naumiestiškė/D
-naumiestiškis/D
+naumiestietė/DL
+naumiestietis/DL
+naumiestiškė/DL
+naumiestiškis/DL
 nausėdė/D
 nausėdija/D
 nausėdys/D
@@ -38598,8 +38602,8 @@ nelygu
 nelma/D
 nemačiom
 nemačiomis
-nemakštiškė/D
-nemakštiškis/D
+nemakštiškė/DL
+nemakštiškis/DL
 nemalonė/D
 #nemarumas/D                    # yra nemarus/.*Q
 #nemarus/BQN                    # yra marus/.*N
@@ -38607,8 +38611,8 @@ nematytas/BQN
 nematodas/D
 nematom
 nematomis
-nemenčinietė/D
-nemenčinietis/D
+nemenčinietė/DL
+nemenčinietis/DL
 nemetalas/D
 nemigėlė/D
 nemigėlis/D
@@ -38745,8 +38749,8 @@ nerimuoklė/D
 nerimuoklis/D
 nerimuolė/D
 nerimuolis/D
-neringiškė/D
-neringiškis/D
+neringiškė/DL
+neringiškis/DL
 nerka/D
 nėrovė/D
 neršė/PNX
@@ -38913,8 +38917,8 @@ nevala/D
 nevaleika/D
 nevaleiva/D
 nevalia
-nevarėniškė/D
-nevarėniškis/D
+nevarėniškė/DL
+nevarėniškis/DL
 nevedėlis/D
 neveika/D
 nevidonas/D
@@ -38976,8 +38980,8 @@ niauzgė/PNX
 niauzgėjo/PNX
 niauzgėti/TNX
 niauzgia/ENX
-nidiškė/D
-nidiškis/D
+nidiškė/DL
+nidiškis/DL
 niekabylė/D
 niekabylys/D
 niekadarė/D
@@ -39289,8 +39293,8 @@ normalina/ENX
 normalino/PNX
 normalinti/TNX
 #normalumas/D                   # yra normalus/.*Q
-normanas/D
-normanė/D
+normanas/DL
+normanė/DL
 normatyvas/D
 normatyvinis/BUN
 normavo/PNX
@@ -43576,8 +43580,8 @@ orujis/BUN
 #orumas/D                       # yra orus/.*Q
 orus/BQN
 orvežis/D
-osetinas/D
-osetinė/D
+osetinas/DL
+osetinė/DL
 osmis/D
 osteologija/D
 ostija/D
@@ -43953,8 +43957,8 @@ pablunka/ENX
 pabodo/PNX
 pabosta/ENX
 pabosti/TNX
-pabradiškė/D
-pabradiškis/D
+pabradiškė/DL
+pabradiškis/DL
 pabraidė/YNX
 pabraidyti/TWNX
 pabraido/ENX
@@ -44977,8 +44981,8 @@ pagruzdinti/TNX
 pagruzdo/PNX
 pagruzti/TNX
 pagūbrė/D
-pagudėnas/D
-pagudėnė/D
+pagudėnas/DL
+pagudėnė/DL
 pagula/ENX
 paguldė/YNX
 paguldyti/TWNX
@@ -45208,11 +45212,11 @@ pajuosti/TNX
 pajuosvėja/ENX
 pajuosvėjo/PNX
 pajuosvėti/TNX
-pajūrietė/D
-pajūrietis/D
+pajūrietė/DL
+pajūrietis/DL
 pajūrinis/BUN
-pajūriškė/D
-pajūriškis/D
+pajūriškė/DL
+pajūriškis/DL
 pajusti/TNX
 pajuto/PNX
 pakaba/D
@@ -45754,10 +45758,10 @@ pakrosnis/D
 pakrova/D
 pakrovė/PNX
 pakrūminis/BUN
-pakruojietė/D
-pakruojietis/D
-pakruojiškė/D
-pakruojiškis/D
+pakruojietė/DL
+pakruojietis/DL
+pakruojiškė/DL
+pakruojiškis/DL
 pakruta/ENX
 pakrutėjo/PNX
 pakrutėti/TNX
@@ -45956,8 +45960,8 @@ palando/ENX
 palandžioja/ENX
 palandžiojo/PNX
 palandžioti/TNX
-palangiškė/D
-palangiškis/D
+palangiškė/DL
+palangiškis/DL
 palanka/D
 palankys/D
 palankstė/YNX
@@ -46271,8 +46275,8 @@ pamankština/ENX
 pamankštino/PNX
 pamankštinti/TNX
 pamano/ENX
-pamarėnas/D
-pamarėnė/D
+pamarėnas/DL
+pamarėnė/DL
 pamargavo/PNX
 pamargėja/ENX
 pamargėjo/PNX
@@ -46283,8 +46287,8 @@ pamarginti/TNX
 pamarguoja/ENX
 pamarguoti/TNX
 pamarinis/BUN
-pamariškė/D
-pamariškis/D
+pamariškė/DL
+pamariškis/DL
 pamarys/D
 pamarma/ENX
 pamarmėjo/PNX
@@ -46668,8 +46672,8 @@ paneigia/ENX
 paneigti/TNX
 panelis/D
 panemunė/D
-panemunietė/D
-panemunietis/D
+panemunietė/DL
+panemunietis/DL
 panėrė/PNX
 paneria/ENX
 panerom
@@ -46685,8 +46689,8 @@ panešioja/ENX
 panešiojo/PNX
 panešioti/TNX
 panešti/TNX
-panevėžiškė/D
-panevėžiškis/D
+panevėžiškė/DL
+panevėžiškis/DL
 paniabudė/D
 paniekina/ENX
 paniekino/PNX
@@ -52551,7 +52555,7 @@ persako/ENX
 persaldina/ENX
 persaldino/PNX
 persaldinti/TNX
-persė/D
+persė/DL
 persėda/ENX
 persėdis/D
 persėdo/PNX
@@ -53104,8 +53108,8 @@ pertverti/TNX
 pertvinko/PNX
 pertvinksta/ENX
 pertvinkti/TNX
-perujietė/D
-perujietis/D
+perujietė/DL
+perujietis/DL
 perukas/D
 peruotas/BQN
 pervagis/D
@@ -53340,8 +53344,8 @@ pieta/D
 pietautoja/D
 pietautojas/D
 pietetas/D
-pietietė/D
-pietietis/D
+pietietė/DL
+pietietis/DL
 pietietiškas/BQN
 pietizmas/D
 pietys/D
@@ -53502,8 +53506,8 @@ pildyti/TRWNX
 #pildytis/T                     # sngr. pildyti/.*R
 pildo/ERNX
 #pildosi/E                      # sngr. pildo/.*R
-pilėnas/D
-pilėnė/D
+pilėnas/DL
+pilėnė/DL
 piliarožė/D
 piliavietė/D
 pilietiškas/BQN
@@ -54790,8 +54794,8 @@ plumptelėti/TNX
 plumpti/TNX
 plumpuoja/ENX
 plumpuoti/TNX
-plungiškė/D
-plungiškis/D
+plungiškė/DL
+plungiškis/DL
 plunija/ENX
 plunijo/PNX
 plunyti/TWNX
@@ -57510,8 +57514,8 @@ priemūris/D
 prienamis/D
 prienaras/D
 prienešinis/BUN
-prieniškė/D
-prieniškis/D
+prieniškė/DL
+prieniškis/DL
 prienosis/D
 priepirtis/D
 #prieplaikumas/D                # yra prieplaikus/.*Q
@@ -60943,8 +60947,8 @@ prunkštelėjo/PNX
 prunkštelėti/TNX
 prunkšti/TNX
 prusa/D
-prūsas/D
-prūsė/D
+prūsas/DL
+prūsė/DL
 prusina/ERNX
 #prusinasi/E                    # sngr. prusina/.*R
 prūsinis/BUN
@@ -61000,8 +61004,8 @@ pudruoja/ERSX
 #pudruojasi/E                   # sngr. pudruoja/.*R
 pudruoti/TRSX
 #pudruotis/T                    # sngr. pudruoti/.*R
-puertorikietė/D
-puertorikietis/D
+puertorikietė/DL
+puertorikietis/DL
 pūgingas/BQN
 pūgoja/ENX
 pūgojo/PNX
@@ -61714,8 +61718,8 @@ puškuoti/TNX
 pūškuoti/TNX
 pušnėtas/BQN
 pušnis/MK
-puštūnas/D
-puštūnė/D
+puštūnas/DL
+puštūnė/DL
 put
 pūtavo/PNX
 putbetonis/D
@@ -62181,8 +62185,8 @@ ramentas/D
 #ramintis/T                     # sngr. raminti/.*R
 ramintoja/D
 ramintojas/D
-ramygališkė/D
-ramygališkis/D
+ramygališkė/DL
+ramygališkis/DL
 ramovė/D
 rampa/D
 ramsčiavo/POSX
@@ -62291,8 +62295,8 @@ rasa/D
 rasakila/D
 rasakilė/D
 rasė/D
-raseiniškė/D
-raseiniškis/D
+raseiniškė/DL
+raseiniškis/DL
 rasena/ENX
 raseno/PNX
 rasenti/TNX
@@ -63633,8 +63637,8 @@ ryti/TUNX
 rytiečiavo/PNX
 rytiečiuoja/ENX
 rytiečiuoti/TNX
-rytietė/D
-rytietis/D
+rytietė/DL
+rytietis/DL
 rytietiškas/BQN
 #rytietiškumas/D                # yra rytietiškas/.*Q
 rytietybė/D
@@ -63672,8 +63676,8 @@ rojiškas/BQN
 rokiravo/PNX
 rokiruoja/ENX
 rokiruoti/TNX
-rokiškietė/D
-rokiškietis/D
+rokiškietė/DL
+rokiškietis/DL
 rokokas/D
 romanė/D
 romaninis/BUN
@@ -63688,6 +63692,7 @@ romantinti/TNX
 #romantiškumas/D                # yra romantiškas/.*Q
 romantizmas/D
 romas/D
+romė/DL
 rombinis/BUN
 romija/ENX
 romijo/PNX
@@ -64287,9 +64292,9 @@ sakoplūdis/D
 #sakosi/E                       # sngr. sako/.*R
 #sakotis/T
 sakralus/BQN
-saksas/D
+saksas/DL
 saksaūlas/D
-saksė/D
+saksė/DL
 saksinis/D
 saksofonas/D
 sakuoja/ERNX
@@ -64306,8 +64311,8 @@ sakus/BQN
 sakvojažas/D
 sąlaida/D
 salamandra/D
-salantiškė/D
-salantiškis/D
+salantiškė/DL
+salantiškis/DL
 salatis/D
 saldaininė/D
 saldė/D
@@ -64593,8 +64598,8 @@ sapnuoti/TRNX
 #sapnuotis/T                    # sngr. sapnuoti/.*R
 sapnuotoja/D
 sapnuotojas/D
-saracėnas/D
-saracėnė/D
+saracėnas/DL
+saracėnė/DL
 sąraiša/D
 sąraizga/D
 sąrama/D
@@ -64627,8 +64632,8 @@ sargus/BQN
 sarkastiškas/BQN
 sarkazmas/D
 sarkofagas/D
-sarmatas/D
-sarmatė/D
+sarmatas/DL
+sarmatė/DL
 sarmatija/ERSX
 #sarmatijasi/E                  # sngr. sarmatija/.*R
 sarmatijo/POSX
@@ -64960,8 +64965,8 @@ sėdiniavo/PNX
 sėdiniuoja/ENX
 sėdiniuoti/TNX
 #sėdisi/E                       # sngr. sėdi/.*O
-sediškė/D
-sediškis/D
+sediškė/DL
+sediškis/DL
 sėdynkaulis/D
 sėdom
 sėdomis
@@ -65021,8 +65026,8 @@ seimelis/D
 seimuoja/ENX
 seimuoti/TNX
 seineris/D
-seirijiškė/D
-seirijiškis/D
+seirijiškė/DL
+seirijiškis/DL
 seisminis/BUN
 sėja/D
 sėja/ERNX
@@ -65160,8 +65165,8 @@ semiojo/PNX
 semioti/TNX
 semiotika/D
 semiotinis/BUN
-semitas/D
-semitė/D
+semitas/DL
+semitė/DL
 semitologas/D
 semitologė/D
 semitologija/D
@@ -65250,8 +65255,8 @@ sensualizmas/D
 sentencija/D
 sentėvis/D
 senti/TNXcefko
-sentikė/D
-sentikis/D
+sentikė/DL
+sentikis/DL
 sentimentalizmas/D
 #sentimentalumas/D              # yra sentimentalus/.*Q
 #senumas/D                      # yra senas/.*Q
@@ -65307,8 +65312,8 @@ serbentavo/PNX
 serbentinė/D
 serbentinis/BUN
 serbentynas/D
-serediškė/D
-serediškis/D
+serediškė/DL
+serediškis/DL
 serenada/D
 serentis/D
 sergaliavo/PNX
@@ -65426,8 +65431,8 @@ siautulingas/BQN
 #siautulingumas/D               # yra siautulingas/.*Q
 siautulys/D
 sibirėja/D
-sibirietė/D
-sibirietis/D
+sibirietė/DL
+sibirietis/DL
 sibirinis/BUN
 sibiriškas/BQN
 sidabrakrūmis/D
@@ -65619,8 +65624,8 @@ simbolizuoti/TNX
 simetrinis/BUN
 #simetriškumas/D                # yra simetriškas/.*Q
 simfoninis/BUN
-simniškė/D
-simniškis/D
+simniškė/DL
+simniškis/DL
 simpatingas/BQN
 #simpatingumas/D                # yra simpatingas/.*Q
 simpatinis/BUN
@@ -65666,8 +65671,8 @@ sinusoidė/D
 sionistas/D
 sionistė/D
 sionizmas/D
-siras/D
-sirė/D
+siras/DL
+sirė/DL
 sirginėja/ENX
 sirginėjo/PNX
 sirginėti/TNX
@@ -66482,8 +66487,8 @@ skirtis/MI
 skirtybė/D
 skirtuvas/D
 skisti/TNX
-skitas/D
-skitė/D
+skitas/DL
+skitė/DL
 skydamaris/D
 skydinis/BUN
 skydinukas/D
@@ -66874,8 +66879,8 @@ skundinėjo/PNX
 skundinėti/TNX
 #skundžiasi/E                   # sngr. skundžia/.*R
 skunkas/D
-skuodiškė/D
-skuodiškis/D
+skuodiškė/DL
+skuodiškis/DL
 skūra/ENX
 skurdė/D
 skurdeiva/D
@@ -67857,8 +67862,8 @@ sopulys/D
 #sopumas/D                      # yra sopus/.*Q
 sopus/BQN
 sora/D
-sorbas/D
-sorbė/D
+sorbas/DL
+sorbė/DL
 sorokė/D
 sortimentas/D
 sosiska/D
@@ -77733,12 +77738,12 @@ tebesišaipo/E
 šakavo/PNX
 šakė/D
 šakiakotis/D
-šakietė/D
-šakietis/D
+šakietė/DL
+šakietis/DL
 šakinis/BUN
 šakinys/D
-šakiškė/D
-šakiškis/D
+šakiškė/DL
+šakiškis/DL
 šakymas/D
 šakys/D
 šaknena/D
@@ -77790,8 +77795,8 @@ tebesišaipo/E
 šakutė/D
 šalavijas/D
 šalčias/D
-šalčininkietė/D
-šalčininkietis/D
+šalčininkietė/DL
+šalčininkietis/DL
 šalčioplaiša/D
 šalčmirė/D
 šalčmirys/D
@@ -78308,12 +78313,12 @@ tebesišaipo/E
 šiauduoja/ENX
 šiauduotas/BQN
 šiauduoti/TNX
-šiauliškė/D
-šiauliškis/D
+šiauliškė/DL
+šiauliškis/DL
 šiauriau
 #šiauriausias/BN		 # yra šiaurus/BQN
-šiaurietė/D
-šiaurietis/D
+šiaurietė/DL
+šiaurietis/DL
 šiauriškas/BQN
 šiaurys/D
 šiaurrytinis/BUN
@@ -78409,8 +78414,8 @@ tebesišaipo/E
 šilagėlė/D
 šilainė/D
 šilaininis/BUN
-šilališkė/D
-šilališkis/D
+šilališkė/DL
+šilališkis/DL
 šilas/D
 šilauogė/D
 šilbaravykis/D
@@ -78484,10 +78489,10 @@ tebesišaipo/E
 šilumininkas/D
 šilumininkė/D
 šilumokaitis/D
-šilutiškė/D
-šilutiškis/D
-šiluviškė/D
-šiluviškis/D
+šilutiškė/DL
+šilutiškis/DL
+šiluviškė/DL
+šiluviškis/DL
 šimpa/ENX
 šimtadalis/D
 šimtagalvis/BUN
@@ -78601,8 +78606,8 @@ tebesišynė/P
 širvėja/ENX
 širvėjo/PNX
 širvėti/TNX
-širvintiškė/D
-širvintiškis/D
+širvintiškė/DL
+širvintiškis/DL
 širvis/D
 #širvumas/D                     # yra širvas/.*Q
 širvuoja/ENX
@@ -79713,8 +79718,8 @@ tebesišmėkloti/T
 šratinis/BUN
 šratinukas/D
 šratligė/D
-šrilankietė/D
-šrilankietis/D
+šrilankietė/DL
+šrilankietis/DL
 štabeliavo/PNX
 štabelis/D
 štabeliuoja/ENX
@@ -79774,8 +79779,8 @@ tebesišmėkloti/T
 šulininkė/D
 šulniakasė/D
 šulniakasys/D
-šumeras/D
-šumerė/D
+šumeras/DL
+šumerė/DL
 šunadvokatė/D
 šunadvokatis/D
 šunakė/D
@@ -80031,8 +80036,8 @@ tebesišmėkloti/T
 šveitiklis/D
 #šveitrumas/D                   # yra šveitrus/.*Q
 šveitrus/BQN
-švėkšniškė/D
-švėkšniškis/D
+švėkšniškė/DL
+švėkšniškis/DL
 švelnėja/ENX
 švelnėjo/PNX
 švelnėti/TNX
@@ -80050,10 +80055,10 @@ tebesišmėkloti/T
 švelpsėti/TNX
 švelpsi/ENX
 švelpti/TNX
-švenčionėliškė/D
-švenčionėliškis/D
-švenčioniškė/D
-švenčioniškis/D
+švenčionėliškė/DL
+švenčionėliškis/DL
+švenčioniškė/DL
+švenčioniškis/DL
 švendras/D
 švendrė/D
 švendrynas/D
@@ -80288,8 +80293,8 @@ taboras/D
 tabuliatorius/D
 taburetė/D
 tachta/D
-tadžikas/D
-tadžikė/D
+tadžikas/DL
+tadžikė/DL
 taifūnas/D
 taiga/D
 #taikėsi/Y                      # sngr. taikė/.*O
@@ -80469,8 +80474,8 @@ talžyti/TWNX
 talžo/ENX
 tam
 tambūras/D
-tamilas/D
-tamilė/D
+tamilas/DL
+tamilė/DL
 tampė/YONX
 #tampėsi/Y                      # sngr. tampė/.*O
 tampyti/TRWNX
@@ -80960,10 +80965,10 @@ taupo/ERNX
 #tauposi/E                      # sngr. taupo/.*R
 #taupumas/D                     # yra taupus/.*Q
 taura/D
-tauragiškė/D
-tauragiškis/D
-tauragniškė/D
-tauragniškis/D
+tauragiškė/DL
+tauragiškis/DL
+tauragniškė/DL
+tauragniškis/DL
 tauras/D
 taurėja/ENX
 taurėjo/PNX
@@ -81233,8 +81238,8 @@ telkšojo/PNX
 telkšoti/TNX
 telktinis/BUN
 #telktis/T                      # sngr. telkti/.*R
-telšiškė/D
-telšiškis/D
+telšiškė/DL
+telšiškis/DL
 telūras/D
 telžė/PNX
 telžia/ENX
@@ -81754,8 +81759,8 @@ tirdino/PNX
 tirdinti/TNX
 tiria/ENX
 tirklas/D
-tirkšliškė/D
-tirkšliškis/D
+tirkšliškė/DL
+tirkšliškis/DL
 tirliavo/PNX
 tirlina/ENX
 tirlino/PNX
@@ -81878,8 +81883,8 @@ tiulena/ENX
 tiuleno/PNX
 tiulenti/TNX
 tiulis/D
-tiurkas/D
-tiurkė/D
+tiurkas/DL
+tiurkė/DL
 tižė/D
 tižina/ENX
 tižino/PNX
@@ -81970,8 +81975,8 @@ tyso/ENX
 tysojo/PNX
 tysoti/TNX
 tyška/ENX
-tytuvėniškė/D
-tytuvėniškis/D
+tytuvėniškė/DL
+tytuvėniškis/DL
 tyvuliavo/POSX
 #tyvuliavosi/P                  # sngr. tyvuliavo/.*O
 tyvuliuoja/ERSX
@@ -82119,8 +82124,8 @@ trakas/D
 trakė/D
 trakėnas/D
 trakėnė/D
-trakietė/D
-trakietis/D
+trakietė/DL
+trakietis/DL
 trakina/ENX
 trakinėja/ENX
 trakinėjo/PNX
@@ -82877,8 +82882,8 @@ troškintuvė/D
 troškis/D
 troškulingas/BQN
 #troškumas/D                    # yra troškus/.*Q
-troškūnietė/D
-troškūnietis/D
+troškūnietė/DL
+troškūnietis/DL
 troškuoja/ENX
 troškuoti/TNX
 troškus/BQN
@@ -83168,8 +83173,8 @@ turkia/ENX
 turkiškas/BQN
 turklė/D
 turklys/D
-turkmėnas/D
-turkmėnė/D
+turkmėnas/DL
+turkmėnė/DL
 turkšti/TNX
 turkti/TNX
 turlena/ERNX
@@ -83433,14 +83438,15 @@ tvenkti/TRNX
 tvenkti/TRSX
 #tvenktis/T                     # sngr. tvenkti/.*R
 tvėrė/D
-tverečėnas/D
+tverečėnas/DL
+tverečėnė/DL
 #tvėrėsi/P                      # sngr. tvėrė/.*R
 #tveriasi/E                     # sngr. tveria/.*R
 tverinėja/ENX
 tverinėjo/PNX
 tverinėti/TNX
-tveriškė/D
-tveriškis/D
+tveriškė/DL
+tveriškis/DL
 tvermė/D
 tvermingas/BQN
 #tvermingumas/D                 # yra tvermingas/.*Q
@@ -83624,8 +83630,8 @@ udegėjė/D
 ūdija/ENX
 ūdijo/PNX
 ūdyti/TWNX
-udmurtas/D
-udmurtė/D
+udmurtas/DL
+udmurtė/DL
 ūdra/D
 ūdrena/D
 ūdrinis/BUN
@@ -83657,14 +83663,14 @@ ugningas/BQN
 #ugningumas/D                   # yra ugningas/.*Q
 ugninis/BUN
 ugniukas/D
-ugras/D
-ugrė/D
+ugras/DL
+ugrė/DL
 ūgtelėja/ENX
 ūgtelėjo/PNX
 ūgtelėti/TNX
 ui
-uigūras/D
-uigūrė/D
+uigūras/DL
+uigūrė/DL
 uis
 uitena/D
 uiti/TNX
@@ -83710,8 +83716,8 @@ ujujuoti/TNX
 #ūkiškumas/D                    # yra ūkiškas/.*Q
 ūkyti/R
 #ūkytis/T                       # sngr. ūkyti/R
-ukmergiškė/D
-ukmergiškis/D
+ukmergiškė/DL
+ukmergiškis/DL
 #ūkosi/E
 ukrainas/D
 ukrainė/D
@@ -83952,8 +83958,8 @@ upinis/BUN
 #ūpinosi/P
 #ūpintis/T
 upynas/D
-upyniškė/D
-upyniškis/D
+upyniškė/DL
+upyniškis/DL
 upokšnis/D
 uraganinis/BUN
 uranas/D
@@ -84060,8 +84066,8 @@ utėliauti/TNX
 utėliavo/PNX
 utėliuotas/BQN
 utėlius/D
-uteniškė/D
-uteniškis/D
+uteniškė/DL
+uteniškis/DL
 utilitarinis/BUN
 utilitaristas/D
 utilitaristė/D
@@ -84080,7 +84086,7 @@ utopistė/D
 utopiškas/BQN
 utopizmas/D
 uvertiūra/D
-uzbekė/D
+uzbekė/DL
 uzbonas/D
 uzurpacija/D
 uzurpatorė/D
@@ -85770,10 +85776,10 @@ užnarsto/ENX
 užnarvis/D
 užnaša/D
 užnemunė/D
-užnemunietė/D
-užnemunietis/D
-užnemuniškė/D
-užnemuniškis/D
+užnemunietė/DL
+užnemunietis/DL
+užnemuniškė/DL
+užnemuniškis/DL
 užnėrė/PNX
 užneria/ENX
 užnerti/TNX
@@ -87637,8 +87643,8 @@ užvelėnavo/PNX
 užvelėnuoja/ENX
 užvelėnuoti/TNX
 užvelka/ENX
-užventiškė/D
-užventiškis/D
+užventiškė/DL
+užventiškis/DL
 užverbavo/PNX
 užverbuoja/ENX
 užverbuoti/TNX
@@ -87769,8 +87775,8 @@ vabalinėja/ENX
 vabalinėjo/PNX
 vabalinėti/TNX
 vabalynė/D
-vabalninkietė/D
-vabalninkietis/D
+vabalninkietė/DL
+vabalninkietis/DL
 vabaluotas/BQN
 vabzdėdis/BUN
 vabzdinėja/ENX
@@ -88064,8 +88070,8 @@ vainojo/POSX
 #vainojosi/P                    # sngr. vainojo/.*O
 vainoti/TRSX
 #vainotis/T                     # sngr. vainoti/.*R
-vainutiškė/D
-vainutiškis/D
+vainutiškė/DL
+vainutiškis/DL
 vaipėsi/O
 besivaipė/Y
 nesivaipė/Y
@@ -88392,8 +88398,8 @@ valkatūzė/D
 valkčiadumblis/D
 valkčiagrybis/D
 valkiavo/PNX
-valkininkietė/D
-valkininkietis/D
+valkininkietė/DL
+valkininkietis/DL
 valkioja/ERNX
 valkioja/ERSX
 #valkiojasi/E                   # sngr. valkioja/.*R
@@ -88427,8 +88433,8 @@ valkūnas/D
 valkūnė/D
 valkus/BQN
 valo/ERNX
-valonas/D
-valonė/D
+valonas/DL
+valonė/DL
 #valosi/E                       # sngr. valo/.*R
 valsas/D
 valsčius/D
@@ -88569,8 +88575,8 @@ vandenvežis/BUN
 vandenvietė/D
 vandenviris/BUN
 vandenženklis/D
-vandžiogališkė/D
-vandžiogališkis/D
+vandžiogališkė/DL
+vandžiogališkis/DL
 vangėja/ENX
 vangėjo/PNX
 vangėti/TNX
@@ -88655,8 +88661,8 @@ vardžiuoja/R
 vardžiuoti/R
 #vardžiuotis/T                  # sngr. vardžiuoti/R
 varė/YONX
-varėniškė/D
-varėniškis/D
+varėniškė/DL
+varėniškis/DL
 #varėsi/Y                       # sngr. varė/.*O
 varganas/BQN
 vargauja/ENX
@@ -88784,8 +88790,8 @@ varnavo/PNX
 varnėnas/D
 varniena/D
 varniškas/BQN
-varniškė/D
-varniškis/D
+varniškė/DL
+varniškis/DL
 varniukas/D
 varniūkštis/D
 varnynas/D
@@ -89213,8 +89219,8 @@ veikti/TRNX
 veikus/BQN
 #veisėsi/P                      # sngr. veisė/.*R
 #veisiasi/E                     # sngr. veisia/.*R
-veisiejiškė/D
-veisiejiškis/D
+veisiejiškė/DL
+veisiejiškis/DL
 veisinys/D
 veisykla/D
 veislingas/BQN
@@ -89333,8 +89339,8 @@ vėlino/POSX
 vėlinti/TRSX
 #vėlintis/T                     # sngr. vėlinti/.*R
 velionė/D
-veliuoniškė/D
-veliuoniškis/D
+veliuoniškė/DL
+veliuoniškis/DL
 veliūras/D
 vėlybas/BQN
 velykaitis/D
@@ -89464,8 +89470,8 @@ vėplys/D
 #vėplumas/D                     # yra vėplas/.*Q
 vepo/PNX
 vėpo/PNX
-vepriškė/D
-vepriškis/D
+vepriškė/DL
+vepriškis/DL
 vėpso/ENX
 vėpsojo/PNX
 vėpsoti/TNX
@@ -89751,8 +89757,8 @@ vėtringas/BQN
 #vėtringumas/D                  # yra vėtringas/.*Q
 vėtrotas/BQN
 vėtrungė/D
-vėžaitiškė/D
-vėžaitiškis/D
+vėžaitiškė/DL
+vėžaitiškis/DL
 #vežasi/E                       # sngr. veža/.*R
 veždina/ENX
 veždino/PNX
@@ -89854,8 +89860,8 @@ vidujinis/BUN
 vidujis/BUN
 vidukaimė/D
 vidukelė/D
-vidukliškė/D
-vidukliškis/D
+vidukliškė/DL
+vidukliškis/DL
 vidulaukė/D
 vidumiegis/D
 vidunaktis/D
@@ -89888,8 +89894,8 @@ vidusuolė/D
 vidutinybė/D
 viduvasaris/D
 vidužiemis/D
-viekšniškė/D
-viekšniškis/D
+viekšniškė/DL
+viekšniškis/DL
 viekutė/D
 vielija/ENX
 vielijo/PNX
@@ -90219,8 +90225,8 @@ vietovardinis/BUN
 vietovardis/D
 vieversys/D
 vievesa/D
-vieviškė/D
-vieviškis/D
+vieviškė/DL
+vieviškis/DL
 vija/D
 vijinys/D
 vijoja/ERSX
@@ -90362,8 +90368,8 @@ vilkaūglis/D
 vilkauja/ENX
 vilkauogė/D
 vilkauti/TNX
-vilkaviškietė/D
-vilkaviškietis/D
+vilkaviškietė/DL
+vilkaviškietis/DL
 vilkavo/PNX
 vilkažirnis/D
 vilkažolė/D
@@ -90377,8 +90383,8 @@ vilkelis/D
 vilkena/D
 vilkiena/D
 vilkija/D
-vilkijiškė/D
-vilkijiškis/D
+vilkijiškė/DL
+vilkijiškis/DL
 vilkina/ERNX
 #vilkinasi/E                    # sngr. vilkina/.*R
 vilkinėja/ENX
@@ -90438,9 +90444,9 @@ vilnino/PNX
 vilninti/TNX
 vilnis/MI
 vilniškas/BQN
-vilniškė/D
+vilniškė/DL
 vilniškis/BUN
-vilniškis/D
+vilniškis/DL
 vilnytas/BQN
 vilnyti/TWNXe
 vilnonas/D
@@ -90875,8 +90881,8 @@ vištininkė/D
 vištininkystė/D
 vištinis/BUN
 vištynas/D
-vištytiškė/D
-vištytiškis/D
+vištytiškė/DL
+vištytiškis/DL
 vištkiaušis/D
 vištvagė/D
 vištvagis/D
@@ -91264,13 +91270,13 @@ zambijo/PNX
 zambis/D
 zambyti/TWNX
 zamšas/D
-zanavykas/D
-zanavykė/D
+zanavykas/DL
+zanavykė/DL
 zanavykiškas/BQN
-zapyškietė/D
-zapyškietis/D
-zarasiškė/D
-zarasiškis/D
+zapyškietė/DL
+zapyškietis/DL
+zarasiškė/DL
+zarasiškis/DL
 zaugė/PNX
 zaugia/ENX
 zaugti/TNX
@@ -91451,8 +91457,8 @@ zulinti/TRSX
 #zulintis/T                     # sngr. zulinti/.*R
 zulintoja/D
 zulintojas/D
-zulusas/D
-zulusė/D
+zulusas/DL
+zulusė/DL
 zumeris/D
 zumso/ENX
 zumsojo/PNX
@@ -91839,8 +91845,8 @@ tebesižaimyti/TW
 žardyklė/D
 žardyti/TWNX
 žardo/ENX
-žarėniškė/D
-žarėniškis/D
+žarėniškė/DL
+žarėniškis/DL
 žarga/D
 žargalioja/ENX
 žargaliojo/PNX
@@ -91910,10 +91916,10 @@ tebesižaimyti/TW
 žąsiukas/D
 žąskojė/D
 žąskulis/D
-žaslietė/D
-žaslietis/D
-žasliškė/D
-žasliškis/D
+žaslietė/DL
+žaslietis/DL
+žasliškė/DL
+žasliškis/DL
 žava/D
 #žavėjosi/P                     # sngr. žavėjo/.*O
 #žavėtis/T                      # sngr. žavėti/.*R
@@ -91997,8 +92003,8 @@ tebesižaimyti/TW
 žėlūnė/D
 želvas/BQN
 želvė/D
-želviškė/D
-želviškis/D
+želviškė/DL
+želviškis/DL
 želvys/D
 žemaičiavo/PNX
 žemaičiuoja/ENX
@@ -92274,8 +92280,8 @@ tebesižentinti/T
 žibus/BQN
 žibutė/D
 žibutis/D
-židikiškė/D
-židikiškis/D
+židikiškė/DL
+židikiškis/DL
 žiebė/PRNX
 #žiebėsi/P                      # sngr. žiebė/.*R
 žiebia/ERNX
@@ -92363,8 +92369,8 @@ tebesižentinti/T
 žiežirbuoja/ENX
 žiežirbuoti/TNX
 žiežmara/D
-žiežmariškė/D
-žiežmariškis/D
+žiežmariškė/DL
+žiežmariškis/DL
 žiežula/D
 žiežulė/D
 #žiežulingas/BQN                # tik LKŽ; perkelta į lietuviu.zodziai
@@ -92665,7 +92671,7 @@ tebesižentinti/T
 žyburiuoti/TNX
 žyburo/PNX
 žyburti/TNX
-žydė/D
+žydė/DL
 žydina/ENX
 žydino/PNX
 žydinti/TNX
