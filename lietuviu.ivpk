@@ -6689,7 +6689,7 @@ austinis/BUN
 #austis/T                       # sngr. austi/.*R
 austyti/TWNX
 austo/ENX
-australas/DN
+australas/DL
 austras/D
 austrė/D
 austuvas/D
@@ -7847,8 +7847,8 @@ beletristas/D
 beletristė/D
 beletristika/D
 beletristinis/BUN
-belgas/DN
-belgė/DN
+belgas/DL
+belgė/DL
 belytis/BUN
 belstelėja/ENX
 belstelėjo/PNX
@@ -9017,8 +9017,8 @@ brązgino/PONX
 #brązginosi/P                   # sngr. brązgino/.*O
 brązginti/TRNX
 #brązgintis/T                   # sngr. brązginti/.*R
-brazilas/DN
-brazilė/DN
+brazilas/DL
+brazilė/DL
 #bražkė/YNX
 #bražko/ENX
 breikšti/TNX
@@ -9109,8 +9109,8 @@ brįsti/TNX
 bristi/TRNX
 bristi/TRNXacedihlu
 #bristis/T                      # sngr. bristi/.*R
-britas/DN
-britė/DN
+britas/DL
+britė/DL
 brizas/D
 brizgalas/D
 brizgilas/D
@@ -9458,8 +9458,8 @@ bukti/TNX
 #bukumas/D                      # yra bukas/.*Q
 bukutis/D
 buldozeris/D
-bulgaras/DN
-bulgarė/DN
+bulgaras/DL
+bulgarė/DL
 bulius/D
 buljonas/D
 bulvaras/D
@@ -14972,9 +14972,9 @@ filmuotoja/D
 filmuotojas/D
 filodendras/D
 filologinis/BUN
-filosofas/DN
+filosofas/DL
 filosofavo/PNX
-filosofė/DN
+filosofė/DL
 filosofija/D
 filosofuoja/ENX
 filosofuoti/TNX
@@ -16565,8 +16565,8 @@ gimnastikavo/PNX
 gimnastikuoja/ENX
 gimnastikuoti/TNX
 gimnazija/D
-gimnazistas/DN
-gimnazistė/DN
+gimnazistas/DL
+gimnazistė/DL
 gimsta/ERNX
 gimsta/ERNXabln
 gimsta/ERNXacbedfhjmlonqprx
@@ -22884,8 +22884,7 @@ išdvasa/D
 išdvasina/ENX
 išdvasino/PNX
 išdvasinti/TNX
-išdvėsa/DN
-išdvėsa/N
+išdvėsa/DL
 išdvėsė/PNX
 išdvėsėlė/D
 išdvėsėlis/D
@@ -32513,8 +32512,8 @@ komisionierius/D
 #komiškumas/D                   # yra komiškas/.*Q
 komizmas/D
 komjaunimas/D
-komjaunuolė/DN
-komjaunuolis/DN
+komjaunuolė/DL
+komjaunuolis/DL
 komoda/D
 kompaktinis/BUN
 kompanionas/D
@@ -32759,7 +32758,7 @@ kooptacija/D
 kooptavo/PNX
 kooptuoja/ENX
 kooptuoti/TNX
-koordinacija/DN
+koordinacija/DL
 koordinavo/PNX
 koordinuoja/ENX
 koordinuoti/TNX
@@ -36066,8 +36065,8 @@ lietpaltinis/BUN
 lietpaltis/D
 lietsargis/D
 lietus/D
-lietuvaitė/DN
-lietuvaitis/DN
+lietuvaitė/DL
+lietuvaitis/DL
 lietuvėja/ENX
 lietuvėjo/PNX
 lietuvėti/TNX
@@ -36228,7 +36227,7 @@ linksmino/POSX
 linksminti/TRSX
 #linksmintis/T                  # sngr. linksminti/.*R
 linksmintojas/D
-linksmybė/DN
+linksmybė/DL
 #linksmokas/BQN                 # yra linksmas/.*Q
 #linksmumas/D                   # yra linksmas/.*Q
 linksmuolė/D
@@ -41092,7 +41091,7 @@ nudiegė/PNX
 nudiegia/ENX
 nudiegti/TNX
 nūdien
-nūdiena/DN
+nūdiena/DL
 nūdienis/BUN
 nudienoja/ENX
 nudienojo/PNX
@@ -42467,7 +42466,7 @@ nuospauda/D
 nuospaudas/D
 nuosproga/D
 nuosprūdis/D
-nuostaba/DN
+nuostaba/DL
 #nuostabumas/D                  # yra nuostabus/.*Q
 nuostovus/BQN
 nuosusa/D
@@ -48943,8 +48942,8 @@ parkurti/TNX
 parlakina/ENX
 parlakino/PNX
 parlakinti/TNX
-parlamentaras/DN
-parlamentarė/DN
+parlamentaras/DL
+parlamentarė/DL
 parlamentarizmas/D
 parlamentinis/BUN
 parlėkė/PNX
@@ -49120,9 +49119,9 @@ partempti/TNX
 partietė/D
 partietis/D
 partikuliarizmas/D
-partinė/DN
+partinė/DL
 partinis/BUN
-partinis/DN
+partinis/DL
 partiškas/BQN
 #partiškumas/D                  # yra partiškas/.*Q
 partitūra/D
@@ -56690,8 +56689,8 @@ portretistė/D
 portretuoja/ENX
 portretuoti/TNX
 portsigaras/D
-portugalas/DN
-portugalė/DN
+portugalas/DL
+portugalė/DL
 portveinas/D
 porūgštis/BUN
 poruoja/ERNX
@@ -56844,7 +56843,7 @@ prabalti/TNX
 prabaltina/ENX
 prabaltino/PNX
 prabaltinti/TNX
-prabanga/DN
+prabanga/DL
 prabangiškas/BQN
 #prabangiškumas/D               # yra prabangiškas/.*Q
 #prabangumas/D                  # yra prabangus/.*Q
@@ -65432,8 +65431,8 @@ rojiškas/BQN
 rokiravo/PNX
 rokiruoja/ENX
 rokiruoti/TNX
-rokiškėnas/DN
-rokiškėnė/DN
+rokiškėnas/DL
+rokiškėnė/DL
 rokiškietė/D
 rokiškietis/D
 rokokas/D
@@ -69980,8 +69979,8 @@ spaustuvininkas/D
 spaustuvininkė/D
 spaustuvinis/BUN
 spazmiškas/BQN
-specialistas/DN
-specialistė/DN
+specialistas/DL
+specialistė/DL
 specializacija/D
 specializavo/PONX
 #specializavosi/P               # sngr. specializavo/.*O
@@ -80453,8 +80452,8 @@ tebesišaipo/E
 šiauduoja/ENX
 šiauduotas/BQN
 šiauduoti/TNX
-šiaulietė/DN
-šiaulietis/DN
+šiaulietė/DL
+šiaulietis/DL
 šiauliškė/D
 šiauliškis/D
 šiauriau
@@ -83267,8 +83266,8 @@ tauškynė/D
 tauškus/BQN
 tauškutis/D
 tauta/D
-tautietė/DN
-tautietis/DN
+tautietė/DL
+tautietis/DL
 tautina/ENX
 tautininkas/D
 tautininkė/D
@@ -92636,8 +92635,8 @@ vienlypis/BUN
 vienluomis/BUN
 vienmatis/BUN
 vienmetis/BUN
-vienmintė/DN
-vienmintis/DN
+vienmintė/DL
+vienmintis/DL
 vienmotoris/BUN
 viennytis/BUN
 vienodėja/ENX
@@ -92763,7 +92762,7 @@ viešpatauti/TNX
 viešpatavo/PNX
 viešpatija/D
 viešpats
-viešuma/DN
+viešuma/DL
 #viešumas/D                     # yra viešas/.*Q
 viešuomenė/D
 vietaženklis/D
