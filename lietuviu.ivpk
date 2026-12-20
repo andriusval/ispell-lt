@@ -4290,8 +4290,8 @@ ateidinėja/ENX
 ateidinėjo/PNX
 ateidinėti/TNX
 ateina/ENZ
-ateistas/DL
-ateistė/DL
+ateistas/D                      # be L: neateistas, neateistų slėptų klaidas vietoj neteistas, neateitų
+ateistė/D                       # be L: kaip ateistas, neateistė slėptų klaidas vietoj neteistė
 ateistinis/BUN
 ateistiškas/BQN
 ateiti/TNZ
