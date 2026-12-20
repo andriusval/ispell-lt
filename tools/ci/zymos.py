@@ -217,6 +217,53 @@ def neg_flag(fl, head=""):
     return "L" if noun and not head.endswith(("imas", "ymas")) else "N"
 
 
+# Gyventojų pavadinimai yra L klasė (rašybos taisyklių 5.2.1 a p.), todėl jų ne- formų tekstynuose ieškoti nereikia.
+RESIDENT = ("ietis", "ietė", "iškis", "iškė", "ėnas", "ėnė")
+MASC = ("as", "is", "ys")
+
+
+def partners(lemma):
+    # Klasės giminių pora turi tą pačią ne- žymą, nes rašybos taisyklė abiem giminėms ta pati.
+    if lemma.endswith(MASC):
+        return [lemma[:-2] + "ė"]
+    if lemma.endswith("ė"):
+        return [lemma[:-1] + x for x in MASC]
+    return []
+
+
+def has_l(c):
+    return any("L" in e.partition("/")[2] for e in c)
+
+
+def prefer_l(out, src, l_class=()):
+    # Klasės lemai imamas variantas su L, o ne tekstynų sprendimas, nes klasės ne- formos tekstynuose retos.
+    entries = {e.partition("/")[0] for e in src.entries}
+
+    def lift(lem, why):
+        rows = out.get(lem)
+        if not rows or has_l(rows[0][4]):
+            return
+        # Pirmiausia ieškome to paties geriausio varianto su pridėta L, kad nepasikeistų kitos žymos ir įrašai.
+        v = toggle_n(rows[0][4])
+        i = next((i for i, r in enumerate(rows) if v and key(r[4]) == key(v)), None)
+        if i is None:
+            i = next((i for i, r in enumerate(rows) if has_l(r[4])), None)
+        if i is not None:
+            r = rows.pop(i)
+            # Taškai pakeliami iki geriausiojo, kad tikrinimas.py, kuris lygina taškus, matytų tą pačią tvarką.
+            rows.insert(0, (max(r[0], rows[0][0]),) + r[1:5] + ([why] + r[5],) + r[6:])
+
+    # Klasę žymi žmogus antrame stulpelyje; ta pati žyma tenka ir įvestyje esančiai kitos giminės porai.
+    cls = set(l_class) | {p for lem in l_class for p in partners(lem) if p in out}
+    # Galūnė viena nepakanka (aklavietė, apypietė), todėl gyventoju laikome tik lemą, kuri turi kitos giminės porą.
+    for lem in out:
+        if lem.islower() and lem.endswith(RESIDENT) and any(p in out or p in entries for p in partners(lem)):
+            cls.add(lem)
+    for lem in sorted(cls):
+        lift(lem, "L klasė")
+    return out
+
+
 def transfer(analog, entries, lemma):
     # Analogo šaknį keičiame kandidato šaknimi, o galūnes ir žymes paliekame, todėl perkeliama visa įrašų šeima.
     n = common_suffix(analog, lemma)
@@ -566,7 +613,7 @@ def adjust_verb(c, ok):
     return out if key(out) != key(c) else None
 
 
-def score_all(src, lemmas, aff, corpora, exclude_self=False, extra=None, lemma_files=()):
+def score_all(src, lemmas, aff, corpora, exclude_self=False, extra=None, lemma_files=(), l_class=()):
     cands = {lem: candidates(src, lem, exclude_self) for lem in lemmas}
     known = load_lemmas(lemma_files, set(lemmas))
     # Kai lemų šaltinis lemą turi, variantas be tokios antraštės (pvz., žudynė vietoj žudynės) yra kita lema, todėl jo nesiūlome.
@@ -667,7 +714,7 @@ def score_all(src, lemmas, aff, corpora, exclude_self=False, extra=None, lemma_f
                          frozenset(w for w in fs if ws[w])))
         rows.sort(key=lambda r: (-r[0], r[3], r[4]))
         out[lem] = rows
-    return out
+    return prefer_l(out, src, l_class)
 
 
 # Prieš p, b ir d, t priešdėlis ap-, at- gauna jungiamąjį i, bet žymė lieka ta pati.
@@ -766,8 +813,11 @@ def main():
     else:
         with open(a.lemos, encoding="utf-8") as f:
             text = f.read()
-    lemmas = [line.split("\t")[0].strip() for line in text.splitlines() if line.strip() and not line.startswith("lema\t")]
-    res = score_all(src, lemmas, a.aff, a.tekstynas, lemma_files=a.lemu_failai)
+    rows_in = [line.split("\t") for line in text.splitlines() if line.strip() and not line.startswith("lema\t")]
+    lemmas = [r[0].strip() for r in rows_in]
+    # Tautybės ir grupės nepriklauso nuo galūnės, todėl jų klasę žymi žmogus antrame stulpelyje.
+    l_class = {r[0].strip() for r in rows_in if len(r) > 1 and r[1].strip() == "L"}
+    res = score_all(src, lemmas, a.aff, a.tekstynas, lemma_files=a.lemu_failai, l_class=l_class)
     print("lema\tsiulymas\ttaskai\trasta\tdlkz6\ttuscios\tanalogai\talternatyvos\tskirtumas\tbazinis")
     for lem in lemmas:
         rows = res.get(lem) or []
