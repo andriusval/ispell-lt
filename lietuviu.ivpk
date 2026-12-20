@@ -4290,8 +4290,8 @@ ateidinėja/ENX
 ateidinėjo/PNX
 ateidinėti/TNX
 ateina/ENZ
-ateistas/D
-ateistė/D
+ateistas/D                      # be L: neateistas, neateistų slėptų klaidas vietoj neteistas, neateitų
+ateistė/D                       # be L: kaip ateistas, neateistė slėptų klaidas vietoj neteistė
 ateistinis/BUN
 ateistiškas/BQN
 ateiti/TNZ
@@ -7234,8 +7234,8 @@ bankininkė/D
 bantas/D
 bantė/D
 baobabas/D
-baptistas/D
-baptistė/D
+baptistas/DL
+baptistė/DL
 baptizmas/D
 #barasi/E                       # sngr. bara/.*R
 baravykauja/ENX
@@ -7710,8 +7710,8 @@ bendramatis/BUN
 bendrapavardė/D
 bendrapavardis/D
 bendras/D
-bendratautė/D
-bendratautis/D
+bendratautė/DL
+bendratautis/DL
 bendrauja/ERNX
 #bendraujasi/E                  # sngr. bendrauja/.*R
 bendrauti/TRNX
@@ -9118,8 +9118,8 @@ būdinti/TNX
 budinti/TRNX
 #budintis/T                     # sngr. budinti/.*R
 budis/MI
-budistas/D
-budistė/D
+budistas/DL
+budistė/DL
 budizmas/D
 budyklė/D
 budo/PONX
@@ -14292,8 +14292,8 @@ evakuoja/ERSX
 evakuoti/TRSX
 #evakuotis/T                    # sngr. evakuoti/.*R
 evangelija/D
-evangelikas/D
-evangelikė/D
+evangelikas/DL
+evangelikė/DL
 evangelistas/D
 evenkas/D
 evenkė/D
@@ -15524,8 +15524,8 @@ geležiavo/POSX
 #geležiavosi/P                  # sngr. geležiavo/.*O
 geležingas/BQN
 geležinis/D
-geležinkelietė/D
-geležinkelietis/D
+geležinkelietė/DL
+geležinkelietis/DL
 geležinkelininkė/D
 geležiuoja/ERSX
 #geležiuojasi/E                 # sngr. geležiuoja/.*R
@@ -15670,7 +15670,7 @@ geniojo/PNX
 genioti/TNX
 #genisi/E                       # sngr. geni/.*O
 genocidas/D
-gentainė/D
+gentainė/DL
 gentinasi/R
 besigentina/E
 nesigentina/E
@@ -18081,8 +18081,8 @@ gvaldyti/TWNX
 gvaldo/ENX
 #gvaldumas/D                    # yra gvaldus/.*Q
 gvaldus/BQN
-gvardietė/D
-gvardietis/D
+gvardietė/DL
+gvardietis/DL
 gvardija/D
 gvardininkas/D
 gvardininkė/D
@@ -27110,7 +27110,7 @@ judaizmas/D
 judamybė/D
 judamumas/D
 judavo/PNX
-judėjas/D
+judėjas/D                       # be L: nejudėjas sutampa su veiksmažodžio nejudėjo formomis
 judėjė/D
 judėsena/D
 judina/ERNX
@@ -27900,8 +27900,8 @@ kalvienė/D
 kalvilis/D
 kalvinas/D
 kalvinė/D
-kalvinistas/D
-kalvinistė/D
+kalvinistas/DL
+kalvinistė/DL
 kalvinizmas/D
 kalviškas/BQN
 kalviukas/D
@@ -28642,8 +28642,8 @@ kata/ENX
 katafalkas/D
 kataklizmas/D
 katalepsija/D
-katalikas/D
-katalikė/D
+katalikas/DL
+katalikė/DL
 katalikybė/D
 katalizatorius/D
 katalogavo/PNX
@@ -30076,12 +30076,12 @@ kitamanė/D
 kitamanis/D
 kitapus
 kitas/D
-kitašalė/D
-kitašalis/D
-kitatautė/D
-kitatautis/D
-kitatikė/D
-kitatikis/D
+kitašalė/DL
+kitašalis/DL
+kitatautė/DL
+kitatautis/DL
+kitatikė/DL
+kitatikis/DL
 kitavo/PNX
 kitėja/ENX
 kitėjo/PNX
@@ -31498,8 +31498,8 @@ koloritas/D
 #kolosalumas/D                  # yra kolosalus/.*Q
 kolosalus/BQN
 kolosas/D
-kolūkietė/D
-kolūkietis/D
+kolūkietė/DL
+kolūkietis/DL
 kolūkinis/BUN
 komandavo/PNX
 komandiravo/PNX
@@ -32080,8 +32080,8 @@ krasčioja/ENX
 krasčiojo/PNX
 krasčioti/TNX
 kraštavo/PNX
-kraštietė/D
-kraštietis/D
+kraštietė/DL
+kraštietis/DL
 kraštinė/D
 kraštotyrininkas/D
 kraštotyrininkė/D
@@ -35274,8 +35274,8 @@ liūtė/D
 liūtena/D
 liuterė/D
 liuteris/D
-liuteronas/D
-liuteronė/D
+liuteronas/DL
+liuteronė/DL
 liuteronizmas/D
 liuteronybė/D
 liūtingas/BQN
@@ -35800,7 +35800,7 @@ nesimaivo/E
 nebesimaivo/E
 tesimaivo/E
 tebesimaivo/E
-majas/D
+majas/D                         # be L: nemajau slėptų klaidą vietoj nemanau
 majė/D
 majoras/D
 makaka/D
@@ -38415,8 +38415,8 @@ naujasėdė/D
 naujasėdija/D
 naujasėdys/D
 naujasidabris/D
-naujatikė/D
-naujatikis/D
+naujatikė/DL
+naujatikis/DL
 naujažodis/D
 naujėja/ENX
 naujėjo/PNX
@@ -44843,9 +44843,9 @@ pagnybia/ENX
 pagnybo/PNX
 pagnybti/TNX
 pagoda/D
-pagonė/D
+pagonė/DL
 pagonija/D
-pagonis/D
+pagonis/DL
 pagoniškas/BQN
 pagonybė/D
 pagonystė/D
@@ -47208,8 +47208,8 @@ parankus/BQN
 parantė/YNX
 parantyti/TWNX
 paranto/ENX
-parapijietė/D
-parapijietis/D
+parapijietė/DL
+parapijietis/DL
 parapinis/BUN
 parašė/YNZ
 parašiutas/D
@@ -47688,8 +47688,8 @@ paršuoti/TNX
 partempė/PNX
 partempia/ENX
 partempti/TNX
-partietė/D
-partietis/D
+partietė/DL
+partietis/DL
 partikuliarizmas/D
 partinė/DL
 partinis/BUN
@@ -56633,8 +56633,8 @@ prasunkia/ENX
 prasunkti/TNX
 prašalaitė/D
 prašalaitis/D
-prašalietė/D
-prašalietis/D
+prašalietė/DL
+prašalietis/DL
 prašalina/ENX
 prašalino/PNX
 prašalinti/TNX
@@ -60857,8 +60857,8 @@ protėkis/D
 protektoratas/D
 protektorė/D
 protektorius/D
-protestantas/D
-protestantė/D
+protestantas/DL
+protestantė/DL
 protestantiškas/BQN
 protestantizmas/D
 protestuotoja/D
@@ -63691,7 +63691,7 @@ romantino/PNX
 romantinti/TNX
 #romantiškumas/D                # yra romantiškas/.*Q
 romantizmas/D
-romas/D
+romas/D                         # be L: homonimas (gėrimas), ne- forma su šia reikšme netaisyklinga
 romė/DL
 rombinis/BUN
 romija/ENX
@@ -67762,8 +67762,8 @@ sociologija/D
 sociologizavo/PNX
 sociologizuoja/ENX
 sociologizuoti/TNX
-sodietė/D
-sodietis/D
+sodietė/DL
+sodietis/DL
 sodietiškas/BQN
 #sodietiškumas/D                # yra sodietiškas/.*Q
 sodiklis/D
@@ -81480,10 +81480,10 @@ tėvija/D
 tėviškas/BQN
 tėviškė/D
 #tėviškumas/D                   # yra tėviškas/.*Q
-tėvynainė/D
-tėvynainis/D
-tėvynietė/D
-tėvynietis/D
+tėvynainė/DL
+tėvynainis/DL
+tėvynietė/DL
+tėvynietis/DL
 tėvynininkas/D
 tėvynininkė/D
 tėvonija/D
@@ -83821,7 +83821,7 @@ uniforminis/BUN
 #unikalumas/D                   # yra unikalus/.*Q
 unikumas/D
 unisonas/D
-unitas/D
+unitas/D                        # be L: ne- formos tekstynuose nėra, homonimų rizika
 unitazas/D
 unitė/D
 universalas/D
@@ -88287,7 +88287,7 @@ valakininkė/D
 valandininkas/D
 valandininkė/D
 valandinis/BUN
-valas/D
+valas/D                         # be L: homonimas (lynas, velenas), nevalo slėptų veiksmažodžio klaidas
 valcavo/PONX
 #valcavosi/P                    # sngr. valcavo/.*O
 valcuoja/ERNX
@@ -89948,8 +89948,8 @@ vienalytiškas/BQN
 vienaluomis/BUN
 vienamatis/BUN
 vienametis/BUN
-vienamintė/D
-vienamintis/D
+vienamintė/DL
+vienamintis/DL
 vienamotis/BUN
 vienamotoris/BUN
 vienamžis/BUN
@@ -92058,9 +92058,9 @@ tebesižaimyti/TW
 žemiagriaužė/D
 žemiavo/PONX
 #žemiavosi/P                    # sngr. žemiavo/.*O
-žemietė/D
+žemietė/DL
 žemietija/D
-žemietis/D
+žemietis/DL
 žemina/ERSX
 žeminas/BQN
 #žeminasi/E                     # sngr. žemina/.*R
@@ -92332,8 +92332,8 @@ tebesižentinti/T
 žiemavietė/D
 žiemažydis/BUN
 žiemė/D
-žiemietė/D
-žiemietis/D
+žiemietė/DL
+žiemietis/DL
 žiemkelis/D
 žiemmitė/D
 žiemmitys/D
