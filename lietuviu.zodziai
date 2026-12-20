@@ -3024,7 +3024,7 @@ inauguracija/D
 inauguracinis/BUN
 incidentas/D
 indaplovė/D
-indas/D
+indas/D                         # be L: homonimas (indas – daiktas), neindas su šia reikšme netaisyklinga
 indeksas/D
 indėlininkas/D
 indėlininkė/D
@@ -3864,7 +3864,7 @@ kilpelė/D
 kilputė/D
 kiltinis/BUN
 kiminas/D
-kinas/D
+kinas/D                         # be L: homonimas („kino teatras“), nekino slėptų klaidą vietoj nežino
 kinematinis/BUN
 kinematografinis/BUN
 kineskopas/D
@@ -5421,7 +5421,7 @@ namukas/D
 namutis/D
 naras/D
 narcizas/D
-narė/D
+narė/D                          # be L: nenarė, nenarės slėptų klaidas vietoj nedarė, nenorės
 narys/DL
 narystė/D
 narkomanas/D

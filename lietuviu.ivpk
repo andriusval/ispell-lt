@@ -27110,7 +27110,7 @@ judaizmas/D
 judamybė/D
 judamumas/D
 judavo/PNX
-judėjas/D
+judėjas/D                       # be L: nejudėjas sutampa su veiksmažodžio nejudėjo formomis
 judėjė/D
 judėsena/D
 judina/ERNX
@@ -35800,7 +35800,7 @@ nesimaivo/E
 nebesimaivo/E
 tesimaivo/E
 tebesimaivo/E
-majas/D
+majas/D                         # be L: nemajau slėptų klaidą vietoj nemanau
 majė/D
 majoras/D
 makaka/D
@@ -63691,7 +63691,7 @@ romantino/PNX
 romantinti/TNX
 #romantiškumas/D                # yra romantiškas/.*Q
 romantizmas/D
-romas/D
+romas/D                         # be L: homonimas (gėrimas), ne- forma su šia reikšme netaisyklinga
 romė/DL
 rombinis/BUN
 romija/ENX
@@ -83821,7 +83821,7 @@ uniforminis/BUN
 #unikalumas/D                   # yra unikalus/.*Q
 unikumas/D
 unisonas/D
-unitas/D
+unitas/D                        # be L: ne- formos tekstynuose nėra, homonimų rizika
 unitazas/D
 unitė/D
 universalas/D
@@ -88287,7 +88287,7 @@ valakininkė/D
 valandininkas/D
 valandininkė/D
 valandinis/BUN
-valas/D
+valas/D                         # be L: homonimas (lynas, velenas), nevalo slėptų veiksmažodžio klaidas
 valcavo/PONX
 #valcavosi/P                    # sngr. valcavo/.*O
 valcuoja/ERNX
