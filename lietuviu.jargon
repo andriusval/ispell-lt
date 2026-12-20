@@ -162,7 +162,6 @@ charsetas/D                     # XXX
 ciceras/D
 Cyrix
 CJK
-cm
 CMY
 CMYK
 CMM
@@ -230,7 +229,6 @@ egzas/D
 EIDE
 ekstra
 ekstranetas/D
-el
 Elta/D
 Emacs
 email
@@ -257,7 +255,6 @@ Free                            # XXX
 frikcija/D
 Fryškė/D                        # XXX
 ftp
-g
 gaidinti/TNXfr
 gaidina/ENXfr
 gaidino/PNXfr
@@ -334,7 +331,6 @@ išranka/D
 išvedinys/D
 IT
 įvedinys/D
-y
 Yahoo
 JAR
 Java
@@ -393,12 +389,10 @@ LKŽ
 loginas/D                       # XXX
 Logitech
 logo
-logotipas/D
 LRV
 Lt
 LTSR
 lustinis/BUN
-m
 Macintosh
 MacOS
 mailer
@@ -429,7 +423,6 @@ Microsoft
 MIDI
 mielasai
 MIF
-mikroprocesorius/D
 MIME
 min
 mineralizuoti/TRN
@@ -534,7 +527,6 @@ PostScript
 postskriptas/D
 PowerPoint
 PPP
-pr
 pribambasas/D
 priešsąlygis/D
 prioritetizuoti/TN
@@ -553,7 +545,6 @@ Public
 puslapinis/BUN
 pustoninis/BUN
 PVM
-pvz
 Qmail
 RAID
 RAM
@@ -572,9 +563,7 @@ RPM
 RTF
 runlevelis/D
 RŽM
-š
 saistyklė/D
-saitas/D
 saitvietė/D
 sąlaja/D
 sąlajinis/BUN
@@ -650,7 +639,6 @@ swap
 šveisti/TSX
 šveičia/ESX
 šveitė/PSX
-t
 Tab
 Tahoma
 taisinys/D
@@ -676,7 +664,6 @@ trečiaatskyrininkė/D
 triggers                        # XXX
 troff
 Tue
-tūkst
 TV
 tvarkytuvė/D
 UAB
@@ -715,7 +702,6 @@ vizualizavimas/D
 vynioti/Tr
 vynioja/Er
 vyniojo/Pr
-vyr
 VRK
 VU
 web
