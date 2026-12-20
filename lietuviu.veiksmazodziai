@@ -520,9 +520,6 @@ blokuoja/ESXbklnwx
 blokuoti/TSXbklnwx
 bloškė/PNXbegjq
 bloškia/ENXbegjq
-bodo/PNXfnq
-bosta/ENXfnq
-bosti/TNXfnq
 braižė/SXYOacdefhjknopqrtvx
 #braižėsi/Y                     # sngr. braižė/.*O
 braižyti/TRSXacdefhjknopqrtvx
@@ -1083,9 +1080,6 @@ eina/ERNSXabcdefghijklmnovwx
 #einasi/E                       # sngr. eina/.*R
 eiti/TRNSXabcdefghijklmnovwx
 #eitis/T                        # sngr. eiti/.*R
-ėjėja/ENXfu
-ėjėjo/PNXfu
-ėjėti/TNXfu
 ėjo/POSXabcdefghijklmnovwx
 #ėjosi/P                        # sngr. ėjo/.*O
 ekranavo/PN
@@ -1385,14 +1379,12 @@ girdėti/TRSXjr
 girdi/EOSXjr
 #girdisi/E                      # sngr. girdi/.*O
 girdyti/TWNXefjk
-girdo/ENPXdefhjklqr
+girdo/ENXdefhjkl
 girgžda/ENXbdefiko
 girgždėjo/PNXbdefiko
 girgždėti/TNXbdefiko
 giria/ERSXcdfjnoprtv
 #giriasi/E                      # sngr. giria/.*R
-girsta/ENXadelqr
-girsti/TNXadelqr
 girti/STRXcdfjnoprtv
 #girtis/T                       # sngr. girti/.*R
 girto/PNXa
@@ -1414,9 +1406,6 @@ gyti/TUNXabcdefjklo
 gyvavo/PSXfo
 gyvena/ERSXabdfhijkmoquvw
 #gyvenasi/E                     # sngr. gyvena/.*R
-gyvendina/ENXabcd
-gyvendino/PNXabcd
-gyvendinti/TNXabcd
 gyveno/POSXabdfhijkmoquvw
 #gyvenosi/P                     # sngr. gyveno/.*O
 gyventi/TRSXabdfhijkmoquvw
@@ -2913,9 +2902,6 @@ narinti/TNXdefpw
 naršė/NYXdfvx
 naršyti/TWNXdfvx
 naršo/ENXdfvx
-našauja/ENXi
-našauti/TNXi
-našavo/PNXi
 naudoja/ERSXdfkprvw
 #naudojasi/E                    # sngr. naudoja/.*R
 naudojo/POSXdfkprvw
@@ -3075,9 +3061,6 @@ pakuoja/ERSXcdhkoptw
 #pakuojasi/E                    # sngr. pakuoja/.*R
 pakuoti/TRSXcdhkoptw
 #pakuotis/T                     # sngr. pakuoti/.*R
-palaidavo/PNXbn
-palaiduoja/ENXbn
-palaiduoti/TNXbn
 palaikė/YNXv
 palaikyti/TRWNXv
 palaiko/ERNXv
@@ -3093,9 +3076,6 @@ paralyžiuoti/TNXk
 pardavė/PNXdhp
 parduoda/ENXdhp
 parduoti/TNXdhp
-pareigoja/ENXco
-pareigojo/PNXco
-pareigoti/TNXco
 parsiropšti/TNX
 parsiropščia/ENX
 parsiropštė/PNX
@@ -4779,9 +4759,6 @@ tarė/PRSXabcdefhijklmpqrtuvwx
 #tarėsi/P                       # sngr. tarė/.*R
 taria/ERSXabcdefhijklmpqrtuvwx
 #tariasi/E                      # sngr. taria/.*R
-tarinėja/ENXabcdefjlmrw
-tarinėjo/PNXabcdefjlmrw
-tarinėti/TNXabcdefjlmrw
 tarkavo/PNXcefhijklqrtuvwx
 tarkuoja/ENXcefhijklqrtuvwx
 tarkuoti/TNXcefhijklqrtuvwx
