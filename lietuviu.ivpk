@@ -356,8 +356,8 @@ akiplotis/D
 akispūdis/D
 akišveitė/D
 akiuotas/BQN
-akivaizdininkas/DN
-akivaizdininkė/DN
+akivaizdininkas/DL
+akivaizdininkė/DL
 akivaizdybė/D
 #akivaizdumas/D                 # yra akivaizdus/.*Q
 akivalka/D
@@ -84336,7 +84336,7 @@ toksikologija/D
 #toktis/T
 tolėja/ENX
 tolėjo/PNX
-tolerancija/DN
+tolerancija/DL
 tolerantingas/BQN
 #tolerantingumas/D              # yra tolerantingas/.*Q
 #tolesnis/BWN			# yra tolus/.*Q
