@@ -49,18 +49,18 @@ aiškinti/TRSXdefjpr
 aitrina/ENXacefhjv
 aitrino/PNXacefhjv
 aitrinti/TNXacefhjv
-aižė/YNX
-aižyti/TNX
-aižo/ENX
+aižė/YONX
+aižyti/TRWNX
+aižo/ERNX
 akcentavo/PNXfl
 akcentuoja/ENXfl
 akcentuoti/TNXfl
 akceptavo/PSX
 akceptuoja/ESX
 akceptuoti/TSX
-akėja/ENX
+akėja/ERNX
 akėjo/PNX
-akėti/TNX
+akėti/TRNX
 akiavo/PNX
 akiuoja/ENX
 akiuoti/TNX
@@ -165,9 +165,9 @@ analizuoti/TNXdfjprv
 anestezavo/PNX
 anestezuoja/ENX
 anestezuoti/TNX
-angažavo/PNX
-angažuoja/ENX
-angažuoti/TNX
+angažavo/PONX
+angažuoja/ERNX
+angažuoti/TRNX
 anglina/ERSXaklo
 #anglinasi/E                    # sngr. anglina/.*R
 anglino/POSXaklo
@@ -789,9 +789,9 @@ demaskuoja/ERSX
 #demaskuojasi/E                 # sngr. demaskuoja/.*R
 demaskuoti/TRSX
 #demaskuotis/T                  # sngr. demaskuoti/.*R
-dėmėti/R
+dėmėti/TRNX
 #dėmėtis/T                      # sngr. dėmėti/R
-dėmi/O
+dėmi/EOSX
 #dėmisi/E                       # sngr. dėmi/O
 demokratizavo/POSXfijqrtvw
 #demokratizavosi/P              # sngr. demokratizavo/.*O
@@ -1061,7 +1061,7 @@ džiugina/ENXefiu
 džiugino/PNXefiu
 džiuginti/TNXefiu
 džiūna/ENXadefhijkl
-džiūsta/ENXadefhijkl
+džiūsta/ENXacedfihkjl
 džiūti/TUNXaedfhkqpsrutwv
 džiūva/ENXaedfhkqpsrutwv
 džiuvo/PNXaedfhkqpsrutwv
@@ -1944,9 +1944,9 @@ keršyti/TWNXbn
 kerta/ERSXbcdefhijklnopqrtuvwx
 #kertasi/E                      # sngr. kerta/.*R
 kęsti/TNXadfm
-ketina/ENX
-ketino/PNX
-ketinti/TNX
+ketina/ERNX
+ketino/PONX
+ketinti/TRNX
 keverzoja/ENXadfj
 keverzojo/PNXadfj
 keverzoti/TNXadfj
@@ -3139,7 +3139,7 @@ perėjo/PONXdjpv
 #perėjosi/P                     # sngr. perėjo/.*O
 perėti/TRNXdjpv
 #perėtis/T                      # sngr. perėti/.*R
-peri/O
+peri/EONX
 #perisi/E                       # sngr. peri/O
 perka/ERSXabcdefhijklmnpqvwx
 #perkasi/E                      # sngr. perka/.*R
@@ -3837,7 +3837,7 @@ sapnuoja/ERSXdfkmv
 sapnuoti/TRSXdfkmv
 #sapnuotis/T                    # sngr. sapnuoti/.*R
 saugo/PSXadfklmprx
-saugo/R
+saugo/ERSXadfmpr
 saugoja/ERSXadfmpr
 #saugojasi/E                    # sngr. saugoja/.*R
 saugojo/POSXadefklmprx
@@ -4080,9 +4080,9 @@ skliaudžia/ERSXabkmnw
 #skliaudžiasi/E                 # sngr. skliaudžia/.*R
 skliausti/TRSXabkmnw
 #skliaustis/T                   # sngr. skliausti/.*R
-sklido/PNXbefi
-sklinda/ENXbefi
-sklisti/TNXbefi
+sklido/PONXacbedfihkjloq
+sklinda/ERNXacbedfihkjloq
+sklisti/TRNXacbedfihkjloq
 skolina/ERSXdfimoruv
 #skolinasi/E                    # sngr. skolina/.*R
 skolino/POSXdfimoruv
@@ -4977,11 +4977,11 @@ tramdyti/TRWSXajkw
 #tramdytis/T                    # sngr. tramdyti/.*R
 tramdo/ERSXajkw
 #tramdosi/E                     # sngr. tramdo/.*R
-trankė/YOSXabfmnrv
+trankė/YOSXacbedgfihkjmlonqpsrutwvx
 #trankėsi/Y                     # sngr. trankė/.*O
-trankyti/TRWSXabfmnrv
+trankyti/TRWSXacbedgfihkjmlonqpsrutwvx
 #trankytis/T                    # sngr. trankyti/.*R
-tranko/ERSXabfmnrv
+tranko/ERSXacbedgfihkjmlonqpsrutwvx
 #trankosi/E                     # sngr. tranko/.*R
 transformavo/POSX
 #transformavosi/P               # sngr. transformavo/.*O
@@ -5267,11 +5267,11 @@ varstyti/TRWSXdhjklnpqtwx
 #varstytis/T                    # sngr. varstyti/.*R
 varsto/ERSXdhjklnpqtwx
 #varstosi/E                     # sngr. varsto/.*R
-vartė/YOSXdefkvw
+vartė/YOSXacbedgfihkjmlonqpsrutwvx
 #vartėsi/Y                      # sngr. vartė/.*O
-vartyti/TRWSXdefkvw
+vartyti/TRWSXacbedgfihkjmlonqpsrutwvx
 #vartytis/T                     # sngr. vartyti/.*R
-varto/ERSXdefkvw
+varto/ERSXacbedgfihkjmlonqpsrutwvx
 vartoja/ESXfkvw
 vartojo/PSXfkvw
 #vartosi/E                      # sngr. varto/.*R
