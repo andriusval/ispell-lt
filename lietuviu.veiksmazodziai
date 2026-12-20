@@ -271,7 +271,7 @@ apvalinti/TNXfklw
 archyvavo/PSXdkpw
 archyvuoja/ESXdkpw
 archyvuoti/TSXdkpw
-ardė/PSXabdefijkp
+ardė/YSXabdefijkp
 ardyti/TSXabdefijkp
 ardo/ESXabdefijkp
 arė/PNXadfikl
@@ -810,7 +810,7 @@ dengti/TRSXabdefhijklmnqrtuvxw
 #dengtis/T                      # sngr. dengti/.*R
 dera/ERSXejklpqvw
 #derasi/E                       # sngr. dera/.*R
-derėjo/ERPSXejklpqrw
+derėjo/RPSXejklpqrw
 #derėjosi/EP                    # sngr. derėjo/.*R
 derėti/TRSXejklpqrw
 #derėtis/T                      # sngr. derėti/.*R
@@ -2859,8 +2859,6 @@ mokyti/TRWSXadfijpqrtvw
 #mokytis/T                      # sngr. mokyti/.*R
 moko/ERSXadfijpqrtvw
 #mokosi/E                       # sngr. moko/.*R
-moksta/ENXdi
-mokti/TNXdi
 montavo/POSXbcdehjklnopqtvwx
 #montavosi/P                    # sngr. montavo/.*O
 montuoja/ERSXbcdehjklnopqtvwx
@@ -5376,10 +5374,10 @@ vertėjo/PNXeq
 #vertėsi/P                      # sngr. vertė/.*R
 vertėti/TNXeq
 verti/TNXbcdghijklnotuvwx
-vertina/ERSXcefhkw
+vertina/ERSXcefhkow
 #vertinasi/E                    # sngr. vertina/.*R
-vertino/PSXcefhkw
-vertinti/TRSXcefhkw
+vertino/PSXcefhkow
+vertinti/TRSXcefhkow
 #vertintis/T                    # sngr. vertinti/.*R
 veržė/PRSXbcfjklx
 #veržėsi/P                      # sngr. veržė/.*R

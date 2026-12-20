@@ -1012,7 +1012,7 @@ apčiuopti/TNX
 apčiuožė/PNX
 apčiuožia/ENX
 apčiuožti/TNX
-apčiupinėjo/ENX
+apčiupinėja/ENX
 apčiupinėjo/PNX
 apčiupinėti/TNX
 apčiūra/ENX
@@ -2153,7 +2153,6 @@ apletena/ENX
 apleteno/PNX
 apletenti/TNX
 aplėto/PNX
-apliejo/ENX
 apliejo/PNX
 aplieti/TNX
 aplijo/PNX
@@ -2224,6 +2223,7 @@ apmarinti/TNX
 apmąstė/YNX
 apmąstyti/TWNX
 apmąsto/ENX
+apmatai/D
 apmatavo/PNX
 apmatė/YNX
 apmatyti/TWNX
@@ -2251,7 +2251,7 @@ apmauti/TNX
 apmazgoja/ENX
 apmazgojo/PNX
 apmazgoti/TNX
-apmažėjo/ENX
+apmažėja/ENX
 apmažėjo/PNX
 apmažėti/TNX
 apmažina/ENX
@@ -2553,7 +2553,7 @@ apsibrūžinti/TNX
 apsibūti/TUNX
 apsibūva/ENX
 apsibuvo/PNX
-apsičiupinėjo/ENX
+apsičiupinėja/ENX
 apsičiupinėjo/PNX
 apsičiupinėti/TNX
 apsičiurina/ENX
@@ -2836,7 +2836,7 @@ apsileisti/TNX
 apsilenkė/PNX
 apsilenkia/ENX
 apsilenkti/TNX
-apsiliejo/ENX
+apsilieja/ENX
 apsiliejo/PNX
 apsilieti/TNX
 apsiliuobė/PNX
@@ -3893,7 +3893,7 @@ archyvinis/BUN
 arda/D
 ardas/D
 ardė/YONX
-ardė/PRSX
+ardė/YOSX
 #ardėsi/Y                       # sngr. ardė/.*O
 #ardėsi/P                       # sngr. ardė/.*R
 ardinėja/ENX
@@ -4530,7 +4530,6 @@ atitarnavo/PNX
 atitarti/TNX
 atitekėjo/PNX
 atitekėti/TNX
-atiteko/ENX
 atiteko/PNX
 atitekti/TNX
 atitempė/PNX
@@ -4917,7 +4916,6 @@ atlyžis/D
 atlyžo/PNX
 atlyžta/ENX
 atlyžti/TNX
-atlojo/ENX
 atlojo/PNX
 atloša/D
 atlošas/D
@@ -5660,7 +5658,6 @@ atsinori/ENX
 atsipalaidavo/PNX
 atsipalaiduoja/ENX
 atsipalaiduoti/TNX
-atsipeikėjo/ENX
 atsipenėjo/PNX
 atsipenėti/TNX
 atsipeni/ENX
@@ -5712,7 +5709,7 @@ atsirasti/TNZ
 atsirašinėja/ENX
 atsirašinėjo/PNX
 atsirašinėti/TNX
-atsiraugėjo/ENX
+atsiraugėja/ENX
 atsiraugėjo/PNX
 atsiraugėti/TNX
 atsirėmė/PNX
@@ -8722,8 +8719,7 @@ braškynas/D
 braškus/BQN
 braškutė/D
 braškutis/D
-braukė/O
-braukė/PRNX
+braukė/YONX
 #braukėsi/Y                     # sngr. braukė/O
 #braukėsi/P                     # sngr. braukė/.*R
 braukia/ERNX
@@ -8736,7 +8732,7 @@ braukinėti/TRNX
 #braukinėtis/T                  # sngr. braukinėti/.*R
 braukyti/TRWNX
 #braukytis/T                    # sngr. braukyti/.*R
-brauko/R
+brauko/ERNX
 #braukosi/E                     # sngr. brauko/R
 braukšt
 braukštelėja/ENX
@@ -8991,7 +8987,7 @@ brūkšniuotė/D
 brukšt
 brūkšt
 brukštelėja/ENX
-brūkštelėjo/ENX
+brūkštelėja/ENX
 brukštelėjo/PNX
 brūkštelėjo/PNX
 brukštelėti/TNX
@@ -9934,7 +9930,7 @@ tebesičiaupyti/TW
 čikšėti/TNX
 čikši/ENX
 čikšt
-čikštelėjo/ENX
+čikštelėja/ENX
 čikštelėjo/PNX
 čikštelėti/TNX
 čimčiakas/D
@@ -9972,7 +9968,7 @@ tebesičiaupyti/TW
 čirkščioti/TNX
 čirkšlė/D
 čirkšlys/D
-čirkšnojo/ENX
+čirkšnoja/ENX
 čirkšnojo/PNX
 čirkšnoti/TNX
 čirkšt
@@ -9995,7 +9991,7 @@ tebesičiaupyti/TW
 čirpsėti/TNX
 čirpsi/ENX
 čirpt
-čirptelėjo/ENX
+čirptelėja/ENX
 čirptelėjo/PNX
 čirptelėti/TNX
 čirpti/TNX
@@ -10332,7 +10328,7 @@ dabojo/PNX
 daboti/TNX
 dafnija/D
 daga/D
-dagėjo/ENX
+dagėja/ENX
 dagėjo/PNX
 dagėti/TNX
 dagilis/D
@@ -10646,7 +10642,6 @@ darga/D
 dargana/D
 darganas/BQN
 darganoja/ENX
-darganojo/ENX
 darganojo/PNX
 darganoti/TNX
 dargina/ENX
@@ -11286,7 +11281,7 @@ derybininkė/D
 derkso/ENX
 derksojo/PNX
 derksoti/TNX
-derlėjo/ENX
+derlėja/ENX
 derlėjo/PNX
 derlėti/TNX
 derlingas/BQN
@@ -11750,7 +11745,7 @@ diletantė/D
 #diletantiškumas/D              # yra diletantiškas/.*Q
 diletantizmas/D
 dilga/ENX
-dilgčiojo/ENX
+dilgčioja/ENX
 dilgčiojo/PNX
 dilgčioti/TNX
 dilgė/D
@@ -11894,7 +11889,7 @@ dirigavo/PNX
 diriguoja/ENX
 diriguoti/TNX
 dirižablis/D
-dirsčiojo/ENX
+dirsčioja/ENX
 dirsčiojo/PNX
 dirsčioti/TNX
 dirsė/D
@@ -12614,7 +12609,7 @@ driūkso/ENX
 driūksojo/PNX
 driūksoti/TNX
 driūkt
-driūktelėjo/ENX
+driūktelėja/ENX
 driūktelėjo/PNX
 driūktelėti/TNX
 driumba/ENX
@@ -13288,7 +13283,7 @@ duslintuvas/D
 dusna/D
 #dusnumas/D                     # yra dusnus/.*Q
 dusnus/BQN
-dustelėjo/ENX
+dustelėja/ENX
 dustelėjo/PNX
 dustelėti/TNX
 dusulingas/BQN
@@ -13397,7 +13392,7 @@ dvėsinėjo/PNX
 dvėsinėti/TNX
 dvėsino/PNX
 dvėsinti/TNX
-dvėsiojo/ENX
+dvėsioja/ENX
 dvėsiojo/PNX
 dvėsioti/TNX
 dvėstinoji
@@ -14688,7 +14683,7 @@ gagėti/TNX
 gagina/ENX
 gagino/PNX
 gaginti/TNX
-gagnojo/ENX
+gagnoja/ENX
 gagnojo/PNX
 gagnoti/TNX
 gaguoja/ENX
@@ -14738,7 +14733,6 @@ gaidžiukas/D
 gaikščioja/ENX
 gaikščiojo/PNX
 gaikščioti/TNX
-gailėjo/ENX
 gailėjo/PONX
 #gailėjosi/P                    # sngr. gailėjo/.*O
 gailesys/D
@@ -14887,7 +14881,7 @@ gaivinti/TRNX
 gaivintoja/D
 gaivintojas/D
 #gaivumas/D                     # yra gaivus/.*Q
-gaižėjo/ENX
+gaižėja/ENX
 gaižėjo/PNX
 gaižėti/TNX
 gaižulys/D
@@ -15413,8 +15407,8 @@ gautinis/BUN
 gaužė/PRSX
 #gaužėsi/P                      # sngr. gaužė/.*R
 gaužia/ERSX
+gaužoja/ENX
 #gaužiasi/E                     # sngr. gaužia/.*R
-gaužojo/ENX
 gaužojo/PNX
 gaužoti/TNX
 gaužti/TRSX
@@ -15568,7 +15562,7 @@ gelsvapelekis/BUN
 gelsvaplaukis/BUN
 gelsvavo/PNX
 gelsvė/D
-gelsvėjo/ENX
+gelsvėja/ENX
 gelsvėjo/PNX
 gelsvėti/TNX
 gelsvina/ENX
@@ -16257,7 +16251,7 @@ gyvmėsė/D
 gyvnagis/D
 gyvojas/D
 gyvragis/D
-gyvulėjo/ENX
+gyvulėja/ENX
 gyvulėjo/PNX
 gyvulėti/TNX
 gyvulininkas/D
@@ -16272,7 +16266,7 @@ gyvuonis/MI
 gyvuoti/TNX
 gyžalas/D
 gyžta/ENX
-glabojo/ENX
+glaboja/ENX
 glabojo/PNX
 glaboti/TNX
 glabstė/YONX
@@ -16501,7 +16495,6 @@ globėja/D
 #globėsi/P                      # sngr. globė/.*R
 globia/ERNX
 #globiasi/E                     # sngr. globia/.*R
-globojo/ENX
 globotinė/D
 globotoja/D
 globotojas/D
@@ -16988,7 +16981,7 @@ grauža/D
 graužas/D
 graužavirba/D
 graužė/PRNX
-graužėjo/ENX
+graužėja/ENX
 graužėjo/PNX
 graužėlė/D
 graužena/D
@@ -17616,7 +17609,7 @@ grumstuotas/BQN
 grumšėjo/PNX
 grumšėti/TNX
 grumši/ENX
-grumšnojo/ENX
+grumšnoja/ENX
 grumšnojo/PNX
 grumšnoti/TNX
 grumšt
@@ -19138,7 +19131,7 @@ ikitolinis/BUN
 įklampina/ENX
 įklampino/PNX
 įklampinti/TNX
-įklampojo/ENX
+įklampoja/ENX
 įklampojo/PNX
 įklampoti/TNX
 įklega/ENX
@@ -20931,7 +20924,7 @@ irzus/BQN
 įsivilioti/TNX
 įsivilko/PNX
 įsivilkti/TNX
-įsivyniojo/ENX
+įsivynioja/ENX
 įsivyniojo/PNX
 įsivynioti/TNX
 įsivyrauja/ENX
@@ -21552,7 +21545,7 @@ išblukinti/TNX
 išbluko/PNX
 išblukti/TNX
 išblunka/ENX
-išblusinėjo/ENX
+išblusinėja/ENX
 išblusinėjo/PNX
 išblusinėti/TNX
 išbogina/ENX
@@ -21882,7 +21875,7 @@ išdidėlė/D
 išdidėlis/D
 išdido/PNX
 #išdidumas/D                    # yra išdidus/.*Q
-išdienojo/ENX
+išdienoja/ENX
 išdienojo/PNX
 išdienoti/TNX
 išdildė/YNX
@@ -21992,7 +21985,7 @@ išdrėskė/PNX
 išdreskia/ENX
 išdresuoja/ENX
 išdresuoti/TNX
-išdrevėjo/ENX
+išdrevėja/ENX
 išdrevėjo/PNX
 išdrevėti/TNX
 išdribnoja/ENX
@@ -23425,7 +23418,7 @@ išlyžčioja/ENX
 išlyžčiojo/PNX
 išlyžčioti/TNX
 išlyžis/D
-išlojo/ENX
+išloja/ENX
 išlojo/PNX
 išlošė/PNX
 išlošia/ENX
@@ -23769,7 +23762,7 @@ išnardė/YNX
 išnardyti/TWNX
 išnardo/ENX
 išnarina/ENX
-išnarinėjo/ENX
+išnarinėja/ENX
 išnarinėjo/PNX
 išnarinėti/TNX
 išnarino/PNX
@@ -24311,7 +24304,7 @@ išrėplioja/ENX
 išrėpliojo/PNX
 išrėplioti/TNX
 išreta/D
-išretėjo/ENX
+išretėja/ENX
 išretėjo/PNX
 išretėti/TNX
 išretina/ENX
@@ -24360,7 +24353,7 @@ išrito/PNX
 išryja/ENX
 išrykšta/ENX
 išrykšti/TNX
-išryškėjo/ENX
+išryškėja/ENX
 išryškėjo/PNX
 išryškėti/TNX
 išryškina/ENX
@@ -24541,7 +24534,7 @@ išsiblaškėlis/D
 išsiblizgina/ENX
 išsiblizgino/PNX
 išsiblizginti/TNX
-išsiblusinėjo/ENX
+išsiblusinėja/ENX
 išsiblusinėjo/PNX
 išsiblusinėti/TNX
 išsibodėjo/PNX
@@ -24847,7 +24840,7 @@ išsikala/ENX
 išsikalba/ENX
 išsikalbėjo/PNX
 išsikalbėti/TNX
-išsikalbinėjo/ENX
+išsikalbinėja/ENX
 išsikalbinėjo/PNX
 išsikalbinėti/TNX
 išsikalė/PNX
@@ -26736,7 +26729,7 @@ itris/D
 įvyko/PNZ
 įvyksta/ENZ
 įvykti/TNZ
-įvyniojo/ENX
+įvynioja/ENX
 įvyniojo/PNX
 įvynioklis/D
 įvynioti/TNX
@@ -45716,6 +45709,7 @@ pakrapšto/ENX
 pakraščiauja/ENX
 pakraščiauti/TNX
 pakraščiavo/PNX
+pakratai/D
 pakratė/YNX
 pakratyti/TWNX
 pakrato/ENX
@@ -61540,7 +61534,7 @@ pūslenis/D
 pūslėti/TNX
 pūslina/ENX
 pūslinė/D
-pūslinėjo/ENX
+pūslinėja/ENX
 pūslinėjo/PNX
 pūslinėti/TNX
 pūslino/PNX
@@ -78827,7 +78821,7 @@ tebesišynė/P
 šlagbaumas/D
 šlageris/D
 šlaistė/YNX
-šlaistė/PRSX
+šlaistė/YOSX
 #šlaistėsi/P                    # sngr. šlaistė/.*R
 šlaistyti/TRWNX
 šlaistyti/TRWSX
