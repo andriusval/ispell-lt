@@ -1764,8 +1764,8 @@ apginti/TNX
 apgintis/MI
 apgirdė/YNX
 apgirdyti/TWNX
-apgirdo/PNX
 apgirdo/ENX
+apgirdo/PNX
 apgirsta/ENX
 apgirsti/TNX
 apgižo/PNX
@@ -43125,9 +43125,6 @@ nasrioti/TNX
 nasturta/D
 nasturtė/D
 naša/D
-#našaujasi/E
-#našautis/T
-#našavosi/P
 našinasi/R
 besinašina/E
 nesinašina/E
@@ -52643,9 +52640,6 @@ pareiga/D
 pareigingas/BQN
 #pareigingumas/D                # yra pareigingas/.*Q
 pareiginis/BUN
-#pareigojasi/E
-#pareigojosi/P
-#pareigotis/T
 pareigūnas/D
 pareigūnė/D
 pareikalauja/ENX
