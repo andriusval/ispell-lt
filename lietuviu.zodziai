@@ -702,7 +702,7 @@ atidus/BQN
 atikinis/BUN
 atilsis/D
 atipinis/BUN
-atitikmuo/VN
+atitikmuo/VL
 atitiktis/IM
 atitinkamas/BQN
 #atkaklumas/D                   # yra atkaklus/.*Q
@@ -1329,7 +1329,7 @@ buteliukas/D
 būtent
 būtinas/BQN
 būtinybė/D
-būtis/MIN
+būtis/MIL
 būtybė/D
 buveinė/D
 čarterinis/BUN
@@ -3264,7 +3264,7 @@ isterinis/BUN
 isteriškas/BQN
 ištęstinis/BUN
 išties
-ištikimybė/DN
+ištikimybė/DL
 ištisas/BQN
 istorija/D
 istoriografija/D
@@ -7370,7 +7370,7 @@ rietena/D
 rikis/D
 riksmas/D
 rimtas/BQN
-rimtis/MIN
+rimtis/MIL
 #rimtumas/D                     # yra rimtas/.*Q
 ringas/D
 ringė/D
@@ -9920,7 +9920,7 @@ vilna/D
 vilnietė/DL
 vilnietis/DL
 vilnonis/BU
-viltis/IMN
+viltis/IML
 vingis/D
 vingrybė/D
 vinis/MI
