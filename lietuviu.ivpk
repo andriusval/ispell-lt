@@ -20100,9 +20100,6 @@ iliuminuoja/ENX
 iliuminuoti/TNX
 #iliustratyvumas/D              # yra iliustratyvus/.*Q
 iliustratyvus/BQN
-iliustravo/PNX
-iliustruoja/ENX
-iliustruoti/TNX
 iliustruotoja/D
 iliustruotojas/D
 iliuzinis/BUN
@@ -20286,12 +20283,9 @@ impilinis/BUN
 imponavo/PNX
 imponuoja/ENX
 imponuoti/TNX
-importavo/PNX
 importininkas/D
 importininkė/D
 importinis/BUN
-importuoja/ENX
-importuoti/TNX
 importuotoja/D
 impotencija/D
 impotentas/D
@@ -28988,9 +28982,6 @@ kapitula/D
 kapituliacija/D
 kapituliantas/D
 kapituliantė/D
-kapituliavo/PNX
-kapituliuoja/ENX
-kapituliuoti/TNX
 kapliadantė/D
 kapliadantis/D
 kapliakotis/D
@@ -33757,8 +33748,6 @@ krūpštinėjo/PNX
 krūpštinėti/TNX
 krūpt
 krūptelėja/ENX
-krūptelėjo/PNX
-krūptelėti/TNX
 krupti/TNX
 krūpti/TNX
 krusčioja/ENX
@@ -39134,9 +39123,6 @@ motininis/BUN
 motiniškas/BQN
 #motiniškumas/D                 # yra motiniškas/.*Q
 motinmedis/D
-motyvavo/PNX
-motyvuoja/ENX
-motyvuoti/TNX
 moto
 motobolas/D
 motobolininkas/D
@@ -39841,7 +39827,6 @@ negaluoja/ENX
 negaluoti/TNX
 negandas/D
 negarbė/D
-negatyvas/D
 negatyvinis/BUN
 negatyvus/BQN
 nėgė/D
@@ -42472,7 +42457,6 @@ nuostovus/BQN
 nuosusa/D
 nuosvyra/D
 nuosvoris/D
-nuošalė/D
 nuošalis/D
 nuošalybė/D
 #nuošalumas/D                   # yra nuošalus/.*Q
@@ -44814,9 +44798,6 @@ okupacija/D
 okupacinis/BUN
 okupantas/D
 okupantė/D
-okupavo/PNX
-okupuoja/ENX
-okupuoti/TNX
 oleandras/D
 olia
 oligarchas/D
@@ -52074,7 +52055,6 @@ patikino/PNX
 patikinti/TNX
 #patiklumas/D                   # yra patiklus/.*Q
 patiklus/BQN
-patiko/PNZ
 patikra/D
 patikrina/ENX
 patikrino/PNX
@@ -52082,7 +52062,6 @@ patikrinti/TNX
 patikslina/ENX
 patikslino/PNX
 patikslinti/TNX
-patikti/TNZ
 patiltė/D
 patilžo/PNX
 patilžta/ENX
@@ -52098,7 +52077,6 @@ patinginiavo/PNX
 patingo/PNX
 patingsta/ENX
 patingti/TNX
-patinka/ENZ
 patinkamas/BQN
 patino/PNX
 patinsta/ENX
@@ -66353,9 +66331,6 @@ santarvininkas/D
 santarvininkė/D
 santechnikė/D
 santirštis/D
-santykiauja/ENX
-santykiauti/TNX
-santykiavo/PNX
 santykiuoja/ENX
 santykiuoti/TNX
 santoris/D
@@ -69109,9 +69084,6 @@ sliuogti/TNX
 sližikas/D
 slydis/D
 slydo/PNX
-slypėjo/PNX
-slypėti/TNX
-slypi/ENX
 slysčioja/ENX
 slysčiojo/PNX
 slysčioti/TNX
@@ -81951,10 +81923,6 @@ tebesišmėkloti/T
 šūksmas/D
 šuktelėja/ENX
 šūktelėja/ENX
-šuktelėjo/PNX
-šūktelėjo/PNX
-šuktelėti/TNX
-šūktelėti/TNX
 šūkuoja/ENX
 šukuoja/ERSX
 #šukuojasi/E                    # sngr. šukuoja/.*R
@@ -93878,8 +93846,6 @@ zanavykė/D
 zanavykiškas/BQN
 zapyškietė/D
 zapyškietis/D
-zarasietė/D
-zarasietis/D
 zarasiškė/D
 zarasiškis/D
 zaugė/PNX
