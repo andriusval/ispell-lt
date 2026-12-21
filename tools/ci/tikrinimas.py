@@ -708,13 +708,38 @@ def load_ci_forms(path, wanted):
     return freq, types, totals
 
 
+# Knygų lentelės kiekių stulpeliai; metų ir raidžių stulpelių nedauginame.
+KNYGOS_COUNTS = ("kiekis", "knygos", "leidykla_kiekis", "leidykla_knygos", "grozine", "kita", "nuo_2016", "ocr_kiekis", "autoriai", "leidykla_autoriai")
+
+
+# Knygų didžiosios raidės dalis, įsiminta prieš dažnių mažinimą.
+BOOK_SHARE = {}
+
+
+def book_share(k):
+    # Knygų didžiosios raidės dalis skaičiuojama iš pačių knygų, nes jų veikėjų vardų dažnai nėra BLKT.
+    if k in BOOK_SHARE:
+        return BOOK_SHARE[k]
+    r = KNYGOS.get(k) or {}
+    # Ataskaita skaičiuoja leidyklų knygas, todėl jų dalis tikslesnė; senoje lentelėje imame visų knygų dalį.
+    p = "leidykla_" if r.get("leidykla_didzioji") is not None and r.get("leidykla_kiekis") else ""
+    n = r.get(p + "kiekis") or 0
+    if not n or r.get(p + "didzioji") is None:
+        return None
+    return ((r.get(p + "didzioji") or 0) + (r.get(p + "visos_didziosios") or 0)) / n
+
+
 def scale_caps(keys, freq, types):
-    # Didžiosios raidės įrašo formą be didžiosios raidės žodynas atmeta, todėl visų tekstynų dažnius dauginame iš BLKT didžiosios raidės dalies.
+    # Didžiosios raidės įrašo formą be didžiosios raidės žodynas atmeta, todėl tekstynų dažnius dauginame iš didžiosios raidės dalies.
     for k in keys:
-        # Be BLKT eilutės didžiosios raidės dalies nežinome, todėl dažnius paliekame: geriau priimti retą formą nei klaidingai pabraukti.
-        if k not in CAPS:
+        s, dok = CAPS.get(k, (None, None))
+        bs = BOOK_SHARE[k] = book_share(k)
+        # Be BLKT ir knygų raidžių duomenų dalies nežinome, todėl dažnius paliekame: geriau priimti retą formą nei klaidingai pabraukti.
+        if s is None and bs is None:
             continue
-        s, dok = CAPS[k]
+        # Knygoms tinka jų pačių dalis, kitiems tekstynams BLKT dalis, o jei jos nėra, knygų dalis.
+        s = s if s is not None else bs
+        bs = bs if bs is not None else s
 
         def sc(n, s=s):
             return round((n or 0) * s)
@@ -729,7 +754,7 @@ def scale_caps(keys, freq, types):
             d, y, kd = BLKT_META[k]
             BLKT_META[k] = (dok if dok is not None else sc(d), y, sc(kd))
         if k in KNYGOS:
-            KNYGOS[k] = {c: (sc(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else v) for c, v in KNYGOS[k].items()}
+            KNYGOS[k] = {c: (round((v or 0) * bs) if c in KNYGOS_COUNTS and v is not None else v) for c, v in KNYGOS[k].items()}
         if k in KITI_N:
             KITI_N[k] = collections.Counter({c: sc(n) for c, n in KITI_N[k].items()})
         if k in DLKT_N:
@@ -1325,13 +1350,13 @@ def cmd_changes(a):
         a.lines = entry_lines(a.base, a.head)
         a.kiti = load_kiti(getattr(a, "kiti_path", None), {w.lower() for w in allf | set(new) | set(lost)})
         # Formą, kurią abu žodynai priima tik didžiąja raide, vertiname tik pagal didžiosios raidės pavartojimus (pvz., Erių, ne erių).
-        # Naujas formas tikriname naujuoju žodynu, dingusias bazės žodynu; įrašų formas tik su BLKT dažniu, nes kitų skaičiavimas nekeičia.
+        # Naujas formas tikriname naujuoju žodynu, dingusias bazės žodynu; įrašų formas tik su BLKT ar knygų dažniu, nes kitų skaičiavimas nekeičia.
 
         def cap1(w):
             return w[:1].isupper() and w[1:] == w[1:].lower()
 
-        side_h = {w.lower() for w in new if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "+" for w in ws if cap1(w) and w.lower() in CAPS}
-        side_b = {w.lower() for w in lost if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "-" for w in ws if cap1(w) and w.lower() in CAPS}
+        side_h = {w.lower() for w in new if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "+" for w in ws if cap1(w) and (w.lower() in CAPS or book_share(w.lower()) is not None)}
+        side_b = {w.lower() for w in lost if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "-" for w in ws if cap1(w) and (w.lower() in CAPS or book_share(w.lower()) is not None)}
         if side_h or side_b:
             with concurrent.futures.ThreadPoolExecutor(2) as ex:
                 rh_f, rb_f = ex.submit(hunspell_list, head, sorted(side_h)), ex.submit(hunspell_list, base, sorted(side_b))
@@ -1345,7 +1370,11 @@ def cmd_changes(a):
             top_ = hide_top(freq, getattr(a, "knygos", None), getattr(a, "kiti_path", None))
             # Tik didžiąja raide priimamos formos kaimyno dažnis irgi turi būti didžiosios raidės, kitaip ji atrodo dažnu žodžiu.
             for k in CAPS_ONLY & set(top_):
-                n = round(top_[k] * CAPS.get(k, (0, None))[0])
+                # BLKT dalis jau sumažinta; knygų ir kitų tekstynų dalį mažiname knygų dalimi, o jei jos nėra, BLKT dalimi.
+                cs, bs = CAPS.get(k, (None, None))[0], book_share(k)
+                r = bs if bs is not None else (cs or 0)
+                b = (freq or {}).get(k, 0)
+                n = b + round((top_[k] - b) * r)
                 if n >= HIDE_MIN:
                     top_[k] = n
                 else:

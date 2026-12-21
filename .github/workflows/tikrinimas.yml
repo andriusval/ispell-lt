@@ -107,8 +107,8 @@ jobs:
           # DLKŽ6 formų lentelė papildo DML6 Hunspell, kuris kai kurių DLKŽ veiksmažodžių asmenuojamų formų nepriima.
           # Kitų tekstynų formos (DLKT, MATAS, KLASIUS, LKI publicistika) rodomos stulpelyje „Kiti tekstynai“.
           get ci-kiti.parquet https://huggingface.co/datasets/andriusval/lithuanian-corpora-ci-forms/resolve/c408855a86e27e8f8830210ad1057a0659f6d0f7/data/ci-kiti.parquet 6f04ddd819443a8fd1152968ee2cc81a13ef76a18ed23e02bcfe690ec4450064
-          get ci-knygos.parquet https://huggingface.co/datasets/andriusval/lithuanian-corpora-ci-forms/resolve/dcf9a07fb5ad9057e8807dfc06f0f94b9d64a916/data/ci-knygos.parquet ae77988118e2e65fcde87b7fb290d4e09085e8e08adb8da0aab40936c157d761
-          get ci-knygos.meta.json https://huggingface.co/datasets/andriusval/lithuanian-corpora-ci-forms/resolve/dcf9a07fb5ad9057e8807dfc06f0f94b9d64a916/data/ci-knygos.meta.json a5fc601d75b4b02f75689aa6a6f8ab2a2831c33420e6c65c9dfb6944cb3a2cb6
+          get ci-knygos.parquet https://huggingface.co/datasets/andriusval/lithuanian-corpora-ci-forms/resolve/a0008365850b97084aedb85180618b5abb6ba0eb/data/ci-knygos.parquet 48f1f9eb49591b5a15c7dd0a76a3f7270e577186477f26bb027f55dacc9b000d
+          get ci-knygos.meta.json https://huggingface.co/datasets/andriusval/lithuanian-corpora-ci-forms/resolve/a0008365850b97084aedb85180618b5abb6ba0eb/data/ci-knygos.meta.json a5fc601d75b4b02f75689aa6a6f8ab2a2831c33420e6c65c9dfb6944cb3a2cb6
           get dlkz-formos.parquet https://huggingface.co/datasets/andriusval/dml6-hunspell/resolve/5b0d70fdd837673a8f5d29f8676290296a0fab3d/derived/dlkz-formos.parquet 45766ae134216cee583d1db3085c181917182e227b2b2bedba12a15a68f04666
           # Lemų šaltiniai žymių siūlymui: DLKŽ6 lemos, MATAS ir SIMAS anotacija atskiria lemą nuo homografo.
           get dlkz-lemos.parquet https://huggingface.co/datasets/andriusval/dml6-hunspell/resolve/5b0d70fdd837673a8f5d29f8676290296a0fab3d/derived/dlkz-lemos.parquet cde8ce022a841ff10e3fc55c02f191650cd1a3ae115ae6ba7c5f0d05f4836ad0
