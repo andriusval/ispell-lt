@@ -23518,20 +23518,20 @@ Zeta/D                          # istorinė sritis, Juodkalnija
 # didžiąja raide pavartoti tekstynuose ≥ 0,02 ppm; naujieji rusiški Karaliaučiaus krašto pavadinimai neįtraukti.
 # Žyma G, kai daugiskaitos formų nėra nė viename tekstyne.
 Abezė/G                         # miestas, Rusija
-Agila/D                         # kaimas
-Agilas/D                        # kaimas, Rusija
+Agila/G                         # kaimas
+Agilas/G                        # kaimas, Rusija
 Aisetas/G                       # ežeras
 Aisė/D                          # upė
 Aista/D                         # upė
 Alaušas/D                       # ežeras
 Alys/D                          # ežeras
-Almajas/D                       # ežeras
-Alsa/D                          # upė
+Almajas/G                       # ežeras
+Alsa/G                          # upė
 Alšia/D                         # ežeras
 Alūksta/G                       # miestas, Latvija
-Amalva/D                        # pelkė
-Amalvas/D                       # ežeras
-Amata/D                         # upė
+Amalva/G                        # pelkė
+Amalvas/G                       # ežeras
+Amata/G                         # upė
 Ančia/D                         # ežeras, Lenkija
 Apsas/D                         # ežeras, Baltarusija
 Apšė/G                          # upė
@@ -23539,29 +23539,29 @@ Apvardai/D                      # ežeras
 Arga/D                          # upė, Rusija
 Arinas/D                        # ežeras
 Armena/D                        # upė
-Armona/D                        # upė
+Armona/G                        # upė
 Asalnai/D                       # ežeras
 Asėkas/G                        # ežeras
 Ašva/D                          # upė
-Aucė/D                          # miestas, Latvija
+Aucė/G                          # miestas, Latvija
 Audruvė/D                       # upė
 Aujėdas/G                       # ežeras
 Aukštujai/D                     # miškas
-Aviris/D                        # ežeras
+Aviris/G                        # ežeras
 Babrukas/G                      # ežeras
 Baikonūras/G                    # miestas, Kazachstanas
-Baka/D                          # ežeras
+Baka/G                          # ežeras
 Bakalariava/G                   # miestelis, Lenkija
 Bakanas/D                       # piliakalnis
 Balchašas/G                     # miestas, Kazachstanas
 Balsys/D                        # ežeras
 Baltupiai/D                     # miesto dalis
-Balžis/D                        # ežeras
+Balžis/G                        # ežeras
 Bandužiai/D                     # miesto dalis
 Bartuva/G                       # upė, Latvija
 Barupė/G                        # upė
-Bauskė/D                        # miestas, Latvija
-Bebra/D                         # upė, Lenkija
+Bauskė/G                        # miestas, Latvija
+Bebra/G                         # upė, Lenkija
 Bendorėliai/D                   # miesto dalis
 Benekainys/D                    # miestelis, Baltarusija
 Bielskas/D                      # miestas, Lenkija
@@ -23580,35 +23580,35 @@ Cėsys/D                         # miestas, Latvija
 Čepkeliai/D                     # pelkė
 Červenė/D                       # miestas, Baltarusija
 Čičirys/D                       # ežeras
-Dagda/D                         # miestas, Latvija
-Darba/D                         # upė
-Daublys/D                       # ežeras, Baltarusija
-Dauguva/D                       # upė, Latvija
-Dobis/D                         # upė
+Dagda/G                         # miestas, Latvija
+Darba/G                         # upė
+Daublys/G                       # ežeras, Baltarusija
+Dauguva/G                       # upė, Latvija
+Dobis/G                         # upė
 Dotnuvėlė/G                     # upė
-Dovinė/D                        # upė
+Dovinė/G                        # upė
 Dringis/D                       # ežeras
 Druja/G                         # miestelis, Baltarusija
 Druskonis/D                     # ežeras
 Drūkšiai/D                      # ežeras, Baltarusija
-Dubysa/D                        # upė
+Dubysa/G                        # upė
 Duobelė/D                       # miestas, Latvija
 Duobelės/D                      # ežeras
-Dūburys/D                       # ežeras
+Dūburys/G                       # ežeras
 Dvarčionys/D                    # kaimas, Baltarusija
-Elėja/D                         # miestelis, Latvija
+Elėja/G                         # miestelis, Latvija
 Elmė/D                          # upė
-Ešerinis/D                      # ežeras
-Ežerė/D                         # ežeras, Latvija
-Freda/D                         # miesto dalis
-Gabys/D                         # ežeras
+Ešerinis/G                      # ežeras
+Ežerė/G                         # ežeras, Latvija
+Freda/G                         # miesto dalis
+Gabys/G                         # ežeras
 Galadusys/G                     # ežeras, Lenkija
-Galinda/D                       # istorinė sritis
+Galinda/G                       # istorinė sritis
 Galonas/D                       # ežeras
 Galuonai/D                      # ežeras
 Galvė/D                         # ežeras
 Gastos/D                        # miestelis, Rusija
-Gavys/D                         # ežeras
+Gavys/G                         # ežeras
 Gediminaičiai/D                 # kaimas
 Geldapė/G                       # miestas, Lenkija
 Gibai/D                         # kaimas, Lenkija
@@ -23616,25 +23616,25 @@ Gilija/G                        # miestelis, Rusija
 Gilučiai/D                      # kaimas
 Gilušis/G                       # ežeras
 Gilužis/D                       # ežeras
-Girdava/D                       # miestas, Rusija
+Girdava/G                       # miestas, Rusija
 Gynia/G                         # upė
 Glėbas/D                        # ežeras
-Glynas/D                        # ežeras
+Glynas/G                        # ežeras
 Gnieznas/G                      # miestas, Lenkija
 Gryva/D                         # miesto dalis, Latvija
 Gryžuva/G                       # upė
 Gruodys/D                       # ežeras
-Gulbis/D                        # ežeras
+Gulbis/G                        # ežeras
 Igarka/D                        # miestas, Rusija
-Iglė/D                          # ežeras
+Iglė/G                          # ežeras
 Ildikas/G                       # ežeras
 Ilgelis/D                       # ežeras
 Imsrė/D                         # upė
 Inta/D                          # miestas, Rusija
 Įsra/G                          # upė, Rusija
 Įsrutis/G                       # miestas, Rusija
-Įstras/D                        # upė
-Ygla/D                          # ežeras
+Įstras/G                        # upė
+Ygla/G                          # ežeras
 Ylava/G                         # miestas, Rusija
 Jeleniavas/G                    # miestelis, Lenkija
 Jelgava/D                       # miestas, Latvija
@@ -23644,7 +23644,7 @@ Jevonis/D                       # upė
 Juodkrantė/D                    # miesto dalis
 Jūrmala/D                       # miestas, Latvija
 Kamoja/D                        # upė, Baltarusija
-Kania/D                         # ežeras
+Kania/G                         # ežeras
 Kanys/D                         # ežeras
 Kapstatas/D                     # ežeras
 Kartenalė/D                     # upė
@@ -23653,93 +23653,93 @@ Kernavas/G                      # ežeras
 Kernys/D                        # ežeras
 Kiauna/D                        # upė
 Kildišiai/D                     # kaimas
-Kiršinas/D                      # upė
+Kiršinas/G                      # upė
 Kopgalis/D                      # kyšulys
 Krasnagrūda/G                   # kaimas, Lenkija
 Kražantė/G                      # upė
-Kriauna/D                       # upė, Latvija
-Kruoja/D                        # upė
+Kriauna/G                       # upė, Latvija
+Kruoja/G                        # upė
 Kučiai/D                        # kaimas, Lenkija
 Kuldyga/G                       # miestas, Latvija
 Kulmas/G                        # miestas, Lenkija
 Kuncai/D                        # kaimas, Rusija
 Kustanajus/G                    # miestas, Kazachstanas
-Kūna/D                          # ežeras
-Kūra/D                          # upė
-Labė/D                          # ežeras
+Kūna/G                          # ežeras
+Kūra/G                          # upė
+Labė/G                          # ežeras
 Labguva/G                       # miestas, Rusija
 Lampėdžiai/D                    # miesto dalis
 Lankesa/D                       # upė
-Laumenis/D                      # miškas
+Laumenis/G                      # miškas
 Lazdinis/D                      # ežeras
 Lėvuo/V                         # upė
-Liekė/D                         # upė
+Liekė/G                         # upė
 Liepoja/D                       # miestas, Latvija
-Liepona/D                       # upė, Rusija
+Liepona/G                       # upė, Rusija
 Lietava/G                       # upė
-Lingis/D                        # ežeras
+Lingis/G                        # ežeras
 Linkava/G                       # upė
 Linkmenas/D                     # ežeras
-Liūnelis/D                      # ežeras
+Liūnelis/G                      # ežeras
 Lyda/D                          # miestas, Baltarusija
 Lokysta/G                       # upė
 Lomena/D                        # upė
 Ludza/D                         # miestas, Latvija
-Luknelė/D                       # upė
+Luknelė/G                       # upė
 Luknė/D                         # upė
 Magiliavas/G                    # miestas, Baltarusija
-Makys/D                         # ežeras
+Makys/G                         # ežeras
 Mastis/D                        # ežeras
-Maura/D                         # upė, Rusija
+Maura/G                         # upė, Rusija
 Mažionys/D                      # kaimas
 Medenos/D                       # miškas
-Medilas/D                       # ežeras, Baltarusija
+Medilas/G                       # ežeras, Baltarusija
 Meduvys/D                       # ežeras
 Medvėgalis/D                    # kalnas
 Meižis/D                        # ežeras
 Melnragė/D                      # miesto dalis
-Mera/D                          # upė
+Mera/G                          # upė
 Metelys/D                       # ežeras
 Mėguva/G                        # istorinė sritis
 Mėlynis/D                       # ežeras
 Mėžionys/D                      # kaimas
-Mintauja/D                      # miestas, Latvija
+Mintauja/G                      # miestas, Latvija
 Mockos/D                        # kaimas, Baltarusija
 Mogiliavas/G                    # miestas, Baltarusija
 Mozyrius/D                      # kaimas, Baltarusija/Rusija
 Munas/D                         # ežeras
-Murava/D                        # miesto dalis
-Musia/D                         # ežeras
+Murava/G                        # miesto dalis
+Musia/G                         # ežeras
 Mūnas/D                         # ežeras
 Nadruva/G                       # istorinė sritis
-Nalšia/D                        # istorinė sritis, Baltarusija
+Nalšia/G                        # istorinė sritis, Baltarusija
 Narutis/D                       # ežeras, Baltarusija
 Naugardukas/G                   # miestas, Baltarusija
 Nesvyžius/D                     # miestas, Baltarusija
-Nieda/D                         # upė
+Nieda/G                         # upė
 Niedus/G                        # ežeras
 Nočia/D                         # miestelis, Baltarusija
 Norilskas/D                     # miestas, Rusija
-Nosas/D                         # ežeras
+Nosas/G                         # ežeras
 Notė/D                          # upė
-Obelė/D                         # upė
-Orys/D                          # ežeras
-Pakarklė/D                      # miškas
+Obelė/G                         # upė
+Orys/G                          # ežeras
+Pakarklė/G                      # miškas
 Palaukinis/G                    # ežeras
 Pamedė/D                        # istorinė sritis, Baltarusija
-Papis/D                         # ežeras
+Papis/G                         # ežeras
 Pariečė/G                       # miestelis, Baltarusija
 Pastovys/D                      # miestas, Baltarusija
 Pašvinys/D                      # ežeras
 Pavilnys/D                      # miesto dalis
 Pažaislis/D                     # miesto dalis
-Pelesa/D                        # miestelis, Baltarusija
+Pelesa/G                        # miestelis, Baltarusija
 Pempininkai/D                   # miesto dalis
 Penta/D                         # upė
 Peršokšna/D                     # upė
 Pervalka/D                      # ežeras
-Pilalė/D                        # kapinės, kapinynas
-Pilė/D                          # piliakalnis
+Pilalė/G                        # kapinės, kapinynas
+Pilė/G                          # piliakalnis
 Piliava/D                       # miestas, Rusija
 Pilypavas/G                     # miestelis, Lenkija
 Pisa/D                          # upė, Rusija
@@ -23751,16 +23751,16 @@ Praviena/D                      # upė
 Praviršulis/G                   # ežeras
 Prieglius/G                     # kaimas, Rusija
 Punelė/G                        # upė
-Punskas/D                       # kaimas, Lenkija
-Puntas/D                        # ežeras
-Purvis/D                        # ežeras
+Punskas/G                       # kaimas, Lenkija
+Puntas/G                        # ežeras
+Purvis/G                        # ežeras
 Račkos/D                        # miestelis, Lenkija
 Raktuvė/G                       # kalnas - istorinė piliavietė
 Rambynas/D                      # kalnas
 Ramis/D                         # ežeras
 Rasytė/D                        # miestelis, Rusija
 Rąžė/G                          # upė
-Rendė/D                         # kaimas, Rusija
+Rendė/G                         # kaimas, Rusija
 Ričys/D                         # ežeras, Latvija
 Ringuva/G                       # upė
 Riovonys/D                      # miesto dalis
@@ -23768,49 +23768,49 @@ Rytprūsiai/D                    # kraštas
 Rodūnia/G                       # miestelis, Baltarusija
 Rovėja/D                        # upė
 Rucava/D                        # miestelis, Latvija
-Rūžas/D                         # ežeras
+Rūžas/G                         # ežeras
 Salantas/D                      # upė
 Salduvė/D                       # kalnas
-Salinis/D                       # ežeras
+Salinis/G                       # ežeras
 Samis/D                         # ežeras
 Sandomieras/G                   # miestas, Lenkija
 Sandomiras/G                    # miestas, Lenkija
 Santariškės/D                   # miesto dalis
 Sapieginė/G                     # miesto dalis
 Sargėnai/D                      # miesto dalis
-Saria/D                         # upė
-Sasna/D                         # upė
+Saria/G                         # upė
+Sasna/G                         # upė
 Sausdravas/D                    # upė
-Seina/D                         # upė, Lenkija
+Seina/G                         # upė, Lenkija
 Seinai/D                        # miestas, Lenkija
 Seinas/D                        # ežeras, Lenkija
-Seira/D                         # upė
+Seira/G                         # upė
 Seirijis/D                      # ežeras
 Seivai/D                        # kaimas, Lenkija
 Semba/D                         # istorinė sritis
 Siaurys/D                       # ežeras
-Sidabra/D                       # upė
+Sidabra/G                       # upė
 Sidabrė/D                       # istorinė piliavietė
 Syktyvkaras/G                   # miestas, Rusija
 Skaisgiriai/D                   # kaimas, Rusija
-Skalva/D                        # istorinė sritis
+Skalva/G                        # istorinė sritis
 Skrebys/D                       # ežeras
 Smeltalė/G                      # upė
 Soldinas/G                      # miestas, Lenkija
 Solis/D                         # ežeras
 Solovkai/D                      # salynas, Rusija
 Stabingis/D                     # ežeras, Lenkija
-Stervas/D                       # ežeras
+Stervas/G                       # ežeras
 Storė/D                         # upė
 Stoškai/D                       # kaimas
-Strauja/D                       # upė
+Strauja/G                       # upė
 Strikas/D                       # ežeras
 Striūna/D                       # upė
 Sūduva/D                        # etninė sritis
 Svieriai/D                      # miestelis, Baltarusija
-Šalčia/D                        # upė, Baltarusija
+Šalčia/G                        # upė, Baltarusija
 Šalnaitis/D                     # ežeras
-Šalpė/D                         # upė
+Šalpė/G                         # upė
 Šalteikiai/D                    # kaimas, Rusija
 Šaltuona/G                      # upė
 Šata/D                          # upė
@@ -23826,7 +23826,7 @@ Svieriai/D                      # miestelis, Baltarusija
 Švėtė/G                         # upė, Latvija
 Taišetas/G                      # miestas, Rusija
 Tatula/D                        # upė
-Tauragna/D                      # upė
+Tauragna/G                      # upė
 Tauragnas/D                     # ežeras
 Tausalas/G                      # ežeras
 Tenenys/D                       # upė
@@ -23836,7 +23836,7 @@ Torunė/D                        # miestas, Lenkija
 Tovė/D                          # kaimas, Rusija
 Turniškės/D                     # miesto dalis
 Tuskulėnai/D                    # miesto dalis
-Uchta/D                         # miestas, Rusija
+Uchta/G                         # miestas, Rusija
 Ungura/D                        # miestas, Lenkija
 Unguraitis/D                    # ežeras
 Urka/D                          # upė
@@ -23847,40 +23847,40 @@ Vadakstis/G                     # kaimas, Latvija
 Valakampiai/D                   # miesto dalis
 Valinčiai/D                     # kaimas, Lenkija
 Varčia/D                        # miškas
-Varėnė/D                        # upė
+Varėnė/G                        # upė
 Varnys/D                        # ežeras
 Veisiejis/D                     # ežeras
 Veiviržas/G                     # upė
 Ventspilis/G                    # miestas, Latvija
-Verknė/D                        # upė
+Verknė/G                        # upė
 Veršvai/D                       # miesto dalis
 Vešeta/G                        # upė
-Vėlys/D                         # ežeras
-Vidzgiris/D                     # miesto dalis
+Vėlys/G                         # ežeras
+Vidzgiris/G                     # miesto dalis
 Vidžiai/D                       # miestelis, Baltarusija
 Viesai/D                        # ežeras
 Viešetė/G                       # upė
-Vileika/D                       # miestas, Baltarusija
-Vilka/D                         # upė
+Vileika/G                       # miestas, Baltarusija
+Vilka/G                         # upė
 Vilkaitis/D                     # ežeras
 Vilnoja/G                       # ežeras
 Viršuliškės/D                   # miesto dalis
 Virvyčia/D                      # upė
-Virvytė/D                       # upė
+Virvytė/G                       # upė
 Visoriai/D                      # miesto dalis
 Vitė/D                          # miesto dalis
 Vižainys/D                      # miestelis, Lenkija
 Vykas/D                         # ežeras
-Vyžinta/D                       # upė
+Vyžinta/G                       # upė
 Vyžintas/D                      # ežeras
-Voruta/D                        # istorinė piliavietė
+Voruta/G                        # istorinė piliavietė
 Zarasas/D                       # ežeras
 Zokniai/D                       # miesto dalis
 Žagienis/D                      # upė
 Žirnajai/D                      # ežeras
 Žiupronys/D                     # miestelis, Baltarusija
 Žvelsa/G                        # upė
-Žvėrinčius/D                    # miškas
+Žvėrinčius/G                    # miškas
 
 # Užsienio asmenvardžiai ir kiti žodžiai, kurių formos sutapo su vietovardžių formomis:
 # knygų tekstyno kontekstai rodo asmenis ar veikėjus.
