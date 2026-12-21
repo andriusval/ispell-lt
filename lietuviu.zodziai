@@ -577,7 +577,6 @@ apžvalgininkas/D
 apžvalgininkė/D
 arabas/DL
 arabiškas/BQN
-arasas/D
 arbata/D
 arbatėlė/D
 arbatinukas/D
@@ -612,7 +611,6 @@ arimas/D
 aristokratinis/BUN
 aritmetika/D
 aritmetinis/BUN
-arkadija/D
 arkadinis/BUN
 arkinis/BUN
 arklas/D
@@ -1090,7 +1088,6 @@ bekvapis/BUN
 belaisvė/D
 belaisvis/D
 belangė/DL
-belas/D
 belgas/DL
 belgiškas/BQN
 belizietė/DL
@@ -1390,7 +1387,6 @@ būtinybė/D
 būtis/MIL
 būtybė/D
 buveinė/D
-chunta/D
 čadietė/DL
 čadietis/DL
 čarterinis/BUN
@@ -1462,6 +1458,7 @@ chronologiškas/BN
 chuliganas/D
 chuliganiškas/BQN
 chuliganizmas/D
+chunta/D
 čia
 čiaupas/D
 cigaras/D
@@ -2452,7 +2449,6 @@ fonetika/D
 foninis/BUN
 fonologinis/BUN
 fontanas/D
-foras/D
 forma/D
 formalus/BQN
 formatas/D
@@ -3817,9 +3813,9 @@ kaskadininkas/D
 kaskadininkė/D
 kaskart
 kasmet
+kašmyras/D
 kąsnelis/D
 kąsnis/D
-kašmyras/D
 kaštas/D
 kastuvas/D
 kataklizminis/BUN
@@ -7233,7 +7229,6 @@ puikus/BQN
 pūkas/D
 pūkelis/D
 pūkuotas/BQN
-pulas/D
 pulkas/D
 pulkelis/D
 pulkininkas/D
@@ -7770,8 +7765,6 @@ samojietė/DL
 samojietis/DL
 sanmarinietė/DL
 sanmarinietis/DL
-saris/D
-sedanas/D
 seišelietė/DL
 seišelietis/DL
 senbartelemietė/DL
@@ -7788,7 +7781,6 @@ singapūrietė/DL
 singapūrietis/DL
 sintmartenietė/DL
 sintmartenietis/DL
-soma/D
 somalietė/DL
 somalietis/DL
 sudanietė/DL
@@ -7933,6 +7925,7 @@ sargė/D
 sargienė/D
 sargyba/D
 sargybinis/D
+saris/D
 sąryšinis/BUN
 sąryšis/D
 šarlatanas/D
@@ -8058,6 +8051,7 @@ schemotechnika/D
 scholastinis/BUN
 seansas/D
 seborėjinis/BUN
+sedanas/D
 sėdynė/D
 sėdmuo/V
 sėdžia/D                       # tik LKŽ
@@ -9132,7 +9126,6 @@ taksonomija/D
 taktas/DL
 taktika/D
 taktinis/BUN
-talbotas/D
 talentas/D
 talentingas/BQN
 talka/D
