@@ -491,6 +491,10 @@ BLKT_YEARS, YEAR_TOTALS = {}, []
 
 
 BLKT_META = {}
+# BLKT formų dalis, parašyta didžiąja raide; ja sumažiname tik didžiąja raide priimamų formų dažnius.
+CAPS = {}
+# Formos, kurias abu žodynai priima tik didžiąja raide.
+CAPS_ONLY = set()
 
 
 KNYGOS, KNYGOS_TOT = {}, {}
@@ -685,7 +689,7 @@ def load_ci_forms(path, wanted):
     totals, ytot = [0] * len(cols), [0] * len(ycols)
     want = pa.array(sorted(wanted), pa.string())
     # Lentelę skaitome dalimis, nes visa su metų stulpeliais netelpa į CI atminties ribą.
-    meta = [c for c in ("dokumentai", "pirmi_metai", "kanceliarija_dok") if c in pq.ParquetFile(path).schema_arrow.names]
+    meta = [c for c in ("dokumentai", "pirmi_metai", "kanceliarija_dok", "didzioji", "visos_didziosios", "dok_didziosios") if c in pq.ParquetFile(path).schema_arrow.names]
     for b in pq.ParquetFile(path).iter_batches(batch_size=200000, columns=["forma_maz", "kiekis"] + cols + ycols + meta):
         freq.update(dict(zip(b.column(0).to_pylist(), b.column(1).to_pylist(), strict=True)))
         for i in range(len(cols)):
@@ -698,8 +702,66 @@ def load_ci_forms(path, wanted):
                 types[r["forma_maz"]] = [r[c] for c in cols]
                 BLKT_YEARS[r["forma_maz"]] = [r[c] for c in ycols]
                 BLKT_META[r["forma_maz"]] = (r.get("dokumentai"), r.get("pirmi_metai"), r.get("kanceliarija_dok"))
+                if r.get("didzioji") is not None and r["kiekis"]:
+                    CAPS[r["forma_maz"]] = ((r["didzioji"] + (r.get("visos_didziosios") or 0)) / r["kiekis"], r.get("dok_didziosios"))
     YEAR_TOTALS[:] = ytot
     return freq, types, totals
+
+
+def scale_caps(keys, freq, types):
+    # Didžiosios raidės įrašo formą be didžiosios raidės žodynas atmeta, todėl visų tekstynų dažnius dauginame iš BLKT didžiosios raidės dalies.
+    for k in keys:
+        # Be BLKT eilutės didžiosios raidės dalies nežinome, todėl dažnius paliekame: geriau priimti retą formą nei klaidingai pabraukti.
+        if k not in CAPS:
+            continue
+        s, dok = CAPS[k]
+        sc = lambda n, s=s: int(round((n or 0) * s))
+        if freq is not None and k in freq:
+            freq[k] = sc(freq[k])
+        if types and k in types:
+            types[k] = [sc(n) for n in types[k]]
+        if k in BLKT_YEARS:
+            BLKT_YEARS[k] = [sc(n) for n in BLKT_YEARS[k]]
+        if k in BLKT_META:
+            d, y, kd = BLKT_META[k]
+            BLKT_META[k] = (dok if dok is not None else sc(d), y, sc(kd))
+        if k in KNYGOS:
+            KNYGOS[k] = {c: (sc(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else v) for c, v in KNYGOS[k].items()}
+        if k in KITI_N:
+            KITI_N[k] = collections.Counter({c: sc(n) for c, n in KITI_N[k].items()})
+        if k in DLKT_N:
+            DLKT_N[k] = sc(DLKT_N[k])
+        if k in KITI_REG:
+            KITI_REG[k] = {c: sc(n) for c, n in KITI_REG[k].items()}
+        if MATAS_N[0] is not None and k in MATAS_N[0]:
+            MATAS_N[0][k] = sc(MATAS_N[0][k])
+
+
+def caps_hide(hmap, path, freq):
+    # Tik didžiąja raide priimama forma paslepia tik didžiąja raide parašytą klaidą, todėl kaimyno dažnį dauginame iš jo didžiosios raidės dalies.
+    import pyarrow as pa
+    import pyarrow.compute as pc
+    import pyarrow.parquet as pq
+    keys = [w for w in hmap if w in CAPS_ONLY]
+    if not keys or not path or not path.endswith(".parquet"):
+        return
+    names = pq.ParquetFile(path).schema_arrow.names
+    if "didzioji" not in names:
+        return
+    cols = ["forma_maz", "kiekis", "didzioji"] + (["visos_didziosios"] if "visos_didziosios" in names else [])
+    want = pa.array(sorted({hmap[w][0] for w in keys}), pa.string())
+    share = {}
+    for b in pq.ParquetFile(path).iter_batches(batch_size=500000, columns=cols):
+        for r in b.filter(pc.is_in(b.column(0), value_set=want)).to_pylist():
+            share[r["forma_maz"]] = ((r["didzioji"] or 0) + (r.get("visos_didziosios") or 0)) / r["kiekis"] if r["kiekis"] else 0
+    for w in keys:
+        c, n = hmap[w][:2]
+        # Kaimyno be BLKT eilutės didžiosios raidės vartojimo nežinome, todėl jo klaidos neskaičiuojame.
+        n2 = int(round(n * share.get(c, 0)))
+        if n2 >= HIDE_MIN and n2 >= 100 * max(all_count(w, freq), 1):
+            hmap[w] = (c, n2) + tuple(hmap[w][2:])
+        else:
+            del hmap[w]
 
 
 def load_blkt(path, wanted=()):
@@ -1259,12 +1321,32 @@ def cmd_changes(a):
             dml = {"stems": set(st) - dml_all, "forms": (allf - dml_all) | {w for w in allf if w.lower() in dz}}
         a.lines = entry_lines(a.base, a.head)
         a.kiti = load_kiti(getattr(a, "kiti_path", None), {w.lower() for w in allf | set(new) | set(lost)})
+        # Formą, kurią abu žodynai priima tik didžiąja raide, vertiname tik pagal didžiosios raidės pavartojimus (pvz., Erių, ne erių).
+        # Naujas formas tikriname naujuoju žodynu, dingusias bazės žodynu; įrašų formas tik su BLKT dažniu, nes kitų skaičiavimas nekeičia.
+        cap1 = lambda w: w[:1].isupper() and w[1:] == w[1:].lower()
+        side_h = {w.lower() for w in new if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "+" for w in ws if cap1(w) and w.lower() in CAPS}
+        side_b = {w.lower() for w in lost if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "-" for w in ws if cap1(w) and w.lower() in CAPS}
+        if side_h or side_b:
+            with concurrent.futures.ThreadPoolExecutor(2) as ex:
+                rh_f, rb_f = ex.submit(hunspell_list, head, sorted(side_h)), ex.submit(hunspell_list, base, sorted(side_b))
+                only = rh_f.result() | rb_f.result()
+            CAPS_ONLY.update(only)
+            scale_caps(only, freq, types)
         a.fmap = flag_maps({"sem": a.semantika, "dml": a.dml6})
         a.zymos = zymos_suggestions(a, add, big)
         # Dingusios formos irgi galėjo slėpti klaidas, o jų atidengimas yra nauda, todėl kaimynus ieškome abiem kryptimis.
         if freq is not None:
-            hide_top(freq, getattr(a, "knygos", None), getattr(a, "kiti_path", None))
+            top_ = hide_top(freq, getattr(a, "knygos", None), getattr(a, "kiti_path", None))
+            # Tik didžiąja raide priimamos formos kaimyno dažnis irgi turi būti didžiosios raidės, kitaip ji atrodo dažnu žodžiu.
+            for k in CAPS_ONLY & set(top_):
+                n = int(round(top_[k] * CAPS.get(k, (0, None))[0]))
+                if n >= HIDE_MIN:
+                    top_[k] = n
+                else:
+                    del top_[k]
         a.hmap = hide_map(list(new) + list(lost), freq) if freq is not None else None
+        if a.hmap and CAPS_ONLY:
+            caps_hide(a.hmap, a.blkt, freq)
         if big:
             # Milijonų formų Hunspell patikra trunka valandą, todėl tikriname BLKT formas, galimai slepiančias klaidas ir kitų formų imtį.
             # Formos su knygų ar DLKT dažniu turi svorį naudai ir kainai, todėl jas tikriname visas; be BLKT lieka tik imtis.
