@@ -277,6 +277,7 @@ anabolinis/BUN
 anaerobinis/BUN
 anafilaksinis/BUN
 anaforinis/BUN
+anakonda/D
 anakreontinis/BUN
 analgetikas/D
 analinis/BUN
@@ -842,6 +843,7 @@ aukštuma/D
 aukštuminis/BUN
 aulas/D
 aura/D
+aurora/D
 auselė/D
 ausinė/D
 ausinukas/D
@@ -1081,6 +1083,7 @@ bėgte
 beisbolas/D
 beisbolininkas/D
 bejėgis/BUN
+bėjus/D
 bekvapis/BUN
 belaisvė/D
 belaisvis/D
@@ -1352,6 +1355,7 @@ bulgariškas/BQN
 bulius/D
 bulvė/D
 bulvinis/BUN
+burbonas/D
 burbulas/D
 burė/D
 būrėja/D
@@ -1362,6 +1366,7 @@ burkinafasietis/DL
 burlentė/D
 burna/D
 burninis/BUN
+bursa/D
 burtas/D
 burtininkas/D
 burundietė/DL
@@ -1410,6 +1415,7 @@ cerebrinis/BUN
 ceremonialinis/BUN
 ceremonija/D
 ceremoninis/BUN
+čerkasas/D
 čerpė/D
 česnakas/D
 česnakinis/BUN
@@ -1452,6 +1458,7 @@ chronologiškas/BN
 chuliganas/D
 chuliganiškas/BQN
 chuliganizmas/D
+chunta/D
 čia
 čiaupas/D
 cigaras/D
@@ -1708,6 +1715,7 @@ depiliacinis/BUN
 depresija/D
 depresinis/BUN
 deputatas/D
+derbis/D
 derinys/D
 derybininkas/D
 derybinis/BUN
@@ -1749,6 +1757,7 @@ devynaukštis/D
 devynaukštis/BUN
 devyniolikmetis/BUD		# LKŽ pateikia ir dkt. formą
 devyniolikmetė/D
+devonas/D
 dėžė/D
 dėželė/D
 dezideratyvinis/BUN
@@ -1870,6 +1879,7 @@ distiliatorius/D
 distribucinis/BUN
 distrofinis/BUN
 diurezinis/BUN
+diva/D
 diversifikuotas/BN
 diversifikacija/D
 dizainas/D
@@ -2424,6 +2434,7 @@ flavonoidas/D
 fleita/D
 fleksija/D
 fleksinis/BUN
+flintas/D
 florinis/BUN
 fojė/D
 fokusas/D
@@ -2871,6 +2882,7 @@ griežtas/BQN
 #griežtumas/D                   # yra griežtas/.*Q
 grikis/D
 griliažinis/BUN
+grilis/D
 grimasa/D
 grimas/D
 grimuotoja/D
@@ -2962,6 +2974,7 @@ herojus/D
 heterogeninis/BUN
 heteroniminis/BUN
 hibridas/D
+hidalgas/D
 hidraulinis/BUN
 hidrofilinis/BUN
 hidrofobinis/BUN
@@ -3477,6 +3490,7 @@ jėga/D
 jėgos/D
 jemenietė/DL
 jemenietis/DL
+jena/D
 jėzuitas/D
 jėzuitė/D
 jodas/D
@@ -3624,6 +3638,7 @@ kaltė/D
 kaltininkas/D
 #kaltumas/DN                    # yra kaltas/.*Q
 kalva/D
+kalvadosas/D
 kalvė/D
 kalvis/D
 kalvotas/BQN
@@ -3676,6 +3691,7 @@ kanibalas/D
 kanibalė/D
 kanibališkas/BQN
 kanistras/D
+kankanas/D
 kankintojas/D
 kanklininkas/D
 kanklininkė/D
@@ -3797,6 +3813,7 @@ kaskadininkas/D
 kaskadininkė/D
 kaskart
 kasmet
+kašmyras/D
 kąsnelis/D
 kąsnis/D
 kaštas/D
@@ -4338,6 +4355,7 @@ korespondencija/D
 korespondentas/D
 korespondentė/D
 koridorius/D
+korikas/D
 korintinis/BUN
 korys/D
 koronarinis/BUN
@@ -5144,6 +5162,7 @@ maskvietis/DL
 mąslus/BQN
 mastas/D
 mastelis/D
+matadoras/D
 matematika/D
 matematikas/D
 matematinis/BUN
@@ -6791,6 +6810,7 @@ poliklinika/D
 polimerinis/BUN
 polinis/BUN
 polinkis/D
+polisas/D
 polisemantinis/BUN
 poliškumas/D
 politechnika/D
@@ -7202,6 +7222,7 @@ publika/D
 pudelis/D
 pudra/D
 pudrinis/BUN
+pueblas/D
 pūga/D
 pūgžlys/D
 puikus/BQN
@@ -7904,6 +7925,7 @@ sargė/D
 sargienė/D
 sargyba/D
 sargybinis/D
+saris/D
 sąryšinis/BUN
 sąryšis/D
 šarlatanas/D
@@ -8029,6 +8051,7 @@ schemotechnika/D
 scholastinis/BUN
 seansas/D
 seborėjinis/BUN
+sedanas/D
 sėdynė/D
 sėdmuo/V
 sėdžia/D                       # tik LKŽ
@@ -10211,6 +10234,7 @@ vilnietė/DL
 vilnietis/DL
 vilnonis/BUN
 viltis/IML
+vinčesteris/D
 vingis/D
 vingrybė/D
 vinis/MI
