@@ -207,7 +207,7 @@ def key(c):
 
 
 # Įrašas su linksniuotės žyma ir be būdvardžio ar veiksmažodžio žymių yra daiktavardis.
-NOUN = set("DVMIK")
+NOUN = set("DGVMIK")
 NOT_NOUN = set("BQUTPYEHCRWOXSZ")
 
 
