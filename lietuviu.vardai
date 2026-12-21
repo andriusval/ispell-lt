@@ -23336,7 +23336,7 @@ Zoras/G                         # Deir az Zoras (Sirija)
 Žaneiras/G                      # Rio de Žaneiras (Brazilija)
 Žoržas/G                        # Sen Žoržas (Prancūzijos Gviana)
 
-# Europos šalių regionai, sritys, provincijos, departamentai, žemės, kantonai, grafystės ir kt., JAV, Meksikos ir Australijos valstijos,
+# Europos šalių regionai, sritys, provincijos, departamentai, žemės, kantonai, grafystės ir kt., JAV, Meksikos, Australijos ir Indijos valstijos,
 # Kanados ir Kinijos provincijos, Japonijos prefektūros: VLKK Pasaulio vietovardžių duomenų bazė, dažnis ≥ 0,2 ppm.
 Aidahas/G                       # valstija, JAV
 Ajova/G                         # valstija, JAV; ir miestas, JAV; ir Ajova Sitis
@@ -23344,6 +23344,7 @@ Akvitanija/G                    # administracinis regionas, Prancūzija
 Alabama/G                       # valstija, JAV
 Alanija/G                       # respublika, Rusija
 Algarvė/G                       # istorinė sritis, Portugalija
+Andra                           # Andra Pradešas (Indija), nekaitoma dalis
 Angusas/G                       # administracinė sritis, JK
 Apulija/G                       # administracinė sritis, Italija
 Aragonas/G                      # autonominė sritis, Ispanija
@@ -23353,9 +23354,11 @@ Argolidė/G                      # nomas, Graikija
 Arizona/G                       # valstija, JAV
 Arkadija/G                      # istorinė sritis, Graikija
 Arkanzasas/G                    # valstija, JAV
+Asamas/G                        # valstija, Indija
 Baskija/G                       # istorinė sritis, Prancūzija
 Baškirija/G                     # respublika, Rusija
 Berkšyras/G                     # istorinė sritis, JK
+Biharas/G                       # valstija, Indija
 Biskaja/G                       # provincija, Ispanija
 Bojotija/G                      # istorinė sritis, Graikija
 Bornholmas/G                    # administracinė sritis, Danija
@@ -23366,6 +23369,7 @@ Daunas/G                        # istorinė sritis, JK
 Delaveras/G                     # valstija, JAV
 Devonas/G                       # grafystė, JK
 Dorsetas/G                      # grafystė, JK
+Džamu                           # Džamu ir Kašmyras (Indija), nekaitoma dalis
 Džulija/G                       # Friulis-Venecija Džulija (Italija)
 Egėjas/G                        # Šiaurės Egėjas (Graikija)
 Elzasas/G                       # administracinis regionas, Prancūzija
@@ -23379,8 +23383,10 @@ Galicija/G                      # istorinė sritis, Lenkija
 Galija/G                        # Cizalpinė Galija (Italija)
 Galisija/G                      # autonominė sritis, Ispanija
 Gereras/G                       # valstija, Meksika
+Goa                             # valstija, Indija, nekaitomas
 Gotlandas/G                     # lenas, Švedija
 Guangdongas/G                   # provincija, Kinija
+Gudžaratas/G                    # valstija, Indija
 Hampšyras/G                     # grafystė, JK; ir Naujasis Hampšyras
 Hasas/G                         # rajonas, Albanija
 Hesenas/G                       # žemė, Vokietija
@@ -23389,6 +23395,7 @@ Holšteinas/G                    # žemė, Vokietija; ir Šlėzvigas-Holšteinas
 Hovas/G                         # Braitonas ir Hovas (JK)
 Ilinojus/G                      # valstija, JAV
 Indiana/G                       # valstija, JAV; ir apygardos centras, JAV
+Indostanas/G                    # regionas, Indija
 Ingušija/G                      # respublika, Rusija
 Johanas/G                       # Sankt Johanas (Austrija)
 Jukatanas/G                     # valstija, Meksika
@@ -23400,9 +23407,11 @@ Kalvadosas/G                    # departamentas, Prancūzija
 Kambrija/G                      # grafystė, JK
 Kanzasas/G                      # valstija, JAV
 Karelija/G                      # respublika, Rusija; ir Pietų Karelija
+Karnataka/G                     # valstija, Indija
 Kastilija/G                     # Kastilija-La Manča (Ispanija)
 Kašmyras/G                      # istorinė sritis, Kinija ir Indija
 Kentukis/G                      # valstija, JAV
+Kerala/G                        # valstija, Indija
 Kiklados/D                      # nomas, Graikija
 Kintana/G                       # Kintana Roo (Meksika)
 Koloradas/G                     # valstija, JAV; ir apygardos centras, JAV; ir Poso Koloradas
@@ -23414,6 +23423,7 @@ Kuršas/G                        # istorinė sritis, Latvija
 Kvynslandas/G                   # valstija, Australija
 Labradoras/G                    # Niufaundlandas ir Labradoras (Kanada)
 Lacijus/G                       # administracinė sritis, Italija
+Ladakas/G                       # istorinė sritis, Indija
 Lankašyras/G                    # grafystė, JK
 Laplandija/G                    # lenis, Suomija
 Latgala/G                       # istorinė sritis, Latvija
@@ -23424,6 +23434,7 @@ Luara/G                         # departamentas, Prancūzija; ir Atlanto Luara
 Lugas/G                         # provincija, Ispanija
 Luiziana/G                      # valstija, JAV
 Madeira/G                       # istorinė sritis, Portugalija
+Maharaštra/G                    # valstija, Indija
 Mandžiūrija/G                   # istorinė sritis, Kinija
 Masačusetsas/G                  # valstija, JAV
 Mazovija/G                      # istorinė sritis, Lenkija
@@ -23446,15 +23457,19 @@ Ohajas/G                        # valstija, JAV
 Oklahoma/G                      # valstija, JAV; ir Oklahoma Sitis
 Oksfordšyras/G                  # grafystė, JK
 Ontarijas/G                     # provincija, Kanada; ir miestas, JAV
+Orisa/G                         # valstija, Indija (dabar Odiša)
 Pamyras/G                       # regionas, Kinija ir Tadžikija
 Peloponesas/G                   # istorinė sritis, Graikija
+Pendžabas/G                     # valstija, Indija ir Pakistanas
 Pensilvanija/G                  # valstija, JAV
 Pfalcas/G                       # Reino kraštas-Pfalcas (Vokietija)
 Pirėnai/D                       # Pietūs-Pirėnai (Prancūzija)
 Pjemontas/G                     # administracinė sritis, Italija
 Podolė/G                        # istorinė sritis, Ukraina
 Pomeranija/G                    # žemė, Vokietija; ir Meklenburgas-Pomeranija
+Pradešas/G                      # Andra, Utar, Madja, Himačal, Arunačal Pradešas (Indija)
 Prūsija/G                       # žemė, Vokietija
+Radžastanas/G                   # valstija, Indija
 Reinas/G                        # Šiaurės Reinas-Vestfalija (Vokietija)
 Romanija/G                      # Emilija-Romanija (Italija)
 Ronda/G                         # Ronda-Kanonas-Tafas (JK)
@@ -23468,12 +23483,14 @@ Sėla/G                          # istorinė sritis, Latvija
 Seuta/G                         # valda, Ispanija
 Sevras/G                        # De Sevras (Prancūzija)
 Sičuanas/G                      # provincija, Kinija
+Sikimas/G                       # valstija, Indija
 Silezija/G                      # istorinė sritis, Lenkija; ir Aukštutinė Silezija
 Stafordšyras/G                  # grafystė, JK
 Šampanė/G                       # istorinė sritis, Prancūzija; ir Šampanė-Ardėnai
 Šeras/G                         # departamentas, Prancūzija; ir Luaras ir Šeras
 Šopronas/G                      # Dėras-Mošonas-Šopronas (Vengrija)
 Tainas/G                        # Tainas ir Viras (JK)
+Tamil                           # Tamil Nadu (Indija), nekaitoma dalis
 Tasmanija/G                     # valstija, Australija
 Tatarstanas/G                   # respublika, Rusija
 Teksasas/G                      # valstija, JAV
@@ -23487,6 +23504,7 @@ Transilvanija/G                 # istorinė sritis, Rumunija
 Udmurtija/G                     # respublika, Rusija
 Umbrija/G                       # administracinė sritis, Italija
 Uris/G                          # kantonas, Šveicarija
+Utar                            # Utar Pradešas (Indija), nekaitoma dalis
 Užkarpatė/G                     # istorinė žemė, Ukraina
 Varmė/G                         # istorinė sritis, Lenkija ir Rusija
 Vermontas/G                     # valstija, JAV
