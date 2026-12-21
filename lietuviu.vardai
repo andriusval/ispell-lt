@@ -23336,8 +23336,8 @@ Zoras/G                         # Deir az Zoras (Sirija)
 Žaneiras/G                      # Rio de Žaneiras (Brazilija)
 Žoržas/G                        # Sen Žoržas (Prancūzijos Gviana)
 
-# Europos šalių regionai, sritys, provincijos, departamentai, žemės, kantonai, grafystės ir kt., JAV ir Meksikos valstijos,
-# Kanados provincijos, Japonijos prefektūros: VLKK Pasaulio vietovardžių duomenų bazė, dažnis ≥ 0,2 ppm.
+# Europos šalių regionai, sritys, provincijos, departamentai, žemės, kantonai, grafystės ir kt., JAV, Meksikos ir Australijos valstijos,
+# Kanados ir Kinijos provincijos, Japonijos prefektūros: VLKK Pasaulio vietovardžių duomenų bazė, dažnis ≥ 0,2 ppm.
 Aidahas/G                       # valstija, JAV
 Ajova/G                         # valstija, JAV; ir miestas, JAV; ir Ajova Sitis
 Akvitanija/G                    # administracinis regionas, Prancūzija
@@ -23380,6 +23380,7 @@ Galija/G                        # Cizalpinė Galija (Italija)
 Galisija/G                      # autonominė sritis, Ispanija
 Gereras/G                       # valstija, Meksika
 Gotlandas/G                     # lenas, Švedija
+Guangdongas/G                   # provincija, Kinija
 Hampšyras/G                     # grafystė, JK; ir Naujasis Hampšyras
 Hasas/G                         # rajonas, Albanija
 Hesenas/G                       # žemė, Vokietija
@@ -23400,6 +23401,7 @@ Kambrija/G                      # grafystė, JK
 Kanzasas/G                      # valstija, JAV
 Karelija/G                      # respublika, Rusija; ir Pietų Karelija
 Kastilija/G                     # Kastilija-La Manča (Ispanija)
+Kašmyras/G                      # istorinė sritis, Kinija ir Indija
 Kentukis/G                      # valstija, JAV
 Kiklados/D                      # nomas, Graikija
 Kintana/G                       # Kintana Roo (Meksika)
@@ -23409,6 +23411,7 @@ Konektikutas/G                  # valstija, JAV
 Kornvalis/G                     # istorinė sritis, JK; ir Kornvalis ir Silio salos
 Krezas/G                        # departamentas, Prancūzija
 Kuršas/G                        # istorinė sritis, Latvija
+Kvynslandas/G                   # valstija, Australija
 Labradoras/G                    # Niufaundlandas ir Labradoras (Kanada)
 Lacijus/G                       # administracinė sritis, Italija
 Lankašyras/G                    # grafystė, JK
@@ -23421,6 +23424,7 @@ Luara/G                         # departamentas, Prancūzija; ir Atlanto Luara
 Lugas/G                         # provincija, Ispanija
 Luiziana/G                      # valstija, JAV
 Madeira/G                       # istorinė sritis, Portugalija
+Mandžiūrija/G                   # istorinė sritis, Kinija
 Masačusetsas/G                  # valstija, JAV
 Mazovija/G                      # istorinė sritis, Lenkija
 Meinas/G                        # valstija, JAV
@@ -23442,6 +23446,7 @@ Ohajas/G                        # valstija, JAV
 Oklahoma/G                      # valstija, JAV; ir Oklahoma Sitis
 Oksfordšyras/G                  # grafystė, JK
 Ontarijas/G                     # provincija, Kanada; ir miestas, JAV
+Pamyras/G                       # regionas, Kinija ir Tadžikija
 Peloponesas/G                   # istorinė sritis, Graikija
 Pensilvanija/G                  # valstija, JAV
 Pfalcas/G                       # Reino kraštas-Pfalcas (Vokietija)
@@ -23462,12 +23467,14 @@ Sarema/G                        # istorinė sritis, Estija
 Sėla/G                          # istorinė sritis, Latvija
 Seuta/G                         # valda, Ispanija
 Sevras/G                        # De Sevras (Prancūzija)
+Sičuanas/G                      # provincija, Kinija
 Silezija/G                      # istorinė sritis, Lenkija; ir Aukštutinė Silezija
 Stafordšyras/G                  # grafystė, JK
 Šampanė/G                       # istorinė sritis, Prancūzija; ir Šampanė-Ardėnai
 Šeras/G                         # departamentas, Prancūzija; ir Luaras ir Šeras
 Šopronas/G                      # Dėras-Mošonas-Šopronas (Vengrija)
 Tainas/G                        # Tainas ir Viras (JK)
+Tasmanija/G                     # valstija, Australija
 Tatarstanas/G                   # respublika, Rusija
 Teksasas/G                      # valstija, JAV
 Tesalija/G                      # istorinė sritis, Graikija
