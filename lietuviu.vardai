@@ -22283,1233 +22283,1233 @@ Zagrebas/D
 # Pasaulio miestai ir administraciniai centrai: VLKK Pasaulio vietovardžių duomenų bazė
 # (https://data.gov.lt/datasets/2703/, CC BY 4.0), dažnis tekstynuose ≥ 0,2 ppm.
 # Kelių žodžių pavadinimų dalys turi komentarą su visu pavadinimu.
-Abasas/G                        # Bandare Abasas (Iranas)
-Aberdynas/G                     # miestas, JK
-Adamsas/G                       # miestas, JAV
-Adelaidė/G                      # valstijos centras, Australija
-Adelis/G                        # apygardos centras, JAV
-Adenas/G                        # muchafazos centras, Jemenas
-Adisonas/G                      # miestas, JAV
-Agra/G                          # administracinės srities centras, Indija
-Ailandas/G                      # Rok Ailandas (JAV)
-Ailas/G                         # Presk Ailas (JAV)
-Ailendas/G                      # Taro Ailendas (Saliamono Salos)
-Ainaras/G                       # administracinės srities centras, Rytų Timoras
-Akvila/G                        # Abrucų Akvila (Italija)
-Alamas/G                        # apygardos centras, JAV; ir Pole Alamas
-Albervilis/G                    # provincijos centras, Kongo Demokratinė Respublika
-Albionas/G                      # miestas, JAV
-Aleksanderis/G                  # miestas, JAV
-Alepas/G                        # miestas, Sirija
-Alikantė/G                      # miestas, Ispanija
-Almerija/G                      # miestas, Ispanija
-Alvaras/G                       # administracinės srities centras, Indija
-Anandas/G                       # administracinės srities centras, Indija
-Andersonas/G                    # apygardos centras, JAV
-Andresas/G                      # San Andresas (Filipinai)
-Andrusas/G                      # miestas, JAV
-Andželas/G                      # Los Andželas (JAV)
-Ankoridžas/G                    # miestas, JAV
-Ansonas/G                       # apygardos centras, JAV
-Antalija/G                      # istorinis miestas, Turkija
-Antibas/G                       # miestas, Prancūzija
-Antiochija/G                    # istorinė sostinė, Turkija; ir Pisidijos Antiochija
-Antonis/G                       # miestas, JAV; ir Sent Antonis
-Anžė/G                          # departamento centras, Prancūzija
-Aradas/G                        # apskrities centras, Rumunija
-Arakas/G                        # ostano centras, Iranas
-Araratas/G                      # miestas, Armėnija
-Archangelskas/G                 # srities centras, Rusija
-Arčeris/G                       # miestas, JAV
-Argas/G                         # miestas, Graikija
-Argunas/G                       # miestas, Rusija
-Arlingtonas/G                   # miestas, JAV
-Arma/G                          # miestas, JK
-Armstrongas/G                   # miestas, JAV
-Arnhemas/G                      # provincijos centras, Nyderlandai, Olandija
-Aspenas/G                       # apygardos centras, JAV
-Astis/G                         # provincijos centras, Italija
-Astorija/G                      # miestas, JAV
-Astrachanė/G                    # srities centras, Rusija
-Atkinsonas/G                    # miestas, JAV
-Atlantida/G                     # miestas, Urugvajus
-Avelinas/G                      # provincijos centras, Italija
-Avila/G                         # miestas, Ispanija
-Avinjonas/G                     # departamento centras, Prancūzija
-Badenas/G                       # miestas, Austrija
-Bafalas/G                       # apygardos centras, JAV
+Abasas/D                        # Bandare Abasas (Iranas)
+Aberdynas/D                     # miestas, JK
+Adamsas/D                       # miestas, JAV
+Adelaidė/D                      # valstijos centras, Australija
+Adelis/D                        # apygardos centras, JAV
+Adenas/D                        # muchafazos centras, Jemenas
+Adisonas/D                      # miestas, JAV
+Agra/D                          # administracinės srities centras, Indija
+Ailandas/D                      # Rok Ailandas (JAV)
+Ailas/D                         # Presk Ailas (JAV)
+Ailendas/D                      # Taro Ailendas (Saliamono Salos)
+Ainaras/D                       # administracinės srities centras, Rytų Timoras
+Akvila/D                        # Abrucų Akvila (Italija)
+Alamas/D                        # apygardos centras, JAV; ir Pole Alamas
+Albervilis/D                    # provincijos centras, Kongo Demokratinė Respublika
+Albionas/D                      # miestas, JAV
+Aleksanderis/D                  # miestas, JAV
+Alepas/D                        # miestas, Sirija
+Alikantė/D                      # miestas, Ispanija
+Almerija/D                      # miestas, Ispanija
+Alvaras/D                       # administracinės srities centras, Indija
+Anandas/D                       # administracinės srities centras, Indija
+Andersonas/D                    # apygardos centras, JAV
+Andresas/D                      # San Andresas (Filipinai)
+Andrusas/D                      # miestas, JAV
+Andželas/D                      # Los Andželas (JAV)
+Ankoridžas/D                    # miestas, JAV
+Ansonas/D                       # apygardos centras, JAV
+Antalija/D                      # istorinis miestas, Turkija
+Antibas/D                       # miestas, Prancūzija
+Antiochija/D                    # istorinė sostinė, Turkija; ir Pisidijos Antiochija
+Antonis/D                       # miestas, JAV; ir Sent Antonis
+Anžė/D                          # departamento centras, Prancūzija
+Aradas/D                        # apskrities centras, Rumunija
+Arakas/D                        # ostano centras, Iranas
+Araratas/D                      # miestas, Armėnija
+Archangelskas/D                 # srities centras, Rusija
+Arčeris/D                       # miestas, JAV
+Argas/D                         # miestas, Graikija
+Argunas/D                       # miestas, Rusija
+Arlingtonas/D                   # miestas, JAV
+Arma/D                          # miestas, JK
+Armstrongas/D                   # miestas, JAV
+Arnhemas/D                      # provincijos centras, Nyderlandai, Olandija
+Aspenas/D                       # apygardos centras, JAV
+Astis/D                         # provincijos centras, Italija
+Astorija/D                      # miestas, JAV
+Astrachanė/D                    # srities centras, Rusija
+Atkinsonas/D                    # miestas, JAV
+Atlantida/D                     # miestas, Urugvajus
+Avelinas/D                      # provincijos centras, Italija
+Avila/D                         # miestas, Ispanija
+Avinjonas/D                     # departamento centras, Prancūzija
+Badenas/D                       # miestas, Austrija
+Bafalas/D                       # apygardos centras, JAV
 Baja                            # Baja Marė (Rumunija), nekaitoma dalis
-Bakingamas/G                    # apygardos centras, JAV
-Bakis/G                         # administracinės srities centras, Somalis
-Baksteris/G                     # miestas, JAV
-Balstogė/G                      # vaivadijos centras, Lenkija
-Baltimorė/G                     # valstijos centras, JAV
-Bambergas/G                     # apygardos centras, JAV
-Bandera/G                       # apygardos centras, JAV
-Banelis/G                       # apygardos centras, JAV
-Banis/G                         # miestas, Filipinai
-Barnaulas/G                     # krašto centras, Rusija
-Bartletas/G                     # apygardos centras, JAV
-Basetas/G                       # miestas, JAV
-Basra/G                         # muchafazos centras, Irakas
-Bastis/G                        # administracinės srities centras, Indija
-Batleris/G                      # apygardos centras, JAV
-Batumis/G                       # sostinė, Gruzija
-Bazelis/G                       # kantono centras, Šveicarija
-Bedfordas/G                     # miestas, JAV; ir Niu Bedfordas
-Beikeris/G                      # miestas, JAV
-Belfastas/G                     # administracinis centras, JK
-Belgorodas/G                    # srities centras, Rusija
-Belmontas/G                     # apygardos centras, JAV
-Belvilis/G                      # apygardos centras, JAV
-Bendas/G                        # apygardos centras, JAV; ir Hila Bendas
-Bendžaminas/G                   # apygardos centras, JAV
-Benetas/G                       # miestas, JAV
-Bengazis/G                      # administracinio regiono centras, Libija
-Bensonas/G                      # miestas, JAV
-Bentonas/G                      # miestas, JAV; ir Fort Bentonas
-Berdas/G                        # apygardos centras, JAV
-Bergamas/G                      # miestas, Italija
-Bergas/G                        # apygardos centras, JAV
-Berkas/G                        # apygardos centras, JAV
-Bernsas/G                       # miestas, JAV
-Bertonas/G                      # miestas, Kanada
-Betelis/G                       # miestas, JAV
-Bezansonas/G                    # administracinio regiono centras, Prancūzija
-Biala/G                         # miestas, Lenkija
-Bialystokas/G                   # vaivadijos centras, Lenkija
-Biblas/G                        # istorinis miestas, Libanas
-Bičas/G                         # apygardos centras, JAV; ir Long Bičas
-Binis/G                         # Nin Binis (Vietnamas)
-Birka/G                         # istorinis miestas, Švedija
-Birmingamas/G                   # apygardos centras, JAV
-Bismarkas/G                     # valstijos centras, JAV
-Bleinas/G                       # miestas, JAV
-Bleras/G                        # apygardos centras, JAV; ir Port Bleras
-Boidas/G                        # miestas, JAV
-Bokas/G                         # Bokas del Toras (Panama)
-Bolas/G                         # administracinio regiono centras, Čadas
-Boldvinas/G                     # miestas, JAV
-Bombėjus/G                      # valstijos centras, Indija
-Bomontas/G                      # apygardos centras, JAV
-Boulderis/G                     # apygardos centras, JAV
-Bovė/G                          # departamento centras, Prancūzija
-Bovis/G                         # miestas, JAV
-Bradfordas/G                    # apygardos centras, JAV
-Braga/G                         # miestas, Portugalija
-Braitonas/G                     # miestas, JAV
-Brajanas/G                      # apygardos centras, JAV
-Brandonas/G                     # apygardos centras, JAV
-Braunšveigas/G                  # miestas, Vokietija
-Brazilis/G                      # apygardos centras, JAV
-Breidis/G                       # apygardos centras, JAV
-Brėmenas/G                      # žemės centras, Vokietija
-Brestas/G                       # srities centras, Baltarusija, Gudija
-Brianskas/G                     # srities centras, Rusija
-Brija/G                         # prefektūros centras, Centrinės Afrikos Respublika
-Brisbanas/G                     # valstijos centras, Australija
-Bristolis/G                     # miestas, JK
-Bronksas/G                      # apygardos centras, JAV
-Bronsonas/G                     # apygardos centras, JAV
-Bruklinas/G                     # apygardos centras, JAV
-Bruksas/G                       # miestas, JAV
-Buchara/G                       # istorinis miestas, Uzbekija
+Bakingamas/D                    # apygardos centras, JAV
+Bakis/D                         # administracinės srities centras, Somalis
+Baksteris/D                     # miestas, JAV
+Balstogė/D                      # vaivadijos centras, Lenkija
+Baltimorė/D                     # valstijos centras, JAV
+Bambergas/D                     # apygardos centras, JAV
+Bandera/D                       # apygardos centras, JAV
+Banelis/D                       # apygardos centras, JAV
+Banis/D                         # miestas, Filipinai
+Barnaulas/D                     # krašto centras, Rusija
+Bartletas/D                     # apygardos centras, JAV
+Basetas/D                       # miestas, JAV
+Basra/D                         # muchafazos centras, Irakas
+Bastis/D                        # administracinės srities centras, Indija
+Batleris/D                      # apygardos centras, JAV
+Batumis/D                       # sostinė, Gruzija
+Bazelis/D                       # kantono centras, Šveicarija
+Bedfordas/D                     # miestas, JAV; ir Niu Bedfordas
+Beikeris/D                      # miestas, JAV
+Belfastas/D                     # administracinis centras, JK
+Belgorodas/D                    # srities centras, Rusija
+Belmontas/D                     # apygardos centras, JAV
+Belvilis/D                      # apygardos centras, JAV
+Bendas/D                        # apygardos centras, JAV; ir Hila Bendas
+Bendžaminas/D                   # apygardos centras, JAV
+Benetas/D                       # miestas, JAV
+Bengazis/D                      # administracinio regiono centras, Libija
+Bensonas/D                      # miestas, JAV
+Bentonas/D                      # miestas, JAV; ir Fort Bentonas
+Berdas/D                        # apygardos centras, JAV
+Bergamas/D                      # miestas, Italija
+Bergas/D                        # apygardos centras, JAV
+Berkas/D                        # apygardos centras, JAV
+Bernsas/D                       # miestas, JAV
+Bertonas/D                      # miestas, Kanada
+Betelis/D                       # miestas, JAV
+Bezansonas/D                    # administracinio regiono centras, Prancūzija
+Biala/D                         # miestas, Lenkija
+Bialystokas/D                   # vaivadijos centras, Lenkija
+Biblas/D                        # istorinis miestas, Libanas
+Bičas/D                         # apygardos centras, JAV; ir Long Bičas
+Binis/D                         # Nin Binis (Vietnamas)
+Birka/D                         # istorinis miestas, Švedija
+Birmingamas/D                   # apygardos centras, JAV
+Bismarkas/D                     # valstijos centras, JAV
+Bleinas/D                       # miestas, JAV
+Bleras/D                        # apygardos centras, JAV; ir Port Bleras
+Boidas/D                        # miestas, JAV
+Bokas/D                         # Bokas del Toras (Panama)
+Bolas/D                         # administracinio regiono centras, Čadas
+Boldvinas/D                     # miestas, JAV
+Bombėjus/D                      # valstijos centras, Indija
+Bomontas/D                      # apygardos centras, JAV
+Boulderis/D                     # apygardos centras, JAV
+Bovė/D                          # departamento centras, Prancūzija
+Bovis/D                         # miestas, JAV
+Bradfordas/D                    # apygardos centras, JAV
+Braga/D                         # miestas, Portugalija
+Braitonas/D                     # miestas, JAV
+Brajanas/D                      # apygardos centras, JAV
+Brandonas/D                     # apygardos centras, JAV
+Braunšveigas/D                  # miestas, Vokietija
+Brazilis/D                      # apygardos centras, JAV
+Breidis/D                       # apygardos centras, JAV
+Brėmenas/D                      # žemės centras, Vokietija
+Brestas/D                       # srities centras, Baltarusija, Gudija
+Brianskas/D                     # srities centras, Rusija
+Brija/D                         # prefektūros centras, Centrinės Afrikos Respublika
+Brisbanas/D                     # valstijos centras, Australija
+Bristolis/D                     # miestas, JK
+Bronksas/D                      # apygardos centras, JAV
+Bronsonas/D                     # apygardos centras, JAV
+Bruklinas/D                     # apygardos centras, JAV
+Bruksas/D                       # miestas, JAV
+Buchara/D                       # istorinis miestas, Uzbekija
 Buena                           # Buena Vista (JAV), nekaitoma dalis
-Burgasas/G                      # srities centras, Bulgarija
-Buržas/G                        # departamento centras, Prancūzija
-Cchinvalis/G                    # administracinio regiono centras, Gruzija
-Cezarėja/G                      # istorinis miestas, Alžyras; ir Kapadokijos Cezarėja
-Chabarovskas/G                  # krašto centras, Rusija
-Charkivas/G                     # srities centras, Ukraina
-Charkovas/G                     # srities centras, Ukraina
-Chavjeras/G                     # San Chavjeras (Argentina)
-Chersonas/G                     # srities centras, Ukraina
-Choakinas/G                     # San Choakinas (Bolivija)
-Chostas/G                       # vilajeto centras, Afganistanas
-Chuanas/G                       # San Chuanas (Meksika)
-Chuaresas/G                     # Oachaka de Chuaresas (Meksika)
-Chulianas/G                     # San Chulianas (Filipinai)
-Chulija/G                       # Sant Chulija de Lorija (Andora)
-Ciurichas/G                     # miestas, Šveicarija
-Čagčaranas/G                    # vilajeto centras, Afganistanas
-Čandleris/G                     # apygardos centras, JAV
-Čangas/G                        # Nia Čangas (Vietnamas)
-Čarlsas/G                       # Leik Čarlsas (JAV)
-Čeisas/G                        # miestas, Kanada
-Čeliabinskas/G                  # administracinės srities centras, Rusija
-Čelsis/G                        # miestas, JAV
-Čemberlenas/G                   # apygardos centras, JAV
+Burgasas/D                      # srities centras, Bulgarija
+Buržas/D                        # departamento centras, Prancūzija
+Cchinvalis/D                    # administracinio regiono centras, Gruzija
+Cezarėja/D                      # istorinis miestas, Alžyras; ir Kapadokijos Cezarėja
+Chabarovskas/D                  # krašto centras, Rusija
+Charkivas/D                     # srities centras, Ukraina
+Charkovas/D                     # srities centras, Ukraina
+Chavjeras/D                     # San Chavjeras (Argentina)
+Chersonas/D                     # srities centras, Ukraina
+Choakinas/D                     # San Choakinas (Bolivija)
+Chostas/D                       # vilajeto centras, Afganistanas
+Chuanas/D                       # San Chuanas (Meksika)
+Chuaresas/D                     # Oachaka de Chuaresas (Meksika)
+Chulianas/D                     # San Chulianas (Filipinai)
+Chulija/D                       # Sant Chulija de Lorija (Andora)
+Ciurichas/D                     # miestas, Šveicarija
+Čagčaranas/D                    # vilajeto centras, Afganistanas
+Čandleris/D                     # apygardos centras, JAV
+Čangas/D                        # Nia Čangas (Vietnamas)
+Čarlsas/D                       # Leik Čarlsas (JAV)
+Čeisas/D                        # miestas, Kanada
+Čeliabinskas/D                  # administracinės srities centras, Rusija
+Čelsis/D                        # miestas, JAV
+Čemberlenas/D                   # apygardos centras, JAV
 Čerkasai/D                      # srities centras, Ukraina
-Černigovas/G                    # srities centras, Ukraina
-Česteris/G                      # miestas, JAV; ir Vest Česteris
-Češyras/G                       # miestas, JAV
-Čihuahua/G                      # valstijos centras, Meksika
-Čikas/G                         # miestas, JAV
-Čita/G                          # krašto centras, Rusija
-Daglasas/G                      # miestas, JAV
-Dalasas/G                       # apygardos centras, JAV
-Dancigas/G                      # vaivadijos centras, Lenkija
-Dankanas/G                      # apygardos centras, JAV
-Daramas/G                       # miestas, JK
-Darlingtonas/G                  # miestas, JK
-Darvinas/G                      # administracinis centras, Australija
-Dausa/G                         # administracinės srities centras, Indija
-Dava/G                          # Dire Dava (Etiopija)
-Davenportas/G                   # miestas, JAV
-Davidas/G                       # provincijos centras, Panama
-Debrecenas/G                    # miestas, Vengrija
-Deilis/G                        # miestas, JAV; ir Kasl Deilis
-Deitonas/G                      # apygardos centras, JAV
-Deivisas/G                      # miestas, JAV; ir Fort Deivisas
+Černigovas/D                    # srities centras, Ukraina
+Česteris/D                      # miestas, JAV; ir Vest Česteris
+Češyras/D                       # miestas, JAV
+Čihuahua/D                      # valstijos centras, Meksika
+Čikas/D                         # miestas, JAV
+Čita/D                          # krašto centras, Rusija
+Daglasas/D                      # miestas, JAV
+Dalasas/D                       # apygardos centras, JAV
+Dancigas/D                      # vaivadijos centras, Lenkija
+Dankanas/D                      # apygardos centras, JAV
+Daramas/D                       # miestas, JK
+Darlingtonas/D                  # miestas, JK
+Darvinas/D                      # administracinis centras, Australija
+Dausa/D                         # administracinės srities centras, Indija
+Dava/D                          # Dire Dava (Etiopija)
+Davenportas/D                   # miestas, JAV
+Davidas/D                       # provincijos centras, Panama
+Debrecenas/D                    # miestas, Vengrija
+Deilis/D                        # miestas, JAV; ir Kasl Deilis
+Deitonas/D                      # apygardos centras, JAV
+Deivisas/D                      # miestas, JAV; ir Fort Deivisas
 Dekora/D                        # apygardos centras, JAV
-Denisonas/G                     # apygardos centras, JAV
-Dentonas/G                      # apygardos centras, JAV
-Denveris/G                      # apygardos centras, JAV
-Deris/G                         # miestas, JK
-Detroitas/G                     # miestas, JAV
+Denisonas/D                     # apygardos centras, JAV
+Dentonas/D                      # apygardos centras, JAV
+Denveris/D                      # apygardos centras, JAV
+Deris/D                         # miestas, JK
+Detroitas/D                     # miestas, JAV
 Deva/D                          # apskrities centras, Rumunija
-Dikensas/G                      # apygardos centras, JAV
-Diksonas/G                      # miestas, JAV
-Dilonas/G                       # apygardos centras, JAV
-Dinis/G                         # Nam Dinis (Vietnamas)
-Dionas/G                        # istorinis miestas, Jordanija
-Diukas/G                        # Bar le Diukas (Prancūzija)
-Diuseldorfas/G                  # žemės centras, Vokietija
-Dižonas/G                       # departamento centras, Prancūzija
-Dniepropetrovskas/G             # srities centras, Ukraina
-Dodžas/G                        # Fort Dodžas (JAV)
-Dofinas/G                       # miestas, Kanada
-Dolas/G                         # miestas, Italija
+Dikensas/D                      # apygardos centras, JAV
+Diksonas/D                      # miestas, JAV
+Dilonas/D                       # apygardos centras, JAV
+Dinis/D                         # Nam Dinis (Vietnamas)
+Dionas/D                        # istorinis miestas, Jordanija
+Diukas/D                        # Bar le Diukas (Prancūzija)
+Diuseldorfas/D                  # žemės centras, Vokietija
+Dižonas/D                       # departamento centras, Prancūzija
+Dniepropetrovskas/D             # srities centras, Ukraina
+Dodžas/D                        # Fort Dodžas (JAV)
+Dofinas/D                       # miestas, Kanada
+Dolas/D                         # miestas, Italija
 Donja                           # Donja Ana (JAV), nekaitoma dalis
-Doris/G                         # administracinio regiono centras, Burkina Fasas
-Dosas/G                         # administracinio regiono centras, Nigeris
-Dosonas/G                       # miestas, JAV
-Doveris/G                       # miestas, JAV
-Drezdenas/G                     # žemės centras, Vokietija
+Doris/D                         # administracinio regiono centras, Burkina Fasas
+Dosas/D                         # administracinio regiono centras, Nigeris
+Dosonas/D                       # miestas, JAV
+Doveris/D                       # miestas, JAV
+Drezdenas/D                     # žemės centras, Vokietija
 Dūra                            # Dūra Europas (Sirija), nekaitoma dalis
-Durantas/G                      # apygardos centras, JAV
-Durbė/G                         # miestas, Latvija
-Džalalabadas/G                  # vilajeto centras, Afganistanas
-Džasperis/G                     # apygardos centras, JAV
-Džefersonas/G                   # apygardos centras, JAV
-Džeimsas/G                      # Sent Džeimsas (JAV)
-Džėjus/G                        # miestas, JAV
-Džeksonas/G                     # valstijos centras, JAV
-Dženė/G                         # istorinis miestas, Malis
-Dženingsas/G                    # miestas, JAV
-Dženkinsas/G                    # apygardos centras, JAV
-Džeromas/G                      # apygardos centras, JAV
-Džonas/G                        # Sent Džonas (JAV)
-Džonsonas/G                     # miestas, Kanada
-Džonstonas/G                    # miestas, JAV
-Džordžina/G                     # miestas, Kanada
-Džosas/G                        # valstijos centras, Nigerija
-Džozefas/G                      # Sent Džozefas (JAV)
-Džunas/G                        # valstijos centras, JAV
-Edinburgas/G                    # miestas, JK
-Edmontonas/G                    # apygardos centras, JAV
-Edna/G                          # apygardos centras, JAV
-Edvardsas/G                     # miestas, JAV
-Egeris/G                        # miestas, Vengrija
+Durantas/D                      # apygardos centras, JAV
+Durbė/D                         # miestas, Latvija
+Džalalabadas/D                  # vilajeto centras, Afganistanas
+Džasperis/D                     # apygardos centras, JAV
+Džefersonas/D                   # apygardos centras, JAV
+Džeimsas/D                      # Sent Džeimsas (JAV)
+Džėjus/D                        # miestas, JAV
+Džeksonas/D                     # valstijos centras, JAV
+Dženė/D                         # istorinis miestas, Malis
+Dženingsas/D                    # miestas, JAV
+Dženkinsas/D                    # apygardos centras, JAV
+Džeromas/D                      # apygardos centras, JAV
+Džonas/D                        # Sent Džonas (JAV)
+Džonsonas/D                     # miestas, Kanada
+Džonstonas/D                    # miestas, JAV
+Džordžina/D                     # miestas, Kanada
+Džosas/D                        # valstijos centras, Nigerija
+Džozefas/D                      # Sent Džozefas (JAV)
+Džunas/D                        # valstijos centras, JAV
+Edinburgas/D                    # miestas, JK
+Edmontonas/D                    # apygardos centras, JAV
+Edna/D                          # apygardos centras, JAV
+Edvardsas/D                     # miestas, JAV
+Egeris/D                        # miestas, Vengrija
 Eida/D                          # apygardos centras, JAV
-Eiva/G                          # miestas, JAV
-Eivonas/G                       # miestas, JAV
-Ekseteris/G                     # miestas, JAV
-Elba/G                          # apygardos centras, JAV
-Elbingas/G                      # miestas, Lenkija
-Elidė/G                         # miestas, Graikija
-Elisas/G                        # miestas, JAV
-Elizabetas/G                    # miestas, JAV
-Elkas/G                         # apygardos centras, JAV
-Elvudas/G                       # apygardos centras, JAV
-Endė/G                          # miestas, Indonezija
-Ensas/G                         # miestas, Austrija
-Erinas/G                        # apygardos centras, JAV
-Eris/G                          # apygardos centras, JAV
-Erodas/G                        # administracinės srities centras, Indija
-Eseksas/G                       # miestas, JAV
-Esperansa/G                     # miestas, Kuba; ir Puerto Esperansa
-Ešas/G                          # Ešas prie Alzeto (Liuksemburgas)
-Etas/G                          # Roi Etas (Tailandas)
-Etjenas/G                       # Sent Etjenas (Prancūzija)
-Evansas/G                       # miestas, JAV
-Everetas/G                      # apygardos centras, JAV
-Fara/G                          # miestas, Indija; ir Tel Fara
-Faras/G                         # miestas, Portugalija
-Fargas/G                        # apygardos centras, JAV
-Fauleris/G                      # miestas, JAV
-Feitas/G                        # Sankt Feitas prie Glano (Austrija)
-Felipė/G                        # San Felipė (Filipinai)
-Ferara/G                        # miestas, Italija
-Fergana/G                       # vilajeto centras, Uzbekija
-Feris/G                         # Boners Feris (JAV)
-Fesas/G                         # administracinio regiono centras, Marokas
-Ficdžeraldas/G                  # apygardos centras, JAV
-Filadelfija/G                   # muchafazos centras, Jordanija; ir Niu Filadelfija
-Filipas/G                       # apygardos centras, JAV
-Filipsas/G                      # apygardos centras, JAV
-Finiksas/G                      # apygardos centras, JAV
-Finlis/G                        # apygardos centras, JAV
-Floidas/G                       # apygardos centras, JAV
-Florencija/G                    # administracinės srities centras, Italija
-Floresas/G                      # departamento centras, Gvatemala
-Florina/G                       # miestas, Graikija
-Folis/G                         # apygardos centras, JAV
-Folsas/G                        # Aidaho Folsas (JAV)
-Forestas/G                      # miestas, JAV
-Formanas/G                      # apygardos centras, JAV
+Eiva/D                          # miestas, JAV
+Eivonas/D                       # miestas, JAV
+Ekseteris/D                     # miestas, JAV
+Elba/D                          # apygardos centras, JAV
+Elbingas/D                      # miestas, Lenkija
+Elidė/D                         # miestas, Graikija
+Elisas/D                        # miestas, JAV
+Elizabetas/D                    # miestas, JAV
+Elkas/D                         # apygardos centras, JAV
+Elvudas/D                       # apygardos centras, JAV
+Endė/D                          # miestas, Indonezija
+Ensas/D                         # miestas, Austrija
+Erinas/D                        # apygardos centras, JAV
+Eris/D                          # apygardos centras, JAV
+Erodas/D                        # administracinės srities centras, Indija
+Eseksas/D                       # miestas, JAV
+Esperansa/D                     # miestas, Kuba; ir Puerto Esperansa
+Ešas/D                          # Ešas prie Alzeto (Liuksemburgas)
+Etas/D                          # Roi Etas (Tailandas)
+Etjenas/D                       # Sent Etjenas (Prancūzija)
+Evansas/D                       # miestas, JAV
+Everetas/D                      # apygardos centras, JAV
+Fara/D                          # miestas, Indija; ir Tel Fara
+Faras/D                         # miestas, Portugalija
+Fargas/D                        # apygardos centras, JAV
+Fauleris/D                      # miestas, JAV
+Feitas/D                        # Sankt Feitas prie Glano (Austrija)
+Felipė/D                        # San Felipė (Filipinai)
+Ferara/D                        # miestas, Italija
+Fergana/D                       # vilajeto centras, Uzbekija
+Feris/D                         # Boners Feris (JAV)
+Fesas/D                         # administracinio regiono centras, Marokas
+Ficdžeraldas/D                  # apygardos centras, JAV
+Filadelfija/D                   # muchafazos centras, Jordanija; ir Niu Filadelfija
+Filipas/D                       # apygardos centras, JAV
+Filipsas/D                      # apygardos centras, JAV
+Finiksas/D                      # apygardos centras, JAV
+Finlis/D                        # apygardos centras, JAV
+Floidas/D                       # apygardos centras, JAV
+Florencija/D                    # administracinės srities centras, Italija
+Floresas/D                      # departamento centras, Gvatemala
+Florina/D                       # miestas, Graikija
+Folis/D                         # apygardos centras, JAV
+Folsas/D                        # Aidaho Folsas (JAV)
+Forestas/D                      # miestas, JAV
+Formanas/D                      # apygardos centras, JAV
 Forsaitas/D                     # apygardos centras, JAV
-Fosteris/G                      # miestas, JAV
-Franklinas/G                    # apygardos centras, JAV
-Fransas/G                       # For de Fransas (Martinika)
-Fransiskas/G                    # San Fransiskas (JAV)
-Frederikas/G                    # miestas, JAV; ir Prins Frederikas
-Fribūras/G                      # miestas, Šveicarija
-Frunzė/G                        # administracinės srities centras, Kirgizija
-Fukuoka/G                       # prefektūros centras, Japonija
-Fukušima/G                      # prefektūros centras, Japonija
-Fultonas/G                      # apygardos centras, JAV
-Gabrielis/G                     # San Gabrielis (Filipinai)
-Galenas/G                       # Sankt Galenas (Šveicarija)
-Garetas/G                       # miestas, JAV
-Garfildas/G                     # miestas, JAV
-Garlandas/G                     # miestas, JAV
-Garneris/G                      # miestas, JAV
-Garnetas/G                      # apygardos centras, JAV
-Garsija/G                       # miestas, Meksika
-Gastonas/G                      # miestas, JAV
-Gatas/G                         # administracinio regiono centras, Libija
-Gdanskas/G                      # vaivadijos centras, Lenkija
-Genuja/G                        # administracinės srities centras, Italija
-Gibsonas/G                      # apygardos centras, JAV; ir Fort Gibsonas
-Glazgas/G                       # miestas, JK
-Glenas/G                        # administracinės srities centras, Rytų Timoras; ir Votkins Glenas
-Glorija/G                       # miestas, Kolumbija
-Glosteris/G                     # miestas, JAV
-Goma/G                          # provincijos centras, Kongo Demokratinė Respublika
-Gomelis/G                       # srities centras, Baltarusija, Gudija
-Gomora/G                        # istorinis miestas, Izraelis
-Gonsalesas/G                    # miestas, JAV
-Gora/G                          # Ravna Gora (Kroatija)
-Gordonas/G                      # miestas, JAV
-Goris/G                         # krašto centras, Gruzija
-Gracas/G                        # miestas, Austrija
-Granada/G                       # miestas, Ispanija
+Fosteris/D                      # miestas, JAV
+Franklinas/D                    # apygardos centras, JAV
+Fransas/D                       # For de Fransas (Martinika)
+Fransiskas/D                    # San Fransiskas (JAV)
+Frederikas/D                    # miestas, JAV; ir Prins Frederikas
+Fribūras/D                      # miestas, Šveicarija
+Frunzė/D                        # administracinės srities centras, Kirgizija
+Fukuoka/D                       # prefektūros centras, Japonija
+Fukušima/D                      # prefektūros centras, Japonija
+Fultonas/D                      # apygardos centras, JAV
+Gabrielis/D                     # San Gabrielis (Filipinai)
+Galenas/D                       # Sankt Galenas (Šveicarija)
+Garetas/D                       # miestas, JAV
+Garfildas/D                     # miestas, JAV
+Garlandas/D                     # miestas, JAV
+Garneris/D                      # miestas, JAV
+Garnetas/D                      # apygardos centras, JAV
+Garsija/D                       # miestas, Meksika
+Gastonas/D                      # miestas, JAV
+Gatas/D                         # administracinio regiono centras, Libija
+Gdanskas/D                      # vaivadijos centras, Lenkija
+Genuja/D                        # administracinės srities centras, Italija
+Gibsonas/D                      # apygardos centras, JAV; ir Fort Gibsonas
+Glazgas/D                       # miestas, JK
+Glenas/D                        # administracinės srities centras, Rytų Timoras; ir Votkins Glenas
+Glorija/D                       # miestas, Kolumbija
+Glosteris/D                     # miestas, JAV
+Goma/D                          # provincijos centras, Kongo Demokratinė Respublika
+Gomelis/D                       # srities centras, Baltarusija, Gudija
+Gomora/D                        # istorinis miestas, Izraelis
+Gonsalesas/D                    # miestas, JAV
+Gora/D                          # Ravna Gora (Kroatija)
+Gordonas/D                      # miestas, JAV
+Goris/D                         # krašto centras, Gruzija
+Gracas/D                        # miestas, Austrija
+Granada/D                       # miestas, Ispanija
 Grantas/D                       # apygardos centras, JAV
-Gregorijus/G                    # San Gregorijus (Filipinai)
-Gregoris/G                      # miestas, JAV
-Greihamas/G                     # miestas, Kanada
-Greindžas/G                     # La Greindžas (JAV)
-Greisonas/G                     # apygardos centras, JAV
-Grėjus/G                        # apygardos centras, JAV
-Grenoblis/G                     # departamento centras, Prancūzija
-Grifinas/G                      # apygardos centras, JAV
-Groningenas/G                   # miestas, Nyderlandai, Olandija
-Grovas/G                        # Aida Grovas (JAV)
-Groznas/G                       # sostinė, Rusija
-Guna/G                          # administracinės srities centras, Indija
-Gvadalachara/G                  # valstijos centras, Meksika
-Gvadalupė/G                     # miestas, Peru
-Gvantanamas/G                   # provincijos centras, Kuba
-Hadsonas/G                      # miestas, JAV
-Hagenas/G                       # Maunt Hagenas (Papua Naujoji Gvinėja)
-Haifa/G                         # apygardos centras, Izraelis
-Haka/G                          # valstijos centras, Mianmaras
-Halifaksas/G                    # miestas, JAV
-Hamburgas/G                     # miestas, Vokietija
-Hamiltonas/G                    # administracinio regiono centras, Kanada
-Hamptonas/G                     # miestas, JAV; ir Veid Hamptonas
-Hanoveris/G                     # miestas, Vokietija
-Hansonas/G                      # miestas, JAV
-Harboras/G                      # Fraidei Harboras (JAV)
-Hardinas/G                      # apygardos centras, JAV
-Hardingas/G                     # miestas, JAV
-Harisas/G                       # miestas, JAV
-Harisonas/G                     # miestas, JAV
-Harkortas/G                     # Port Harkortas (Nigerija)
-Harlanas/G                      # apygardos centras, JAV
-Harlemas/G                      # provincijos centras, Nyderlandai, Olandija
-Harperis/G                      # apygardos centras, Liberija
-Hartas/G                        # miestas, JAV
-Hartfordas/G                    # miestas, JAV
-Harvis/G                        # miestas, JAV
-Hasanas/G                       # administracinės srities centras, Indija
-Hausas/G                        # Vašington Kort Hausas (JAV)
-Havras/G                        # apygardos centras, JAV
-Hazardas/G                      # apygardos centras, JAV
-Heilis/G                        # apygardos centras, JAV
-Heinsas/G                       # miestas, JAV
-Heisas/G                        # miestas, Kanada
-Heistingsas/G                   # apygardos centras, JAV
-Heivenas/G                      # Niu Heivenas (JAV)
-Hendersonas/G                   # apygardos centras, JAV
-Heraklionas/G                   # administracinis centras, Graikija
-Heratas/G                       # vilajeto centras, Afganistanas
-Hičkokas/G                      # miestas, JAV
-Hila/G                          # muchafazos centras, Irakas; ir Hila Bendas
-Hilas/G                         # apygardos centras, JAV
-Hilis/G                         # miestas, Indija; ir Broken Hilis
-Hiras/G                         # Nort Hiras (JAV)
-Hirosima/G                      # prefektūros centras, Japonija
-Hirošima/G                      # prefektūros centras, Japonija
-Hjugas/G                        # miestas, JAV
-Hjustonas/G                     # apygardos centras, JAV
-Hobartas/G                      # valstijos centras, Australija
-Hokinsas/G                      # miestas, JAV
-Holis/G                         # Maunt Holis (JAV)
-Homas/G                         # Mauntin Homas (JAV)
-Honda/G                         # miestas, Kolumbija; ir Bahia Honda
-Hondas/G                        # miestas, Kanada
-Hopas/G                         # apygardos centras, JAV
-Hopkinsas/G                     # miestas, JAV
-Hora/G                          # Černa Hora (Čekija)
-Hornas/G                        # miestas, Austrija; ir Van Hornas
-Hortonas/G                      # miestas, Kanada
-Hotornas/G                      # miestas, JAV
-Huelva/G                        # miestas, Ispanija
-Hukas/G                         # Mohales Hukas (Lesotas)
-Humboldtas/G                    # miestas, JAV
-Hurgada/G                       # muchafazos centras, Egiptas
-Ibas/G                          # muchafazos centras, Jemenas
-Ibrahimas/G                     # Tel Ibrahimas (Irakas)
-Idenas/G                        # miestas, JK
-Idlibas/G                       # muchafazos centras, Sirija
-Ilis/G                          # miestas, JAV
+Gregorijus/D                    # San Gregorijus (Filipinai)
+Gregoris/D                      # miestas, JAV
+Greihamas/D                     # miestas, Kanada
+Greindžas/D                     # La Greindžas (JAV)
+Greisonas/D                     # apygardos centras, JAV
+Grėjus/D                        # apygardos centras, JAV
+Grenoblis/D                     # departamento centras, Prancūzija
+Grifinas/D                      # apygardos centras, JAV
+Groningenas/D                   # miestas, Nyderlandai, Olandija
+Grovas/D                        # Aida Grovas (JAV)
+Groznas/D                       # sostinė, Rusija
+Guna/D                          # administracinės srities centras, Indija
+Gvadalachara/D                  # valstijos centras, Meksika
+Gvadalupė/D                     # miestas, Peru
+Gvantanamas/D                   # provincijos centras, Kuba
+Hadsonas/D                      # miestas, JAV
+Hagenas/D                       # Maunt Hagenas (Papua Naujoji Gvinėja)
+Haifa/D                         # apygardos centras, Izraelis
+Haka/D                          # valstijos centras, Mianmaras
+Halifaksas/D                    # miestas, JAV
+Hamburgas/D                     # miestas, Vokietija
+Hamiltonas/D                    # administracinio regiono centras, Kanada
+Hamptonas/D                     # miestas, JAV; ir Veid Hamptonas
+Hanoveris/D                     # miestas, Vokietija
+Hansonas/D                      # miestas, JAV
+Harboras/D                      # Fraidei Harboras (JAV)
+Hardinas/D                      # apygardos centras, JAV
+Hardingas/D                     # miestas, JAV
+Harisas/D                       # miestas, JAV
+Harisonas/D                     # miestas, JAV
+Harkortas/D                     # Port Harkortas (Nigerija)
+Harlanas/D                      # apygardos centras, JAV
+Harlemas/D                      # provincijos centras, Nyderlandai, Olandija
+Harperis/D                      # apygardos centras, Liberija
+Hartas/D                        # miestas, JAV
+Hartfordas/D                    # miestas, JAV
+Harvis/D                        # miestas, JAV
+Hasanas/D                       # administracinės srities centras, Indija
+Hausas/D                        # Vašington Kort Hausas (JAV)
+Havras/D                        # apygardos centras, JAV
+Hazardas/D                      # apygardos centras, JAV
+Heilis/D                        # apygardos centras, JAV
+Heinsas/D                       # miestas, JAV
+Heisas/D                        # miestas, Kanada
+Heistingsas/D                   # apygardos centras, JAV
+Heivenas/D                      # Niu Heivenas (JAV)
+Hendersonas/D                   # apygardos centras, JAV
+Heraklionas/D                   # administracinis centras, Graikija
+Heratas/D                       # vilajeto centras, Afganistanas
+Hičkokas/D                      # miestas, JAV
+Hila/D                          # muchafazos centras, Irakas; ir Hila Bendas
+Hilas/D                         # apygardos centras, JAV
+Hilis/D                         # miestas, Indija; ir Broken Hilis
+Hiras/D                         # Nort Hiras (JAV)
+Hirosima/D                      # prefektūros centras, Japonija
+Hirošima/D                      # prefektūros centras, Japonija
+Hjugas/D                        # miestas, JAV
+Hjustonas/D                     # apygardos centras, JAV
+Hobartas/D                      # valstijos centras, Australija
+Hokinsas/D                      # miestas, JAV
+Holis/D                         # Maunt Holis (JAV)
+Homas/D                         # Mauntin Homas (JAV)
+Honda/D                         # miestas, Kolumbija; ir Bahia Honda
+Hondas/D                        # miestas, Kanada
+Hopas/D                         # apygardos centras, JAV
+Hopkinsas/D                     # miestas, JAV
+Hora/D                          # Černa Hora (Čekija)
+Hornas/D                        # miestas, Austrija; ir Van Hornas
+Hortonas/D                      # miestas, Kanada
+Hotornas/D                      # miestas, JAV
+Huelva/D                        # miestas, Ispanija
+Hukas/D                         # Mohales Hukas (Lesotas)
+Humboldtas/D                    # miestas, JAV
+Hurgada/D                       # muchafazos centras, Egiptas
+Ibas/D                          # muchafazos centras, Jemenas
+Ibrahimas/D                     # Tel Ibrahimas (Irakas)
+Idenas/D                        # miestas, JK
+Idlibas/D                       # muchafazos centras, Sirija
+Ilis/D                          # miestas, JAV
 Ilja                            # Ilja Grandė (Brazilija), nekaitoma dalis
-Indianapolis/G                  # valstijos centras, JAV
-Insbrukas/G                     # miestas, Austrija
-Ipas/G                          # valstijos centras, Malaizija
-Irkutskas/G                     # administracinės srities centras, Rusija
-Isfahanas/G                     # ostano centras, Iranas
-Isingas/G                       # miestas, Taivanas
-Istonas/G                       # miestas, JAV
-Istra/G                         # miestas, Rusija
-Itonas/G                        # apygardos centras, JAV
-Ivanovas/G                      # miestas, Rusija
-Izmyras/G                       # ilo centras, Turkija
-Jafa/G                          # istorinis miestas, Izraelis
-Jakutskas/G                     # sostinė, Rusija
-Jangas/G                        # miestas, Urugvajus
-Jara/G                          # miestas, Kuba
-Jaroslavlis/G                   # srities centras, Rusija
-Jeitsas/G                       # Fort Jeitsas (JAV)
-Jekaterinburgas/G               # administracinės srities centras, Rusija
-Jerichas/G                      # istorinis miestas, Izraelis
-Johanesburgas/G                 # provincijos centras, Pietų Afrikos Respublika
-Jokohama/G                      # prefektūros centras, Japonija
-Jola/G                          # valstijos centras, Nigerija
-Jorkas/G                        # miestas, JK
-Judžinas/G                      # apygardos centras, JAV
-Julis/G                         # miestas, Nigerija
-Juma/G                          # apygardos centras, JAV
-Kadešas/G                       # istorinis miestas, Sirija
-Kafarnaumas/G                   # istorinis miestas, Izraelis
-Kaja/G                          # administracinio regiono centras, Burkina Fasas
-Kajenas/G                       # administracinis centras, Prancūzijos Gviana
-Kalininas/G                     # srities centras, Rusija
-Kaljaris/G                      # administracinės srities centras, Italija
-Kalkuta/G                       # istorinė sostinė, Indija
-Kalmanas/G                      # apygardos centras, JAV
-Kaluga/G                        # srities centras, Rusija
-Kamdenas/G                      # miestas, JAV
-Kameronas/G                     # miestas, JAV
-Kamila/G                        # apygardos centras, JAV
-Kampana/G                       # miestas, Meksika
-Kandaharas/G                    # vilajeto centras, Afganistanas
-Kandelis/G                      # miestas, Vokietija
+Indianapolis/D                  # valstijos centras, JAV
+Insbrukas/D                     # miestas, Austrija
+Ipas/D                          # valstijos centras, Malaizija
+Irkutskas/D                     # administracinės srities centras, Rusija
+Isfahanas/D                     # ostano centras, Iranas
+Isingas/D                       # miestas, Taivanas
+Istonas/D                       # miestas, JAV
+Istra/D                         # miestas, Rusija
+Itonas/D                        # apygardos centras, JAV
+Ivanovas/D                      # miestas, Rusija
+Izmyras/D                       # ilo centras, Turkija
+Jafa/D                          # istorinis miestas, Izraelis
+Jakutskas/D                     # sostinė, Rusija
+Jangas/D                        # miestas, Urugvajus
+Jara/D                          # miestas, Kuba
+Jaroslavlis/D                   # srities centras, Rusija
+Jeitsas/D                       # Fort Jeitsas (JAV)
+Jekaterinburgas/D               # administracinės srities centras, Rusija
+Jerichas/D                      # istorinis miestas, Izraelis
+Johanesburgas/D                 # provincijos centras, Pietų Afrikos Respublika
+Jokohama/D                      # prefektūros centras, Japonija
+Jola/D                          # valstijos centras, Nigerija
+Jorkas/D                        # miestas, JK
+Judžinas/D                      # apygardos centras, JAV
+Julis/D                         # miestas, Nigerija
+Juma/D                          # apygardos centras, JAV
+Kadešas/D                       # istorinis miestas, Sirija
+Kafarnaumas/D                   # istorinis miestas, Izraelis
+Kaja/D                          # administracinio regiono centras, Burkina Fasas
+Kajenas/D                       # administracinis centras, Prancūzijos Gviana
+Kalininas/D                     # srities centras, Rusija
+Kaljaris/D                      # administracinės srities centras, Italija
+Kalkuta/D                       # istorinė sostinė, Indija
+Kalmanas/D                      # apygardos centras, JAV
+Kaluga/D                        # srities centras, Rusija
+Kamdenas/D                      # miestas, JAV
+Kameronas/D                     # miestas, JAV
+Kamila/D                        # apygardos centras, JAV
+Kampana/D                       # miestas, Meksika
+Kandaharas/D                    # vilajeto centras, Afganistanas
+Kandelis/D                      # miestas, Vokietija
 Kanzas                          # Kanzas Sitis (JAV), nekaitoma dalis
-Karačis/G                       # istorinė sostinė, Pakistanas
-Karaganda/G                     # administracinės srities centras, Kazachstanas, Kazachija
-Kardifas/G                      # miestas, JK
-Karlailas/G                     # apygardos centras, JAV
-Karlosas/G                      # San Karlosas (JAV)
-Karltonas/G                     # apygardos centras, JAV
-Karmelis/G                      # apygardos centras, JAV; ir Maunt Karmelis
-Karsonas/G                      # apygardos centras, JAV; ir Kit Karsonas
-Kartagina/G                     # istorinis miestas, Tunisas
-Karveris/G                      # miestas, JAV
-Kasablanka/G                    # administracinio regiono centras, Marokas
-Kastras/G                       # miestas, Ispanija
-Katalina/G                      # Santa Katalina (Filipinai)
-Katanija/G                      # miestas, Italija
+Karačis/D                       # istorinė sostinė, Pakistanas
+Karaganda/D                     # administracinės srities centras, Kazachstanas, Kazachija
+Kardifas/D                      # miestas, JK
+Karlailas/D                     # apygardos centras, JAV
+Karlosas/D                      # San Karlosas (JAV)
+Karltonas/D                     # apygardos centras, JAV
+Karmelis/D                      # apygardos centras, JAV; ir Maunt Karmelis
+Karsonas/D                      # apygardos centras, JAV; ir Kit Karsonas
+Kartagina/D                     # istorinis miestas, Tunisas
+Karveris/D                      # miestas, JAV
+Kasablanka/D                    # administracinio regiono centras, Marokas
+Kastras/D                       # miestas, Ispanija
+Katalina/D                      # Santa Katalina (Filipinai)
+Katanija/D                      # miestas, Italija
 Katovicai/D                     # vaivadijos centras, Lenkija
-Kavanas/G                       # administracinis centras, Airija
-Kebas/G                         # Krong Kebas (Kambodža)
-Keila/G                         # miestas, Estija
-Keinas/G                        # miestas, JAV
-Kėja/G                          # miestas, Graikija
+Kavanas/D                       # administracinis centras, Airija
+Kebas/D                         # Krong Kebas (Kambodža)
+Keila/D                         # miestas, Estija
+Keinas/D                        # miestas, JAV
+Kėja/D                          # miestas, Graikija
 Kelcai/D                        # vaivadijos centras, Lenkija
-Kelsas/G                        # apygardos centras, JAV
-Kemerovas/G                     # administracinės srities centras, Rusija
-Kendalas/G                      # miestas, JAV
-Kenedis/G                       # miestas, JAV
-Kenetas/G                       # apygardos centras, JAV
-Kentas/G                        # miestas, JAV; ir Niu Kentas
-Kentonas/G                      # apygardos centras, JAV
-Kingas/G                        # miestas, JAV
-Kiotas/G                        # prefektūros centras, Japonija
-Kirkukas/G                      # muchafazos centras, Irakas
-Kirovas/G                       # srities centras, Rusija
-Klarkas/G                       # apygardos centras, JAV
-Klaudas/G                       # Sent Klaudas (JAV)
-Kleitonas/G                     # apygardos centras, JAV
-Klėjus/G                        # apygardos centras, JAV
-Klermonas/G                     # Klermonas-Feranas (Prancūzija)
-Kliftonas/G                     # miestas, JAV
-Klintonas/G                     # apygardos centras, JAV; ir Port Klintonas
-Klivlandas/G                    # miestas, JAV
-Klužas/G                        # Klužas-Napoka (Rumunija)
-Knosas/G                        # istorinis miestas, Graikija
-Koba/G                          # miestas, Indonezija
-Kobė/G                          # prefektūros centras, Japonija
-Kodis/G                         # apygardos centras, JAV
-Kokas/G                         # miestas, Meksika
-Kola/G                          # miestas, Rusija
-Kolina/G                        # miestas, Čilė
-Kolinsas/G                      # apygardos centras, JAV; ir Fort Kolinsas
-Kolombas/G                      # istorinė sostinė, Šri Lanka
-Kompostela/G                    # Asua de Kompostela (Dominikos Respublika)
-Konkordas/G                     # valstijos centras, JAV
-Konstanca/G                     # apskrities centras, Rumunija
-Konstantinopolis/G              # ilo centras, Turkija
-Konvėjus/G                      # miestas, JK
-Korda/G                         # administracinės srities centras, Indija
-Kordas/G                        # Šahre Kordas (Iranas)
-Kordoba/G                       # miestas, Kolumbija
-Kordova/G                       # apygardos centras, JAV
-Korintas/G                      # nomo centras, Graikija
-Korkas/G                        # administracinis centras, Airija
-Kortesas/G                      # miestas, Kuba
-Korunja/G                       # La Korunja (Ispanija)
-Kosas/G                         # miestas, Graikija
-Kosciuška/G                     # apygardos centras, JAV
-Kostroma/G                      # srities centras, Rusija
-Košicė/G                        # krašto centras, Slovakija
-Kraistčerčas/G                  # administracinio regiono centras, Naujoji Zelandija
-Krajova/G                       # apskrities centras, Rumunija
-Krasnodaras/G                   # krašto centras, Rusija
-Kreigas/G                       # miestas, JAV
-Kreinas/G                       # apygardos centras, JAV
-Kremona/G                       # miestas, Italija
-Kristianija/G                   # sostinė, Norvegija
-Krišna/G                        # miestas, Indija
-Krosbis/G                       # apygardos centras, JAV
-Krusas/G                        # Tenerifės Santa Krusas (Ispanija)
-Kruzas/G                        # Santa Kruzas (JAV)
-Kuibyševas/G                    # srities centras, Rusija
-Kundūzas/G                      # vilajeto centras, Afganistanas
-Kuperis/G                       # apygardos centras, JAV
-Kūras/G                         # kantono centras, Šveicarija
-Kurganas/G                      # administracinės srities centras, Rusija; ir Taldy Kurganas
-Kurskas/G                       # srities centras, Rusija
-Kuskas/G                        # departamento centras, Peru
-Kutaisis/G                      # istorinė sostinė, Gruzija
-Kveta/G                         # provincijos centras, Pakistanas
-Kvinas/G                        # De Kvinas (JAV)
-Kvinsis/G                       # apygardos centras, JAV
-Ladoga/G                        # miestas, Rusija
-Lafajetas/G                     # apygardos centras, JAV
-Lagosas/G                       # miestas, Nigerija
-Lahoras/G                       # provincijos centras, Pakistanas
-Lajonsas/G                      # apygardos centras, JAV
-Lamaras/G                       # miestas, JAV
-Lamija/G                        # administracinės srities centras, Graikija
-Lanas/G                         # departamento centras, Prancūzija
-Langdonas/G                     # apygardos centras, JAV
-Lankasteris/G                   # miestas, JAV
-Lansingas/G                     # miestas, JAV
-Laportas/G                      # miestas, JAV
-Larisa/G                        # miestas, Graikija
-Larnaka/G                       # miestas, Kipras
-Larsa/G                         # istorinis miestas, Irakas
+Kelsas/D                        # apygardos centras, JAV
+Kemerovas/D                     # administracinės srities centras, Rusija
+Kendalas/D                      # miestas, JAV
+Kenedis/D                       # miestas, JAV
+Kenetas/D                       # apygardos centras, JAV
+Kentas/D                        # miestas, JAV; ir Niu Kentas
+Kentonas/D                      # apygardos centras, JAV
+Kingas/D                        # miestas, JAV
+Kiotas/D                        # prefektūros centras, Japonija
+Kirkukas/D                      # muchafazos centras, Irakas
+Kirovas/D                       # srities centras, Rusija
+Klarkas/D                       # apygardos centras, JAV
+Klaudas/D                       # Sent Klaudas (JAV)
+Kleitonas/D                     # apygardos centras, JAV
+Klėjus/D                        # apygardos centras, JAV
+Klermonas/D                     # Klermonas-Feranas (Prancūzija)
+Kliftonas/D                     # miestas, JAV
+Klintonas/D                     # apygardos centras, JAV; ir Port Klintonas
+Klivlandas/D                    # miestas, JAV
+Klužas/D                        # Klužas-Napoka (Rumunija)
+Knosas/D                        # istorinis miestas, Graikija
+Koba/D                          # miestas, Indonezija
+Kobė/D                          # prefektūros centras, Japonija
+Kodis/D                         # apygardos centras, JAV
+Kokas/D                         # miestas, Meksika
+Kola/D                          # miestas, Rusija
+Kolina/D                        # miestas, Čilė
+Kolinsas/D                      # apygardos centras, JAV; ir Fort Kolinsas
+Kolombas/D                      # istorinė sostinė, Šri Lanka
+Kompostela/D                    # Asua de Kompostela (Dominikos Respublika)
+Konkordas/D                     # valstijos centras, JAV
+Konstanca/D                     # apskrities centras, Rumunija
+Konstantinopolis/D              # ilo centras, Turkija
+Konvėjus/D                      # miestas, JK
+Korda/D                         # administracinės srities centras, Indija
+Kordas/D                        # Šahre Kordas (Iranas)
+Kordoba/D                       # miestas, Kolumbija
+Kordova/D                       # apygardos centras, JAV
+Korintas/D                      # nomo centras, Graikija
+Korkas/D                        # administracinis centras, Airija
+Kortesas/D                      # miestas, Kuba
+Korunja/D                       # La Korunja (Ispanija)
+Kosas/D                         # miestas, Graikija
+Kosciuška/D                     # apygardos centras, JAV
+Kostroma/D                      # srities centras, Rusija
+Košicė/D                        # krašto centras, Slovakija
+Kraistčerčas/D                  # administracinio regiono centras, Naujoji Zelandija
+Krajova/D                       # apskrities centras, Rumunija
+Krasnodaras/D                   # krašto centras, Rusija
+Kreigas/D                       # miestas, JAV
+Kreinas/D                       # apygardos centras, JAV
+Kremona/D                       # miestas, Italija
+Kristianija/D                   # sostinė, Norvegija
+Krišna/D                        # miestas, Indija
+Krosbis/D                       # apygardos centras, JAV
+Krusas/D                        # Tenerifės Santa Krusas (Ispanija)
+Kruzas/D                        # Santa Kruzas (JAV)
+Kuibyševas/D                    # srities centras, Rusija
+Kundūzas/D                      # vilajeto centras, Afganistanas
+Kuperis/D                       # apygardos centras, JAV
+Kūras/D                         # kantono centras, Šveicarija
+Kurganas/D                      # administracinės srities centras, Rusija; ir Taldy Kurganas
+Kurskas/D                       # srities centras, Rusija
+Kuskas/D                        # departamento centras, Peru
+Kutaisis/D                      # istorinė sostinė, Gruzija
+Kveta/D                         # provincijos centras, Pakistanas
+Kvinas/D                        # De Kvinas (JAV)
+Kvinsis/D                       # apygardos centras, JAV
+Ladoga/D                        # miestas, Rusija
+Lafajetas/D                     # apygardos centras, JAV
+Lagosas/D                       # miestas, Nigerija
+Lahoras/D                       # provincijos centras, Pakistanas
+Lajonsas/D                      # apygardos centras, JAV
+Lamaras/D                       # miestas, JAV
+Lamija/D                        # administracinės srities centras, Graikija
+Lanas/D                         # departamento centras, Prancūzija
+Langdonas/D                     # apygardos centras, JAV
+Lankasteris/D                   # miestas, JAV
+Lansingas/D                     # miestas, JAV
+Laportas/D                      # miestas, JAV
+Larisa/D                        # miestas, Graikija
+Larnaka/D                       # miestas, Kipras
+Larsa/D                         # istorinis miestas, Irakas
 Lata/D                          # provincijos centras, Saliamono Salos
-Latina/G                        # miestas, Italija
-Lehas/G                         # administracinės srities centras, Indija
-Leibnicas/G                     # miestas, Austrija
-Leikas/G                        # miestas, Belgija; ir Big Leikas
-Leitė/G                         # miestas, Filipinai
-Lėjus/G                         # provincijos centras, Tailandas
-Lekas/G                         # miestas, Italija
-Leksingtonas/G                  # miestas, JAV; ir Niu Leksingtonas
-Leningradas/G                   # srities centras, Rusija
-Lesteris/G                      # miestas, JK
-Letisija/G                      # departamento centras, Kolumbija
-Lhasa/G                         # istorinė sostinė, Kinija
-Libertė/G                       # For Libertė (Haitis)
-Lilis/G                         # departamento centras, Prancūzija
-Limasolis/G                     # apskrities centras, Kipras
-Limerikas/G                     # administracinis centras, Airija
-Limožas/G                       # departamento centras, Prancūzija
-Lincas/G                        # miestas, Austrija
-Lindenas/G                      # apygardos centras, JAV
-Linkolnas/G                     # miestas, JAV
-Lionas/G                        # departamento centras, Prancūzija
-Lipeckas/G                      # srities centras, Rusija
-Liublinas/G                     # vaivadijos centras, Lenkija
-Livingstonas/G                  # provincijos centras, Zambija
-Livornas/G                      # miestas, Italija
-Lježas/G                        # miestas, Belgija
-Lodzė/G                         # vaivadijos centras, Lenkija
-Loganas/G                       # miestas, JAV
-Lolas/G                         # miestas, Kongo Demokratinė Respublika
-Longas/G                        # Ha Longas (Vietnamas)
-Lorensas/G                      # miestas, JAV; ir San Lorensas
-Lozana/G                        # kantono centras, Šveicarija
-Luckas/G                        # srities centras, Ukraina
-Luga/G                          # administracinio regiono centras, Senegalas
-Luhanskas/G                     # srities centras, Ukraina
-Luisvilis/G                     # miestas, JAV
-Luka/G                          # miestas, Italija
-Lukasas/G                       # miestas, JAV
-Luna/G                          # Media Luna (Kuba)
-Lusė/G                          # Sent Lusė (JAV)
-Lutonas/G                       # miestas, JK
-Lvivas/G                        # srities centras, Ukraina
-Lvovas/G                        # srities centras, Ukraina
-Machačkala/G                    # sostinė, Rusija
-Madera/G                        # apygardos centras, JAV
-Madisonas/G                     # apygardos centras, JAV; ir Fort Madisonas
-Madrasas/G                      # valstijos centras, Indija
-Magdeburgas/G                   # žemės centras, Vokietija
-Magelanas/G                     # miestas, Filipinai
-Mahalas/G                       # Pyr Mahalas (Pakistanas)
-Maincas/G                       # žemės centras, Vokietija
-Majersas/G                      # Fort Majersas (JAV)
-Makenzis/G                      # miestas, Kanada
-Makintošas/G                    # apygardos centras, JAV
-Malaka/G                        # valstijos centras, Malaizija
-Maldonadas/G                    # departamento centras, Urugvajus
-Mandas/G                        # departamento centras, Prancūzija
-Manhatanas/G                    # apygardos centras, JAV
-Maningas/G                      # apygardos centras, JAV
-Mantuja/G                       # miestas, Italija
-Manuelis/G                      # San Manuelis (Filipinai)
-Marakešas/G                     # administracinio regiono centras, Marokas
-Mardžas/G                       # administracinio regiono centras, Libija
-Marėjus/G                       # Grand Marėjus (JAV)
-Marfa/G                         # apygardos centras, JAV
+Latina/D                        # miestas, Italija
+Lehas/D                         # administracinės srities centras, Indija
+Leibnicas/D                     # miestas, Austrija
+Leikas/D                        # miestas, Belgija; ir Big Leikas
+Leitė/D                         # miestas, Filipinai
+Lėjus/D                         # provincijos centras, Tailandas
+Lekas/D                         # miestas, Italija
+Leksingtonas/D                  # miestas, JAV; ir Niu Leksingtonas
+Leningradas/D                   # srities centras, Rusija
+Lesteris/D                      # miestas, JK
+Letisija/D                      # departamento centras, Kolumbija
+Lhasa/D                         # istorinė sostinė, Kinija
+Libertė/D                       # For Libertė (Haitis)
+Lilis/D                         # departamento centras, Prancūzija
+Limasolis/D                     # apskrities centras, Kipras
+Limerikas/D                     # administracinis centras, Airija
+Limožas/D                       # departamento centras, Prancūzija
+Lincas/D                        # miestas, Austrija
+Lindenas/D                      # apygardos centras, JAV
+Linkolnas/D                     # miestas, JAV
+Lionas/D                        # departamento centras, Prancūzija
+Lipeckas/D                      # srities centras, Rusija
+Liublinas/D                     # vaivadijos centras, Lenkija
+Livingstonas/D                  # provincijos centras, Zambija
+Livornas/D                      # miestas, Italija
+Lježas/D                        # miestas, Belgija
+Lodzė/D                         # vaivadijos centras, Lenkija
+Loganas/D                       # miestas, JAV
+Lolas/D                         # miestas, Kongo Demokratinė Respublika
+Longas/D                        # Ha Longas (Vietnamas)
+Lorensas/D                      # miestas, JAV; ir San Lorensas
+Lozana/D                        # kantono centras, Šveicarija
+Luckas/D                        # srities centras, Ukraina
+Luga/D                          # administracinio regiono centras, Senegalas
+Luhanskas/D                     # srities centras, Ukraina
+Luisvilis/D                     # miestas, JAV
+Luka/D                          # miestas, Italija
+Lukasas/D                       # miestas, JAV
+Luna/D                          # Media Luna (Kuba)
+Lusė/D                          # Sent Lusė (JAV)
+Lutonas/D                       # miestas, JK
+Lvivas/D                        # srities centras, Ukraina
+Lvovas/D                        # srities centras, Ukraina
+Machačkala/D                    # sostinė, Rusija
+Madera/D                        # apygardos centras, JAV
+Madisonas/D                     # apygardos centras, JAV; ir Fort Madisonas
+Madrasas/D                      # valstijos centras, Indija
+Magdeburgas/D                   # žemės centras, Vokietija
+Magelanas/D                     # miestas, Filipinai
+Mahalas/D                       # Pyr Mahalas (Pakistanas)
+Maincas/D                       # žemės centras, Vokietija
+Majersas/D                      # Fort Majersas (JAV)
+Makenzis/D                      # miestas, Kanada
+Makintošas/D                    # apygardos centras, JAV
+Malaka/D                        # valstijos centras, Malaizija
+Maldonadas/D                    # departamento centras, Urugvajus
+Mandas/D                        # departamento centras, Prancūzija
+Manhatanas/D                    # apygardos centras, JAV
+Maningas/D                      # apygardos centras, JAV
+Mantuja/D                       # miestas, Italija
+Manuelis/D                      # San Manuelis (Filipinai)
+Marakešas/D                     # administracinio regiono centras, Marokas
+Mardžas/D                       # administracinio regiono centras, Libija
+Marėjus/D                       # Grand Marėjus (JAV)
+Marfa/D                         # apygardos centras, JAV
 Mariana/D                       # apygardos centras, JAV
-Marieta/G                       # apygardos centras, JAV
-Marika/G                        # miestas, Brazilija
-Marionas/G                      # apygardos centras, JAV
-Maris/G                         # miestas, JAV
+Marieta/D                       # apygardos centras, JAV
+Marika/D                        # miestas, Brazilija
+Marionas/D                      # apygardos centras, JAV
+Maris/D                         # miestas, JAV
 Marisa/D                        # miestas, Indonezija
-Markesas/G                      # Lorenso Markesas (Mozambikas)
-Marksas/G                       # apygardos centras, JAV
-Marlboras/G                     # miestas, JAV; ir Aukštutinis Marlboras
+Markesas/D                      # Lorenso Markesas (Mozambikas)
+Marksas/D                       # apygardos centras, JAV
+Marlboras/D                     # miestas, JAV; ir Aukštutinis Marlboras
 Marsa                           # Marsa Matruchas (Egiptas), nekaitoma dalis
-Martinesas/G                    # miestas, JAV; ir San Chuan i Martinesas
-Mastrichtas/G                   # provincijos centras, Nyderlandai, Olandija
-Matėjas/G                       # San Matėjas (JAV)
-Matera/G                        # miestas, Italija
-Medeljinas/G                    # departamento centras, Kolumbija
+Martinesas/D                    # miestas, JAV; ir San Chuan i Martinesas
+Mastrichtas/D                   # provincijos centras, Nyderlandai, Olandija
+Matėjas/D                       # San Matėjas (JAV)
+Matera/D                        # miestas, Italija
+Medeljinas/D                    # departamento centras, Kolumbija
 Media                           # Media Luna (Kuba), nekaitoma dalis
-Medina/G                        # provincijos centras, Saudo Arabija
-Megara/G                        # miestas, Graikija
-Meisonas/G                      # apygardos centras, JAV
-Mėjas/G                         # apygardos centras, JAV
-Mėjus/G                         # Keip Mėjus (JAV)
-Melburnas/G                     # miestas, JAV
-Melė/G                          # miestas, Italija
-Melkas/G                        # miestas, Austrija
-Memfis/G                        # apygardos centras, JAV
-Mendas/G                        # istorinis miestas, Egiptas
-Mendosa/G                       # miestas, Bolivija
-Merida/G                        # valstijos centras, Venesuela
-Merseris/G                      # apygardos centras, JAV
-Mesina/G                        # miestas, Italija
-Midas/G                         # apygardos centras, JAV
-Migelis/G                       # San Migelis (Meksika)
-Mykolajivas/G                   # miestas, Ukraina
-Milanas/G                       # administracinės srities centras, Italija
-Milardas/G                      # miestas, JAV
-Mileris/G                       # miestas, JAV
-Miletas/G                       # istorinis miestas, Turkija
-Miltonas/G                      # apygardos centras, JAV
-Milvokis/G                      # apygardos centras, JAV
-Mineapolis/G                    # apygardos centras, JAV
-Misrata/G                       # administracinio regiono centras, Libija
-Mobilis/G                       # apygardos centras, JAV
-Modena/G                        # miestas, Italija
-Molotovas/G                     # srities centras, Rusija
-Mombasa/G                       # provincijos centras, Kenija
-Monpeljė/G                      # departamento centras, Prancūzija
-Monrealis/G                     # miestas, Kanada
-Montas/G                        # Puerto Montas (Čilė)
-Monterėjus/G                    # miestas, Meksika
-Montgomeris/G                   # valstijos centras, JAV
+Medina/D                        # provincijos centras, Saudo Arabija
+Megara/D                        # miestas, Graikija
+Meisonas/D                      # apygardos centras, JAV
+Mėjas/D                         # apygardos centras, JAV
+Mėjus/D                         # Keip Mėjus (JAV)
+Melburnas/D                     # miestas, JAV
+Melė/D                          # miestas, Italija
+Melkas/D                        # miestas, Austrija
+Memfis/D                        # apygardos centras, JAV
+Mendas/D                        # istorinis miestas, Egiptas
+Mendosa/D                       # miestas, Bolivija
+Merida/D                        # valstijos centras, Venesuela
+Merseris/D                      # apygardos centras, JAV
+Mesina/D                        # miestas, Italija
+Midas/D                         # apygardos centras, JAV
+Migelis/D                       # San Migelis (Meksika)
+Mykolajivas/D                   # miestas, Ukraina
+Milanas/D                       # administracinės srities centras, Italija
+Milardas/D                      # miestas, JAV
+Mileris/D                       # miestas, JAV
+Miletas/D                       # istorinis miestas, Turkija
+Miltonas/D                      # apygardos centras, JAV
+Milvokis/D                      # apygardos centras, JAV
+Mineapolis/D                    # apygardos centras, JAV
+Misrata/D                       # administracinio regiono centras, Libija
+Mobilis/D                       # apygardos centras, JAV
+Modena/D                        # miestas, Italija
+Molotovas/D                     # srities centras, Rusija
+Mombasa/D                       # provincijos centras, Kenija
+Monpeljė/D                      # departamento centras, Prancūzija
+Monrealis/D                     # miestas, Kanada
+Montas/D                        # Puerto Montas (Čilė)
+Monterėjus/D                    # miestas, Meksika
+Montgomeris/D                   # valstijos centras, JAV
 Mora/D                          # apygardos centras, JAV
 Moras/D                         # miestas, Venesuela
-Morganas/G                      # apygardos centras, JAV; ir Fort Morganas
-Morisas/G                       # miestas, JAV
-Morisonas/G                     # apygardos centras, JAV
-Mortonas/G                      # miestas, JAV
-Mosulas/G                       # muchafazos centras, Irakas
-Mumbajus/G                      # valstijos centras, Indija
-Murmanskas/G                    # srities centras, Rusija
-Mursija/G                       # miestas, Ispanija
-Nagasakis/G                     # prefektūros centras, Japonija
-Nagoja/G                        # prefektūros centras, Japonija
-Naksas/G                        # miestas, Graikija
-Nalčikas/G                      # sostinė, Rusija
-Nantaketas/G                    # apygardos centras, JAV
-Nantas/G                        # departamento centras, Prancūzija
-Nanteras/G                      # departamento centras, Prancūzija
-Napa/G                          # apygardos centras, JAV
-Našvilis/G                      # miestas, JAV
-Naugardas/G                     # srities centras, Rusija; ir Žemutinis Naugardas
-Nazaretas/G                     # apygardos centras, Izraelis
-Neapolis/G                      # administracinės srities centras, Italija
-Nebraska/G                      # Nebraska Sitis (JAV)
-Nelsonas/G                      # apygardos centras, JAV; ir Fort Nelsonas
-Nikėja/G                        # istorinis miestas, Turkija
-Nikolajevas/G                   # miestas, Ukraina
-Nilis/G                         # apygardos centras, JAV
-Ninis/G                         # Tai Ninis (Vietnamas)
-Nisa/G                          # istorinis miestas, Turkmėnija
-Niuarkas/G                      # apygardos centras, JAV
-Niukaslas/G                     # miestas, JAV
-Niuportas/G                     # miestas, JAV
-Noblas/G                        # miestas, JAV
-Noksas/G                        # apygardos centras, JAV
-Nola/G                          # prefektūros centras, Centrinės Afrikos Respublika
-Nomas/G                         # miestas, JAV
-Nortonas/G                      # apygardos centras, JAV
-Notingamas/G                    # miestas, JK
-Novgorodas/G                    # Nižnij Novgorodas (Rusija)
-Nuaras/G                        # Puant Nuaras (Kongas)
-Ogdenas/G                       # apygardos centras, JAV
-Okinava/G                       # miestas, Japonija
-Oklandas/G                      # administracinio regiono centras, Naujoji Zelandija
-Oksfordas/G                     # miestas, JAV
-Olbanis/G                       # valstijos centras, JAV; ir Niu Olbanis
-Olimpas/G                       # Fuerte Olimpas (Paragvajus)
-Oliveris/G                      # miestas, JAV
-Olštynas/G                      # vaivadijos centras, Lenkija
-Omaha/G                         # apygardos centras, JAV
-Omskas/G                        # administracinės srities centras, Rusija
-Onega/G                         # miestas, Rusija
-Opolė/G                         # vaivadijos centras, Lenkija
-Oranas/G                        # vilajos centras, Alžyras
-Ordžonikidzė/G                  # sostinė, Rusija
-Oregonas/G                      # apygardos centras, JAV
-Orenburgas/G                    # srities centras, Rusija
-Oriolas/G                       # srities centras, Rusija
-Orleanas/G                      # departamento centras, Prancūzija; ir Naujasis Orleanas
-Osaka/G                         # prefektūros centras, Japonija
-Osbornas/G                      # apygardos centras, JAV
-Ostinas/G                       # apygardos centras, JAV
-Ostrava/G                       # krašto centras, Čekija
-Ošas/G                          # departamento centras, Prancūzija
-Ouklandas/G                     # miestas, JAV
-Ovenas/G                        # miestas, JAV
-Pablas/G                        # San Pablas (Bolivija)
-Paduja/G                        # miestas, Italija
-Paduva/G                        # miestas, Italija
-Palermas/G                      # administracinės srities centras, Italija
-Palmasas/G                      # miestas, Panama
-Pamplona/G                      # autonominės srities centras, Ispanija
-Parma/G                         # miestas, Italija
-Parsonsas/G                     # miestas, JAV
-Paskas/G                        # apygardos centras, JAV; ir Sero de Paskas
-Patersonas/G                    # miestas, JAV
+Morganas/D                      # apygardos centras, JAV; ir Fort Morganas
+Morisas/D                       # miestas, JAV
+Morisonas/D                     # apygardos centras, JAV
+Mortonas/D                      # miestas, JAV
+Mosulas/D                       # muchafazos centras, Irakas
+Mumbajus/D                      # valstijos centras, Indija
+Murmanskas/D                    # srities centras, Rusija
+Mursija/D                       # miestas, Ispanija
+Nagasakis/D                     # prefektūros centras, Japonija
+Nagoja/D                        # prefektūros centras, Japonija
+Naksas/D                        # miestas, Graikija
+Nalčikas/D                      # sostinė, Rusija
+Nantaketas/D                    # apygardos centras, JAV
+Nantas/D                        # departamento centras, Prancūzija
+Nanteras/D                      # departamento centras, Prancūzija
+Napa/D                          # apygardos centras, JAV
+Našvilis/D                      # miestas, JAV
+Naugardas/D                     # srities centras, Rusija; ir Žemutinis Naugardas
+Nazaretas/D                     # apygardos centras, Izraelis
+Neapolis/D                      # administracinės srities centras, Italija
+Nebraska/D                      # Nebraska Sitis (JAV)
+Nelsonas/D                      # apygardos centras, JAV; ir Fort Nelsonas
+Nikėja/D                        # istorinis miestas, Turkija
+Nikolajevas/D                   # miestas, Ukraina
+Nilis/D                         # apygardos centras, JAV
+Ninis/D                         # Tai Ninis (Vietnamas)
+Nisa/D                          # istorinis miestas, Turkmėnija
+Niuarkas/D                      # apygardos centras, JAV
+Niukaslas/D                     # miestas, JAV
+Niuportas/D                     # miestas, JAV
+Noblas/D                        # miestas, JAV
+Noksas/D                        # apygardos centras, JAV
+Nola/D                          # prefektūros centras, Centrinės Afrikos Respublika
+Nomas/D                         # miestas, JAV
+Nortonas/D                      # apygardos centras, JAV
+Notingamas/D                    # miestas, JK
+Novgorodas/D                    # Nižnij Novgorodas (Rusija)
+Nuaras/D                        # Puant Nuaras (Kongas)
+Ogdenas/D                       # apygardos centras, JAV
+Okinava/D                       # miestas, Japonija
+Oklandas/D                      # administracinio regiono centras, Naujoji Zelandija
+Oksfordas/D                     # miestas, JAV
+Olbanis/D                       # valstijos centras, JAV; ir Niu Olbanis
+Olimpas/D                       # Fuerte Olimpas (Paragvajus)
+Oliveris/D                      # miestas, JAV
+Olštynas/D                      # vaivadijos centras, Lenkija
+Omaha/D                         # apygardos centras, JAV
+Omskas/D                        # administracinės srities centras, Rusija
+Onega/D                         # miestas, Rusija
+Opolė/D                         # vaivadijos centras, Lenkija
+Oranas/D                        # vilajos centras, Alžyras
+Ordžonikidzė/D                  # sostinė, Rusija
+Oregonas/D                      # apygardos centras, JAV
+Orenburgas/D                    # srities centras, Rusija
+Oriolas/D                       # srities centras, Rusija
+Orleanas/D                      # departamento centras, Prancūzija; ir Naujasis Orleanas
+Osaka/D                         # prefektūros centras, Japonija
+Osbornas/D                      # apygardos centras, JAV
+Ostinas/D                       # apygardos centras, JAV
+Ostrava/D                       # krašto centras, Čekija
+Ošas/D                          # departamento centras, Prancūzija
+Ouklandas/D                     # miestas, JAV
+Ovenas/D                        # miestas, JAV
+Pablas/D                        # San Pablas (Bolivija)
+Paduja/D                        # miestas, Italija
+Paduva/D                        # miestas, Italija
+Palermas/D                      # administracinės srities centras, Italija
+Palmasas/D                      # miestas, Panama
+Pamplona/D                      # autonominės srities centras, Ispanija
+Parma/D                         # miestas, Italija
+Parsonsas/D                     # miestas, JAV
+Paskas/D                        # apygardos centras, JAV; ir Sero de Paskas
+Patersonas/D                    # miestas, JAV
 Patrai/D                        # nomo centras, Graikija
-Paulas/G                        # San Paulas (Brazilija)
-Pečiora/G                       # miestas, Rusija
-Pedras/G                        # San Pedras (Bolivija)
-Peidžas/G                       # miestas, JAV
-Peinas/G                        # Fort Peinas (JAV)
-Pekas/G                         # administracinės srities centras, Indija
-Penza/G                         # srities centras, Rusija
-Pereira/G                       # departamento centras, Kolumbija; ir Pereira de Esa
-Pergamas/G                      # istorinė sostinė, Turkija
-Perkinsas/G                     # miestas, JAV
-Permė/G                         # srities centras, Rusija
-Pestas/G                        # istorinis miestas, Italija
-Pešavaras/G                     # administracinis centras, Pakistanas
-Petas/G                         # Kampeng Petas (Tailandas)
-Petra/G                         # istorinis miestas, Jordanija
-Petrapilis/G                    # srities centras, Rusija
-Petrogradas/G                   # srities centras, Rusija
-Petropavlovskas/G               # administracinės srities centras, Kazachstanas, Kazachija; ir Kamčiatkos Petropavlovskas
-Petrozavodskas/G                # sostinė, Rusija
-Pezaras/G                       # miestas, Italija
-Pima/G                          # miestas, JAV
-Pyras/G                         # apygardos centras, JAV; ir Fort Pyras
-Pirsonas/G                      # apygardos centras, JAV
-Piteris/G                       # Sent Piteris (JAV)
-Pitsbergas/G                    # apygardos centras, JAV
-Piza/G                          # miestas, Italija
-Plata/G                         # La Plata (JAV)
-Platas/G                        # miestas, JAV; ir Nort Platas
-Plimutas/G                      # miestas, JAV
-Plovdivas/G                     # srities centras, Bulgarija
-Pointas/G                       # Vest Pointas (JAV)
-Pola/G                          # miestas, Filipinai
-Polas/G                         # Sent Polas (JAV)
-Poltava/G                       # srities centras, Ukraina
-Pompėja/G                       # Asta Pompėja (Italija)
+Paulas/D                        # San Paulas (Brazilija)
+Pečiora/D                       # miestas, Rusija
+Pedras/D                        # San Pedras (Bolivija)
+Peidžas/D                       # miestas, JAV
+Peinas/D                        # Fort Peinas (JAV)
+Pekas/D                         # administracinės srities centras, Indija
+Penza/D                         # srities centras, Rusija
+Pereira/D                       # departamento centras, Kolumbija; ir Pereira de Esa
+Pergamas/D                      # istorinė sostinė, Turkija
+Perkinsas/D                     # miestas, JAV
+Permė/D                         # srities centras, Rusija
+Pestas/D                        # istorinis miestas, Italija
+Pešavaras/D                     # administracinis centras, Pakistanas
+Petas/D                         # Kampeng Petas (Tailandas)
+Petra/D                         # istorinis miestas, Jordanija
+Petrapilis/D                    # srities centras, Rusija
+Petrogradas/D                   # srities centras, Rusija
+Petropavlovskas/D               # administracinės srities centras, Kazachstanas, Kazachija; ir Kamčiatkos Petropavlovskas
+Petrozavodskas/D                # sostinė, Rusija
+Pezaras/D                       # miestas, Italija
+Pima/D                          # miestas, JAV
+Pyras/D                         # apygardos centras, JAV; ir Fort Pyras
+Pirsonas/D                      # apygardos centras, JAV
+Piteris/D                       # Sent Piteris (JAV)
+Pitsbergas/D                    # apygardos centras, JAV
+Piza/D                          # miestas, Italija
+Plata/D                         # La Plata (JAV)
+Platas/D                        # miestas, JAV; ir Nort Platas
+Plimutas/D                      # miestas, JAV
+Plovdivas/D                     # srities centras, Bulgarija
+Pointas/D                       # Vest Pointas (JAV)
+Pola/D                          # miestas, Filipinai
+Polas/D                         # Sent Polas (JAV)
+Poltava/D                       # srities centras, Ukraina
+Pompėja/D                       # Asta Pompėja (Italija)
 Ponta                           # Ponta Delgada (Portugalija), nekaitoma dalis
-Portlandas/G                    # miestas, JAV
-Portsmutas/G                    # miestas, JK
-Posas/G                         # miestas, Indonezija
-Potsdamas/G                     # žemės centras, Vokietija
-Poznanė/G                       # vaivadijos centras, Lenkija
-Praisas/G                       # apygardos centras, JAV
-Preskotas/G                     # miestas, JAV
-Prestonas/G                     # apygardos centras, JAV
-Prinstonas/G                    # apygardos centras, JAV
-Provas/G                        # apygardos centras, JAV
-Providensas/G                   # valstijos centras, JAV; ir Niu Providensas
-Pskovas/G                       # srities centras, Rusija
-Pulaskis/G                      # apygardos centras, JAV
-Rabas/G                         # miestas, Austrija
-Rada/G                          # muchafazos centras, Jemenas
-Rafaelis/G                      # San Rafaelis (Bolivija)
-Railis/G                        # miestas, JAV
-Raisas/G                        # miestas, JAV
-Ramosas/G                       # miestas, Filipinai
-Randolfas/G                     # apygardos centras, JAV
-Rangūnas/G                      # istorinė sostinė, Mianmaras
-Raselas/G                       # miestas, JAV
-Raskas/G                        # apygardos centras, JAV
-Raundapas/G                     # apygardos centras, JAV
-Ravena/G                        # miestas, Italija
-Redingas/G                      # miestas, JK
-Redžas/G                        # Emilijos Redžas (Italija)
-Reifordas/G                     # apygardos centras, JAV
-Reimondas/G                     # apygardos centras, JAV
-Rėjus/G                         # miestas, JAV
-Renas/G                         # departamento centras, Prancūzija
-Revelis/G                       # sostinė, Estija
-Riazanė/G                       # srities centras, Rusija
-Ričardsonas/G                   # miestas, JAV
-Ričmondas/G                     # apygardos centras, JAV
-Ridžas/G                        # Blu Ridžas (JAV)
-Rila/G                          # miestas, Bulgarija
-Riminis/G                       # miestas, Italija
-Riplis/G                        # apygardos centras, JAV
-Rivera/G                        # departamento centras, Urugvajus
-Riveris/G                       # Blak Riveris (Jamaika)
-Riversaidas/G                   # apygardos centras, JAV
-Robinsonas/G                    # miestas, JAV
-Robis/G                         # miestas, JAV
-Ročesteris/G                    # apygardos centras, JAV
-Rodžersas/G                     # miestas, JAV
-Rola/G                          # miestas, JAV
-Rolinsas/G                      # apygardos centras, JAV
-Rolis/G                         # apygardos centras, JAV
-Romnis/G                        # apygardos centras, JAV
-Rona/G                          # miestas, Norvegija; ir Rona (Prancūzija)
-Rosa/G                          # Santa Rosa (Argentina)
-Rosas/G                         # vilajos centras, Mauritanija
-Rosbergas/G                     # apygardos centras, JAV
-Rotas/G                         # miestas, Vokietija
-Rovnas/G                        # srities centras, Ukraina
-Roza/G                          # Santa Roza (JAV)
-Rozas/G                         # Glen Rozas (JAV)
-Ruanas/G                        # departamento centras, Prancūzija
-Rugelis/G                       # miestas, Lichtenšteinas
-Rupertas/G                      # apygardos centras, JAV
-Ruzveltas/G                     # miestas, JAV
-Ružas/G                         # Baton Ružas (JAV)
-Sada/G                          # muchafazos centras, Jemenas
-Sadas/G                         # Novi Sadas (Serbija)
-Safolkas/G                      # miestas, JAV
-Sahibas/G                       # Fatehgar Sahibas (Indija)
-Salamanka/G                     # miestas, Ispanija
-Salernas/G                      # miestas, Italija
-Salis/G                         # La Salis (JAV)
-Salivanas/G                     # apygardos centras, JAV
+Portlandas/D                    # miestas, JAV
+Portsmutas/D                    # miestas, JK
+Posas/D                         # miestas, Indonezija
+Potsdamas/D                     # žemės centras, Vokietija
+Poznanė/D                       # vaivadijos centras, Lenkija
+Praisas/D                       # apygardos centras, JAV
+Preskotas/D                     # miestas, JAV
+Prestonas/D                     # apygardos centras, JAV
+Prinstonas/D                    # apygardos centras, JAV
+Provas/D                        # apygardos centras, JAV
+Providensas/D                   # valstijos centras, JAV; ir Niu Providensas
+Pskovas/D                       # srities centras, Rusija
+Pulaskis/D                      # apygardos centras, JAV
+Rabas/D                         # miestas, Austrija
+Rada/D                          # muchafazos centras, Jemenas
+Rafaelis/D                      # San Rafaelis (Bolivija)
+Railis/D                        # miestas, JAV
+Raisas/D                        # miestas, JAV
+Ramosas/D                       # miestas, Filipinai
+Randolfas/D                     # apygardos centras, JAV
+Rangūnas/D                      # istorinė sostinė, Mianmaras
+Raselas/D                       # miestas, JAV
+Raskas/D                        # apygardos centras, JAV
+Raundapas/D                     # apygardos centras, JAV
+Ravena/D                        # miestas, Italija
+Redingas/D                      # miestas, JK
+Redžas/D                        # Emilijos Redžas (Italija)
+Reifordas/D                     # apygardos centras, JAV
+Reimondas/D                     # apygardos centras, JAV
+Rėjus/D                         # miestas, JAV
+Renas/D                         # departamento centras, Prancūzija
+Revelis/D                       # sostinė, Estija
+Riazanė/D                       # srities centras, Rusija
+Ričardsonas/D                   # miestas, JAV
+Ričmondas/D                     # apygardos centras, JAV
+Ridžas/D                        # Blu Ridžas (JAV)
+Rila/D                          # miestas, Bulgarija
+Riminis/D                       # miestas, Italija
+Riplis/D                        # apygardos centras, JAV
+Rivera/D                        # departamento centras, Urugvajus
+Riveris/D                       # Blak Riveris (Jamaika)
+Riversaidas/D                   # apygardos centras, JAV
+Robinsonas/D                    # miestas, JAV
+Robis/D                         # miestas, JAV
+Ročesteris/D                    # apygardos centras, JAV
+Rodžersas/D                     # miestas, JAV
+Rola/D                          # miestas, JAV
+Rolinsas/D                      # apygardos centras, JAV
+Rolis/D                         # apygardos centras, JAV
+Romnis/D                        # apygardos centras, JAV
+Rona/D                          # miestas, Norvegija; ir Rona (Prancūzija)
+Rosa/D                          # Santa Rosa (Argentina)
+Rosas/D                         # vilajos centras, Mauritanija
+Rosbergas/D                     # apygardos centras, JAV
+Rotas/D                         # miestas, Vokietija
+Rovnas/D                        # srities centras, Ukraina
+Roza/D                          # Santa Roza (JAV)
+Rozas/D                         # Glen Rozas (JAV)
+Ruanas/D                        # departamento centras, Prancūzija
+Rugelis/D                       # miestas, Lichtenšteinas
+Rupertas/D                      # apygardos centras, JAV
+Ruzveltas/D                     # miestas, JAV
+Ružas/D                         # Baton Ružas (JAV)
+Sada/D                          # muchafazos centras, Jemenas
+Sadas/D                         # Novi Sadas (Serbija)
+Safolkas/D                      # miestas, JAV
+Sahibas/D                       # Fatehgar Sahibas (Indija)
+Salamanka/D                     # miestas, Ispanija
+Salernas/D                      # miestas, Italija
+Salis/D                         # La Salis (JAV)
+Salivanas/D                     # apygardos centras, JAV
 Salonikai/D                     # administracinės srities centras, Graikija
-Samarija/G                      # istorinė sostinė, Artimieji Rytai
-Samė/G                          # administracinės srities centras, Rytų Timoras
-Samneris/G                      # miestas, JAV; ir Fort Samneris
-Sandis/G                        # Big Sandis (JAV)
+Samarija/D                      # istorinė sostinė, Artimieji Rytai
+Samė/D                          # administracinės srities centras, Rytų Timoras
+Samneris/D                      # miestas, JAV; ir Fort Samneris
+Sandis/D                        # Big Sandis (JAV)
 Santa                           # Santa Rosa (Argentina), nekaitoma dalis
-Santana/G                       # miestas, Brazilija
-Santanderas/G                   # autonominės srities centras, Ispanija
+Santana/D                       # miestas, Brazilija
+Santanderas/D                   # autonominės srities centras, Ispanija
 Santas/D                        # Porto Santas (Portugalija)
-Santosas/G                      # miestas, Panama
-Saporas/G                       # prefektūros centras, Japonija
-Sara/G                          # Sara Būris (Tailandas)
-Saragosa/G                      # autonominės srities centras, Ispanija; ir Puebla de Saragosa
-Saratovas/G                     # srities centras, Rusija
-Saseksas/G                      # miestas, JAV
-Satonas/G                       # miestas, JAV
-Sautamptonas/G                  # miestas, JK
-Sebastianas/G                   # San Sebastianas (Ispanija)
-Selbis/G                        # apygardos centras, JAV
-Selinas/G                       # istorinis miestas, Italija
-Seneka/G                        # apygardos centras, JAV
-Sevilija/G                      # autonominės srities centras, Ispanija
-Sianas/G                        # provincijos centras, Kinija
-Sidnėjus/G                      # administracinis centras, Australija
-Sidnis/G                        # apygardos centras, JAV
-Sietlas/G                       # apygardos centras, JAV
-Simferopolis/G                  # krašto centras, Ukraina
-Sionas/G                        # kantono centras, Šveicarija
+Santosas/D                      # miestas, Panama
+Saporas/D                       # prefektūros centras, Japonija
+Sara/D                          # Sara Būris (Tailandas)
+Saragosa/D                      # autonominės srities centras, Ispanija; ir Puebla de Saragosa
+Saratovas/D                     # srities centras, Rusija
+Saseksas/D                      # miestas, JAV
+Satonas/D                       # miestas, JAV
+Sautamptonas/D                  # miestas, JK
+Sebastianas/D                   # San Sebastianas (Ispanija)
+Selbis/D                        # apygardos centras, JAV
+Selinas/D                       # istorinis miestas, Italija
+Seneka/D                        # apygardos centras, JAV
+Sevilija/D                      # autonominės srities centras, Ispanija
+Sianas/D                        # provincijos centras, Kinija
+Sidnėjus/D                      # administracinis centras, Australija
+Sidnis/D                        # apygardos centras, JAV
+Sietlas/D                       # apygardos centras, JAV
+Simferopolis/D                  # krašto centras, Ukraina
+Sionas/D                        # kantono centras, Šveicarija
 Sirakūzai/D                     # miestas, Italija
-Sirtas/G                        # administracinio regiono centras, Libija
-Sitis/G                         # Kanzas Sitis (JAV)
-Skotas/G                        # miestas, JAV; ir Fort Skotas
-Smitas/G                        # miestas, JAV; ir Fort Smitas
-Smolenskas/G                    # srities centras, Rusija
-Sodoma/G                        # istorinis miestas, Izraelis
-Sokas/G                         # miestas, JAV
-Solanas/G                       # administracinės srities centras, Indija
-Solsberis/G                     # sostinė, Zimbabvė
-Somersetas/G                    # miestas, JAV
-Sona/G                          # miestas, Prancūzija
-Sorentas/G                      # miestas, Italija
-Sorgas/G                        # miestas, Prancūzija
-Sotas/G                         # Pačuka de Sotas (Meksika)
-Spenseris/G                     # apygardos centras, JAV
-Springfildas/G                  # miestas, JAV
-Springsas/G                     # Bei Springsas (JAV)
-Stafordas/G                     # apygardos centras, JAV
-Stalingradas/G                  # srities centras, Rusija
-Stanfordas/G                    # apygardos centras, JAV
-Stavropolis/G                   # krašto centras, Rusija
-Stiuartas/G                     # apygardos centras, JAV
-Stivensas/G                     # miestas, JAV
-Stivensonas/G                   # apygardos centras, JAV
-Stratfordas/G                   # administracinio regiono centras, Naujoji Zelandija
-Suchumis/G                      # sostinė, Gruzija
-Suecas/G                        # muchafazos centras, Egiptas
-Sultanas/G                      # Tel as Sultanas (Palestina)
-Sverdlovskas/G                  # administracinės srities centras, Rusija
-Šanas/G                         # miestas, Lichtenšteinas
-Šanchajus/G                     # miestas, Kinija
-Šaras/G                         # miestas, Kazachstanas, Kazachija
-Šarifas/G                       # Mazari Šarifas (Afganistanas)
-Šarlotė/G                       # miestas, JAV; ir Šarlotė Amalija
-Šartras/G                       # departamento centras, Prancūzija
-Ščecinas/G                      # vaivadijos centras, Lenkija
-Šelbis/G                        # miestas, JAV
-Šeltonas/G                      # apygardos centras, JAV
-Šermanas/G                      # apygardos centras, JAV
-Ševa/G                          # Beer Ševa (Izraelis)
-Ševčenka/G                      # administracinės srities centras, Kazachstanas, Kazachija
-Šinas/G                         # Preri du Šinas (JAV)
-Šlėzvigas/G                     # miestas, Vokietija
+Sirtas/D                        # administracinio regiono centras, Libija
+Sitis/D                         # Kanzas Sitis (JAV)
+Skotas/D                        # miestas, JAV; ir Fort Skotas
+Smitas/D                        # miestas, JAV; ir Fort Smitas
+Smolenskas/D                    # srities centras, Rusija
+Sodoma/D                        # istorinis miestas, Izraelis
+Sokas/D                         # miestas, JAV
+Solanas/D                       # administracinės srities centras, Indija
+Solsberis/D                     # sostinė, Zimbabvė
+Somersetas/D                    # miestas, JAV
+Sona/D                          # miestas, Prancūzija
+Sorentas/D                      # miestas, Italija
+Sorgas/D                        # miestas, Prancūzija
+Sotas/D                         # Pačuka de Sotas (Meksika)
+Spenseris/D                     # apygardos centras, JAV
+Springfildas/D                  # miestas, JAV
+Springsas/D                     # Bei Springsas (JAV)
+Stafordas/D                     # apygardos centras, JAV
+Stalingradas/D                  # srities centras, Rusija
+Stanfordas/D                    # apygardos centras, JAV
+Stavropolis/D                   # krašto centras, Rusija
+Stiuartas/D                     # apygardos centras, JAV
+Stivensas/D                     # miestas, JAV
+Stivensonas/D                   # apygardos centras, JAV
+Stratfordas/D                   # administracinio regiono centras, Naujoji Zelandija
+Suchumis/D                      # sostinė, Gruzija
+Suecas/D                        # muchafazos centras, Egiptas
+Sultanas/D                      # Tel as Sultanas (Palestina)
+Sverdlovskas/D                  # administracinės srities centras, Rusija
+Šanas/D                         # miestas, Lichtenšteinas
+Šanchajus/D                     # miestas, Kinija
+Šaras/D                         # miestas, Kazachstanas, Kazachija
+Šarifas/D                       # Mazari Šarifas (Afganistanas)
+Šarlotė/D                       # miestas, JAV; ir Šarlotė Amalija
+Šartras/D                       # departamento centras, Prancūzija
+Ščecinas/D                      # vaivadijos centras, Lenkija
+Šelbis/D                        # miestas, JAV
+Šeltonas/D                      # apygardos centras, JAV
+Šermanas/D                      # apygardos centras, JAV
+Ševa/D                          # Beer Ševa (Izraelis)
+Ševčenka/D                      # administracinės srities centras, Kazachstanas, Kazachija
+Šinas/D                         # Preri du Šinas (JAV)
+Šlėzvigas/D                     # miestas, Vokietija
 Šotas/D                         # miestas, JAV
-Štutgartas/G                    # žemės centras, Vokietija
+Štutgartas/D                    # žemės centras, Vokietija
 Taba                            # Taba Ceka (Lesotas), nekaitoma dalis
-Taibėjus/G                      # sostinė, Taivanas
-Taileris/G                      # miestas, JAV
-Taipėjus/G                      # sostinė, Taivanas
-Taizas/G                        # muchafazos centras, Jemenas
-Takeris/G                       # miestas, JAV
-Tala/G                          # miestas, Filipinai
-Talas/G                         # Naini Talas (Indija)
-Talula/G                        # apygardos centras, JAV
-Tambovas/G                      # srities centras, Rusija
-Tarantas/G                      # miestas, Italija
-Tasas/G                         # miestas, Graikija
-Taunas/G                        # Džordž Taunas (Kaimanų Salos)
-Taunsendas/G                    # apygardos centras, JAV; ir Port Taunsendas
-Tavaresas/G                     # apygardos centras, JAV
+Taibėjus/D                      # sostinė, Taivanas
+Taileris/D                      # miestas, JAV
+Taipėjus/D                      # sostinė, Taivanas
+Taizas/D                        # muchafazos centras, Jemenas
+Takeris/D                       # miestas, JAV
+Tala/D                          # miestas, Filipinai
+Talas/D                         # Naini Talas (Indija)
+Talula/D                        # apygardos centras, JAV
+Tambovas/D                      # srities centras, Rusija
+Tarantas/D                      # miestas, Italija
+Tasas/D                         # miestas, Graikija
+Taunas/D                        # Džordž Taunas (Kaimanų Salos)
+Taunsendas/D                    # apygardos centras, JAV; ir Port Taunsendas
+Tavaresas/D                     # apygardos centras, JAV
 Tėbai/D                         # miestas, Graikija
-Teiloras/G                      # apygardos centras, JAV
-Teleris/G                       # miestas, JAV
-Telika/G                        # miestas, Nikaragva
-Tenerifė/G                      # Tenerifės Santa Krusas (Ispanija)
-Tenesis/G                       # miestas, JAV
-Tenis/G                         # administracinės srities centras, Indija
-Terekas/G                       # miestas, Rusija
-Tereza/G                        # Sent Tereza (Kanada)
-Tetė/G                          # provincijos centras, Mozambikas
-Tika/G                          # miestas, Kenija
-Tikritas/G                      # muchafazos centras, Irakas
-Timas/G                         # miestas, Rusija
-Timis/G                         # vilajos centras, Alžyras
-Tinis/G                         # Ha Tinis (Vietnamas)
-Tiumenė/G                       # administracinės srities centras, Rusija
-Todas/G                         # miestas, JAV
-Tolandas/G                      # miestas, JAV
-Toledas/G                       # autonominės srities centras, Ispanija
-Tomasas/G                       # miestas, JAV; ir Sent Tomasas
-Tompsonas/G                     # miestas, Kanada
-Tomskas/G                       # administracinės srities centras, Rusija
-Tomsonas/G                      # apygardos centras, JAV
-Topika/G                        # valstijos centras, JAV
-Tora/G                          # Penkiaknygė (BKŽ)
-Toresas/G                       # miestas, Ispanija
-Tornas/G                        # miestas, Italija
-Torontas/G                      # provincijos centras, Kanada
-Torpas/G                        # Džim Torpas (JAV)
+Teiloras/D                      # apygardos centras, JAV
+Teleris/D                       # miestas, JAV
+Telika/D                        # miestas, Nikaragva
+Tenerifė/D                      # Tenerifės Santa Krusas (Ispanija)
+Tenesis/D                       # miestas, JAV
+Tenis/D                         # administracinės srities centras, Indija
+Terekas/D                       # miestas, Rusija
+Tereza/D                        # Sent Tereza (Kanada)
+Tetė/D                          # provincijos centras, Mozambikas
+Tika/D                          # miestas, Kenija
+Tikritas/D                      # muchafazos centras, Irakas
+Timas/D                         # miestas, Rusija
+Timis/D                         # vilajos centras, Alžyras
+Tinis/D                         # Ha Tinis (Vietnamas)
+Tiumenė/D                       # administracinės srities centras, Rusija
+Todas/D                         # miestas, JAV
+Tolandas/D                      # miestas, JAV
+Toledas/D                       # autonominės srities centras, Ispanija
+Tomasas/D                       # miestas, JAV; ir Sent Tomasas
+Tompsonas/D                     # miestas, Kanada
+Tomskas/D                       # administracinės srities centras, Rusija
+Tomsonas/D                      # apygardos centras, JAV
+Topika/D                        # valstijos centras, JAV
+Tora/D                          # Penkiaknygė (BKŽ)
+Toresas/D                       # miestas, Ispanija
+Tornas/D                        # miestas, Italija
+Torontas/D                      # provincijos centras, Kanada
+Torpas/D                        # Džim Torpas (JAV)
 Tota/D                          # Dogbo Tota (Beninas)
 Tovas                           # Tovas Sitis (JAV), nekaitoma dalis
-Trabzonas/G                     # istorinis miestas, Turkija
-Trentas/G                       # administracinės srities centras, Italija
-Trentonas/G                     # miestas, JAV
-Trevizas/G                      # miestas, Italija
-Tridentas/G                     # administracinės srities centras, Italija
-Triestas/G                      # administracinės srities centras, Italija
-Tripas/G                        # miestas, JAV
-Tula/G                          # srities centras, Rusija
-Tulija/G                        # apygardos centras, JAV
-Tulonas/G                       # departamento centras, Prancūzija
-Tulūza/G                        # departamento centras, Prancūzija
-Tumas/G                         # Kampong Tumas (Kambodža)
-Tūras/G                         # departamento centras, Prancūzija
-Turinas/G                       # administracinės srities centras, Italija
-Turkestanas/G                   # istorinė sostinė, Kazachstanas, Kazachija
-Tusonas/G                       # apygardos centras, JAV
-Tverė/G                         # srities centras, Rusija
-Udinė/G                         # miestas, Italija
-Uhanas/G                        # provincijos centras, Kinija
-Uljanovskas/G                   # srities centras, Rusija
-Upsala/G                        # miestas, Švedija
-Ūras/G                          # istorinis miestas, Irakas
-Urtas/G                         # Barūn Urtas (Mongolija)
-Utrechtas/G                     # miestas, Nyderlandai, Olandija
-Vailis/G                        # miestas, JAV
-Vaitholas/G                     # miestas, JAV
-Vajomingas/G                    # miestas, JAV
-Valhala/G                       # miestas, JAV
-Validas/G                       # Bani Validas (Libija)
-Valjadolidas/G                  # autonominės srities centras, Ispanija
-Valparaisas/G                   # administracinio regiono centras, Čilė
+Trabzonas/D                     # istorinis miestas, Turkija
+Trentas/D                       # administracinės srities centras, Italija
+Trentonas/D                     # miestas, JAV
+Trevizas/D                      # miestas, Italija
+Tridentas/D                     # administracinės srities centras, Italija
+Triestas/D                      # administracinės srities centras, Italija
+Tripas/D                        # miestas, JAV
+Tula/D                          # srities centras, Rusija
+Tulija/D                        # apygardos centras, JAV
+Tulonas/D                       # departamento centras, Prancūzija
+Tulūza/D                        # departamento centras, Prancūzija
+Tumas/D                         # Kampong Tumas (Kambodža)
+Tūras/D                         # departamento centras, Prancūzija
+Turinas/D                       # administracinės srities centras, Italija
+Turkestanas/D                   # istorinė sostinė, Kazachstanas, Kazachija
+Tusonas/D                       # apygardos centras, JAV
+Tverė/D                         # srities centras, Rusija
+Udinė/D                         # miestas, Italija
+Uhanas/D                        # provincijos centras, Kinija
+Uljanovskas/D                   # srities centras, Rusija
+Upsala/D                        # miestas, Švedija
+Ūras/D                          # istorinis miestas, Irakas
+Urtas/D                         # Barūn Urtas (Mongolija)
+Utrechtas/D                     # miestas, Nyderlandai, Olandija
+Vailis/D                        # miestas, JAV
+Vaitholas/D                     # miestas, JAV
+Vajomingas/D                    # miestas, JAV
+Valhala/D                       # miestas, JAV
+Validas/D                       # Bani Validas (Libija)
+Valjadolidas/D                  # autonominės srities centras, Ispanija
+Valparaisas/D                   # administracinio regiono centras, Čilė
 Vanas/D                         # departamento centras, Prancūzija
-Vankuveris/G                    # miestas, Kanada
-Vardė/G                         # miestas, Danija
-Varezė/G                        # miestas, Italija
-Vaskas/G                        # miestas, JAV
-Vebas/G                         # miestas, JAV
-Vebsteris/G                     # apygardos centras, JAV
-Vega/G                          # provincijos centras, Dominikos Respublika; ir Konsepsjon de la Vega
-Vegasas/G                       # Las Vegasas (JAV)
-Veinas/G                        # apygardos centras, JAV; ir Fort Veinas
-Veksfordas/G                    # administracinis centras, Airija
-Velsas/G                        # miestas, JAV; ir Šajen Velsas
-Vergara/G                       # miestas, Kolumbija
-Vernonas/G                      # apygardos centras, JAV; ir Maunt Vernonas
-Verona/G                        # miestas, Italija
-Versalis/G                      # departamento centras, Prancūzija
-Vestminsteris/G                 # apygardos centras, JAV
-Vestonas/G                      # miestas, JAV
-Viazma/G                        # miestas, Rusija
-Vičenca/G                       # miestas, Italija
-Vileris/G                       # apygardos centras, JAV
-Vilidžas/G                      # Leik Vilidžas (JAV)
-Viljamas/G                      # King Viljamas (JAV)
-Viljamsonas/G                   # miestas, JAV
-Vilkoksas/G                     # miestas, JAV
-Vilmingtonas/G                  # apygardos centras, JAV
-Vilsonas/G                      # miestas, JAV
-Vinica/G                        # srities centras, Ukraina
-Vinipegas/G                     # provincijos centras, Kanada
-Vinkleris/G                     # miestas, Kanada
-Vinstonas/G                     # miestas, JAV; ir Vinstonas-Seilemas
-Virdžinija/G                    # miestas, JAV; ir Virdžinija Sitis
-Vysbadenas/G                    # žemės centras, Vokietija
-Visentė/G                       # San Visentė (Filipinai)
-Vitebskas/G                     # srities centras, Baltarusija, Gudija
-Vitnis/G                        # miestas, JAV
-Vladikaukazas/G                 # sostinė, Rusija
-Volchovas/G                     # miestas, Rusija
-Volgogradas/G                   # srities centras, Rusija
-Volkeris/G                      # apygardos centras, JAV
-Vologda/G                       # srities centras, Rusija
-Voltonas/G                      # miestas, JAV
-Vonas/G                         # San Vonas (JAV)
-Vordas/G                        # miestas, JAV
-Vorenas/G                       # miestas, Australija
-Vorkuta/G                       # miestas, Rusija
-Voronežas/G                     # srities centras, Rusija
-Vortonas/G                      # apygardos centras, JAV
-Vroclavas/G                     # vaivadijos centras, Lenkija
-Vudberis/G                      # miestas, JAV
-Vudstokas/G                     # apygardos centras, JAV
-Vusteris/G                      # apygardos centras, JAV
-Zalcburgas/G                    # miestas, Austrija
-Zanzibaras/G                    # administracinės srities centras, Tanzanija
-Zaporižia/G                     # srities centras, Ukraina
-Zaporožė/G                      # srities centras, Ukraina
+Vankuveris/D                    # miestas, Kanada
+Vardė/D                         # miestas, Danija
+Varezė/D                        # miestas, Italija
+Vaskas/D                        # miestas, JAV
+Vebas/D                         # miestas, JAV
+Vebsteris/D                     # apygardos centras, JAV
+Vega/D                          # provincijos centras, Dominikos Respublika; ir Konsepsjon de la Vega
+Vegasas/D                       # Las Vegasas (JAV)
+Veinas/D                        # apygardos centras, JAV; ir Fort Veinas
+Veksfordas/D                    # administracinis centras, Airija
+Velsas/D                        # miestas, JAV; ir Šajen Velsas
+Vergara/D                       # miestas, Kolumbija
+Vernonas/D                      # apygardos centras, JAV; ir Maunt Vernonas
+Verona/D                        # miestas, Italija
+Versalis/D                      # departamento centras, Prancūzija
+Vestminsteris/D                 # apygardos centras, JAV
+Vestonas/D                      # miestas, JAV
+Viazma/D                        # miestas, Rusija
+Vičenca/D                       # miestas, Italija
+Vileris/D                       # apygardos centras, JAV
+Vilidžas/D                      # Leik Vilidžas (JAV)
+Viljamas/D                      # King Viljamas (JAV)
+Viljamsonas/D                   # miestas, JAV
+Vilkoksas/D                     # miestas, JAV
+Vilmingtonas/D                  # apygardos centras, JAV
+Vilsonas/D                      # miestas, JAV
+Vinica/D                        # srities centras, Ukraina
+Vinipegas/D                     # provincijos centras, Kanada
+Vinkleris/D                     # miestas, Kanada
+Vinstonas/D                     # miestas, JAV; ir Vinstonas-Seilemas
+Virdžinija/D                    # miestas, JAV; ir Virdžinija Sitis
+Vysbadenas/D                    # žemės centras, Vokietija
+Visentė/D                       # San Visentė (Filipinai)
+Vitebskas/D                     # srities centras, Baltarusija, Gudija
+Vitnis/D                        # miestas, JAV
+Vladikaukazas/D                 # sostinė, Rusija
+Volchovas/D                     # miestas, Rusija
+Volgogradas/D                   # srities centras, Rusija
+Volkeris/D                      # apygardos centras, JAV
+Vologda/D                       # srities centras, Rusija
+Voltonas/D                      # miestas, JAV
+Vonas/D                         # San Vonas (JAV)
+Vordas/D                        # miestas, JAV
+Vorenas/D                       # miestas, Australija
+Vorkuta/D                       # miestas, Rusija
+Voronežas/D                     # srities centras, Rusija
+Vortonas/D                      # apygardos centras, JAV
+Vroclavas/D                     # vaivadijos centras, Lenkija
+Vudberis/D                      # miestas, JAV
+Vudstokas/D                     # apygardos centras, JAV
+Vusteris/D                      # apygardos centras, JAV
+Zalcburgas/D                    # miestas, Austrija
+Zanzibaras/D                    # administracinės srities centras, Tanzanija
+Zaporižia/D                     # srities centras, Ukraina
+Zaporožė/D                      # srities centras, Ukraina
 Zeliona                         # Zeliona Gura (Lenkija), nekaitoma dalis
-Zoras/G                         # Deir az Zoras (Sirija)
-Žaneiras/G                      # Rio de Žaneiras (Brazilija)
-Žoržas/G                        # Sen Žoržas (Prancūzijos Gviana)
+Zoras/D                         # Deir az Zoras (Sirija)
+Žaneiras/D                      # Rio de Žaneiras (Brazilija)
+Žoržas/D                        # Sen Žoržas (Prancūzijos Gviana)
 
 # Europos šalių regionai, sritys, provincijos, departamentai, žemės, kantonai, grafystės ir kt., JAV, Meksikos, Australijos ir Indijos valstijos,
 # Kanados ir Kinijos provincijos, Japonijos prefektūros: VLKK Pasaulio vietovardžių duomenų bazė, dažnis ≥ 0,2 ppm.
-Aidahas/G                       # valstija, JAV
-Ajova/G                         # valstija, JAV; ir miestas, JAV; ir Ajova Sitis
-Akvitanija/G                    # administracinis regionas, Prancūzija
-Alabama/G                       # valstija, JAV
-Alanija/G                       # respublika, Rusija
-Algarvė/G                       # istorinė sritis, Portugalija
+Aidahas/D                       # valstija, JAV
+Ajova/D                         # valstija, JAV; ir miestas, JAV; ir Ajova Sitis
+Akvitanija/D                    # administracinis regionas, Prancūzija
+Alabama/D                       # valstija, JAV
+Alanija/D                       # respublika, Rusija
+Algarvė/D                       # istorinė sritis, Portugalija
 Andra                           # Andra Pradešas (Indija), nekaitoma dalis
-Angusas/G                       # administracinė sritis, JK
-Apulija/G                       # administracinė sritis, Italija
-Aragonas/G                      # autonominė sritis, Ispanija
+Angusas/D                       # administracinė sritis, JK
+Apulija/D                       # administracinė sritis, Italija
+Aragonas/D                      # autonominė sritis, Ispanija
 Ardėnai/D                       # Šampanė-Ardėnai (Prancūzija)
-Argailas/G                      # istorinė sritis, JK; ir Argailas ir Bjutas
-Argolidė/G                      # nomas, Graikija
-Arizona/G                       # valstija, JAV
-Arkadija/G                      # istorinė sritis, Graikija
-Arkanzasas/G                    # valstija, JAV
-Asamas/G                        # valstija, Indija
-Baskija/G                       # istorinė sritis, Prancūzija
-Baškirija/G                     # respublika, Rusija
-Berkšyras/G                     # istorinė sritis, JK
-Biharas/G                       # valstija, Indija
-Biskaja/G                       # provincija, Ispanija
-Bojotija/G                      # istorinė sritis, Graikija
-Bornholmas/G                    # administracinė sritis, Danija
-Brandenburgas/G                 # žemė, Vokietija
-Burgundija/G                    # istorinė sritis, Prancūzija
-Dagestanas/G                    # respublika, Rusija
-Daunas/G                        # istorinė sritis, JK
-Delaveras/G                     # valstija, JAV
-Dorsetas/G                      # grafystė, JK
+Argailas/D                      # istorinė sritis, JK; ir Argailas ir Bjutas
+Argolidė/D                      # nomas, Graikija
+Arizona/D                       # valstija, JAV
+Arkadija/D                      # istorinė sritis, Graikija
+Arkanzasas/D                    # valstija, JAV
+Asamas/D                        # valstija, Indija
+Baskija/D                       # istorinė sritis, Prancūzija
+Baškirija/D                     # respublika, Rusija
+Berkšyras/D                     # istorinė sritis, JK
+Biharas/D                       # valstija, Indija
+Biskaja/D                       # provincija, Ispanija
+Bojotija/D                      # istorinė sritis, Graikija
+Bornholmas/D                    # administracinė sritis, Danija
+Brandenburgas/D                 # žemė, Vokietija
+Burgundija/D                    # istorinė sritis, Prancūzija
+Dagestanas/D                    # respublika, Rusija
+Daunas/D                        # istorinė sritis, JK
+Delaveras/D                     # valstija, JAV
+Dorsetas/D                      # grafystė, JK
 Džamu                           # Džamu ir Kašmyras (Indija), nekaitoma dalis
-Džulija/G                       # Friulis-Venecija Džulija (Italija)
-Egėjas/G                        # Šiaurės Egėjas (Graikija)
-Elzasas/G                       # administracinis regionas, Prancūzija
-Enas/G                          # departamentas, Prancūzija
-Endras/G                        # departamentas, Prancūzija; ir Endras ir Luara
-Epyras/G                        # administracinė sritis, Graikija
-Faifas/G                        # administracinė sritis, JK
-Flandrija/G                     # istorinė sritis, Prancūzija
-Freiburgas/G                    # regionas, Vokietija
-Galicija/G                      # istorinė sritis, Lenkija
-Galija/G                        # Cizalpinė Galija (Italija)
-Galisija/G                      # autonominė sritis, Ispanija
-Gereras/G                       # valstija, Meksika
+Džulija/D                       # Friulis-Venecija Džulija (Italija)
+Egėjas/D                        # Šiaurės Egėjas (Graikija)
+Elzasas/D                       # administracinis regionas, Prancūzija
+Enas/D                          # departamentas, Prancūzija
+Endras/D                        # departamentas, Prancūzija; ir Endras ir Luara
+Epyras/D                        # administracinė sritis, Graikija
+Faifas/D                        # administracinė sritis, JK
+Flandrija/D                     # istorinė sritis, Prancūzija
+Freiburgas/D                    # regionas, Vokietija
+Galicija/D                      # istorinė sritis, Lenkija
+Galija/D                        # Cizalpinė Galija (Italija)
+Galisija/D                      # autonominė sritis, Ispanija
+Gereras/D                       # valstija, Meksika
 Goa                             # valstija, Indija, nekaitomas
-Gotlandas/G                     # lenas, Švedija
-Guangdongas/G                   # provincija, Kinija
-Gudžaratas/G                    # valstija, Indija
-Hampšyras/G                     # grafystė, JK; ir Naujasis Hampšyras
-Hasas/G                         # rajonas, Albanija
-Hesenas/G                       # žemė, Vokietija
-Hokaidas/G                      # regionas, Japonija
-Holšteinas/G                    # žemė, Vokietija; ir Šlėzvigas-Holšteinas
-Hovas/G                         # Braitonas ir Hovas (JK)
-Ilinojus/G                      # valstija, JAV
-Indiana/G                       # valstija, JAV; ir apygardos centras, JAV
-Indostanas/G                    # regionas, Indija
-Ingušija/G                      # respublika, Rusija
-Johanas/G                       # Sankt Johanas (Austrija)
-Jukatanas/G                     # valstija, Meksika
-Jutlandija/G                    # Pietų Jutlandija (Danija)
-Kalabrija/G                     # administracinė sritis, Italija
-Kalmukija/G                     # respublika, Rusija
-Kambrija/G                      # grafystė, JK
-Kanzasas/G                      # valstija, JAV
-Karelija/G                      # respublika, Rusija; ir Pietų Karelija
-Karnataka/G                     # valstija, Indija
-Kastilija/G                     # Kastilija-La Manča (Ispanija)
-Kentukis/G                      # valstija, JAV
-Kerala/G                        # valstija, Indija
+Gotlandas/D                     # lenas, Švedija
+Guangdongas/D                   # provincija, Kinija
+Gudžaratas/D                    # valstija, Indija
+Hampšyras/D                     # grafystė, JK; ir Naujasis Hampšyras
+Hasas/D                         # rajonas, Albanija
+Hesenas/D                       # žemė, Vokietija
+Hokaidas/D                      # regionas, Japonija
+Holšteinas/D                    # žemė, Vokietija; ir Šlėzvigas-Holšteinas
+Hovas/D                         # Braitonas ir Hovas (JK)
+Ilinojus/D                      # valstija, JAV
+Indiana/D                       # valstija, JAV; ir apygardos centras, JAV
+Indostanas/D                    # regionas, Indija
+Ingušija/D                      # respublika, Rusija
+Johanas/D                       # Sankt Johanas (Austrija)
+Jukatanas/D                     # valstija, Meksika
+Jutlandija/D                    # Pietų Jutlandija (Danija)
+Kalabrija/D                     # administracinė sritis, Italija
+Kalmukija/D                     # respublika, Rusija
+Kambrija/D                      # grafystė, JK
+Kanzasas/D                      # valstija, JAV
+Karelija/D                      # respublika, Rusija; ir Pietų Karelija
+Karnataka/D                     # valstija, Indija
+Kastilija/D                     # Kastilija-La Manča (Ispanija)
+Kentukis/D                      # valstija, JAV
+Kerala/D                        # valstija, Indija
 Kiklados/D                      # nomas, Graikija
-Kintana/G                       # Kintana Roo (Meksika)
-Koloradas/G                     # valstija, JAV; ir apygardos centras, JAV; ir Poso Koloradas
-Komija/G                        # respublika, Rusija
-Konektikutas/G                  # valstija, JAV
-Kornvalis/G                     # istorinė sritis, JK; ir Kornvalis ir Silio salos
-Krezas/G                        # departamentas, Prancūzija
-Kuršas/G                        # istorinė sritis, Latvija
-Kvynslandas/G                   # valstija, Australija
-Labradoras/G                    # Niufaundlandas ir Labradoras (Kanada)
-Lacijus/G                       # administracinė sritis, Italija
-Ladakas/G                       # istorinė sritis, Indija
-Lankašyras/G                    # grafystė, JK
-Laplandija/G                    # lenis, Suomija
-Latgala/G                       # istorinė sritis, Latvija
-Lesbas/G                        # nomas, Graikija
-Lombardija/G                    # istorinė sritis, Italija
-Lotaringija/G                   # istorinė sritis, Prancūzija
-Luara/G                         # departamentas, Prancūzija; ir Atlanto Luara
-Lugas/G                         # provincija, Ispanija
-Luiziana/G                      # valstija, JAV
-Madeira/G                       # istorinė sritis, Portugalija
-Maharaštra/G                    # valstija, Indija
-Mandžiūrija/G                   # istorinė sritis, Kinija
-Masačusetsas/G                  # valstija, JAV
-Mazovija/G                      # istorinė sritis, Lenkija
-Meinas/G                        # valstija, JAV
-Meklenburgas/G                  # Meklenburgas-Pomeranija (Vokietija)
-Merilandas/G                    # valstija, JAV
-Mičiganas/G                     # valstija, JAV
-Minesota/G                      # valstija, JAV; ir miestas, JAV
-Misisipė/G                      # valstija, JAV
-Misūris/G                       # valstija, JAV
-Montana/G                       # valstija, JAV; ir srities centras, Bulgarija
-Moravija/G                      # istorinė sritis, Čekija
-Mozelis/G                       # departamentas, Prancūzija; ir Mertas ir Mozelis
-Mozūrija/G                      # istorinė sritis, Lenkija
-Navara/G                        # administracinė sritis, Ispanija
-Nevada/G                        # valstija, JAV; ir apygardos centras, JAV; ir Nevada Sitis
-Normandija/G                    # istorinė sritis, Prancūzija; ir Aukštutinė Normandija
-Obas/G                          # departamentas, Prancūzija
-Ohajas/G                        # valstija, JAV
-Oklahoma/G                      # valstija, JAV; ir Oklahoma Sitis
-Oksfordšyras/G                  # grafystė, JK
-Ontarijas/G                     # provincija, Kanada; ir miestas, JAV
-Orisa/G                         # valstija, Indija (dabar Odiša)
-Pamyras/G                       # regionas, Kinija ir Tadžikija
-Peloponesas/G                   # istorinė sritis, Graikija
-Pendžabas/G                     # valstija, Indija ir Pakistanas
-Pensilvanija/G                  # valstija, JAV
-Pfalcas/G                       # Reino kraštas-Pfalcas (Vokietija)
+Kintana/D                       # Kintana Roo (Meksika)
+Koloradas/D                     # valstija, JAV; ir apygardos centras, JAV; ir Poso Koloradas
+Komija/D                        # respublika, Rusija
+Konektikutas/D                  # valstija, JAV
+Kornvalis/D                     # istorinė sritis, JK; ir Kornvalis ir Silio salos
+Krezas/D                        # departamentas, Prancūzija
+Kuršas/D                        # istorinė sritis, Latvija
+Kvynslandas/D                   # valstija, Australija
+Labradoras/D                    # Niufaundlandas ir Labradoras (Kanada)
+Lacijus/D                       # administracinė sritis, Italija
+Ladakas/D                       # istorinė sritis, Indija
+Lankašyras/D                    # grafystė, JK
+Laplandija/D                    # lenis, Suomija
+Latgala/D                       # istorinė sritis, Latvija
+Lesbas/D                        # nomas, Graikija
+Lombardija/D                    # istorinė sritis, Italija
+Lotaringija/D                   # istorinė sritis, Prancūzija
+Luara/D                         # departamentas, Prancūzija; ir Atlanto Luara
+Lugas/D                         # provincija, Ispanija
+Luiziana/D                      # valstija, JAV
+Madeira/D                       # istorinė sritis, Portugalija
+Maharaštra/D                    # valstija, Indija
+Mandžiūrija/D                   # istorinė sritis, Kinija
+Masačusetsas/D                  # valstija, JAV
+Mazovija/D                      # istorinė sritis, Lenkija
+Meinas/D                        # valstija, JAV
+Meklenburgas/D                  # Meklenburgas-Pomeranija (Vokietija)
+Merilandas/D                    # valstija, JAV
+Mičiganas/D                     # valstija, JAV
+Minesota/D                      # valstija, JAV; ir miestas, JAV
+Misisipė/D                      # valstija, JAV
+Misūris/D                       # valstija, JAV
+Montana/D                       # valstija, JAV; ir srities centras, Bulgarija
+Moravija/D                      # istorinė sritis, Čekija
+Mozelis/D                       # departamentas, Prancūzija; ir Mertas ir Mozelis
+Mozūrija/D                      # istorinė sritis, Lenkija
+Navara/D                        # administracinė sritis, Ispanija
+Nevada/D                        # valstija, JAV; ir apygardos centras, JAV; ir Nevada Sitis
+Normandija/D                    # istorinė sritis, Prancūzija; ir Aukštutinė Normandija
+Obas/D                          # departamentas, Prancūzija
+Ohajas/D                        # valstija, JAV
+Oklahoma/D                      # valstija, JAV; ir Oklahoma Sitis
+Oksfordšyras/D                  # grafystė, JK
+Ontarijas/D                     # provincija, Kanada; ir miestas, JAV
+Orisa/D                         # valstija, Indija (dabar Odiša)
+Pamyras/D                       # regionas, Kinija ir Tadžikija
+Peloponesas/D                   # istorinė sritis, Graikija
+Pendžabas/D                     # valstija, Indija ir Pakistanas
+Pensilvanija/D                  # valstija, JAV
+Pfalcas/D                       # Reino kraštas-Pfalcas (Vokietija)
 Pirėnai/D                       # Pietūs-Pirėnai (Prancūzija)
-Pjemontas/G                     # administracinė sritis, Italija
-Podolė/G                        # istorinė sritis, Ukraina
-Pomeranija/G                    # žemė, Vokietija; ir Meklenburgas-Pomeranija
-Pradešas/G                      # Andra, Utar, Madja, Himačal, Arunačal Pradešas (Indija)
-Prūsija/G                       # žemė, Vokietija
-Radžastanas/G                   # valstija, Indija
-Reinas/G                        # Šiaurės Reinas-Vestfalija (Vokietija)
-Romanija/G                      # Emilija-Romanija (Italija)
-Ronda/G                         # Ronda-Kanonas-Tafas (JK)
-Rūras/G                         # regionas, Vokietija
-Saksonija/G                     # žemė, Vokietija; ir Saksonija-Anhaltas
+Pjemontas/D                     # administracinė sritis, Italija
+Podolė/D                        # istorinė sritis, Ukraina
+Pomeranija/D                    # žemė, Vokietija; ir Meklenburgas-Pomeranija
+Pradešas/D                      # Andra, Utar, Madja, Himačal, Arunačal Pradešas (Indija)
+Prūsija/D                       # žemė, Vokietija
+Radžastanas/D                   # valstija, Indija
+Reinas/D                        # Šiaurės Reinas-Vestfalija (Vokietija)
+Romanija/D                      # Emilija-Romanija (Italija)
+Ronda/D                         # Ronda-Kanonas-Tafas (JK)
+Rūras/D                         # regionas, Vokietija
+Saksonija/D                     # žemė, Vokietija; ir Saksonija-Anhaltas
 Sankt                           # Sankt Galenas (Šveicarija), Sankt Peterburgas ir kt., nekaitoma dalis
-Saras/G                         # žemė, Vokietija
-Sardinija/G                     # administracinė sritis, Italija
-Sarema/G                        # istorinė sritis, Estija
-Sėla/G                          # istorinė sritis, Latvija
-Seuta/G                         # valda, Ispanija
-Sevras/G                        # De Sevras (Prancūzija)
-Sičuanas/G                      # provincija, Kinija
-Sikimas/G                       # valstija, Indija
-Silezija/G                      # istorinė sritis, Lenkija; ir Aukštutinė Silezija
-Stafordšyras/G                  # grafystė, JK
-Šampanė/G                       # istorinė sritis, Prancūzija; ir Šampanė-Ardėnai
-Šeras/G                         # departamentas, Prancūzija; ir Luaras ir Šeras
-Šopronas/G                      # Dėras-Mošonas-Šopronas (Vengrija)
-Tainas/G                        # Tainas ir Viras (JK)
+Saras/D                         # žemė, Vokietija
+Sardinija/D                     # administracinė sritis, Italija
+Sarema/D                        # istorinė sritis, Estija
+Sėla/D                          # istorinė sritis, Latvija
+Seuta/D                         # valda, Ispanija
+Sevras/D                        # De Sevras (Prancūzija)
+Sičuanas/D                      # provincija, Kinija
+Sikimas/D                       # valstija, Indija
+Silezija/D                      # istorinė sritis, Lenkija; ir Aukštutinė Silezija
+Stafordšyras/D                  # grafystė, JK
+Šampanė/D                       # istorinė sritis, Prancūzija; ir Šampanė-Ardėnai
+Šeras/D                         # departamentas, Prancūzija; ir Luaras ir Šeras
+Šopronas/D                      # Dėras-Mošonas-Šopronas (Vengrija)
+Tainas/D                        # Tainas ir Viras (JK)
 Tamil                           # Tamil Nadu (Indija), nekaitoma dalis
-Tasmanija/G                     # valstija, Australija
-Tatarstanas/G                   # respublika, Rusija
-Teksasas/G                      # valstija, JAV
-Tesalija/G                      # istorinė sritis, Graikija
-Tirolis/G                       # istorinė sritis, Austrija
-Tiuringija/G                    # žemė, Vokietija
-Toskana/G                       # administracinė sritis, Italija
-Totorija/G                      # respublika, Rusija
-Trakija/G                       # istorinė sritis, Turkija; ir Rytų Makedonija ir Trakija
-Transilvanija/G                 # istorinė sritis, Rumunija
-Udmurtija/G                     # respublika, Rusija
-Umbrija/G                       # administracinė sritis, Italija
-Uris/G                          # kantonas, Šveicarija
+Tasmanija/D                     # valstija, Australija
+Tatarstanas/D                   # respublika, Rusija
+Teksasas/D                      # valstija, JAV
+Tesalija/D                      # istorinė sritis, Graikija
+Tirolis/D                       # istorinė sritis, Austrija
+Tiuringija/D                    # žemė, Vokietija
+Toskana/D                       # administracinė sritis, Italija
+Totorija/D                      # respublika, Rusija
+Trakija/D                       # istorinė sritis, Turkija; ir Rytų Makedonija ir Trakija
+Transilvanija/D                 # istorinė sritis, Rumunija
+Udmurtija/D                     # respublika, Rusija
+Umbrija/D                       # administracinė sritis, Italija
+Uris/D                          # kantonas, Šveicarija
 Utar                            # Utar Pradešas (Indija), nekaitoma dalis
-Užkarpatė/G                     # istorinė žemė, Ukraina
-Varmė/G                         # istorinė sritis, Lenkija ir Rusija
-Vermontas/G                     # valstija, JAV
-Vestfalija/G                    # žemė, Vokietija; ir Šiaurės Reinas-Vestfalija
-Vestfoldas/G                    # fiulkė, Norvegija
-Vidžemė/G                       # istorinė sritis, Latvija
-Vilenas/G                       # Ilis ir Vilenas (Prancūzija)
-Vindzoras/G                     # Vindzoras ir Meidenhedas (JK)
-Viskonsinas/G                   # valstija, JAV
-Viurtembergas/G                 # istorinė žemė, Vokietija; ir Badenas-Viurtembergas
-Volynė/G                        # istorinė sritis, Ukraina
-Voluinė/G                       # istorinė sritis, Ukraina
-Zala/G                          # medė, Vengrija
-Zeta/G                          # istorinė sritis, Juodkalnija
-Žiemgala/G                      # istorinė sritis, Lietuva
+Užkarpatė/D                     # istorinė žemė, Ukraina
+Varmė/D                         # istorinė sritis, Lenkija ir Rusija
+Vermontas/D                     # valstija, JAV
+Vestfalija/D                    # žemė, Vokietija; ir Šiaurės Reinas-Vestfalija
+Vestfoldas/D                    # fiulkė, Norvegija
+Vidžemė/D                       # istorinė sritis, Latvija
+Vilenas/D                       # Ilis ir Vilenas (Prancūzija)
+Vindzoras/D                     # Vindzoras ir Meidenhedas (JK)
+Viskonsinas/D                   # valstija, JAV
+Viurtembergas/D                 # istorinė žemė, Vokietija; ir Badenas-Viurtembergas
+Volynė/D                        # istorinė sritis, Ukraina
+Voluinė/D                       # istorinė sritis, Ukraina
+Zala/D                          # medė, Vengrija
+Zeta/D                          # istorinė sritis, Juodkalnija
+Žiemgala/D                      # istorinė sritis, Lietuva

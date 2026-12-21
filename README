@@ -327,15 +327,6 @@ taisykles (formatą):
     akivaizdžių klaidų, tai derėtų tokio daiktavardžio visas formas pridėti
     atskirai, be jokių žymų.
 
-    Vietovardžiams, kurių daugiskaita nevartojama (miestams, regionams),
-    vietoj /D pridėkite žymą /G: ji duoda tik vienaskaitos formas, pvz.:
-
-        Torontas/G
-        Saksonija/G
-
-    Daugiskaitiniai vietovardžiai (Atėnai) lieka su /D. Asmenvardžiams /G
-    netinka: be daugiskaitos taisyklių dingsta ir šauksmininkas (Jonai).
-
 
 2a. Jeigu daiktavardis yra vyriškos giminės ir vnsk. vardininkas baigiasi -is,
     o vnsk. kilmininko galūnė yra -io (peilis; peilio), tai taip pat reikia
