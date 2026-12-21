@@ -1358,7 +1358,6 @@ bulgariškas/BQN
 bulius/D
 bulvė/D
 bulvinis/BUN
-buna/D
 burbonas/D
 burbulas/D
 burė/D
@@ -3540,7 +3539,6 @@ juolab
 juosmuo/V
 juosta/D
 juostelė/D
-jura/D
 jūra/D
 juridinis/BUN
 juridiškas/BQN
@@ -7628,7 +7626,6 @@ riksmas/D
 rimtas/BQN
 rimtis/MIL
 #rimtumas/D                     # yra rimtas/.*Q
-rina/D
 ringas/D
 ringė/D
 rinka/D
@@ -9496,7 +9493,6 @@ tonusas/D
 topinis/BUN
 topologija/D
 topologinis/BU
-tora/D
 torakalinis/BUN
 torpedinis/BUN
 torpidinis/BUN                   ## labai jau spec. terminas arba torpedinis/BUN
