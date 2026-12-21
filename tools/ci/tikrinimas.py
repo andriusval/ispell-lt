@@ -715,7 +715,10 @@ def scale_caps(keys, freq, types):
         if k not in CAPS:
             continue
         s, dok = CAPS[k]
-        sc = lambda n, s=s: int(round((n or 0) * s))
+
+        def sc(n, s=s):
+            return round((n or 0) * s)
+
         if freq is not None and k in freq:
             freq[k] = sc(freq[k])
         if types and k in types:
@@ -757,7 +760,7 @@ def caps_hide(hmap, path, freq):
     for w in keys:
         c, n = hmap[w][:2]
         # Kaimyno be BLKT eilutės didžiosios raidės vartojimo nežinome, todėl jo klaidos neskaičiuojame.
-        n2 = int(round(n * share.get(c, 0)))
+        n2 = round(n * share.get(c, 0))
         if n2 >= HIDE_MIN and n2 >= 100 * max(all_count(w, freq), 1):
             hmap[w] = (c, n2) + tuple(hmap[w][2:])
         else:
@@ -1323,7 +1326,10 @@ def cmd_changes(a):
         a.kiti = load_kiti(getattr(a, "kiti_path", None), {w.lower() for w in allf | set(new) | set(lost)})
         # Formą, kurią abu žodynai priima tik didžiąja raide, vertiname tik pagal didžiosios raidės pavartojimus (pvz., Erių, ne erių).
         # Naujas formas tikriname naujuoju žodynu, dingusias bazės žodynu; įrašų formas tik su BLKT dažniu, nes kitų skaičiavimas nekeičia.
-        cap1 = lambda w: w[:1].isupper() and w[1:] == w[1:].lower()
+
+        def cap1(w):
+            return w[:1].isupper() and w[1:] == w[1:].lower()
+
         side_h = {w.lower() for w in new if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "+" for w in ws if cap1(w) and w.lower() in CAPS}
         side_b = {w.lower() for w in lost if cap1(w)} | {w.lower() for (s, _), ws in ef.items() if s == "-" for w in ws if cap1(w) and w.lower() in CAPS}
         if side_h or side_b:
@@ -1339,7 +1345,7 @@ def cmd_changes(a):
             top_ = hide_top(freq, getattr(a, "knygos", None), getattr(a, "kiti_path", None))
             # Tik didžiąja raide priimamos formos kaimyno dažnis irgi turi būti didžiosios raidės, kitaip ji atrodo dažnu žodžiu.
             for k in CAPS_ONLY & set(top_):
-                n = int(round(top_[k] * CAPS.get(k, (0, None))[0]))
+                n = round(top_[k] * CAPS.get(k, (0, None))[0])
                 if n >= HIDE_MIN:
                     top_[k] = n
                 else:
