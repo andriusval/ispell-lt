@@ -949,7 +949,6 @@ azotinis/BUN
 ąžuolinis/BUN
 ąžuoliukas/D
 ąžuolynas/D
-babiloniečiai/D
 badas/D
 badynės/D
 bagažas/D
@@ -2452,10 +2451,8 @@ finansininkas/D
 finansininkė/D
 finansinis/BUN
 finansiškas/BQN
-finikiečiai/D
 finikinis/BU
 finišas/D
-finougrai/D
 firma/D
 firmelė/D
 firminis/BUN
@@ -6277,7 +6274,6 @@ palmė/D
 palminis/BUN
 paltas/D
 palūkanos/D
-palūkos/D
 pamaina/D
 pamaldos/D
 pamatas/D
@@ -7520,7 +7516,7 @@ raistas/D
 raištis/D
 raištelis/D
 raitelis/D
-raitūzai/D
+raitūzai/D                      # raityti papuošalai (DLKŽ); drabužis – glaudinės: https://vlkk.lt/konsultacijos/2548
 rajonas/D
 rajoninis/BUN
 rakandas/D
@@ -7942,7 +7938,6 @@ sakartvelietė/DL
 sakartvelietis/DL
 salvadorietė/DL
 salvadorietis/DL
-samai/D
 samojietė/DL
 samojietis/DL
 samplovos/D
@@ -7958,7 +7953,6 @@ senegalietė/DL
 senegalietis/DL
 senmartenietė/DL
 senmartenietis/DL
-senprūsiai/D
 sentlusietė/DL
 sentlusietis/DL
 sieraleonietė/DL
@@ -9839,7 +9833,6 @@ trupmena/D
 trupmeninis/BUN
 truputėlis/D
 truputis/D
-trusikai/D
 tualetas/D
 tualetinis/BUN
 tuberkulinis/BUN
@@ -9925,7 +9918,6 @@ ugniagesys/D
 ugniasienė/D
 ugnikalnis/D
 ugnis/IM
-ugrofinai/D
 ūkininkas/D
 ūkininkė/D
 ūkinis/BUN
