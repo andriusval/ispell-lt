@@ -2878,7 +2878,7 @@ granata/D
 granatsvaidis/D
 grandinė/D
 grandinėlė/D
-grandioziškumas/G
+grandioziškas/BQN
 grandis/MI
 granitas/D
 graudus/BQN
@@ -3177,7 +3177,7 @@ indėlininkė/D
 indelis/D
 indėlis/D
 indėnas/DL
-indiferentiškumas/G
+indiferentiškas/BQN
 indikacija/D
 indikatorinis/BUN
 indikatorius/D
@@ -4659,7 +4659,7 @@ kūryba/D
 kūrybingas/BQN
 kūrybinis/BUN
 kūrybiškas/BQN
-kurioziškumas/D
+kurioziškas/BQN
 kurjerinis/BUN
 kurortas/D
 kurortinis/BUN
@@ -7898,10 +7898,10 @@ smulkybė/D
 somalietė/DL
 somalietis/DL
 sotybė/G
-specifiškumas/D
+specifiškas/BQN
 statybė/D
 stekenimas/G
-stojiškumas/G
+stojiškas/BQN
 storybė/D
 subliūškimas/D
 sudanietė/DL
@@ -8435,7 +8435,7 @@ siunta/D
 siuntėja/D
 siuntėjas/D
 siuntinys/D
-šiukštumas/G
+šiukštus/BQN
 šiuolaikinis/BUN
 šiuolaikiškas/BQN
 siurblinė/D
