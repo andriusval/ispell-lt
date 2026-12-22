@@ -14,6 +14,7 @@ diversifikavo/PN
 dūdonietė/D
 dujinė/D
 duombazė/D
+dura                            # nekaitomas: duros, duras slėptų klaidas (durys, duris)
 dūšia/D
 dvidešimtkapeikis/D
 failiukas/D
@@ -409,6 +410,7 @@ marketinginis/BUN                # http://www.vlkk.lt/lit/5676
 menedžerė/D                     # vlkk: https://vlkk.lt/konsultacijos/1757 (teikiama vadybininkė)
 menedžeris/D                    # vlkk: https://vlkk.lt/konsultacijos/1757 (teikiama vadybininkas)
 MathML
+menedžmentas/D                  # vlkk: teikiama vadyba
 MB
 MDMA
 mėn
