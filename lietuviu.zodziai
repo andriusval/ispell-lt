@@ -2451,6 +2451,7 @@ finikietė/DL
 finikietis/DL
 finikinis/BU
 finišas/D
+finougrai/DL
 firma/D
 firmelė/D
 firminis/BUN
@@ -4213,7 +4214,7 @@ kombinacinis/BUN
 kombinatas/D
 kombinatorika/D
 kombinatorinis/BUN
-komė/DL
+komė/D                          # be L: nekomis, nekome tekstynuose – klaidos
 komedija/D
 komendantinis/BU
 komentaras/D
@@ -4222,7 +4223,7 @@ komercija/D
 komercinis/BUN
 komiksas/D
 kominis/BUN
-komis/DL
+komis/D                         # be L: nekomis, nekome tekstynuose – klaidos
 komisaras/D
 komisarė/D
 komisariatas/D
@@ -7916,6 +7917,7 @@ saloninis/BUN
 salota/D
 salotinė/D
 salotinis/BU
+samai/DL
 šalpa/D
 šaltas/BQN
 šaltibarščiai/D
@@ -8193,6 +8195,7 @@ senolis/D
 senovė/D
 senovinis/BUN
 senoviškas/BQN
+senprūsiai/DL
 sensacija/D
 sensacinis/BUN
 sentencinis/BUN
@@ -9775,6 +9778,7 @@ ugniagesys/D
 ugniasienė/D
 ugnikalnis/D
 ugnis/IM
+ugrofinai/DL
 ūkininkas/D
 ūkininkė/D
 ūkinis/BUN
