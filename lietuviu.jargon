@@ -14,6 +14,7 @@ diversifikavo/PN
 dūdonietė/D
 dujinė/D
 duombazė/D
+dura                            # nekaitomas: duros, duras slėptų klaidas (durys, duris)
 dūšia/D
 dvidešimtkapeikis/D
 failiukas/D
@@ -156,6 +157,7 @@ cackino/POSX
 Cc
 CD
 cedila/D
+cerata/D                        # vlkk: teikiama klijuotė, https://vlkk.lt/konsultacijos/5246
 cha
 charset
 charsetas/D                     # XXX
@@ -406,7 +408,10 @@ malačius/D
 Mandrake
 MandrakeSoft
 marketinginis/BUN                # http://www.vlkk.lt/lit/5676
+menedžerė/D                     # vlkk: https://vlkk.lt/konsultacijos/1757 (teikiama vadybininkė)
+menedžeris/D                    # vlkk: https://vlkk.lt/konsultacijos/1757 (teikiama vadybininkas)
 MathML
+menedžmentas/D                  # vlkk: teikiama vadyba
 MB
 MDMA
 mėn
@@ -608,6 +613,7 @@ Soundblaster
 Source
 spamas/D
 SPICE
+špindelis/D                     # vlkk: teikiama suklys, https://vlkk.lt/konsultacijos/6335
 šposas/D
 SQL
 ssh
@@ -931,3 +937,4 @@ sponsoriavo/PNXfv
 tranzavo/POSXabdefgkvw
 tranzuoja/ERSXabdefgkvw
 tranzuoti/TRSXabdefgkvw
+trusikai/D                      # svetimybė (LKŽ), geriau glaudės
