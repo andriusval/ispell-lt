@@ -1157,7 +1157,6 @@ bauda/D
 baudėja/D
 baudėjas/D
 baudinys/D
-baudžiamumas/DL
 baudžiava/D
 baugus/BQN
 bausmė/D
@@ -1519,7 +1518,6 @@ būtinas/BQN
 būtinybė/D
 būtis/MIL
 būtybė/D
-butpinigiai/D
 buveinė/D
 cimbolas/D
 citrusas/D
@@ -2892,7 +2890,6 @@ gausa/D
 gausybė/D
 gausmas/D
 gausus/BQN
-gavėja/D
 gavėjas/D
 gaviklis/D
 geba/D
@@ -3394,8 +3391,6 @@ ieva/D
 įgarsintoja/D
 įgarsintojas/D
 įgeidis/D
-įgijėja/D
-įgijėjas/D
 įgriova/D
 įgriuva/D
 įgūdis/D
@@ -3684,7 +3679,6 @@ išgertuvės/D
 išieškotoja/D
 išieškotojas/D
 įsilaužėlis/D
-išimtinumas/D
 išimtis/MI
 įsiūtis/D
 įskaita/D
@@ -3711,8 +3705,6 @@ islamizmas/D
 islandas/DL
 islandinis/BUN
 išlakos/D
-išlaikytoja/D
-išlaikytojas/D
 išleidėja/D
 išleidėjas/D
 išleistuvės/D
@@ -4671,7 +4663,6 @@ koma/D
 komanda/D
 komandinis/BUN
 komandiruotė/D
-komandiruotpinigiai/D
 komanditinis/BU
 kombainas/D
 kombinacija/D
@@ -5247,8 +5238,6 @@ laikas/D
 laikiklis/D
 laikinas/BQN
 laikinis/BUN
-laikytoja/D
-laikytojas/D
 laikmatis/D
 laikmena/D
 laikotarpis/D
@@ -5668,7 +5657,6 @@ magnetofonas/D
 magnetola/D
 magnis/D
 mainas/D
-maistpinigiai/D
 maišalynė/D
 maišas/D
 maišatis/IM
@@ -6616,7 +6604,6 @@ nuomininkas/D
 nuomininkė/D
 nuomonė/D
 nuomotojas/D
-nuompinigiai/D
 nuopelnas/D
 nuopolis/D
 nuorašas/D
@@ -6928,8 +6915,6 @@ palestinietis/DL
 paletė/D
 paliaubos/D
 palydėtuvės/D
-palikėja/D
-palikėjas/D
 palikuonė/D
 palios/D
 palikuonis/DVI
@@ -6989,8 +6974,6 @@ panuovolis/D
 papartinis/BUN
 papėdė/D
 papilvinis/BUN
-papirkėja/D
-papirkėjas/D
 papirosinis/BUN
 paplavos/D
 paplavūnas/D
@@ -7367,15 +7350,11 @@ perkūnas/D
 perkūnija/D
 perkūninis/BUN
 perkusinis/BUN
-perleidėja/D
-perleidėjas/D
 permaina/D
 permoka/DL
 pernai
 pernykštis/BUN
 peroksidinis/BU
-perpardavėja/D
-perpardavėjas/D
 perpetinis/BUN
 perpus
 persas/DL
@@ -8043,7 +8022,6 @@ privatizacija/D
 privatus/BQN
 priverstinis/BUN
 privilegija/D
-privilegijavimas/G
 prizas/D
 prizininkas/D
 prizininkė/D
@@ -8361,7 +8339,6 @@ rankininkė/D
 rankinis/BUN
 rankinukas/D
 rankovė/D
-rankpinigiai/D
 rankraštis/D
 rankšluostėlis/D
 rankšluostis/D
@@ -10441,7 +10418,6 @@ tarifas/D
 taryba/D
 tarybinis/BUN
 tarkiniai/D
-tarifikacija/D
 tarkė/D
 tarkis/D
 tarmė/D
@@ -10640,8 +10616,6 @@ terorizuotojas/D
 terpė/D
 terpentininis/BUN
 teršalas/D
-teršėja/D
-teršėjas/D
 tęsėja/D
 tęsėjas/D
 tęsinys/D
@@ -11389,7 +11363,6 @@ varveklis/D
 varžybos/D
 varžiklis/D
 varžytinės/D
-varžytynės/D
 varžovas/D
 varžovė/D
 varžtas/D
@@ -11408,7 +11381,6 @@ važiuoklė/D
 važiuote
 vazomotorinis/BUN
 vazonas/D
-važtapinigiai/D
 vėdaras/D
 vedėja/D
 vedėjas/D
@@ -11696,7 +11668,6 @@ virėja/D
 virėjas/D
 vyresnėlė/D
 vyresnėlis/D
-vyresnumas/G
 viryklė/D
 viršelis/D
 viršininkas/D
@@ -11889,14 +11860,12 @@ zefyras/D
 žemė/D
 žemėlapis/D
 žemelė/D
-žemėnauda/D
 žemenė/D
 žemėtvarka/D
 žemėtvarkininkas/D
 žemėtvarkininkė/D
 žemėveiksliai/D
 žemybė/D
-žemėvalda/D
 žeminė/D
 žemėvardis/D
 žemiškas/BQN
@@ -11945,7 +11914,6 @@ zenitas/D
 žilas/BQN
 žilvitis/D
 žymybė/D
-žymena/D
 žindenė/D
 žinelė/D
 žinginė/D
