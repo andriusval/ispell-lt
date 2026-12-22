@@ -1,0 +1,95 @@
+name: Surinkimas
+
+# Tikrina, ar žodyną ir paketus galima surinkti MS Windows, macOS, FreeBSD ir NetBSD, ir ar jie sutampa su Linux.
+on:
+  workflow_call:
+  pull_request:
+    paths:
+      - Makefile
+      - lietuviu.aff
+      - 'etc/**'
+      - 'tools/*.py'
+      - tools/ci/surinkimas.py
+      - .github/workflows/surinkimas.yml
+
+permissions:
+  contents: read
+
+jobs:
+  surinkimas:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      # Naudojamas runner'io Python be setup-python ir be make; aspell paketas neprivalomas ir ne visur surenkamas, todėl jo nėra.
+      - name: Surinkimas
+        run: ${{ runner.os == 'Windows' && 'python' || 'python3' }} tools/surinkti.py myspell dist-src dist-myspell dist-hyph dist-xpi dist-oxt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: surinkimas-${{ matrix.os }}
+          path: |
+            build/myspell
+            dist
+          retention-days: 7
+
+  # BSD sistemos paleidžiamos virtualioje mašinoje; surenkama per Makefile su sistemos make (bmake), kaip daro paketuotojai.
+  freebsd:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Surinkimas FreeBSD
+        uses: vmactions/freebsd-vm@v1
+        with:
+          release: "15"
+          usesh: true
+          prepare: pkg install -y python3
+          run: |
+            freebsd-version
+            make myspell dist-src dist-myspell dist-hyph dist-xpi dist-oxt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: surinkimas-freebsd
+          path: |
+            build/myspell
+            dist
+          retention-days: 7
+
+  netbsd:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      # NetBSD 11 naudojamas, nes 10.x virtuali mašina CI užstringa; ispell reikia lietuviu.hash patikrai.
+      - name: Surinkimas NetBSD
+        uses: cross-platform-actions/action@v1.8.0
+        with:
+          operating_system: netbsd
+          version: '11.1'
+          run: |
+            uname -a
+            sudo pkgin -y update
+            sudo pkgin -y install python313 ispell
+            make PYTHON=python3.13 myspell dist-src dist-myspell dist-hyph dist-xpi dist-oxt
+            make PYTHON=python3.13 lietuviu.hash
+      - uses: actions/upload-artifact@v7
+        with:
+          name: surinkimas-netbsd
+          path: |
+            build/myspell
+            dist
+          retention-days: 7
+
+  palyginimas:
+    needs: [surinkimas, freebsd, netbsd]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: surinkimas-*
+      - name: Palyginimas su Linux
+        run: python3 tools/ci/surinkimas.py surinkimas-ubuntu-24.04 surinkimas-windows-latest surinkimas-macos-latest surinkimas-freebsd surinkimas-netbsd

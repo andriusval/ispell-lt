@@ -1,0 +1,41 @@
+name: Nightly
+
+on:
+  schedule:
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+    inputs:
+      priversti:
+        description: Surinkti ir nepasikeitus dev
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly
+
+jobs:
+  nightly:
+    # Privačios saugyklos dev žodynas toks pat kaip fork'o, todėl ten nightly paleidžiamas tik ranka.
+    if: github.repository == 'andriusval/ispell-lt' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: dev
+          fetch-depth: 0
+      - name: Įrankiai
+        run: |
+          sudo apt-get update || true
+          sudo apt-get install -y hunspell-tools zip aspell
+      - name: Nightly
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRIVERSTI: ${{ inputs.priversti && '1' || '0' }}
+        run: bash tools/ci/nightly.sh
+
+  surinkimas:
+    if: github.repository == 'andriusval/ispell-lt' || github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/surinkimas.yml
