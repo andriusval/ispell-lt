@@ -396,6 +396,7 @@ antikonstitucinis/BUN
 antikorozinis/BUN
 antikorupcinis/BU
 antikvarinis/BUN
+antilietuviškas/BQN
 antimikrobinis/BU
 antinas/D
 antinkstinis/BUN
@@ -464,6 +465,7 @@ anūkė/D
 anūkėlė/D
 anūkėlis/D
 anuometinis/BUN
+anuometis/BUN
 aortinis/BUN
 apačia/D
 apačion
@@ -1057,6 +1059,7 @@ baudinys/D
 baudžiava/D
 baugus/BQN
 bausmė/D
+baužas/BQN
 bavariškas/BQN
 bazaltinis/BUN
 bazė/D
@@ -1088,11 +1091,13 @@ bekvapis/BUN
 belaisvė/D
 belaisvis/D
 belangė/DL
+belangis/BUN
 belgas/DL
 belgiškas/BQN
 belizietė/DL
 belizietis/DL
 bemolinis/BUN
+bemuitis/BUN
 benamė/D
 benamis/BUD			 # LKŽ pateikia ir dkt. formą
 bendraamžė/D
@@ -1161,6 +1166,7 @@ bevaisis/BUN
 bevardis/BUD			# LKŽ pateikia ir dkt. formą
 bevardė/D
 #bevertis/BUD
+bevariklis/BUN
 bevertis/BU			# bdv.
 bevielis/BUN
 beviltiškas/BQN
@@ -1387,6 +1393,7 @@ būtinybė/D
 būtis/MIL
 būtybė/D
 buveinė/D
+chimeriškas/BQN
 čadietė/DL
 čadietis/DL
 čarterinis/BUN
@@ -1519,6 +1526,7 @@ dailė/D
 dailininkas/D
 dailininkė/D
 dailus/BQN
+dailutėlis/BUN
 daina/D
 dainelė/D
 dainingas/BQN
@@ -1784,8 +1792,12 @@ diaterminis/BUN
 dichromatinis/BUN
 #didelis/BN
 #didis/BN
+didį
+didis
 didmena/D
 didmiestis/D
+didžiaburnis/BUN
+didžio
 didžiulis/BUN
 diedas/D
 diegėjas/D
@@ -2032,6 +2044,7 @@ dvidešimtmetis/D
 dviese
 dvigubas/BQN
 dvikova/D
+dvylikmetis/BUN
 dvilypumas/D
 #dvimatis/BUD			# bdv.
 dvimatis/BUN
@@ -2050,6 +2063,7 @@ dviratukas/D
 dvispalvis/BUN
 dvitaškis/D
 #dvivietis/BUD			# bdv.
+dvivardis/BUN
 dvivietis/BUN
 dvylikaaukštis/D
 dvyliktokas/D
@@ -2811,6 +2825,7 @@ globalus/BQN
 globėjas/D
 globotinis/D
 glodus/BQN
+glotnus/BQN
 gluosnis/D
 gniaužtas/D
 gnominis/BUN
@@ -3031,6 +3046,7 @@ humoras/D
 humoristas/D
 humoristė/D
 humoristinis/BUN
+humoristiškas/BQN
 įdaras/D
 idealas/D
 idealus/BQN
@@ -3841,6 +3857,7 @@ kategoriškas/BQN
 kateris/D
 katilas/D
 katinas/D
+katorgiškas/BQN
 kaučiukas/D
 kaukė/D
 kaukolė/D
@@ -4101,6 +4118,7 @@ klimatas/D
 klimatinis/BUN
 klinika/D
 klinikinis/BUN
+klininis/BUN
 klipata/D
 kliūtinis/BUN
 kliūtis/MI
@@ -4561,6 +4579,7 @@ kultūrologija/D
 kūlvirstis/D
 kumelė/D
 kumeliukas/D
+kumpas/BQN
 kumpis/D
 kumštis/D
 kumštynės/D
@@ -4614,6 +4633,7 @@ kursyvas/D
 kursyvinis/BU
 kursorinis/BUN
 kurtinys/D
+kušlas/BN
 kuveitietė/DL
 kuveitietis/DL
 kvadratas/D
@@ -4657,6 +4677,7 @@ labiodentalinis/BUN
 laboratorija/D
 laboratorinis/BUN
 lagaminas/D
+laibakojis/BUN
 laida/D
 laidas/D
 laidelis/D
@@ -4882,6 +4903,7 @@ ligonė/D
 ligoninė/D
 ligonis/D
 ligotas/BQN
+lykinis/BUN
 likutis/D
 likvidacinis/BUN
 limfa/D
@@ -5422,6 +5444,7 @@ mineralizacija/D
 mineraloginis/BUN
 minia/D
 miniatiūrinis/BUN
+miniatiūriškas/BQN
 minimalistinis/BUN
 minimalus/BQN
 minimumas/D
@@ -5686,6 +5709,7 @@ nebėginis/BUN
 nebylus/BQ
 nebrendila/D
 nebulinis/BUN
+necenzūriškas/BQ
 nedaug
 nedaugelis/D
 nedimensinis/BUN
@@ -5729,6 +5753,7 @@ nešėjas/D
 nešikas/D
 nešikė/D
 nesklandumas/D
+nešinas/B
 nešmuo/V                       # nešmenė, nešulys; tik LKŽ;
 nėštumas/D
 nešvankybė/D
@@ -6427,6 +6452,7 @@ pažintinis/BUN
 pažintis/MI
 pažyma/D
 pažymys/D
+pečiuitas/BQN
 pėda/D
 pedagogas/D
 pedagogė/D
@@ -6689,6 +6715,7 @@ placenta/D
 #plačiajuostis/BUD		# bdv.
 plačiajuostis/BUN
 plačiakampis/BUN
+plačiarankovis/BUN
 plačiašakis/BUN
 plakatas/D
 plaktukas/D
@@ -7277,6 +7304,7 @@ pusiaudienis/D
 pusiaujas/D
 pusiaukelė/D
 pusiausvyra/D
+pusveltis/BUN
 pušis/MK
 pušynas/D
 pušynėlis/D
@@ -7414,6 +7442,7 @@ ratlankis/D
 ratukas/D
 rauda/D
 raudonas/BQN
+raudonkeršis/BUN
 raukšlė/D
 raukšlelė/D
 raukšlėtas/BQN
@@ -7716,6 +7745,7 @@ rudeninis/BUN
 rudeniškas/BQN
 rūdinis/BUN
 rūdis/MI
+rudkepuris/BUN
 ruduo/V
 rugys/D
 rugpjūtis/D
@@ -7775,16 +7805,24 @@ senmartenietė/DL
 senmartenietis/DL
 sentlusietė/DL
 sentlusietis/DL
+septynženklis/BUN
+serinis/BUN
 sieraleonietė/DL
 sieraleonietis/DL
 singapūrietė/DL
 singapūrietis/DL
 sintmartenietė/DL
 sintmartenietis/DL
+skudrus/BQN
 somalietė/DL
 somalietis/DL
+spėrus/BQN
+storakotis/BUN
+storalapis/BUN
+studinis/BUN
 sudanietė/DL
 sudanietis/DL
+sumišas/B
 surinamietė/DL
 surinamietis/DL
 svazilandietė/DL                # istorinis: VLKK 2018 pakeitė esvatinietė, bet vartojamas
@@ -9202,6 +9240,7 @@ taškinis/BUN
 taškiukas/D
 tatuiruotė/D
 taukas/D
+taukinas/BN
 taupyklė/D
 #taupumas/DN                    # yra taupus/.*Q
 taupus/BQN
@@ -9770,6 +9809,7 @@ urugvajietė/DL
 urugvajietis/DL
 urvas/D
 ūsas/D
+uvėrus/BQN
 uviolinis/BUN
 uvuliarinis/BUN
 uzbekistanietė/DL
@@ -9965,6 +10005,7 @@ variacija/D
 variantas/D
 variklis/D
 varikliukas/D
+varinas/B
 varinis/BUN
 varis/D
 varna/D
@@ -10008,6 +10049,7 @@ vazonas/D
 vėdaras/D
 vedėja/D
 vedėjas/D
+vedinas/B
 vedinys/D
 vedybinis/BUN
 vedybos/D
@@ -10123,6 +10165,7 @@ vežėjas/D
 vežikas/D
 vezikulinis/BUN
 vežimėlis/D
+vežinas/B
 vėžinis/BUN
 vėžys/D
 vėžlys/D
@@ -10149,6 +10192,7 @@ vidutiniokė/D
 vidutinis/BUN
 vidutiniškas/BQN
 viela/D
+vienaašis/BUN
 vienalaikis/BUN
 #vienalytis/BUND			# bdv.
 vienalytis/BUN
@@ -10194,6 +10238,9 @@ vienuoliškas/BQN
 vienuolynas/D
 vienuolystė/D
 vienutė/D
+vienutis/BUN
+vienvardis/BUN
+vienvariklis/BUN
 vienvietis/BUD			# LKŽ pateikia ir dkt. formą
 vienvietė/D
 viešas/BQN
@@ -10222,6 +10269,7 @@ vikaras/D
 vikarinis/BUN
 vikrus/BQN
 vila/D
+vilgšnas/BQN
 vilioklis/D
 vilionė/D
 viliotinis/D
