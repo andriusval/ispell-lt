@@ -168,6 +168,7 @@ alavingas/BNQ
 alavinis/BUN
 alavuotas/BQN
 alavuotojas/D
+alba/D                          # baltas ilgas katalikų dvasininko apeiginis drabužis
 albanas/DL
 albaniškas/BNQ
 albumas/D
@@ -226,6 +227,8 @@ alpinistas/D
 alpinistė/D
 alpinistinis/BUN
 alpinizmas/D
+altajė/DL                       # BKŽ: altajus, altajė
+altajus/DL                      # BKŽ, VLE: altajus; DLKŽ altajis nevartojamas
 alternatyva/D
 alternatyvinis/BUN
 alternatyvus/BQ
@@ -693,6 +696,7 @@ aštuoniasdešimtmetis/BUD
 aštuoniolikmetis/D
 #aštuonvietis/BUD		# bdv.	
 aštuonvietis/BU			# bdv.	
+ašva/D
 ataka/D
 ataksinis/BUN
 ataskaita/D
@@ -1138,6 +1142,7 @@ berlynietė/DL
 berlynietis/DL
 bermudietė/DL
 bermudietis/DL
+bernardinė/D
 bernas/D
 bernelis/D
 berniukas/D
@@ -1230,6 +1235,8 @@ blaškymas/D
 blauzda/D
 blauzdikaulis/D
 blauzdinis/BUN
+blezdinga/D
+blezdingėlė/D
 blindė/D
 bliuzas/D
 blizgesys/D
@@ -1323,6 +1330,7 @@ bruožas/D
 brutalus/BQN
 bruzdesys/D
 brūzgynas/D
+brūžeklis/D
 buboninis/BUN
 bučinys/D
 būdas/D
@@ -1387,6 +1395,7 @@ būtinybė/D
 būtis/MIL
 būtybė/D
 buveinė/D
+cukrelis/D
 čadietė/DL
 čadietis/DL
 čarterinis/BUN
@@ -1815,6 +1824,7 @@ diktatorinis/BUN
 diktatorius/D
 dilbis/D
 diletantiškas/BQN
+dimas/D
 dimensija/D
 diminutyvinis/BUN
 dinamika/D
@@ -1840,6 +1850,8 @@ direktorė/D
 direktorius/D
 dirigentas/D
 dirigentė/D
+dyrikas/D
+dyrikė/D
 dirva/D
 dirvonas/D
 diržas/D
@@ -2032,6 +2044,7 @@ dvidešimtmetis/D
 dviese
 dvigubas/BQN
 dvikova/D
+dvylikė/D
 dvilypumas/D
 #dvimatis/BUD			# bdv.
 dvimatis/BUN
@@ -2221,6 +2234,7 @@ emigracija/D
 emigracinis/BUN
 emigrantas/D
 emigrantė/D
+eminencija/D
 emisija/D
 emiteris/D
 emocija/D
@@ -2516,6 +2530,7 @@ futurologinis/BUN
 gabalas/D
 gabalėlis/D
 gabaliukas/D
+gabana/D
 gabaritas/D
 gabaritinis/BUN
 #gabumas/D                      # yra gabus/.*Q
@@ -2690,6 +2705,8 @@ gerbėja/DL
 gerbėjas/DL
 gerbūvis/D
 geriatrinis/BUN
+gėrikas/D
+gėrikė/D
 gėris/D
 gėrybė/D
 gėrybinis/BUN
@@ -2760,6 +2777,7 @@ giria/D
 girininkas/D
 girininkė/D
 girininkija/D
+girkalnis/D
 giroskopinis/BUN
 girtumas/D
 girtuoklis/D
@@ -2776,7 +2794,9 @@ gysla/D
 gyslelė/D
 gyslinis/BUN
 gyvas/BQN
+gyvataras/D
 gyvatė/D
+gyvatynė/D
 gyvatukas/D
 gyvenimiškas/BQN
 gyvensena/D
@@ -2860,6 +2880,7 @@ gražuolis/D
 gražus/BQN
 gražutis/BUND
 greiferinis/BUN
+greimas/D
 greipfrutas/D
 greitas/BQN
 greitaveika/D
@@ -2878,6 +2899,8 @@ gretimas/BQN
 griaučiai/D
 grietinė/D
 grietinėlė/D
+griežikas/D
+griežikė/D
 griežtas/BQN
 #griežtumas/D                   # yra griežtas/.*Q
 grikis/D
@@ -3499,6 +3522,7 @@ jogas/D
 jogurtas/D
 jonėninis/BUN
 joninis/BUN
+jonkelis/D
 jordanietė/DL
 jordanietis/DL
 jovaras/D
@@ -3677,6 +3701,7 @@ kanalas/D
 kanalizacija/D
 kanalizacinis/BUN
 kanapė/D
+kanapėlė/D
 kanceliarinis/BUN
 kancerogeninis/BUN
 kancerogeniškas/BN
@@ -3807,6 +3832,8 @@ kasdieninis/BUN
 kasdienis/BUN
 kasdienybė/D
 kasetė/D
+kasikas/D
+kasikė/D
 kasininkė/D
 kasyklinis/BUN
 kaskadininkas/D
@@ -4408,6 +4435,7 @@ kovotojas/D
 krabas/D
 kraiginis/BUN
 krakmolinis/BUN
+kramė/D
 kranas/D
 kranialinis/BUN
 krantas/D
@@ -4460,6 +4488,7 @@ krevetė/D
 kriauklė/D
 kriaušė/D
 kriaušinis/BUN
+kriautė/D
 krikščionė/DL
 krikščionis/DL
 krikščioniškas/BQN
@@ -4540,9 +4569,12 @@ kūjinis/BUN
 kuklus/BQN
 kukurūzas/D
 kukurūzinis/BUN
+kūlikas/D
+kūlikė/D
 kulinaras/D
 kulinarė/D
 kulinarinis/BUN
+kūlynas/D
 kūlis/D
 kulisai/D
 kulisinis/BUN
@@ -4651,7 +4683,9 @@ labanakt
 labas/BQN
 labas/D
 labdara/D
+labdarė/D
 labdaringas/BQN
+labdarys/D
 labialinis/BUN
 labiodentalinis/BUN
 laboratorija/D
@@ -4884,6 +4918,7 @@ ligonis/D
 ligotas/BQN
 likutis/D
 likvidacinis/BUN
+limanas/D
 limfa/D
 limfmazgis/D
 limitas/D
@@ -5051,6 +5086,7 @@ maištas/D
 maištininkas/D
 maištininkė/D
 majonezas/D
+majorė/D
 majotietė/DL
 majotietis/DL
 makaojietė/DL
@@ -5079,6 +5115,8 @@ maldyvietė/DL
 maldyvietis/DL
 malietė/DL
 malietis/DL
+malikas/D
+malikė/D
 malka/D
 malonė/DL
 maloninis/BUN
@@ -5112,12 +5150,14 @@ mansarda/D
 mansardinis/BUN
 manualinis/BUN
 maratonas/D
+marė/D                          # be L: nemarė slėptų klaidą (nematė)
 margarinas/D
 margas/BNQ
 margaspalvis/BUN
 marinistika/D
 marionetinis/BUN
 marios/D
+maris/D                         # be L: nemarė slėptų klaidą (nematė)
 markė/D
 markeris/D
 marketingas/D
@@ -5238,6 +5278,7 @@ medžiaga/D
 medžiaginis/BUN
 medžioklė/D
 medžioklinis/BUN
+medžionė/D
 medžiotojas/D
 megabaitas/D
 megabitas/D
@@ -5580,6 +5621,7 @@ multimedija/D
 multiplatforminis/BUN
 munduras/D
 mūrinis/BUN
+mūris/D
 murmesys/D
 murzinas/BQN
 musė/D
@@ -5611,6 +5653,7 @@ naginis/BUN
 naivuolė/D
 naivuolis/D
 naivus/BQN
+naktigonė/D
 naktinis/BUN
 naktis/KM
 nakvynė/D
@@ -6377,6 +6420,8 @@ paukštinis/BUN
 paukštis/D
 paukštynas/D
 paukštvanagis/D
+pauparis/D
+pautienė/D
 pauzė/D
 pavadis/D
 pavaduotoja/D
@@ -6408,6 +6453,7 @@ paviršinis/BUN
 paviršius/D
 paviršutiniškas/BQN
 pavydas/D
+paviržis/D
 pavyzdėlis/D
 pavyzdingas/BQN
 pavyzdinis/BUN
@@ -6551,6 +6597,9 @@ pėstute
 peštynės/D
 petarda/D
 peties
+petimi
+petin
+petis
 petys/D
 petneša/D
 petnešėlė/D
@@ -6948,6 +6997,7 @@ prašom
 prasčiokiškas/BQN
 prastas/BQN
 pratarmė/D
+pratartis/MI
 pratimas/D
 pratybos/D
 prausykla/D
@@ -7340,6 +7390,7 @@ ragaišis/D
 ragana/D
 ragas/D
 ragelis/D
+ragožius/D
 raibas/BQN
 raida/D
 raidė/D
@@ -7743,6 +7794,7 @@ rūpestingas/BQN
 rūpestis/D
 rupija/D
 rūpyba/D
+rūpintojėlis/D
 ruporinis/BUN
 rusakalbis/BUN
 rusas/DL
@@ -7757,6 +7809,7 @@ rūstus/BQN
 rutuliukas/D
 rutulys/D
 sąauginis/BUN
+sadutė/D
 sakartvelietė/DL
 sakartvelietis/DL
 salvadorietė/DL
@@ -7765,6 +7818,7 @@ samojietė/DL
 samojietis/DL
 sanmarinietė/DL
 sanmarinietis/DL
+saulabrolis/D
 seišelietė/DL
 seišelietis/DL
 senbartelemietė/DL
@@ -7781,12 +7835,18 @@ singapūrietė/DL
 singapūrietis/DL
 sintmartenietė/DL
 sintmartenietis/DL
+soma/D
+somalė/DL
 somalietė/DL
 somalietis/DL
+somalis/DL
+sopė/D
+subatėlė/D
 sudanietė/DL
 sudanietis/DL
 surinamietė/DL
 surinamietis/DL
+suvartukas/D
 svazilandietė/DL                # istorinis: VLKK 2018 pakeitė esvatinietė, bet vartojamas
 svazilandietis/DL               # istorinis: VLKK 2018 pakeitė esvatinietis, bet vartojamas
 šablonas/D
@@ -7942,6 +8002,7 @@ sąskaitėlė/D
 šaškė/D
 sąskrydis/D
 šašlykas/D
+šatrija/D
 sąsparinis/BUN
 sąstingis/D
 satanistinis/BUN
@@ -8532,6 +8593,8 @@ slaugytojas/D
 slavas/DL
 slavė/DL
 slėgis/D
+šlavikas/D
+šlavikė/D
 šleifas/D
 slengas/D
 slėnis/D
@@ -8604,6 +8667,8 @@ snaiperis/D
 snapas/D
 snapelis/D
 snapukas/D
+šnabždūnas/D
+šnabždūnė/D
 šnaresys/D
 snarglys/D
 snaudulys/D
@@ -9065,6 +9130,7 @@ svetimtautė/DL
 svetimtautis/DL
 svetingas/BQN
 sviedinys/D
+šventvakaris/D
 šviesa/D
 švieselė/D
 šviesiaplaukė/D
@@ -9680,6 +9746,8 @@ tuštybė/D
 tuštuma/D
 tuvalietė/DL
 tuvalietis/DL
+tuvė/D                          # be L: netuvi slėptų klaidą (neturi)
+tuvis/D                         # be L: netuvi slėptų klaidą (neturi)
 tūzas/D
 tvaikas/D
 tvankus/BQN
@@ -9724,6 +9792,7 @@ ultimatyvus/BQN
 ultimatumas/D
 ultratriatlonas/D
 ultravioletinis/BUN
+umaras/D
 ūminis/BUN
 #ūmumas/D                       # yra ūmus/.*Q
 ūmus/BQN
@@ -9830,6 +9899,7 @@ užuomazga/D
 užuomina/D
 užuovėja/D
 užvakar
+vabolė/D
 vadas/D
 vadyba/D
 vadybininkas/D
@@ -9850,6 +9920,7 @@ vagonas/D
 vagonėlis/D
 vagonetė/D
 vagoniukas/D
+vaideliotas/D
 vaidyba/D
 vaidmuo/V
 vaiduoklis/D
@@ -9877,6 +9948,7 @@ vaistininkas/D
 vaistininkė/D
 vaistinis/BUN
 vaistukas/D
+vaišnora/D
 vaizdajuostė/D
 vaizdas/D
 vaizdelis/D
@@ -9896,6 +9968,7 @@ vakarykščias/BQN
 vakarykštis/BUN
 vakaronė/D
 vakarop
+vakartis/D
 vakuumas/D
 valanda/D
 valandėlė/D
@@ -9908,6 +9981,8 @@ valdyba/D
 valdyklė/D
 valdytoja/D
 valdytojas/D
+valdonas/D
+valdonė/D
 valdovas/D
 valdovė/D
 valdžia/D
@@ -9925,6 +10000,7 @@ valiuta/D
 valytoja/D
 valytojas/D
 valytuvas/D
+valka/D
 valkata/D
 valstietė/DL
 valstietis/DL
@@ -9952,6 +10028,7 @@ vanilinis/BUN
 vanta/D
 vanuatietė/DL
 vanuatietis/DL
+vara/D
 vardan
 vardas/D
 vardininkas/D
@@ -10012,6 +10089,7 @@ vedinys/D
 vedybinis/BUN
 vedybos/D
 vedlys/D
+vėdrynas/D
 vegetaras/D
 vegetarė/D
 vegetariškas/BNQ
@@ -10050,12 +10128,14 @@ vėlgi
 veliarinis/BUN
 vėliava/D
 vėliavėlė/D
+velykė/D
 velionis/D
 veliumas/D
 veliūrinis/BUN
 velykinis/BUN
 Velykos/D
 vėlyvas/BQN
+vėlyvis/D
 velnias/D
 velniop
 velniškas/BQN
@@ -10077,6 +10157,7 @@ ventiliacija/D
 ventiliatorius/D
 ventilis/D
 veranda/D
+verdenė/D
 verdiktas/D
 vergas/D
 vergė/D
@@ -10173,6 +10254,8 @@ vienkiemis/D
 vienmarškinis/BUN
 vienmintis/DL
 vienodas/BQN
+vientulė/D
+vientulys/D
 vienuoliktokas/D
 vienpartinis/BUN
 #vienpusis/DN			# bdv.
@@ -10276,6 +10359,7 @@ visata/D
 visavertis/BUN
 visavertiškumas/DL
 visažinis/BUN
+vištytis/D
 vizažistas/D                    # vlkk: http://www.vlkk.lt/lit/3625
 vizažistė/D	 
 visceralinis/BUN
@@ -10411,6 +10495,7 @@ zefyras/D
 žemėtvarkininkas/D
 žemėtvarkininkė/D
 žemiškas/BQN
+žemyna/D
 #žemiškumas/DN                  # yra žemiškas/.*Q
 žemyn
 žemynas/D
@@ -10423,6 +10508,7 @@ zenitas/D
 ženšenis/D
 žentas/D
 žiaurus/BQN
+žibinčius/D
 žibintas/D
 žibintuvėlis/D
 žiburėlis/D
@@ -10434,6 +10520,7 @@ zenitas/D
 žiedinis/BUN
 žiema/D
 žieminis/BUN
+žiemys/D
 žiemiškas/BQN
 žievė/D
 žievelė/D
