@@ -514,10 +514,10 @@ blyksi/ENXfkw
 blogina/ENXefkrvw
 blogino/PNXefkrvw
 bloginti/TNXefkrvw
-blokavo/PSXbklnwx
+blokavo/POSXbklnwx
 blokšti/TNXbegjq
-blokuoja/ESXbklnwx
-blokuoti/TSXbklnwx
+blokuoja/ERSXbklnwx
+blokuoti/TRSXbklnwx
 bloškė/PNXbegjq
 bloškia/ENXbegjq
 braižė/SXYOacdefhjknopqrtvx
@@ -4332,6 +4332,9 @@ steigia/ERSXcjov
 #steigiasi/E                    # sngr. steigia/.*R
 steigti/TRSXcjov
 #steigtis/T                     # sngr. steigti/.*R
+stekena/ERSXeq
+stekeno/POSXeq
+stekenti/TRSXeq
 stelbė/PNXe
 stelbia/ENXe
 stelbti/TNXe
