@@ -12666,6 +12666,7 @@ afiliacija/D
 aiškiaregiškas/BQN
 ajatola/D
 ajurveda/D
+akligatvis/D
 akrostichas/D
 aksakalas/D
 aktualizacija/D
@@ -12685,6 +12686,7 @@ antipopiežius/D
 antirusiškas/BN
 antirusiškumas/D
 antropomorfizmas/D
+apgultis/MI
 apydantis/D
 aporija/D
 apostazė/D
@@ -12711,6 +12713,7 @@ avataras/D
 aviakompanija/D
 baigtinumas/DL
 bajorkaimis/D
+balerūnas/D
 bangomūša/D
 basonas/D
 beasmeniškas/BQN
@@ -12903,8 +12906,10 @@ kapitalizacija/D
 kardamonas/D
 kareivija/D
 karma/D
+karvašūdis/D
 katechetika/D
 kategorizacija/D
+kedas/D
 kelnytės/D
 keturiasdešimtmetė/D
 ketveriukė/D
@@ -12912,9 +12917,11 @@ kibucas/D
 kikboksas/D
 kirpčiukai/D
 kiškutis/D
+klausovas/D
 klipas/D
 klounada/D
 koegzistencija/D
+kola/D
 koliažas/D
 kolumbariumas/D
 komivojažierius/D
@@ -12986,6 +12993,7 @@ mersedesas/D
 mesianizmas/D
 mėlynojas/D
 mimezė/D
+ministeris/D
 minkštasuolis/D
 misteris/D
 mistifikacija/D
@@ -12993,6 +13001,7 @@ mišiolas/D
 mitologema/D
 modernas/D
 modusas/D
+moheris/D
 mohikanas/DL
 mokslavyris/D
 monada/D
@@ -13005,6 +13014,7 @@ muštras/D
 nagutis/D
 napoleonmetis/D
 naratyvumas/D
+narkomafija/D
 natūrfilosofas/D                # gamtos filosofas; VLE: natūrfilosofija
 naujagimystė/D
 naujalietuvė/DL
@@ -13070,6 +13080,7 @@ poetizacija/D
 poliariškas/BQN
 poniabudė/D
 pontifikatas/D
+popžvaigždė/D
 postmodernizmas/D
 pramotė/D
 predestinacija/D
@@ -13080,6 +13091,7 @@ presbiterijonė/DL               # BKŽ: presbiterijonas, presbiterijonė; evang
 priebėga/D
 priešpienis/D
 priešstata/D
+prietranka/D
 pritaikomumas/DL
 promenada/D
 proskripcija/D
@@ -13144,6 +13156,7 @@ sinemateka/D
 sinergija/D
 sinkretizmas/D
 skepsis/D
+skystakiaušis/D
 skudurynas/D
 skvošas/D
 slapyvardė/D
@@ -13153,6 +13166,7 @@ spiegsmas/D
 spinozizmas/D                   # B. Spinozos filosofija
 starkis/D
 stogdengystė/D
+subinė/D
 subjektiškumas/DL
 subkategorija/D
 subkultūra/D
@@ -13174,6 +13188,7 @@ sūnystė/D
 šarlatanizmas/D
 šezlongas/D
 šiaučius/D
+šiaudadūšis/D
 šimtgramis/D
 šinjonas/D
 šiukšliadėžė/D
@@ -13207,6 +13222,7 @@ tėvulis/D
 tiesiogiškumas/D
 tipažas/D
 tiubeteika/D
+tolerantas/D
 tonalus/BQN
 tonika/D
 totalizmas/D
