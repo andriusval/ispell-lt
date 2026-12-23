@@ -12664,11 +12664,13 @@ adatėlė/D
 adeptas/D
 adeptė/D
 afiliacija/D
+agora/D
 aiškiaregiškas/BQN
 ajatola/D
 ajurveda/D
 akytė/D
 akligatvis/D
+akropolis/D
 akrostichas/D
 aksakalas/D
 aktualizacija/D
@@ -12687,6 +12689,7 @@ angora/D
 antgamtė/D
 antifona/D
 antiherojus/D
+antikristas/D
 antipopiežius/D
 antirusiškas/BN
 antirusiškumas/D
@@ -12706,6 +12709,7 @@ apsirijėlis/D
 apvalkalėlis/D
 archetipas/D
 architektonika/D
+arlekinas/D
 askezė/D
 asmenybiškas/BQN
 aštuntukas/D
@@ -12730,6 +12734,7 @@ auksadantis/BUN
 aukselis/D
 aula/D
 ausinukė/D
+aušrelė/D
 autokatastrofa/D
 autorefleksija/D
 avatara/D
@@ -12758,6 +12763,7 @@ benefisas/D
 beprotnamis/D
 beržynėlis/D
 beskonybė/D
+besparnis/BUN
 bestseleris/D
 beždžionaitė/D
 beždžioniukas/D
@@ -12769,6 +12775,8 @@ bigamija/D
 bilietukas/D
 biolaukas/D
 bitelė/D
+bitinėlis/D
+bitutė/D
 blizgutė/D
 blynelis/D
 blogiukas/D
@@ -12777,6 +12785,7 @@ bobulė/D
 bobulytė/D
 bokseris/D
 bombelė/D
+bonė/D
 bosiukas/D
 brahmanas/D
 brangvynis/D
@@ -12796,12 +12805,15 @@ burvaltė/D
 butelaitis/D
 butukas/D
 būtenybė/D
+būtovė/D
 caraitė/D
 caraitis/D
 centriškas/BQN
 centriukas/D
 centukas/D
 centurija/D
+cerberis/D
+cezaris/D
 chalatėlis/D
 charizma/D
 cherubinas/D
@@ -12813,10 +12825,12 @@ chronometražas/D
 ciesorius/D
 cistersas/D
 cituojamumas/D
+čiagi
 čiulpinukas/D
 čiuptuvėlis/D
 čiurliukas/D
 čiužinukas/D
+dagilėlis/D
 daktarėlė/D
 daktarėlis/D
 daktariūkštis/D
@@ -12829,6 +12843,7 @@ daugiasluoksniškas/BQN
 davatkėlė/D
 dažasvydis/D
 definitorius/D                  # vienuolijos valdybos (definitoriumo) narys
+dekalogas/D
 deklinacija/D
 dekonstrukcija/D
 dekoras/D
@@ -12841,13 +12856,17 @@ determinacija/D
 dezintegracija/D
 dėdulė/D
 dėmelė/D
+dharma/D
 diaspora/D
 didaktizmas/D
 didkepsnis/D
 diecezija/D
 dienelė/D
+dievažmogis/D
 dievystė/D
 dievoieška/D
+dievulėlis/D
+dievulis/D
 diktofonas/D
 dinastas/D
 dipukas/D
@@ -12859,6 +12878,7 @@ distinkcija/D
 dominantė/D
 draugužė/D
 draugužis/D
+drebulėlė/D
 drieželis/D
 dryželis/D
 druidizmas/D                    # keltų druidų religija; VLE: druidai
@@ -12875,6 +12895,7 @@ dzenbudizmas/D
 dzinguliukas/D
 džintonikas/D
 džiūvėsėlis/D
+egida/D
 eglaitė/D
 eglišakis/D
 egocentrizmas/D
@@ -12887,10 +12908,13 @@ ekskursas/D
 ekspektacija/D
 ekstravertas/D
 ekstravertė/D
+elėjietis/DL
 emanacija/D
 emancipacija/D
+eonas/D
 epatažas/D                      # tyčinis visuomenės šokiravimas
 epigrafas/D
+epika/D
 epistola/D
 esatis/MI
 eschatologija/D
@@ -12915,6 +12939,7 @@ fontanėlis/D
 fordizmas/D                     # VLE: H. Fordo gamybos organizavimo sistema
 forintas/D
 formelė/D
+fortūna/D
 fotogalerija/D
 fotokadras/D
 fotolaboratorija/D
@@ -12938,6 +12963,7 @@ gatvikė/D
 gaubtuvėlis/D
 gegužiukas/D
 geležėlė/D
+genelis/D
 gerklytė/D
 gėlelė/D
 gėlynėlis/D
@@ -12956,6 +12982,8 @@ gyvulėlis/D
 gyvuliukas/D
 glaustinukė/D
 gniužulėlis/D
+gorgona/D
+gorgonė/D
 graužtukas/D
 gražgarstė/D
 grąžtelis/D
@@ -12964,6 +12992,7 @@ griežinėlis/D
 grotuvėlis/D
 grumstelis/D
 grūdelis/D
+gulagas/D
 gulbiukas/D
 gumbelis/D
 gumelė/D
@@ -12984,6 +13013,7 @@ hinajana/D
 hinduizmas/D
 hipnoterapeutė/D
 holas/D
+holokaustas/D
 homofonija/D                    # VLE: daugiabalsės muzikos faktūros tipas
 ikrelis/D
 ilgalaikiškas/BQN
@@ -13042,13 +13072,16 @@ juanis/D
 judumas/DL
 jugendas/D
 juokelis/D
+jūrelė/D
 jūriškas/BQN
+kabala/D
 kabošonas/D
 kadilakas/D
 kaištelis/D
 kaištukas/D
 kajakas/D
 kaktytė/D
+kalašnikovas/D
 kalvelė/D
 kamaraitė/D
 kamarėlė/D
@@ -13076,11 +13109,13 @@ kasytė/D
 kaspinėlis/D
 kastuvėlis/D
 katalogėlis/D
+katarsis/D
 katechetika/D
 kategorizacija/D
 kateriukas/D
 katiliukas/D
 katinėlis/D
+katiuša/D
 katytė/D
 kauburėlis/D
 kedas/D
@@ -13092,6 +13127,7 @@ keturiasdešimtmetė/D
 ketveriukė/D
 kibucas/D
 kikboksas/D
+kirchė/D
 kirmėlaitė/D
 kirminėlis/D
 kirpčiukai/D
@@ -13154,16 +13190,19 @@ kulkšniukas/D
 kultūrnamis/D
 kumštukas/D
 kunigaikštukas/D
+kunigėlis/D
 kuokštelis/D
 kuparas/D
 kupstelis/D
 kuratoriumas/D
+kurhauzas/D
 kūriniškas/BQN
 kvailiukas/D
 kvaišelė/D
 kvaišelis/D
 kvapelis/D
 kvartalėlis/D
+kvislingas/D
 lagaminėlis/D
 lageris/D
 laikinybė/D
@@ -13180,7 +13219,9 @@ laukymėlė/D
 lauželis/D
 lavonėlis/D
 ledukas/D
+leliukas/D
 lenkaitė/D
+lenkaitis/D
 lentynėlė/D
 lentutė/D
 lepūnėlė/D
@@ -13189,6 +13230,7 @@ letenėlė/D
 levitacija/D
 lėktuvėlis/D
 liemenėlis/D
+liepaitė/D
 liepelė/D
 lieptelis/D
 lietuviukas/D
@@ -13217,9 +13259,11 @@ maišiukas/D
 majorienė/D
 maldelė/D
 mamelė/D
+mamulė/D
 mamutė/D
 mandala/D
 mantra/D
+marlinis/BUN
 martelė/D
 marža/D
 masažiukas/D
@@ -13238,16 +13282,19 @@ mažučiukas/D
 mažulėlė/D
 mažulėlis/D
 medija/D
+medutis/D
 megapolis/D
 melodika/D
 melomanas/D
 melomanė/D
+menhyras/D
 menzūrėlė/D
 mergaičiukė/D
 mergužėlė/D
 mersedesas/D
 mesianizmas/D
 meškerėlė/D
+metropolis/D
 mezginėlis/D
 mėlynojas/D
 mėselė/D
@@ -13279,6 +13326,7 @@ monsinjoras/D
 monstrancija/D
 monstras/D
 morgas/D
+moskvičius/D
 moteriškaitė/D
 moteriškutė/D
 motinytė/D
@@ -13288,12 +13336,15 @@ muštras/D
 muziejėlis/D
 mūkelė/D
 mūriukas/D
+nagelis/D
 nagutis/D
+naira/D
 naktelė/D
 napoleonmetis/D
 naratyvumas/D
 narkomafija/D
 našlaitėlė/D
+našlaitėlis/D
 natūrfilosofas/D                # gamtos filosofas; VLE: natūrfilosofija
 naujagimystė/D
 naujalietuvė/DL
@@ -13320,6 +13371,7 @@ nesamybė/D
 nešioklė/D
 netyčiukas/D
 neveikla/D
+nežiniukas/D
 niekelis/D
 niekšelis/D
 noselė/D
@@ -13334,11 +13386,16 @@ nupiepėlis/D
 obelaitė/D
 obuolėlis/D
 obuoliukas/D
+odisėja/D
 odytė/D
+olimpas/D
 opelė/D
 opusas/D
 orientalizmas/D
+orientas/D
+osmanas/DL
 ošesys/D
+ovalinis/BUN
 ožkelė/D
 ožkytė/D
 pabirutis/D
@@ -13348,12 +13405,15 @@ pagalvėlė/D
 pakeičiamumas/DL
 pakilumėlė/D
 pakraštėlis/D
+palestra/D
 palyginamumas/DL
 paltelis/D
 paltukas/D
 pameistrystė/D
 paminklėlis/D
+paminklotvarka/D
 panelytė/D
+panemunys/D
 pankas/D
 pankė/D
 pankrokas/D
@@ -13386,6 +13446,7 @@ paukštelis/D
 paukštytis/D
 paukštužėlis/D
 pavieškelys/D
+peliūkštė/D
 penkiasdešimtinė/D
 penkiasdešimtukas/D
 pentagrama/D
@@ -13435,6 +13496,7 @@ popierėlis/D
 popieriukas/D
 popžvaigždė/D
 portretėlis/D
+postilė/D
 postmodernizmas/D
 poterėlis/D
 prakartėlė/D
@@ -13454,10 +13516,12 @@ priešstata/D
 prietranka/D
 prijuostėlė/D
 pritaikomumas/DL
+prolegomenas/D
 promenada/D
 proskripcija/D
 pseudoreligija/D
 pseudovertybė/D
+psichė/D
 psichodrama/D
 pulas/D
 pumpurėlis/D
@@ -13468,6 +13532,7 @@ puselė/D
 pusiaukelis/D
 pušaitė/D
 pušelė/D
+pūkuotukas/D
 pūlinukas/D
 pūslelė/D
 radiolė/D
@@ -13478,10 +13543,12 @@ rankytė/D
 rapsodas/D
 raščiukas/D
 rašytojėlis/D
+raudonlūpis/BUN
 raumenukas/D
 recesija/D
 redkolegija/D
 referencija/D
+reichas/D
 reinkarnacija/D
 rekognoskuotė/D
 relikvijorius/D
@@ -13495,6 +13562,8 @@ ritelė/D
 ryšelis/D
 ryšulėlis/D
 ryšuliukas/D
+robinzonada/D
+robinzonas/D
 rokerė/D
 rokeris/D
 roletas/D
@@ -13514,6 +13583,7 @@ salsa/D
 samtelis/D
 sapnelis/D
 sarafanas/D
+sargelis/D
 sašimis/D
 satanizmas/D
 sausainiukas/D
@@ -13540,6 +13610,7 @@ sektantizmas/D
 senučiukė/D
 senžodis/D
 septyniukė/D
+serafimas/D
 seras/D
 serijiškumas/D
 sesulė/D
@@ -13587,6 +13658,7 @@ sluoksnelis/D
 smagumėlis/D
 smakrelis/D
 smėliukas/D
+smilgelė/D
 smulkmenėlė/D
 snukelis/D
 socrealizmas/D
@@ -13616,6 +13688,7 @@ stogdengystė/D
 stovelis/D
 strimėlė/D
 strypelis/D
+stulpininkas/D
 subinė/D
 subjektiškumas/DL
 subkategorija/D
@@ -13631,7 +13704,9 @@ sukriošėlis/D
 superlatyvas/D
 superlyga/D
 supermama/D
+supermenas/D
 supermodelis/D
+supertaurė/D
 superžvaigždė/D
 supirktuvė/D
 susietumas/DL
@@ -13648,11 +13723,13 @@ svarelis/D
 šapelis/D
 šarlatanizmas/D
 šašelis/D
+šermukšnėlė/D
 šerniokas/D
 šezlongas/D
 šiaučius/D
 šiaudadūšis/D
 šienelis/D
+šilkelis/D
 šimtgramis/D
 šinjonas/D
 širdutė/D
@@ -13725,6 +13802,7 @@ trupinukas/D
 trupučiukas/D
 tuščiagarbiškas/BQN
 tūžmastis/MI
+tvarkelė/D
 tvyksnis/D
 tvorelė/D
 ufonautas/D
@@ -13734,6 +13812,8 @@ unguriukas/D
 universalija/D
 uodegėlė/D
 uodegytė/D
+uosiukas/D
+upanišados/D
 urbanizacija/D
 urvelis/D
 užbaiga/D
@@ -13759,6 +13839,7 @@ vargšiukas/D
 varnėniukas/D
 vazelė/D
 vazonėlis/D
+vedos/D
 vejelė/D
 velenėlis/D
 vėlyvas/BQN
@@ -13807,6 +13888,7 @@ vermišeliai/D
 verpalas/D
 verkšlentoja/D
 verkšlentojas/D
+vermachtas/D
 verpėja/D
 verpėjas/D
 verpetas/D
@@ -13859,6 +13941,7 @@ vėžinis/BUN
 vėžys/D
 vėžlys/D
 vežtuvai/D
+vėrinėlis/D
 vėžiukas/D
 vėžliukas/D
 vibratorius/D
@@ -14020,6 +14103,7 @@ vilkikė/D
 vilkstinė/D
 vilktakys/D
 vilna/D
+vilnelė/D
 vilnietė/DL
 vilnietis/DL
 vilnonis/BUN
@@ -14165,6 +14249,7 @@ vorienė/D
 voriukas/D
 voveraitė/D
 voverė/D
+voverytė/D
 vožtuvas/D
 vožtuvėlis/D
 vulgarus/BQN
