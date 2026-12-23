@@ -37634,12 +37634,12 @@ mokė/YONX
 mokestingas/BQN
 #mokestingumas/D                # yra mokestingas/.*Q
 #mokėtis/T                      # sngr. mokėti/.*R
-mokina/ENX
+mokina/ERSXr                     # VLKK 4608: šalutinis variantas, geriau mokyti
 mokinė/D
 mokiniškas/BQN
 #mokiniškumas/D                 # yra mokiniškas/.*Q
-mokino/PNX
-mokinti/TNX
+mokino/POSXr                     # VLKK 4608: šalutinis variantas, geriau mokyti
+mokinti/TRSXr                    # VLKK 4608: šalutinis variantas, geriau mokyti
 mokytas/BQN
 mokyti/TRWNX
 #mokytis/T                      # sngr. mokyti/.*R
