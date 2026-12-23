@@ -6401,12 +6401,12 @@ audykla/D
 audmenys/VK
 audrapaukštis/D
 audrašauklis/D
-audrina/ERNX
+audrina/ERSX
 #audrinasi/E                    # sngr. audrina/.*R
 #audringumas/D                  # yra audringas/.*Q
-audrino/PONX
+audrino/POSX
 #audrinosi/P                    # sngr. audrino/.*O
-audrinti/TRNX
+audrinti/TRSX
 #audrintis/T                    # sngr. audrinti/.*R
 audroja/ENX
 audrojo/PNX
@@ -15044,7 +15044,7 @@ gandrinėja/ENX
 gandrinėjo/PNX
 gandrinėti/TNX
 gandriukas/D
-ganė/YONX
+ganė/YOSX
 ganėja/ENX
 ganėjo/PNX
 #ganėsi/Y                       # sngr. ganė/.*O
@@ -15072,12 +15072,12 @@ ganiojo/PNX
 ganioti/TNX
 ganyba/D
 ganyklinis/BUN
-ganyti/TRWNX
+ganyti/TRWSX
 #ganytis/T                      # sngr. ganyti/.*R
 gankso/ENX
 ganksojo/PNX
 ganksoti/TNX
-gano/ERNX
+gano/ERSX
 #ganosi/E                       # sngr. gano/.*R
 ganovas/D
 ganovė/D
@@ -16337,13 +16337,13 @@ glaudo/ERNX
 glaudžia/ERSX
 #glaudžiasi/E                   # sngr. glaudžia/.*R
 glaustašakis/BUN
-glaustė/YONX
+glaustė/YOSX
 #glaustėsi/Y                    # sngr. glaustė/.*O
 glausti/TRSX
 #glaustis/T                     # sngr. glausti/.*R
-glaustyti/TRWNX
+glaustyti/TRWSX
 #glaustytis/T                   # sngr. glaustyti/.*R
-glausto/ERNX
+glausto/ERSX
 #glaustosi/E                    # sngr. glausto/.*R
 #glaustumas/D                   # yra glaustas/.*Q
 glazūra/D
@@ -17183,11 +17183,11 @@ gręžinėja/ENX
 gręžinėjo/PNX
 gręžinėti/TNX
 gręžinys/D
-gręžioja/ERNX
+gręžioja/ERSX
 #gręžiojasi/E                   # sngr. gręžioja/.*R
-gręžiojo/PONX
+gręžiojo/POSX
 #gręžiojosi/P                   # sngr. gręžiojo/.*O
-gręžioti/TRNX
+gręžioti/TRSX
 #gręžiotis/T                    # sngr. gręžioti/.*R
 gręžlas/D
 gręžmė/D
@@ -26902,11 +26902,11 @@ jaučia/ERNXd
 #jaučiasi/E                     # sngr. jaučia/.*R
 jaudas/D
 jaudiklis/D
-jaudina/ERNX
+jaudina/ERSX
 #jaudinasi/E                    # sngr. jaudina/.*R
-jaudino/PONX
+jaudino/POSX
 #jaudinosi/P                    # sngr. jaudino/.*O
-jaudinti/TRNX
+jaudinti/TRSX
 #jaudintis/T                    # sngr. jaudinti/.*R
 jaudrina/ENX
 jaudrino/PNX
@@ -31058,11 +31058,11 @@ knaibo/ENX
 knaisė/YONX
 knaisė/YOSXabedfihkjmlonqprutwvx
 #knaisėsi/Y                     # sngr. knaisė/.*O
-knaisioja/ERNX
+knaisioja/ERSX
 #knaisiojasi/E                  # sngr. knaisioja/.*R
-knaisiojo/PONX
+knaisiojo/POSX
 #knaisiojosi/P                  # sngr. knaisiojo/.*O
-knaisioti/TRNX
+knaisioti/TRSX
 #knaisiotis/T                   # sngr. knaisioti/.*R
 knaisyti/TRWNX
 knaisyti/TRWSXabedfihkjmlonqprutwvx
@@ -32138,7 +32138,7 @@ kraulis/D
 krauna/ERNX
 #kraunasi/E                     # sngr. krauna/.*R
 #kraupumas/D                    # yra kraupus/.*Q
-kraustė/YONX
+kraustė/YOSX
 #kraustėsi/Y                    # sngr. kraustė/.*O
 kraustinėja/ERNX
 #kraustinėjasi/E                # sngr. kraustinėja/.*R
@@ -32146,11 +32146,11 @@ kraustinėjo/PONX
 #kraustinėjosi/P                # sngr. kraustinėjo/.*O
 kraustinėti/TRNX
 #kraustinėtis/T                 # sngr. kraustinėti/.*R
-kraustyti/TRWNX
+kraustyti/TRWSX
 #kraustytis/T                   # sngr. kraustyti/.*R
 kraustytoja/D
 kraustytojas/D
-krausto/ERNX
+krausto/ERSX
 #kraustosi/E                    # sngr. krausto/.*R
 krauti/TRNX
 #krautis/T                      # sngr. krauti/.*R
@@ -62201,7 +62201,7 @@ ramsčiuoja/ERSX
 #ramsčiuojasi/E                 # sngr. ramsčiuoja/.*R
 ramsčiuoti/TRSX
 #ramsčiuotis/T                  # sngr. ramsčiuoti/.*R
-ramstė/YONX
+ramstė/YOSX
 #ramstėsi/Y                     # sngr. ramstė/.*O
 ramstinėja/ERSX
 #ramstinėjasi/E                 # sngr. ramstinėja/.*R
@@ -62211,9 +62211,9 @@ ramstinėti/TRSX
 #ramstinėtis/T                  # sngr. ramstinėti/.*R
 ramstinis/BUN
 ramstis/D
-ramstyti/TRWNX
+ramstyti/TRWSX
 #ramstytis/T                    # sngr. ramstyti/.*R
-ramsto/ERNX
+ramsto/ERSX
 #ramstosi/E                     # sngr. ramsto/.*R
 ramstukas/D
 ramtis/D
@@ -66834,12 +66834,12 @@ skruzdėliauti/TNX
 skruzdėliavo/PNX
 skruzdėtas/BQN
 skruzdynas/D
-skubina/ERNXq
+skubina/ERSXq
 skubinas/BQN
 #skubinasi/E                    # sngr. skubina/.*R
-skubino/PONXq
+skubino/POSXq
 #skubinosi/P                    # sngr. skubino/.*O
-skubinti/TRNXq
+skubinti/TRSXq
 #skubintis/T                    # sngr. skubinti/.*R
 skubo/PNX
 skubom
@@ -77397,13 +77397,13 @@ svaičiojo/PNX
 svaičioti/TNX
 svaičiotoja/D
 svaičiotojas/D
-svaidė/YONXa
+svaidė/YOSXa
 #svaidėsi/Y                     # sngr. svaidė/.*O
 svaidyklė/D
-svaidyti/TRWNXa
+svaidyti/TRWSXa
 #svaidytis/T                    # sngr. svaidyti/.*R
 svaidytuvas/D
-svaido/ERNXa
+svaido/ERSXa
 #svaidosi/E                     # sngr. svaido/.*R
 svaigesys/D
 svaigina/ERSXam
@@ -80905,11 +80905,11 @@ tašytinis/BUN
 tašytoja/D
 tašytojas/D
 taškavo/PNX
-taškė/YONX
+taškė/YOSX
 #taškėsi/Y                      # sngr. taškė/.*O
-taškyti/TRWNX
+taškyti/TRWSX
 #taškytis/T                     # sngr. taškyti/.*R
-taško/ERNX
+taško/ERSX
 #taškosi/E                      # sngr. taško/.*R
 tašku
 taškuoja/ENX
@@ -83367,11 +83367,11 @@ tvanktis/D
 tvankuma/D
 #tvankumas/D                    # yra tvankus/.*Q
 tvanus/BQN
-tvardė/YONX
+tvardė/YOSX
 #tvardėsi/Y                     # sngr. tvardė/.*O
-tvardyti/TRWNX
+tvardyti/TRWSX
 #tvardytis/T                    # sngr. tvardyti/.*R
-tvardo/ERNX
+tvardo/ERSX
 #tvardosi/E                     # sngr. tvardo/.*R
 tvarkaraštinis/BUN
 tvarkdarė/D
