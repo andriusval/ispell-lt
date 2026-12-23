@@ -984,17 +984,17 @@ def load_vlkk(path):
     out = {}
     if path.endswith(".parquet"):
         import pyarrow.parquet as pq
-        t = pq.read_table(path, columns=["forma_maz", "statusas", "teiktina", "saltinis", "zodziu"]).to_pylist()
+        t = pq.read_table(path, columns=["forma_maz", "statusas", "teiktina", "saltinis", "zodziu", "kategorija"]).to_pylist()
         for r in t:
             if r["zodziu"] == 1 and r["forma_maz"]:
-                out.setdefault(r["forma_maz"], (r["statusas"] or "", r["teiktina"] or "", r["saltinis"] or ""))
+                out.setdefault(r["forma_maz"], (r["statusas"] or "", r["teiktina"] or "", r["saltinis"] or "", r["kategorija"] or ""))
         return out
     op = gzip.open if path.endswith(".gz") else open
     with op(path, "rt", encoding="utf-8") as f:
         rd = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
         for r in rd:
             if r.get("zodziu") == "1" and r.get("forma_maz"):
-                out.setdefault(r["forma_maz"], (r.get("statusas", ""), r.get("teiktina", ""), r.get("saltinis", "")))
+                out.setdefault(r["forma_maz"], (r.get("statusas", ""), r.get("teiktina", ""), r.get("saltinis", ""), r.get("kategorija", "")))
     return out
 
 
@@ -1806,6 +1806,9 @@ def vlkk_text(d):
     v = d.get("vlkk")
     if not v:
         return ""
+    if v[2] == "vlkk-konsultacijos":
+        tipas = {"rasyba": "rašyba", "sandara": "daryba", "sujungta": "rašoma atskirai", "svetimybe": "svetimybė"}.get(v[0], v[0])
+        return f"VLKK {v[3]} ({tipas})" + (f", teiktina *{v[1]}* (galima REP)" if v[1] else "")
     kind = {"sandara": "didžioji klaida (daryba)", "svetimybe": "didžioji klaida (svetimybė)", "vertinys": "didžioji klaida (vertinys)"}.get(v[0], v[0])
     return f"VLKK: {kind}" + (f", teiktina *{v[1]}* (galima REP)" if v[1] else "")
 
@@ -1841,7 +1844,10 @@ VLKK_SVET = {"a": "11259-neteiktinos-svetimybes-aa", "ą": "11259-neteiktinos-sv
 
 def vlkk_url(word, v):
     # Svetimybių sąrašas suskirstytas pagal pirmą raidę, o klaidų sąrašo vertiniai turi savo puslapį, todėl nuoroda veda į tikslų puslapį.
-    if len(v) > 2 and v[2] == "vlkk-svetimybes":
+    if v[2] == "vlkk-konsultacijos":
+        # Trumpas adresas /konsultacijos/N be pavadinimo grąžina 404, todėl nuoroda veda per svetainės komponentą.
+        return "https://vlkk.lt/index.php?option=com_consultation_bank&view=consultation&id=" + v[3].rpartition(" ")[2]
+    if v[2] == "vlkk-svetimybes":
         return "https://vlkk.lt/konsultacijos/" + VLKK_SVET.get(word[:1].lower(), "11290-neteiktinos-svetimybes-vv-zz-zz")
     if v[0] == "vertinys":
         return "https://vlkk.lt/aktualiausios-temos/didziosios-klaidos/zodyno/neteiktini-vertiniai"
