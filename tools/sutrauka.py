@@ -89,6 +89,18 @@ prefixes = (
     ("x", "užsi"),
     )
 
+# Priešdėlių a ir b forma lietuviu.aff priklauso nuo pirmos šaknies raidės (apibėgo, bet apėjo; atidavė, bet atėjo).
+prefix_roots = {"ap": ("pb", False), "api": ("pb", True),
+                "at": ("dt", False), "ati": ("dt", True)}
+
+
+def _fits(pref, root):
+    # Kitaip apiforminti virstų forminti/a, o ši žyma duoda apforminti.
+    if pref not in prefix_roots:
+        return True
+    letters, needed = prefix_roots[pref]
+    return (root[:1] in tuple(letters)) == needed
+
 
 
 # Py3 žodis yra unikodo eilutė; baitų kiekis skaičiuojamas išvesties koduote.
@@ -257,7 +269,7 @@ def sutrauka(lines, outfile=sys.stdout, myspell=True):
         # Kiekvienam žodyno žodžiui derinami/tikrinami visi priešdėliai.
         for pflag, pref in prefixes:
 
-            if word.startswith(pref):
+            if word.startswith(pref) and _fits(pref, word[len(pref):]):
                 # Jei pref sangrąžinis priešdėlis, tai žodis atmetus paprastąjį
                 # (nesangrąžinį) priešdėlį, pvz.: iš{si}|urbia -> siurbia.
                 # Kai toks žodis yra žodyne, tai situacija netriviali, nes
