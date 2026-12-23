@@ -1,0 +1,34 @@
+name: Įrankio ar surinkimo klaida
+description: Neveikia make, tools/ skriptas arba workflow.
+title: "Įrankis: "
+body:
+  - type: markdown
+    attributes:
+      value: Prieš rašydami paieškokite tarp atvirų ir uždarytų klausimų. Jei toks klausimas jau yra, papildykite jį. Nepridėkite tekstų, kurių licencija neleidžia jų skelbti.
+  - type: checkboxes
+    id: paieska
+    attributes:
+      label: Paieška
+      options:
+        - label: Ieškojau tarp atvirų ir uždarytų klausimų, tokio paties neradau.
+          required: true
+  - type: input
+    id: komanda
+    attributes:
+      label: Komanda
+      placeholder: make dists
+    validations:
+      required: true
+  - type: textarea
+    id: rezultatas
+    attributes:
+      label: Rezultatas
+      description: Klaidos tekstas ir tai, ko tikėjotės.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: aplinka
+    attributes:
+      label: Aplinka
+      placeholder: Ubuntu 24.04, Python 3.12, commit'as abc1234
