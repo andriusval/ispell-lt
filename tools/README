@@ -21,6 +21,10 @@ ci/     kataloge yra GitHub Actions patikra (.github/workflows/tikrinimas.yml):
                         (.github/workflows/ataskaitos-komentaras.yml), nes
                         PR iš fork'o neturi teisės rašyti komentarų;
 
+        * duomenys.sh   atsiunčia ataskaitos duomenis: prisegtas versijas ir jų
+                        SHA-256 sumas. CI juos laiko podėlyje; atnaujinant
+                        duomenis keičiamas tik šis failas;
+
         * teisingi.txt  žodžiai, kuriuos žodynas turi priimti;
 
         * klaidingi.txt dažnos klaidos, kurias žodynas turi atmesti.
