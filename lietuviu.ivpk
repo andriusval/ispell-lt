@@ -37558,13 +37558,13 @@ mykavo/PNX
 mykčioja/ENX
 mykčiojo/PNX
 mykčioti/TNX
-mykė/PNXf
-mykia/ENXf
+mykė/PNX
+mykia/ENX
 mykt
 myktelėja/ENX
 myktelėjo/PNX
 myktelėti/TNX
-mykti/TNXf
+mykti/TNX
 mylavo/POSX
 #mylavosi/P                     # sngr. mylavo/.*O
 #mylėjosi/P                     # sngr. mylėjo/.*O
@@ -66442,7 +66442,7 @@ skilčialapis/D
 skilčiavo/PNX
 skilčiuoja/ENX
 skilčiuoti/TNX
-skilia/ENXd
+skilia/ENX
 skilinėja/ENX
 skilinėjo/PNX
 skilinėti/TNX

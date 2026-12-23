@@ -4139,8 +4139,8 @@ skiemenuoja/ENXk
 skiemenuoti/TNXk
 skiemuo/V
 skiesti/TNXbhijknquv
-skilo/PNXbcehikd
-skilti/TNXbcehikd
+skilo/PNXbcehik
+skilti/TNXbcehik
 skiria/ERSXbdfhjnprtuvNe
 #skiriasi/E                     # sngr. skiria/.*R
 skirstė/SXYOdefhjkprtuw
@@ -4151,7 +4151,7 @@ skirsto/ERSXdefhjkprtuw
 #skirstosi/E                    # sngr. skirsto/.*R
 skirti/TRSXbdfhjnprtuvNe
 #skirtis/T                      # sngr. skirti/.*R
-skyla/ENXbcehikd
+skyla/ENXbcehik
 skyrė/NPRSXbcdfhjnprtuve
 #skyrėsi/P                      # sngr. skyrė/.*R
 sklaidė/SXYOdfhipru
@@ -4943,15 +4943,15 @@ telpa/ENXcik
 tematizavo/PNX
 tematizuoja/ENX
 tematizuoti/TNX
-temo/PNXajklf
+temo/PNXajkl
 tempė/PRSXabcdefghijklmnopqrstvwx
 #tempėsi/P                      # sngr. tempė/.*R
 tempia/ERSXabcdefghijklmnopqrstvwx
 #tempiasi/E                     # sngr. tempia/.*R
 tempti/TRSXabcdefghijklmnopqrstvwx
 #temptis/T                      # sngr. tempti/.*R
-temsta/ENXajklf
-temti/TNXajklf
+temsta/ENXajkl
+temti/TNXajkl
 tenka/ENXabfhjklp
 tenkina/ERSXfr
 #tenkinasi/E                    # sngr. tenkina/.*R
