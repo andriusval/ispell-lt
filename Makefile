@@ -13,7 +13,8 @@ DICTS := lietuviu.zodziai \
          lietuviu.ivpk \
          lietuviu.ivairus \
          lietuviu.teise \
-         lietuviu.mokslas
+         lietuviu.mokslas \
+         lietuviu.medicina
 
 PYTHON ?= python3
 
