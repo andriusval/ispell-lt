@@ -14,12 +14,13 @@ diversifikavo/PN
 dūdonietė/D
 dujinė/D
 duombazė/D
+dura                            # nekaitomas: duros, duras slėptų klaidas (durys, duris)
 dūšia/D
 dvidešimtkapeikis/D
 failiukas/D
 fotopinis/BUN
-galeganė/DN
-galeganas/DN
+galeganė/DL
+galeganas/DL
 galeganiškas/BQN
 garantė/D                       # tik vyr. g.?
 gaspadorinė/D
@@ -30,7 +31,7 @@ guarana/D
 implementacija/D
 inicializacija/D
 junjoratas/D
-kaifas/DN
+kaifas/DL
 kapšis/D
 karčema/D
 #komdanda/D
@@ -42,8 +43,8 @@ kryžietis/D
 kūdas/BQN
 kvadračiukas/D
 kvartalynė/D
-legalas/DN
-legalė/DN
+legalas/DL
+legalė/DL
 lokalė/D
 maudymukas/D
 mikšeris/D
@@ -64,7 +65,7 @@ reivas/D
 rekursyvus/B
 repozitorija/D
 riedmuo/V                       # lkž nepažįsta, tekstyne tik 2...
-rokiškėnė/DN
+rokiškėnė/DL
 sarija/D                        # upės pavadinimas?
 seniokiškas/BQN
 šeštakursis/D
@@ -156,13 +157,13 @@ cackino/POSX
 Cc
 CD
 cedila/D
+cerata/D                        # vlkk: teikiama klijuotė, https://vlkk.lt/konsultacijos/5246
 cha
 charset
 charsetas/D                     # XXX
 ciceras/D
 Cyrix
 CJK
-cm
 CMY
 CMYK
 CMM
@@ -176,8 +177,6 @@ CPU
 CSS
 CUPS
 CVS
-d
-daryklė/D
 daugiaabonentis/BUN
 daugiaadresis/BUN
 daugiabaitis/BUN
@@ -205,7 +204,6 @@ DeskJet
 DHCP
 DHTML
 direktorija/D
-distra/D                        # XXX
 distribucija/D
 distributyvas/D
 DLKŽ
@@ -232,7 +230,6 @@ egzas/D
 EIDE
 ekstra
 ekstranetas/D
-el
 Elta/D
 Emacs
 email
@@ -259,7 +256,6 @@ Free                            # XXX
 frikcija/D
 Fryškė/D                        # XXX
 ftp
-g
 gaidinti/TNXfr
 gaidina/ENXfr
 gaidino/PNXfr
@@ -336,7 +332,6 @@ išranka/D
 išvedinys/D
 IT
 įvedinys/D
-y
 Yahoo
 JAR
 Java
@@ -395,12 +390,10 @@ LKŽ
 loginas/D                       # XXX
 Logitech
 logo
-logotipas/D
 LRV
 Lt
 LTSR
 lustinis/BUN
-m
 Macintosh
 MacOS
 mailer
@@ -415,7 +408,10 @@ malačius/D
 Mandrake
 MandrakeSoft
 marketinginis/BUN                # http://www.vlkk.lt/lit/5676
+menedžerė/D                     # vlkk: https://vlkk.lt/konsultacijos/1757 (teikiama vadybininkė)
+menedžeris/D                    # vlkk: https://vlkk.lt/konsultacijos/1757 (teikiama vadybininkas)
 MathML
+menedžmentas/D                  # vlkk: teikiama vadyba
 MB
 MDMA
 mėn
@@ -431,7 +427,6 @@ Microsoft
 MIDI
 mielasai
 MIF
-mikroprocesorius/D
 MIME
 min
 mineralizuoti/TRN
@@ -531,12 +526,11 @@ poliarumas/D
 POP
 portas/D
 posąlygis/D
-PostreSQL
+PostgreSQL
 PostScript
 postskriptas/D
 PowerPoint
 PPP
-pr
 pribambasas/D
 priešsąlygis/D
 prioritetizuoti/TN
@@ -555,7 +549,6 @@ Public
 puslapinis/BUN
 pustoninis/BUN
 PVM
-pvz
 Qmail
 RAID
 RAM
@@ -574,9 +567,7 @@ RPM
 RTF
 runlevelis/D
 RŽM
-š
 saistyklė/D
-saitas/D
 saitvietė/D
 sąlaja/D
 sąlajinis/BUN
@@ -622,6 +613,7 @@ Soundblaster
 Source
 spamas/D
 SPICE
+špindelis/D                     # vlkk: teikiama suklys, https://vlkk.lt/konsultacijos/6335
 šposas/D
 SQL
 ssh
@@ -650,9 +642,7 @@ susiregistravo/PNX
 SVGA
 swap
 šveisti/TSX
-šveičia/ESX
 šveitė/PSX
-t
 Tab
 Tahoma
 taisinys/D
@@ -678,7 +668,6 @@ trečiaatskyrininkė/D
 triggers                        # XXX
 troff
 Tue
-tūkst
 TV
 tvarkytuvė/D
 UAB
@@ -717,7 +706,6 @@ vizualizavimas/D
 vynioti/Tr
 vynioja/Er
 vyniojo/Pr
-vyr
 VRK
 VU
 web
@@ -761,9 +749,9 @@ archyvuoti/R
 autorizavo/O
 autorizuoja/R
 autorizuoti/R
-avėti/R
-avėjo/O
-avi/O
+avėti/TRNX
+avėjo/PONX
+avi/EONX
 budi/O
 budėjo/O
 budėti/R
@@ -813,9 +801,9 @@ joti/R
 keliauja/R
 keliauti/R
 keliavo/O
-klajoja/R
-klajojo/O
-klajoti/R
+klajoja/ERNX
+klajojo/PONX
+klajoti/TRNX
 kopti/R
 kopė/R
 kopia/R
@@ -825,12 +813,12 @@ kruta/R
 kvėpavo/O
 kvėpuoja/R
 kvėpuoti/R
-lipa/R
-lipo/O
-lipti/R
-miega/R
-miegojo/O
-miegoti/R
+lipa/ERNX
+lipo/PONX
+lipti/TRNX
+miega/ERNX
+miegojo/PONX
+miegoti/TRNX
 pažįsta/R
 pažino/O
 pažinti/R
@@ -842,9 +830,9 @@ plešia/ERSXabcdehijklmnopqtuvwx
 pozuoja/R
 pozavo/O
 pozuoti/R
-ragauti/R
-ragavo/O
-ragauja/R
+ragauti/TRNX
+ragavo/PONX
+ragauja/ERNX
 rikuoja/R
 sąmonėjo/O
 sąmonėja/R
@@ -870,15 +858,15 @@ tabuliuoti/R
 testuoja/R
 testuoti/R
 testavo/O
-tupi/O
-tupėjo/O
-tupėti/R
-vartoti/R
-vartoja/R
-vartojo/O
-važiavo/O
-važiuoja/R
-važiuoti/R
+tupi/EONX
+tupėjo/PONX
+tupėti/TRNX
+vartoti/TRNX
+vartoja/ERNX
+vartojo/PONX
+važiavo/PONX
+važiuoja/ERNX
+važiuoti/TRNX
 žaisti/R
 žaidžia/R
 žaidė/R
@@ -908,9 +896,9 @@ dempinguoti/TNX
 driblinguoti/TNXfikq
 driblinguoja/ENXfikq
 driblingavo/PNXfikq
-galvoja/R
-galvojo/O
-galvoti/R
+galvoja/ERNX
+galvojo/PONX
+galvoti/TRNX
 generavo/O
 generuoja/R
 generuoti/R
@@ -940,12 +928,13 @@ prodiusavo/PNXfjkv
 putojo/O
 putoti/R
 putoja/R
-sėdėti/R
-sėdėjo/O
-sėdi/O
+sėdėti/TRNX
+sėdėjo/PONX
+sėdi/EONX
 sponsoriauja/ENXfv              # http://www.vlkk.lt/lit/3130
 sponsoriauti/TNXfv
 sponsoriavo/PNXfv
 tranzavo/POSXabdefgkvw
 tranzuoja/ERSXabdefgkvw
 tranzuoti/TRSXabdefgkvw
+trusikai/D                      # svetimybė (LKŽ), geriau glaudės
