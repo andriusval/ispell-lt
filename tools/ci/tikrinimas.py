@@ -239,6 +239,32 @@ def problems(name, raw, flags, rules=None):
     return out
 
 
+# Giminių galūnės: vyriškos formos pabaiga ir jos moteriškoji pora.
+GIMINES = (("tojas", "toja"), ("ėjas", "ėja"), ("as", "ė"), ("is", "ė"), ("ys", "ė"))
+
+
+def pair_problems(texts):
+    # Giminių pora yra viena šeima, todėl žymą L (ne- formos) turi arba abi giminės, arba nė viena.
+    entries = collections.defaultdict(list)
+    for name, text in texts:
+        for i, line in enumerate(text.split("\n"), 1):
+            e, _, comment = line.partition("#")
+            w, _, fl = e.strip().partition("/")
+            if w and w == w.lower() and set(fl) in ({"D"}, {"D", "L"}):
+                entries[w].append((f"{name}:{i}", "L" in fl, "be L" in comment))
+    out = []
+    for w, rows in entries.items():
+        for end, fem_end in GIMINES:
+            if w.endswith(end):
+                fem = w[:-len(end)] + fem_end
+                both = rows + entries.get(fem, [])
+                # Komentaras „be L“ žymi sąmoningą išimtį, pvz., kai ne- formos slėptų dažnas klaidas.
+                if fem in entries and len({x[1] for x in both}) > 1 and not any(x[2] for x in both):
+                    out.append((("", "pora", w), f"{both[-1][0]}: giminių poros žyma L nesutampa: {w} ir {fem}"))
+                break
+    return out
+
+
 HCACHE = {"dir": None, "dics": set(), "mem": {}, "lock": threading.Lock()}
 # Viena Hunspell dalis turi būti pakankamai didelė, kad žodyno įkėlimas (0,1 s) būtų nereikšmingas.
 HUNSPELL_CHUNK = 20000
@@ -324,12 +350,14 @@ def cmd_files(a):
     now = []
     for d in DICTS:
         now += problems(d, read_file(os.path.join(ROOT, d), "rb"), flags, rules)
+    now += pair_problems([(d, decode(read_file(os.path.join(ROOT, d), "rb"))) for d in DICTS])
     old, brules = set(), None
     base = resolve_base(a.base)
     if base:
         baff = git_show(base, "lietuviu.aff") or ""
         bflags = aff_flags(baff)
         brules = aff_rules(baff, git_show(base, "etc/myspell/myspell.aff") or conf) if baff else None
+        old |= {k for k, _ in pair_problems([(d, git_show(base, d) or "") for d in DICTS])}
         for d in DICTS:
             # Bazės failą duodame baitais, kad ir ten būtų užfiksuota koduotės problema, jei ji jau buvo.
             p = subprocess.run(["git", "show", f"{base}:{d}"], capture_output=True, check=False, cwd=ROOT)
@@ -337,7 +365,8 @@ def cmd_files(a):
                 old |= {k for k, _ in problems(d, p.stdout, bflags, brules)}
                 old |= {k for k, _ in problems(d, decode(p.stdout), bflags, brules)}
     # Be bazės dublikatai tik įspėjimai; be bazės taisyklių nežinome, kurie netinkami įrašai jau buvo, todėl ir jie tik įspėjimai.
-    soft = set() if base else {"dublikatas"}
+    # Homografai (indas ir indė) nėra pora, todėl nesutampanti L yra tik įspėjimas.
+    soft = {"pora"} if base else {"pora", "dublikatas"}
     if not base or brules is None:
         soft.add("netinka")
     fresh = [(k, m) for k, m in now if not base or k not in old]
