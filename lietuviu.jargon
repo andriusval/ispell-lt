@@ -917,9 +917,15 @@ investuoti/R
 liepsnoja/R
 liepsnojo/O
 liepsnoti/R
+markiravo/PNXk                   # VLKK 5229: neteiktina, žymėti, ženklinti
+markiruoja/ENXk                  # VLKK 5229: neteiktina, žymėti, ženklinti
+markiruoti/TNXk                  # VLKK 5229: neteiktina, žymėti, ženklinti
 parametrizavo/PNX
 parametrizuoja/ENX
 parametrizuoti/TNX
+parkavo/POSXchjklorv             # VLKK 2098: šalutinis variantas, geriau statyti
+parkuoja/ERSXchjklorv            # VLKK 2098: šalutinis variantas, geriau statyti
+parkuoti/TRSXchjklorv            # VLKK 2098: šalutinis variantas, geriau statyti
 posteriori
 priori
 prodiusuoti/TNXfjkv
