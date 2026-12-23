@@ -887,6 +887,9 @@ animuoti/TNX
 bauduoti/TRSXadfkprvw
 bauduoja/ERSXadfkprvw
 baudavo/POSXadfkprvw
+blūdinėja/ENX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
+blūdinėjo/PNX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
+blūdinėti/TNX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
 dekomponavo/PNXfr
 dekomponuoja/ENXfr
 dekomponuoti/TNXfr
@@ -914,6 +917,9 @@ interpretuoti/R
 investavo/O
 investuoja/R
 investuoti/R
+kaifavo/PNXfl                    # žargonas
+kaifuoja/ENXfl                   # žargonas
+kaifuoti/TNXfl                   # žargonas
 liepsnoja/R
 liepsnojo/O
 liepsnoti/R
@@ -926,11 +932,17 @@ parametrizuoti/TNX
 parkavo/POSXchjklorv             # VLKK 2098: šalutinis variantas, geriau statyti
 parkuoja/ERSXchjklorv            # VLKK 2098: šalutinis variantas, geriau statyti
 parkuoti/TRSXchjklorv            # VLKK 2098: šalutinis variantas, geriau statyti
+pijokauja/ENX                    # VLKK 5549: senoji svetimybė, girtauti
+pijokauti/TNX                    # VLKK 5549: senoji svetimybė, girtauti
+pijokavo/PNX                     # VLKK 5549: senoji svetimybė, girtauti
 posteriori
 priori
 prodiusuoti/TNXfjkv
 prodiusuoja/ENXfjkv
 prodiusavo/PNXfjkv
+psichavo/PNXk                    # žargonas: siusti, nervintis
+psichuoja/ENXk                   # žargonas: siusti, nervintis
+psichuoti/TNXk                   # žargonas: siusti, nervintis
 putojo/O
 putoti/R
 putoja/R
@@ -943,4 +955,7 @@ sponsoriavo/PNXfv
 tranzavo/POSXabdefgkvw
 tranzuoja/ERSXabdefgkvw
 tranzuoti/TRSXabdefgkvw
+triūbija/ENXdfl                  # svetimybė, trimituoti
+triūbijo/PNXdfl                  # svetimybė, trimituoti
+triūbyti/TWNXdfl                 # svetimybė, trimituoti
 trusikai/D                      # svetimybė (LKŽ), geriau glaudės
