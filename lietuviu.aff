@@ -3921,6 +3921,7 @@ suffixes
         M T             >       -T,ČIAI
         M T             >       Į
         M T             >       IMI
+        M T             >       -T,ČIA          # dvidešimt > dvidešimčia
         M T             >       YJE
         #M T            >       IE              # šauksm.
 
@@ -4287,6 +4288,7 @@ suffixes
         [^ČŽ] I A       >       -A,""           # traukia > trauki
         Č I A           >       -ČIA,TI         # kenčia > kenti
         D Ž I A         >       -ŽIA,I          # beldžia > beldi
+        [^D] Ž I A      >       -A,""           # laužia > lauži
 
         # Dgsk. I asm.
         A               >       ME              # moka > mokame
