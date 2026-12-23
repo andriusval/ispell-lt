@@ -30,7 +30,13 @@ antropoidas/D
 apšvieta/D
 arabistika/D
 arkliamėšlis/D
+armavo/PNXek
+armuoja/ENXek
+armuoti/TNXek
 aromatizatorius/D
+aromatizavo/PNX
+aromatizuoja/ENX
+aromatizuoti/TNX
 atitvara/D
 atlėpausis/D
 atsekamumas/D
@@ -68,6 +74,9 @@ buivolė/D
 butilas/D
 chloraminas/D
 chlorkalkės/D
+chronometravo/PNX
+chronometruoja/ENX
+chronometruoti/TNX
 cidonija/D
 ciferblatas/D
 ciklograma/D
@@ -88,6 +97,9 @@ egiptologija/D
 ekosistema/D
 ekstrapoliacija/D
 ekstrapoliavimas/D
+elektrizavo/PNX
+elektrizuoja/ENX
+elektrizuoti/TNX
 elektrochemija/D
 elektroforezė/D
 elektrokaras/D
@@ -100,6 +112,7 @@ esteris/D
 etanolis/D
 etilas/D
 etnogenezė/D
+etnomuzikavimas/D
 etnonimas/D
 etnosas/D
 eukariotas/D
@@ -136,6 +149,9 @@ glikolis/D
 gliseris/D
 gliucitolis/D                    # VLKK terminų bankas: chemija
 gliukonatas/D
+gravitavo/PNXe
+gravituoja/ENXe
+gravituoti/TNXe
 grindlentė/D
 gruzdintuvė/D
 hidrochloridas/D
@@ -151,8 +167,20 @@ humifikacija/D
 ikonografija/D
 induktorius/D
 ingredientas/D
+inkubavo/POSXd
+inkubuoja/ERSXd
+inkubuoti/TRSXd
 insoliacija/D
 interferencija/D
+interiorizavo/PNX
+interiorizuoja/ENX
+interiorizuoti/TNX
+introdukavo/PNX
+introdukuoja/ENX
+introdukuoti/TNX
+iradijavo/PNX
+iradijuoja/ENX
+iradijuoti/TNX
 įnulinimas/D
 irbis/D
 istoriosofija/D
@@ -174,6 +202,9 @@ kontraforsas/D
 konvektorius/D
 konvergencija/D
 koreliatas/D
+koreliavo/PNXkw
+koreliuoja/ENXkw
+koreliuoti/TNXkw
 krepdešinas/D
 kriminologija/D
 litologija/D
@@ -206,10 +237,16 @@ morfolinas/D
 morfometrija/D
 multiplikatorius/D
 mutagenas/D
+mutavo/PNXh
+mutuoja/ENXh
+mutuoti/TNXh
 naktužė/D
 natūrfilosofija/D
 nektarinas/D
 neutralizatorius/D
+nitrifikavo/PNX
+nitrifikuoja/ENX
+nitrifikuoti/TNX
 nitritas/D
 nuklidas/D
 nuokrytis/D
@@ -230,6 +267,9 @@ plazmidė/D
 pleistocenas/D
 plokštikalnė/D
 pogumburis/D
+polimerizavo/POSX
+polimerizuoja/ERSX
+polimerizuoti/TRSX
 polinomas/D
 polipropilenas/D
 politologija/D
@@ -255,11 +295,17 @@ resiveris/D
 rinchosporiozė/D
 rinkotyra/D
 robinija/D
+robotizavo/PNX
+robotizuoja/ENX
+robotizuoti/TNX
 rotveileris/D
 saldiklis/D
 savigriova/D
 sedimentacija/D
 segmentacija/D
+segmentavo/PNXdkw
+segmentuoja/ENXdkw
+segmentuoti/TNXdkw
 seismografas/D
 sekvencija/D
 sekvoja/D
@@ -268,6 +314,9 @@ septoriozė/D
 sicista/D
 silikonas/D
 simondsija/D                     # VLKK 1301: ne jojoba
+sintezavo/POSXk
+sintezuoja/ERSXk
+sintezuoti/TRSXk
 skersgalis/D
 sorbitas/D
 sorbitolis/D                     # VLKK terminų bankas: chemija
@@ -277,6 +326,9 @@ statorius/D
 stebėsena/D
 stegozauras/D
 stiebalūžė/D
+stratifikavo/PNX
+stratifikuoja/ENX
+stratifikuoti/TNX
 strobilurinas/D
 subsistema/D
 šaldiklis/D

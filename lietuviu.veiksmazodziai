@@ -16,6 +16,9 @@ adaptuoti/TRSX
 administravo/PSXfnv
 administruoja/ESXfnv
 administruoti/TSXfnv
+adoravo/PNXf
+adoruoja/ENXf
+adoruoti/TNXf
 adresavo/PNXh
 adresuoja/ENXh
 adresuoti/TNXh
@@ -201,6 +204,9 @@ antrina/ERSX
 antrino/POSX
 #antrinosi/P                    # sngr. antrino/.*O
 antrinti/TRSX
+antropomorfizavo/PNX
+antropomorfizuoja/ENX
+antropomorfizuoti/TNX
 #antrintis/T                    # sngr. antrinti/.*R
 antspaudavo/POSXabh
 #antspaudavosi/P                # sngr. antspaudavo/.*O
@@ -262,6 +268,9 @@ apiforminti/TNX
 apipavidalina/ENX
 apipavidalino/PNX
 apipavidalinti/TNX
+aplikavo/PNXk
+aplikuoja/ENXk
+aplikuoti/TNXk
 aprobavo/PNX
 aprobuoja/ENX
 aprobuoti/TNX
@@ -495,6 +504,9 @@ blaškė/YOSXdpu
 blaškyti/TRSXdpu
 #blaškytis/T                    # sngr. blaškyti/.*R
 blaško/ERSXdpu
+blefavo/PNXfk
+blefuoja/ENXfk
+blefuoti/TNXfk
 #blaškosi/E                     # sngr. blaško/.*R
 blėso/PNXdeij
 blėsta/ENXdeij
@@ -727,6 +739,9 @@ dažnėja/ENXf
 dažnėjo/PNXf
 dažnėti/TNXf
 dažo/ERSXadefhjlpqrtvx
+debatavo/PNXf
+debatuoja/ENXf
+debatuoti/TNXf
 #dažosi/E                       # sngr. dažo/.*R
 debetavo/PNX
 debetuoja/ENX
@@ -843,6 +858,9 @@ dėvi/EOSXefkmqvw
 diagnozavo/PNX
 diagnozuoja/ENX
 diagnozuoti/TNX
+dialogavo/PNX
+dialoguoja/ENX
+dialoguoti/TNX
 didėja/ENXf
 didėjo/PNXf
 didėti/TNXf
@@ -909,6 +927,9 @@ dominuoti/NTX
 doroja/ESXabfkmnrw
 dorojo/PSXabfkmnrw
 doroti/TSXabfkmnrw
+dotavo/PNX
+dotuoja/ENX
+dotuoti/TNX
 dovanoja/ENXadfjmr
 dovanojo/PNXadfjmr
 dovanoti/TNXadfjmr
@@ -1100,6 +1121,9 @@ eksportuoti/TNXd
 eliminavo/PSXfkw
 eliminuoja/ESXfkw
 eliminuoti/TSXfkw
+emancipavo/POSX
+emancipuoja/ERSX
+emancipuoti/TRSX
 ėmė/PRSXabcdefghijklmnopqrstuvwx
 #ėmėsi/P                        # sngr. ėmė/.*R
 emigravo/PNX
@@ -1121,6 +1145,9 @@ esa/E
 eskalavo/POSXfr
 eskaluoja/ERSXfr
 eskaluoti/TRSXfr
+estetizavo/PNX
+estetizuoja/ENX
+estetizuoti/TNX
 ėsti/TNXadefjklmnptv
 evoliucionavo/PSX
 evoliucionuoja/ESX
@@ -1161,6 +1188,9 @@ filtruoti/TRSXabdefhinv
 fokusavo/PSXkpqrvw
 fokusuoja/ESXkpqrvw
 fokusuoti/TSXkpqrvw
+formalizavo/POSXk
+formalizuoja/ERSXk
+formalizuoti/TRSXk
 formatavo/PNXhk
 formatuoja/ENXhk
 formatuoti/TNXhk
@@ -1184,6 +1214,9 @@ fragmentavo/POSXdkw
 fragmentuoja/ERSXdkw
 #fragmentuojasi/E               # sngr. fragmentuoja/.*R
 fragmentuoti/TRSXdkw
+fundavo/PNX
+funduoja/ENX
+funduoti/TNX
 #fragmentuotis/T                # sngr. fragmentuoti/.*R
 funkcionavo/PNX
 funkcionuoja/ENX
@@ -1415,6 +1448,9 @@ gyvuoti/TSXfo
 glaistė/YNXaefkltwvx
 glaistyti/TWNXaefkltwvx
 glaisto/ENXaefkltwvx
+globalizavo/POSX
+globalizuoja/ERSX
+globalizuoti/TRSX
 globoja/ENXf
 globojo/PNXf
 globoti/TNXf
@@ -1581,6 +1617,9 @@ harmonizuoti/TRSX
 hermetizavo/PNlp
 hermetizuoja/ENlp
 hermetizuoti/TNlp
+hierarchizavo/PNX
+hierarchizuoja/ENX
+hierarchizuoti/TNX
 hipnotizavo/PNXlx
 hipnotizuoja/ENXlx
 hipnotizuoti/TNXlx
@@ -1662,6 +1701,9 @@ integravo/POSXcjkow
 integruoja/ERSXcjkow
 #integruojasi/E                 # sngr. integruoja/.*R
 integruoti/TRSXcjkow
+intelektualizavo/PNXk
+intelektualizuoja/ENXk
+intelektualizuoti/TNXk
 #integruotis/T                  # sngr. integruoti/.*R
 intensyvėja/ENXk
 intensyvėjo/PNXk
@@ -1685,6 +1727,9 @@ iria/ERSXbejqv
 #iriasi/E                       # sngr. iria/.*R
 iro/PNXadik
 irti/TRNSXabdeijkqv
+isterikavo/PNXfk
+isterikuoja/ENXfk
+isterikuoti/TNXfk
 #irtis/T                        # sngr. irti/.*R
 išbadėja/ENX
 išbadėjo/PNX
@@ -1830,6 +1875,9 @@ kamuoti/TRSXdefjlqv
 #kamuotis/T                     # sngr. kamuoti/.*R
 kanda/ENXabcdehiklnoqx
 kando/PNXabcdehiklnoqx
+kanibalizavo/PNX
+kanibalizuoja/ENX
+kanibalizuoti/TNX
 kanka/ENXbefgks
 kankina/ERSXdefjlnqrv
 #kankinasi/E                    # sngr. kankina/.*R
@@ -1843,6 +1891,9 @@ kapituliuoti/TNX
 kapoja/ENXabcdefjklrvwx
 kapojo/PNXabcdefjklrvwx
 kapoti/TNXabcdefjklrvwx
+karantinavo/POSX
+karantinuoja/ERSX
+karantinuoti/TRSX
 karia/ERNXScbefhlorx
 kariauja/ENXbdeflnv
 kariauti/TNXbdeflnv
@@ -1875,6 +1926,9 @@ kaso/ERSXadefhijklmnopqrtuvwx
 #kasosi/E                       # sngr. kaso/.*R
 kąsti/TNXabcdehiklnoqx
 kasti/TRSXabcdefhijklmnopqrstuvwx
+kategorizavo/PNXk
+kategorizuoja/ENXk
+kategorizuoti/TNXk
 #kastis/T                       # sngr. kasti/.*R
 kaupė/PRSXajkmvw
 #kaupėsi/P                      # sngr. kaupė/.*R
@@ -2067,6 +2121,9 @@ knapsi/ENXfk
 kodavo/POSXbcdhlntx
 koduoja/ERSXbcdhlntx
 koduoti/TRSXbcdhlntx
+koegzistavo/PNX
+koegzistuoja/ENX
+koegzistuoti/TNX
 kolekcionavo/PNX
 kolekcionuoja/ENX
 kolekcionuoti/TNX
@@ -2114,6 +2171,9 @@ koncentravo/POSXkw
 koncentruoja/ERSXkw
 #koncentruojasi/E               # sngr. koncentruoja/.*R
 koncentruoti/TRSXkw
+konceptualizavo/PNX
+konceptualizuoja/ENX
+konceptualizuoti/TNX
 #koncentruotis/T                # sngr. koncentruoti/.*R
 koncertavo/PNXf
 koncertuoja/ENXf
@@ -2151,9 +2211,15 @@ konkretizuoti/TRSXfkpw
 konkuravo/PNXefv
 konkuruoja/ENXefv
 konkuruoti/TNXefv
+konsekravo/PNXf
+konsekruoja/ENXf
+konsekruoti/TNXf
 konservavo/POSXlx
 konservuoja/ERSXlx
 konservuoti/TRSXlx
+konspiravo/POSXlx
+konspiruoja/ERSXlx
+konspiruoti/TRSXlx
 konstatavo/PNX
 konstatuoja/ENX
 konstatuoti/TNX
@@ -2171,6 +2237,12 @@ kontaktavo/PONSXjklrtvw
 kontaktuoja/ERNSXjklrtvw
 #kontaktuojasi/E                # sngr. kontaktuoja/.*R
 kontaktuoti/TRNSXjklrtvw
+kontekstualizavo/PNX
+kontekstualizuoja/ENX
+kontekstualizuoti/TNX
+kontempliavo/PNXdfk
+kontempliuoja/ENXdfk
+kontempliuoti/TNXdfk
 #kontaktuotis/T                 # sngr. kontaktuoti/.*R
 kontroliavo/POSXfkqvw
 #kontroliavosi/P                # sngr. kontroliavo/.*O
@@ -2653,6 +2725,9 @@ maitinti/TRSXdfijkpr
 maketavo/PNXkqvw
 maketuoja/ENXkqvw
 maketuoti/TNXkqvw
+maksimizavo/PNX
+maksimizuoja/ENX
+maksimizuoti/TNX
 mala/ESXcdfhjkoprvw
 maldauja/ENXdfhp
 maldauti/TNXdfhp
@@ -2761,6 +2836,9 @@ merginti/TNX
 mesti/TRSXabcdefhijklmoqrtwx
 #mestis/T                       # sngr. mesti/.*R
 meta/ERSXabcdefhijklmoqrtwx
+metaforizavo/PNX
+metaforizuoja/ENX
+metaforizuoti/TNX
 #metasi/E                       # sngr. meta/.*R
 mėtė/YOSXadefjkmpqruvw
 metė/PRSXabcdefhijklmoqrtwx
@@ -2792,6 +2870,9 @@ minėjo/PNXfk
 minėti/TNXfk
 minga/ENXceikl
 mini/ENXfk
+minimizavo/POSX
+minimizuoja/ERSX
+minimizuoti/TRSX
 minkštėja/ENXk
 minkštėjo/PNXk
 minkštėti/TNXk
@@ -2808,6 +2889,9 @@ miršo/PNXfjlrvx
 miršta/ENXadefjlrvx
 miršti/TNXfjlrvx
 mirti/TNXadelr
+mistifikavo/PNXk
+mistifikuoja/ENXk
+mistifikuoti/TNXk
 mišo/PNXfk
 mišti/TNXfk
 mylėjo/POSXforvw
@@ -3013,6 +3097,9 @@ nustemba/ENX
 nustygo/PNX
 nustygsta/ENX
 nustygti/TNX
+objektyvizavo/PNX
+objektyvizuoja/ENX
+objektyvizuoti/TNX
 oksiduoti/TRSm
 oksiduoja/ERSm
 oksidavo/POSm
@@ -3123,6 +3210,9 @@ perėti/TRNXdjpv
 peri/EONX
 #perisi/E                       # sngr. peri/O
 perka/ERSXabcdefhijklmnpqvwx
+personalizavo/PNX
+personalizuoja/ENX
+personalizuoti/TNX
 #perkasi/E                      # sngr. perka/.*R
 perša/ERSXcjkor
 #peršasi/E                      # sngr. perša/.*R
@@ -3319,6 +3409,9 @@ poruoja/ERSXdhjkptw
 poruoti/TRSXdhjkptw
 #poruotis/T                     # sngr. poruoti/.*R
 pozavo/PSXfv
+pozicionavo/POSXh
+pozicionuoja/ERSXh
+pozicionuoti/TRSXh
 pozuoja/ESXfv
 pozuoti/TSXfv
 prakaitavo/PNXdjk
@@ -3360,6 +3453,9 @@ prausti/TRSXabdemnpq
 pražydo/PNZ
 pražysta/ENZ
 pražysti/TNZ
+prezentavo/PNX                   # VLKK 5312: šalutinis variantas, geriau pristatyti
+prezentuoja/ENX                  # VLKK 5312: šalutinis variantas, geriau pristatyti
+prezentuoti/TNX                  # VLKK 5312: šalutinis variantas, geriau pristatyti
 preziumavo/PNX
 preziumuoja/ENX
 preziumuoti/TNX
@@ -3405,6 +3501,9 @@ projektuoti/TRSX
 protestavo/PNXl
 protestuoja/ENXl
 protestuoti/TNXl
+psichologizavo/PNX
+psichologizuoja/ENX
+psichologizuoti/TNX
 publikavo/POSX
 #publikavosi/P                  # sngr. publikavo/.*O
 publikuoja/ERSX
@@ -3537,6 +3636,9 @@ realizavo/POSX
 realizuoja/ERSX
 #realizuojasi/E                 # sngr. realizuoja/.*R
 realizuoti/TRSX
+recitavo/PNX
+recituoja/ENX
+recituoti/TNX
 #realizuotis/T                  # sngr. realizuoti/.*R
 redagavo/POSXbfhijknqrtvw
 #redagavosi/P                   # sngr. redagavo/.*O
@@ -3587,10 +3689,19 @@ reikšminti/TRSXcdekorw
 #reikštis/T                     # sngr. reikšti/.*R
 reikšti/TRSXadfkjmprtv
 reikti/TNXjv
+reinkarnavo/POSX
+reinkarnuoja/ERSX
+reinkarnuoti/TRSX
 #reiškėsi/P                     # sngr. reiškė/.*R
 #reiškiasi/E                    # sngr. reiškia/.*R
 reiškė/PRSXadfkjmprtv
 reiškia/ERSXadfkjmprtv
+reitingavo/PNXdefhikpw
+reitinguoja/ENXdefhikpw
+reitinguoti/TNXdefhikpw
+reketavo/PNXdefpv
+reketuoja/ENXdefpv
+reketuoti/TNXdefpv
 rėkė/PNXadfhlp
 rėkia/ENXadfhlp
 reklamavo/POSXdfhprtvx
@@ -3720,6 +3831,9 @@ riša/ERSXabcdefhjklmnopqrtvwx
 rišo/POSXabcdefhjklmnopqrtvwx
 #rišosi/P                       # sngr. rišo/.*O
 rišti/TRSXabcdefhjklmnopqrtvwx
+ritualizavo/PNX
+ritualizuoja/ENX
+ritualizuoti/TNX
 #rištis/T                       # sngr. rišti/.*R
 rizikavo/PNXkv
 rizikuoja/ENXkv
@@ -3751,6 +3865,9 @@ rodinėti/TNXacefor
 rodyti/TRWSXabcdefjlmoqrv
 #rodytis/T                      # sngr. rodyti/.*R
 rodo/ERSXabcdefjlmoqrv
+romantizavo/PNXk
+romantizuoja/ENXk
+romantizuoti/TNXk
 #rodosi/E                       # sngr. rodo/.*R
 rovė/PRSXabcdefhijklnopqrstuvwx
 #rovėsi/P                       # sngr. rovė/.*R
@@ -4383,6 +4500,12 @@ striksėjo/PNXbdefilrv
 striksėti/TNXbdefilrv
 striksi/ENXbdefilrv
 stringa/ENXbcl
+struktūravo/PNXhkt               # VLKK 7791: geriau struktūrinti
+struktūrizavo/PNXhk
+struktūrizuoja/ENXhk
+struktūrizuoti/TNXhk
+struktūruoja/ENXhkt              # VLKK 7791: geriau struktūrinti
+struktūruoti/TNXhkt              # VLKK 7791: geriau struktūrinti
 studentauja/ESXbfhjlnoqrstuvwx
 studentauti/TSXbfhjlnoqrstuvwx
 studentavo/PSXbfhjlnoqrstuvwx
@@ -4776,6 +4899,9 @@ taupo/ENXfjkrvw
 tauškė/PNXdfgijlopqruvx
 tauškėti/TNXdfgijlopqruvx
 tauškia/ENXdfgijlopqruvx
+teatralizavo/PNX
+teatralizuoja/ENX
+teatralizuoti/TNX
 tebeina/E
 tebeiti/T
 tebėjo/P
@@ -4814,6 +4940,9 @@ telkia/ERSXkrw
 telkti/TRSXkrw
 #telktis/T                      # sngr. telkti/.*R
 telpa/ENXcik
+tematizavo/PNX
+tematizuoja/ENX
+tematizuoti/TNX
 temo/PNXajkl
 tempė/PRSXabcdefghijklmnopqrstvwx
 #tempėsi/P                      # sngr. tempė/.*R
@@ -4829,6 +4958,9 @@ tenkina/ERSXfr
 tenkino/POSXfr
 #tenkinosi/P                    # sngr. tenkino/.*O
 tenkinti/TRSXfr
+teoretizavo/PNX
+teoretizuoja/ENX
+teoretizuoti/TNX
 #tenkintis/T                    # sngr. tenkinti/.*R
 tepa/ERSXacdefhklmpqrwx
 #tepasi/E                       # sngr. tepa/.*R
@@ -5138,6 +5270,9 @@ unifikuoti/NTX
 uodė/PNXkl
 uodžia/ENXkl
 uosti/TNXkl
+urbanizavo/POSX
+urbanizuoja/ERSX
+urbanizuoti/TRSX
 ūžė/PNXabdefghijklopruv
 ūžia/ENXabdefghijklopruv
 ūžti/TNXabdefghijklopruv
@@ -5215,6 +5350,9 @@ valgo/ERSXabcdefhijklmnopqrstuvwx
 #valgosi/E                      # sngr. valgo/.*R
 valyti/TWSXadefimpqruv
 valo/ESXadefimpqruv
+vandalizavo/PNX
+vandalizuoja/ENX
+vandalizuoti/TNX
 vardija/ENXcdf
 vardijo/PNXcdf
 vardina/ENXcdfhjou
@@ -5364,6 +5502,9 @@ veržė/PRSXbcfjklx
 veržia/ERSXbcfjklx
 #veržiasi/E                     # sngr. veržia/.*R
 veržti/TRSXbcfjklx
+vesternizavo/PNX
+vesternizuoja/ENX
+vesternizuoti/TNX
 #veržtis/T                      # sngr. veržti/.*R
 vėsina/ERSXbfhnrt
 #vėsinasi/E                     # sngr. vėsina/.*R
