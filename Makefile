@@ -11,7 +11,8 @@ DICTS := lietuviu.zodziai \
          lietuviu.vardai \
          lietuviu.veiksmazodziai \
          lietuviu.ivpk \
-         lietuviu.ivairus
+         lietuviu.ivairus \
+         lietuviu.teise
 
 PYTHON ?= python3
 
