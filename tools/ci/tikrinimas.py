@@ -243,7 +243,7 @@ def problems(name, raw, flags, rules=None):
 GIMINES = (("tojas", "toja"), ("ėjas", "ėja"), ("as", "ė"), ("is", "ė"), ("ys", "ė"))
 
 
-def gender_problems(texts):
+def pair_problems(texts):
     # Giminių pora yra viena šeima, todėl žymą L (ne- formos) turi arba abi giminės, arba nė viena.
     entries = collections.defaultdict(list)
     for name, text in texts:
@@ -350,14 +350,14 @@ def cmd_files(a):
     now = []
     for d in DICTS:
         now += problems(d, read_file(os.path.join(ROOT, d), "rb"), flags, rules)
-    now += gender_problems([(d, decode(read_file(os.path.join(ROOT, d), "rb"))) for d in DICTS])
+    now += pair_problems([(d, decode(read_file(os.path.join(ROOT, d), "rb"))) for d in DICTS])
     old, brules = set(), None
     base = resolve_base(a.base)
     if base:
         baff = git_show(base, "lietuviu.aff") or ""
         bflags = aff_flags(baff)
         brules = aff_rules(baff, git_show(base, "etc/myspell/myspell.aff") or conf) if baff else None
-        old |= {k for k, _ in gender_problems([(d, git_show(base, d) or "") for d in DICTS])}
+        old |= {k for k, _ in pair_problems([(d, git_show(base, d) or "") for d in DICTS])}
         for d in DICTS:
             # Bazės failą duodame baitais, kad ir ten būtų užfiksuota koduotės problema, jei ji jau buvo.
             p = subprocess.run(["git", "show", f"{base}:{d}"], capture_output=True, check=False, cwd=ROOT)
