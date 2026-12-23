@@ -897,6 +897,7 @@ baudavo/POSXadfkprvw
 benkartas/D                      # svetimybė, pavainikis
 bičas/D                          # žargonas: vyrukas
 biednas/BQN                      # VLKK: svetimybė, geriau neturtingas
+bizniukas/D                      # žargonas: nedidelis verslas
 blūdinėja/ENX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
 blūdinėjo/PNX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
 blūdinėti/TNX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
@@ -904,6 +905,7 @@ bobinčius/D                      # svetimybė, bažnyčios prieangis
 bomželis/D                       # žargonas: benamis
 brigadierius/D                   # svetimybė, brigadininkas
 brudas/D                         # VLKK: svetimybė, geriau purvas
+burliokas/D                      # svetimybė
 buterbrodas/D                    # VLKK: neteiktina, geriau sumuštinis
 chebra/D                         # VLKK 4899: žargonas, geriau būrys, kompanija
 chlamas/D                        # žargonas: šlamštas
@@ -939,6 +941,7 @@ gazikas/D                        # žargonas: GAZ automobilis
 generavo/O
 generuoja/R
 generuoti/R
+grabelis/D                       # svetimybė, karstelis
 hamburgeris/D                    # VLKK: svetimybė, geriau mėsainis
 holdingas/D                      # VLKK 11309: neteiktina, geriau kontroliuojančioji bendrovė
 imidžas/D                        # VLKK: neteiktina, geriau įvaizdis
@@ -954,6 +957,7 @@ interpretuoti/R
 investavo/O
 investuoja/R
 investuoti/R
+istrebitelis/D                   # VLKK 10545: istorinis, stribas
 išmislas/D                       # VLKK: svetimybė, geriau pramanas
 kabakas/D                        # VLKK 5000: svetimybė, geriau kavinė, baras
 kaifavo/PNXfl                    # žargonas
@@ -975,6 +979,7 @@ markiruoja/ENXk                  # VLKK 5229: neteiktina, žymėti, ženklinti
 markiruoti/TNXk                  # VLKK 5229: neteiktina, žymėti, ženklinti
 multikas/D                       # žargonas: animacinis filmas
 nabašnikas/D                     # svetimybė, velionis
+neprietelis/D                    # VLKK 11911: senoji svetimybė, geriau nedraugas, priešas
 niekadėjas/D                     # VLKK: geriau niekdarys
 ofšorinis/BUN                    # VLKK: neteiktina, geriau lengvatinio apmokestinimo
 pakajus/D                        # svetimybė, kambarys
@@ -992,6 +997,7 @@ pijokavo/PNX                     # VLKK 5549: senoji svetimybė, girtauti
 pijokėlis/D                      # svetimybė, girtuoklėlis
 pilingas/D                       # VLKK: neteiktina, geriau odos šveitimas
 pilotinis/BUN                    # VLKK 2461: geriau bandomasis
+pilstukas/D                      # VLKK 2223: šnekamosios kalbos žodis
 pydaras/D                        # žargonas: keiksmažodis
 pypkorius/D                      # svetimybė, pypkininkas
 pletkininkas/D                   # VLKK: svetimybė, geriau liežuvautojas
