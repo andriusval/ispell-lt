@@ -19,6 +19,7 @@ akvamarinas/D
 aldehidas/D
 aleuritas/D
 alkaloidas/D
+alstremerija/D                   # VLKK 11372: ne alstromerija
 altitudė/D
 aminas/D
 amonis/D
@@ -71,9 +72,12 @@ cidonija/D
 ciferblatas/D
 ciklograma/D
 citoplazma/D
+daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
+daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
 degintuvas/D
 delfinariumas/D
 denitrifikacija/D
+dermatinas/D                     # VLKK 674: ne dermantinas
 detalizacija/D
 diaprojektorius/D
 dispersija/D
@@ -87,6 +91,7 @@ ekstrapoliavimas/D
 elektrochemija/D
 elektroforezė/D
 elektrokaras/D
+emulgatorius/D                   # VLKK 839
 emulsiklis/D
 entomofagas/D
 epistemologija/D
@@ -258,6 +263,7 @@ sekvoja/D
 septoriozė/D
 sicista/D
 silikonas/D
+simondsija/D                     # VLKK 1301: ne jojoba
 skersgalis/D
 spektrometras/D
 spektroskopija/D
@@ -275,6 +281,7 @@ teflonas/D
 tekamumas/D
 tekstolitas/D
 telferis/D
+telktuvas/D                      # VLKK 5056: ne koncentratorius
 terariumas/D
 teravatvalandė/D
 terikonas/D
@@ -300,3 +307,4 @@ videotechnika/D
 viršlangis/D
 virtualizacija/D
 vitrifikacija/D
+zizifas/D                        # VLKK 1305: ne jujuba
