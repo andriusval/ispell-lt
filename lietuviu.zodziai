@@ -1028,6 +1028,9 @@ atsiskyrėliškas/BQN
 atskrieja/ENX
 atskriejo/PNX
 atskrieti/TNX
+atšaukinėja/ENX
+atšaukinėjo/PNX
+atšaukinėti/TNX
 atšiaurus/BQN
 atsiskyrėlis/D
 atsitiktinis/BUN
@@ -2615,6 +2618,9 @@ ekranietė/DL
 ekranietis/DL
 ekraninis/BUN
 eksbankininkas/D
+ekskomunikavo/PNX
+ekskomunikuoja/ENX
+ekskomunikuoti/TNX
 eksparlamentaras/D
 eksparlamentarė/D
 eksperimentiškai
@@ -2652,6 +2658,9 @@ euroskeptikas/D
 eurovizinis/BUN
 evangelinis/BUN
 evangelizacija/D
+evangelizavo/PNX
+evangelizuoja/ENX
+evangelizuoti/TNX
 evoliucionistas/D
 fado
 falas/D
@@ -2816,6 +2825,9 @@ irzulys/D
 įskriejo/PNX
 įskrieti/TNX
 ispanakalbis/BUND
+išblaivė/YNX
+išblaivyti/TWNX
+išblaivo/ENX
 išklausytoja/D
 išklausytojas/D
 išnaktės/D
@@ -3089,6 +3101,9 @@ mikrobiologas/D
 mikrobiologė/D
 mikrofilmas/D
 mylista/D
+mindžiukavo/PNX
+mindžiukuoja/ENX
+mindžiukuoti/TNX
 minibaras/D
 minimalistas/D
 minimalistė/D
@@ -3104,6 +3119,9 @@ miruolis/D
 misis
 mistifikatorius/D
 mitybinis/BUN
+mitologizavo/PNX
+mitologizuoja/ENX
+mitologizuoti/TNX
 mobingas/D
 mocarela/D
 moderavo/PNX
@@ -3119,6 +3137,9 @@ muedzinas/D
 muitinimas/D
 multiinstrumentalistas/D
 multiinstrumentalistė/D
+mumifikavo/PNX
+mumifikuoja/ENX
+mumifikuoti/TNX
 munistas/D
 musteikiškė/DL
 musteikiškis/DL
@@ -8091,6 +8112,9 @@ nuoviros/D
 nuožiūra/D
 nuožmybė/D
 nuožmus/BQN
+nusigiedrija/ENX
+nusigiedrijo/PNX
+nusigiedryti/TWNX
 nusikalstamumas/D
 nusikaltėlė/D
 nusikaltėlis/D
@@ -10843,6 +10867,9 @@ stigmatizuoja/ENX
 stigmatizuoti/TNX
 stipriklis/D
 storyn
+strategavo/PNX
+strateguoja/ENX
+strateguoti/TNX
 straubliniai/D
 strėnos/D
 stresavo/PNX
@@ -13011,9 +13038,12 @@ tramvajus/D
 tranas/D
 trankus/BQN
 transalpinis/BUN
+transcendavo/PNX
 transcendentalistas/D
 transcendentalus/BQN
 transcendentinis/BUN
+transcenduoja/ENX
+transcenduoti/TNX
 transformacija/D
 transformacinis/BUN
 transkripcija/D

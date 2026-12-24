@@ -11850,9 +11850,9 @@ dirbdino/PONX
 dirbdinti/TRNX
 #dirbdintis/T                   # sngr. dirbdinti/.*R
 dirbina/ENX
-dirbinėja/ENXx
-dirbinėjo/PNXx
-dirbinėti/TNXx
+dirbinėja/ENXpx
+dirbinėjo/PNXpx
+dirbinėti/TNXpx
 dirbino/PNX
 dirbinti/TNX
 dirbykla/D
@@ -11957,11 +11957,11 @@ diskvalifikavo/PNX
 diskvalifikuoja/ENX
 diskvalifikuoti/TNX
 dislokacija/D
-dislokavo/POSXh
+dislokavo/POSXht
 #dislokavosi/P                  # sngr. dislokavo/.*O
-dislokuoja/ERSXh
+dislokuoja/ERSXht
 #dislokuojasi/E                 # sngr. dislokuoja/.*R
-dislokuoti/TRSXh
+dislokuoti/TRSXht
 #dislokuotis/T                  # sngr. dislokuoti/.*R
 dispanseris/D
 dispanserizacija/D
@@ -17732,9 +17732,9 @@ gudragalviauti/TNX
 gudragalviavo/PNX
 gudragalvis/D
 gudragalvystė/D
-gudrauja/ENX
-gudrauti/TNX
-gudravo/PNX
+gudrauja/ENXf
+gudrauti/TNXf
+gudravo/PNXf
 gudreiva/D
 gudrėja/ENX
 gudrėjo/PNX
@@ -28520,9 +28520,9 @@ karuliuoja/ENX
 karuliuoti/TNX
 karulys/D
 karūnacija/D
-karūnavo/POSX
-karūnuoja/ERSX
-karūnuoti/TRSX
+karūnavo/POSXe
+karūnuoja/ERSXe
+karūnuoti/TRSXe
 karuoklė/D
 karuoklis/D
 karuonis/VI
@@ -33522,9 +33522,9 @@ kvailino/PONX
 #kvailinosi/P                   # sngr. kvailino/.*O
 kvailinti/TRNX
 #kvailintis/T                   # sngr. kvailinti/.*R
-kvailioja/ENX
-kvailiojo/PNX
-kvailioti/TNX
+kvailioja/ENXf
+kvailiojo/PNXf
+kvailioti/TNXf
 kvailiotoja/D
 kvailiotojas/D
 kvailybė/D
@@ -33726,15 +33726,15 @@ kvėpė/PRNX
 #kvėpėsi/P                      # sngr. kvėpė/.*R
 kvepia/ERNX
 #kvepiasi/E                     # sngr. kvepia/.*R
-kvėpina/ERNXp
+kvėpina/ERNXpr
 kvepina/ERSXcfr
 #kvepinasi/E                    # sngr. kvepina/.*R
 #kvėpinasi/E                    # sngr. kvėpina/.*R
-kvėpino/PONXp
+kvėpino/PONXpr
 kvepino/POSXcfr
 #kvepinosi/P                    # sngr. kvepino/.*O
 #kvėpinosi/P                    # sngr. kvėpino/.*O
-kvėpinti/TRNXp
+kvėpinti/TRNXpr
 kvepinti/TRSXcfr
 #kvepintis/T                    # sngr. kvepinti/.*R
 #kvėpintis/T                    # sngr. kvėpinti/.*R
@@ -35045,9 +35045,9 @@ linarovis/D
 linarūtė/D
 linažiedis/BUN
 linažolė/D
-linčiavo/PNX
-linčiuoja/ENX
-linčiuoti/TNX
+linčiavo/PNXe
+linčiuoja/ENXe
+linčiuoti/TNXe
 lindėjo/PNX
 lindėti/TNX
 lindi/ENX
@@ -35251,9 +35251,9 @@ liuobti/TRNX
 liuokčioja/ENX
 liuokčiojo/PNX
 liuokčioti/TNX
-liuoksėjo/PNXb
-liuoksėti/TNXb
-liuoksi/ENXb
+liuoksėjo/PNXbe
+liuoksėti/TNXbe
+liuoksi/ENXbe
 liuokt
 liuoktelėja/ENX
 liuoktelėjo/PNX
@@ -53686,11 +53686,11 @@ pirkalas/D
 pirkdina/ENX
 pirkdino/PNX
 pirkdinti/TNX
-pirkinėja/ERNXm
+pirkinėja/ERNXdm
 #pirkinėjasi/E                  # sngr. pirkinėja/.*R
-pirkinėjo/PONXm
+pirkinėjo/PONXdm
 #pirkinėjosi/P                  # sngr. pirkinėjo/.*O
-pirkinėti/TRNXm
+pirkinėti/TRNXdm
 #pirkinėtis/T                   # sngr. pirkinėti/.*R
 pirkinėtoja/D
 pirkinėtojas/D
@@ -63208,9 +63208,9 @@ reziumė/D
 reziumuoja/ENX
 reziumuoti/TNX
 rezonatorius/D
-rezonavo/PNX
-rezonuoja/ENX
-rezonuoti/TNX
+rezonavo/PNXk
+rezonuoja/ENXk
+rezonuoti/TNXk
 #rezultatyvumas/D               # yra rezultatyvus/.*Q
 rėža/D
 rėžė/YNX
@@ -63716,11 +63716,11 @@ roplojo/PNX
 roplom
 roplomis
 roploti/TNX
-ropoja/ENXl
-ropojo/PNXl
+ropoja/ENXcl
+ropojo/PNXcl
 ropom
 ropomis
-ropoti/TNXl
+ropoti/TNXcl
 ropščiasi/R
 besiropščia/E
 nesiropščia/E
@@ -64732,9 +64732,9 @@ sausėti/TRSX
 #sausėtis/T                     # sngr. sausėti/.*R
 sausgėla/D
 sausgyslė/D
-sausina/ENX
-sausino/PNX
-sausinti/TNX
+sausina/ENXd
+sausino/PNXd
+sausinti/TNXd
 sausintoja/D
 sausintojas/D
 sausintuvas/D
@@ -65427,10 +65427,10 @@ siausto/ERNX
 #siaustosi/E                    # sngr. siausto/.*R
 siaustuvė/D
 siautė/PRSX
-siautėja/ENX
-siautėjo/PNX
+siautėja/ENXf
+siautėjo/PNXf
 #siautėsi/P                     # sngr. siautė/.*R
-siautėti/TNX
+siautėti/TNXf
 siautingas/BQN
 siautis/D
 siautulingas/BQN
@@ -66233,13 +66233,13 @@ skeldi/ENX
 skeldina/ENX
 skeldino/PNX
 skeldinti/TNX
-skėlė/PRNXd
+skėlė/PRNXdu
 #skėlėsi/P                      # sngr. skėlė/.*R
 skeletas/D
 skeletavo/PNX
 skeletuoja/ENX
 skeletuoti/TNX
-skelia/ERNXd
+skelia/ERNXdu
 #skeliasi/E                     # sngr. skelia/.*R
 skėliklis/D
 skelsė/PNX
@@ -66249,7 +66249,7 @@ skeltanagis/BUN
 skeltanagis/D
 skeltažiedis/D
 skeltė/D
-skelti/TRNXd
+skelti/TRNXdu
 skeltinis/BUN
 #skeltis/T                      # sngr. skelti/.*R
 skeltuvas/D
@@ -69089,15 +69089,15 @@ stybrino/PNX
 stybrinti/TNX
 stybsta/ENX
 stybti/TNX
-stygavo/PNX
+stygavo/PNXw
 stygininkas/D
 stygininkė/D
 styginis/BUN
 stygo/PNX
 stygsta/ENX
 stygti/TNX
-styguoja/ENX
-styguoti/TNX
+styguoja/ENXw
+styguoti/TNXw
 stypčioja/ENXe
 stypčiojo/PNXe
 stypčioti/TNXe
@@ -77635,9 +77635,9 @@ svirdinėjo/PNX
 svirdinėti/TNX
 svirdino/PNX
 svirdinti/TNX
-svirduliavo/PNXj
-svirduliuoja/ENXj
-svirduliuoti/TNXj
+svirduliavo/PNXdj
+svirduliuoja/ENXdj
+svirduliuoti/TNXdj
 svirina/ENX
 svirino/PNX
 svirinti/TNX
@@ -78888,13 +78888,13 @@ tebesišynė/P
 šlapimas/D
 šlapimtakis/D
 šlapina/ERNX
-šlapina/ERSX
+šlapina/ERSXm
 #šlapinasi/E                    # sngr. šlapina/.*R
 šlapino/PONX
-šlapino/POSX
+šlapino/POSXm
 #šlapinosi/P                    # sngr. šlapino/.*O
 šlapinti/TRNX
-šlapinti/TRSX
+šlapinti/TRSXm
 #šlapintis/T                    # sngr. šlapinti/.*R
 šlapiuoja/ENX
 šlapiuoti/TNX
@@ -90443,8 +90443,8 @@ vilnakaršė/D
 vilnakaršis/D
 vilnakirpis/BUN
 vilnėtas/BQN
-vilnija/ENXe
-vilnijo/PNXe
+vilnija/ENXbe
+vilnijo/PNXbe
 vilnina/ENX
 vilningas/BQN
 vilninis/BUN
@@ -90456,7 +90456,7 @@ vilniškė/DL
 vilniškis/BUN
 vilniškis/DL
 vilnytas/BQN
-vilnyti/TWNXe
+vilnyti/TWNXbe
 vilnonas/D
 vilnotas/BQN
 vilnūnė/D
@@ -92506,21 +92506,21 @@ tebesižentinti/T
 žiopla/D
 žioplas/BQN
 žioplė/D
-žioplina/ENX
+žioplina/ENXm
 žioplinėja/ENXf
 žioplinėjo/PNXf
 žioplinėti/TNXf
-žioplino/PNX
-žioplinti/TNX
+žioplino/PNXm
+žioplinti/TNXm
 žioplys/D
 žioplystė/D
 #žioplumas/D                    # yra žioplas/.*Q
 žiopsėjo/PNX
 žiopsėti/TNX
 žiopsi/ENX
-žiopso/ENX
-žiopsojo/PNX
-žiopsoti/TNX
+žiopso/ENXf
+žiopsojo/PNXf
+žiopsoti/TNXf
 žiopsotoja/D
 žiopsotojas/D
 žiopt
