@@ -29,7 +29,6 @@ atvirtinti
 privirtinti
 suvirtinti
 atvirtint
-įtraukius
 mokusi
 besimokusių
 mokimo
