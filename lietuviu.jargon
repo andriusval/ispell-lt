@@ -896,23 +896,29 @@ baudavo/POSXadfkprvw
 benkartas/D                      # svetimybė, pavainikis
 bičas/D                          # žargonas: vyrukas
 biednas/BQN                      # VLKK: svetimybė, geriau neturtingas
+bočius/D                         # VLKK 4890: senoji svetimybė, geriau senelis, senolis
 bizniukas/D                      # žargonas: nedidelis verslas
 blūdinėja/ENX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
 blūdinėjo/PNX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
 blūdinėti/TNX                    # VLKK 5691: senoji svetimybė, kvailioti, klaidžioti
 bobinčius/D                      # svetimybė, bažnyčios prieangis
 bomželis/D                       # žargonas: benamis
+bordo                            # VLKK 5339: vengtina, geriau bordinis, tamsiai raudonas
 brigadierius/D                   # svetimybė, brigadininkas
 brudas/D                         # VLKK: svetimybė, geriau purvas
 bulba/D                          # svetimybė, bulvė
 burliokas/D                      # svetimybė
 buterbrodas/D                    # VLKK: neteiktina, geriau sumuštinis
+chaltūra/D                       # VLKK 6488: žargonas, prastas ar papildomas darbas
 chebra/D                         # VLKK 4899: žargonas, geriau būrys, kompanija
 chlamas/D                        # žargonas: šlamštas
 čebatas/D                        # svetimybė, batas
 čierka/D                         # svetimybė, taurelė
+čili                             # VLKK 567: neteiktina, geriau aitrioji paprika
 čipas/D                          # VLKK 568: neteiktina, geriau lustas
 dačia/D                          # svetimybė, vasarnamis
+debilas/D                        # šnekamosios kalbos (BKŽ)
+debilė/D                         # šnekamosios kalbos (BKŽ)
 dekomponavo/PNXfr
 dekomponuoja/ENXfr
 dekomponuoti/TNXfr
@@ -930,9 +936,11 @@ driblingavo/PNXfikq
 durniukas/D                      # svetimybė, kvailelis
 durnynas/D                       # VLKK 5735: geriau beprotnamis
 dušmanas/D                       # žargonas: priešas, sukilėlis Afganistane
+džakuzi                          # VLKK 787: neteiktina, geriau sūkurinė vonia
 emgėbistas/D                     # istorinis: MGB darbuotojas
 fanatas/D                        # svetimybė, sirgalius, gerbėjas
 faniera/D                        # svetimybė, fanera
+faras/D                          # žargonas: policininkas
 frajeris/D                       # žargonas: pasipūtėlis
 galopas/D                        # VLKK: neteiktina, geriau šuoliai
 galvoja/ERNXx
@@ -971,6 +979,7 @@ kombikormas/D                    # VLKK: neteiktina, geriau kombinuotieji pašar
 komplektacija/D                  # svetimybė, komplektas, komplektavimas
 komsomolcas/D                    # istorinis: komjaunuolis
 konusinis/BUN                    # VLKK: neteiktina, geriau kūginis
+kronšteinas/D                    # VLKK 1533: vengtina, geriau gembė
 kseroksas/D                      # svetimybė, kopijavimo aparatas
 kudlotas/BQN                     # svetimybė, gauruotas
 kurva/D                          # svetimybė, keiksmažodis
@@ -988,6 +997,7 @@ neprietelis/D                    # VLKK 11911: senoji svetimybė, geriau nedraug
 niekadėjas/D                     # VLKK: geriau niekdarys
 ofšorinis/BUN                    # VLKK: neteiktina, geriau lengvatinio apmokestinimo
 okei                             # žargonas: gerai
+padujos/D                        # šnekamosios kalbos (DLKŽ)
 pakajus/D                        # svetimybė, kambarys
 pampersas/D                      # VLKK: neteiktina, geriau sauskelnės
 parametrizavo/PNX
@@ -1016,6 +1026,7 @@ priori
 prodiusuoti/TNXfjkv
 prodiusuoja/ENXfjkv
 prodiusavo/PNXfjkv
+psichas/D                        # žargonas: psichikos ligonis
 psichavo/PNXk                    # žargonas: siusti, nervintis
 psichuoja/ENXk                   # žargonas: siusti, nervintis
 psichuoti/TNXk                   # žargonas: siusti, nervintis
@@ -1048,18 +1059,23 @@ sutvėrėjas/D                     # VLKK 4662: geriau kūrėjas; vartojama reli
 šlipsas/D                        # VLKK: svetimybė, geriau kaklaraištis
 šmikis/D                         # žargonas: sukčius, niekšelis
 šnapsas/D                        # VLKK: neteiktina, geriau degtinė
+šoumenas/D                       # VLKK 7621: neteiktina, geriau renginių vedėjas
 špižinis/BUN                     # VLKK: neteiktina, geriau ketaus, ketinis
 šūdžius/D                        # vulgarus žodis (BKŽ)
 švancas/D                        # svetimybė, vulgarus žodis
+tabloidas/D                      # VLKK 4990: neteiktina, geriau bulvarinis laikraštis
 tefteliai/D                      # VLKK: neteiktina, geriau kukuliai
+topas/D                          # šnekamosios kalbos (BKŽ)
 tranzavo/POSXabdefgkvw
 tranzuoja/ERSXabdefgkvw
 tranzuoti/TRSXabdefgkvw
 treileris/D                      # svetimybė, priekaba, vilkikas
+trendas/D                        # VLKK 3968: neteiktina, geriau tendencija, kryptis
 triūba/D                         # VLKK: neteiktina, geriau vamzdis, trimitas
 triūbija/ENXdfl                  # svetimybė, trimituoti
 triūbijo/PNXdfl                  # svetimybė, trimituoti
 triūbyti/TWNXdfl                 # svetimybė, trimituoti
 trusikai/D                      # svetimybė (LKŽ), geriau glaudės
+važnyčiotojas/D                  # VLKK 3308: neteiktina, geriau vadeliotojas
 zacirka/D                        # svetimybė, miltinė sriuba
 žulikas/D                        # VLKK: svetimybė, geriau sukčius
