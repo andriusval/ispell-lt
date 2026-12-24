@@ -15,6 +15,7 @@ agroservisas/D
 agroturizmas/D
 akytkūnis/D
 akras/D
+akrilas/D
 aktyvacija/D
 aktyvatorius/D
 akvakultūra/D
@@ -30,9 +31,11 @@ amonis/D
 anaerobas/D
 andragogika/D
 anhidritas/D
+antiblokavimas/D
 antropoidas/D
 apšvieta/D
 arabistika/D
+aritmetiškai
 arkliamėšlis/D
 armavo/PNXek
 armuoja/ENXek
@@ -47,6 +50,9 @@ atpažintis/MI
 atsekamumas/D
 audiosistema/D
 aukštingumas/D
+autentifikavo/PNX
+autentifikuoja/ENX
+autentifikuoti/TNX
 autoatsakiklis/D
 autofurgonas/D
 autoklavas/D
@@ -106,9 +112,11 @@ debesija/D
 degintuvas/D
 delfinariumas/D
 denitrifikacija/D
+deratizacija/D
 dermatinas/D                     # VLKK 674: ne dermantinas
 detalizacija/D
 diaprojektorius/D
+dioksinas/D
 dispersija/D
 distiliatas/D
 diukeris/D
@@ -143,6 +151,7 @@ erikiniai/D
 esteris/D
 etanolis/D
 etilas/D
+etilenas/D
 etnogenezė/D
 etnologija/D
 etnomuzikavimas/D
@@ -155,9 +164,11 @@ fenomenologija/D
 filtracija/D
 fitodizainas/D
 fitoftora/D
+fitosanitarija/D
 fliuktuacija/D
 fliusas/D
 fluorescencinis/BUN
+fluoridas/D
 foksterjeras/D
 formaldehidas/D
 fosforingumas/D
@@ -180,6 +191,7 @@ genetikė/D
 genofondas/D
 genomas/D
 genotipas/D
+geofizika/D
 geoinformatika/D
 geomorfologija/D
 geosfera/D
@@ -197,11 +209,13 @@ gravituoti/TNXe
 grindlentė/D
 grotažymė/D
 gruzdintuvė/D
+hadronas/D
 hidrina/ENX
 hidrino/PNX
 hidrinti/TNX
 hidrochloridas/D
 hidrogeologija/D
+hidroizoliacija/D
 hidrokarbonatas/D
 hidroksidas/D
 hidrosfera/D
@@ -214,6 +228,7 @@ ikonografija/D
 implicitiškas/BQN
 induktorius/D
 ingredientas/D
+inkaravimas/D
 inkubavo/POSXd
 inkubuoja/ERSXd
 inkubuoti/TRSXd
@@ -237,16 +252,20 @@ izoliatas/D
 įžuvina/ENX
 įžuvino/PNX
 įžuvinti/TNX
+jodidas/D
 kalingumas/D
 karvamėšlis/D
 karveliniai/D
 kaštonmedis/D
+kilokalorija/D
+kinologija/D
 kivis/D
 klasteris/D
 klimatologas/D
 klimatologė/D
 klimatologija/D
 kogeneracija/D
+kogeneracinis/BUN
 kohorta/D
 komparatyvistika/D
 kompiuterizavimas/D
@@ -269,6 +288,7 @@ kriminologas/D
 kriminologė/D
 kriminologija/D
 kriptovaliuta/D
+laboratoriškai
 lateksas/D
 lignitas/D
 litologija/D
@@ -283,6 +303,7 @@ makrosistema/D
 marsaeigis/D
 mašinograma/D
 mediana/D
+megapikselis/D
 megavatvalandė/D
 metaanalizė/D
 metanolis/D
@@ -297,6 +318,7 @@ mikrolygis/D
 mikromicetas/D
 mikropasaulis/D
 mikroplastikas/D
+mikropluoštas/D
 mikroreljefas/D
 mikrorobotas/D
 milžtuvė/D
@@ -317,6 +339,9 @@ nanometras/D
 nanotechnologija/D
 natūrfilosofija/D
 naujinys/D
+navigavo/PNX
+naviguoja/ENX
+naviguoti/TNX
 neandertalietė/DL
 neandertalietis/DL
 neapibrėžtis/MI
@@ -371,6 +396,7 @@ precipitacija/D
 prekursorius/D
 premiksas/D
 priekalnė/D
+produktotiekis/D
 prokariotas/D
 propolis/D
 pseudomorfozė/D
@@ -409,6 +435,7 @@ segmentuoti/TNXdkw
 seismografas/D
 seismologas/D
 seismologė/D
+seismologija/D
 sekvencija/D
 sekvoja/D
 septikas/D
@@ -445,6 +472,7 @@ stratifikavo/PNX
 stratifikuoja/ENX
 stratifikuoti/TNX
 strobilurinas/D
+subproduktas/D
 subsistema/D
 supernova/D
 šaldiklis/D
@@ -459,6 +487,7 @@ tarpdiscipliniškumas/D
 teflonas/D
 tekamumas/D
 tekstolitas/D
+telematika/D
 telferis/D
 telktuvas/D                      # VLKK 5056: ne koncentratorius
 terariumas/D
