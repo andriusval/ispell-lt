@@ -48,6 +48,7 @@ bilirubinas/D
 biomedicininis/BUN
 biopsija/D
 botoksas/D
+botulinas/D
 bulimija/D
 cefalosporinas/D
 celiakija/D
@@ -77,6 +78,8 @@ deprivacija/D
 derma/D
 dermatitas/D
 dermatologija/D
+dermatovenerologas/D
+dermatovenerologė/D
 desensibilizavo/PNX
 desensibilizuoja/ENX
 desensibilizuoti/TNX
@@ -122,10 +125,13 @@ embolija/D
 encefalitas/D
 encefalopatija/D
 endarteritas/D
+endokrinologija/D
 endometriozė/D
+endoprotezavimas/D
 endoskopas/D
 endoskopija/D
 enterokokas/D
+epidemiologiškai
 epidermis/D
 epitelis/D
 erekcija/D
@@ -137,8 +143,10 @@ estrogenas/D
 etiologija/D
 eutanazija/D
 farmakologija/D
+farmakologiškai
 fekalijos/D
 fenacetinas/D
+fentanilis/D
 feromonas/D
 fibrilė/D
 fibrinas/D
@@ -188,6 +196,7 @@ heparinas/D
 hepatologija/D
 heteroseksualas/D
 heteroseksualė/D
+hialuronas/D
 hidrocefalija/D
 hidrokolonterapija/D
 hiperaktyvumas/D
@@ -212,6 +221,7 @@ histeroskopija/D
 homeostazė/D
 homoseksualas/D
 homoseksualė/D
+hospisas/D
 hospitalizacija/D
 ibuprofenas/D
 ichtiolas/D
@@ -222,6 +232,7 @@ implantatas/D
 imunizacija/D
 imunoglobulinas/D
 imunologija/D
+imunoprofilaktika/D
 imunoterapija/D
 infekavo/PNX
 infektologas/D
@@ -264,6 +275,7 @@ koronavirusas/D
 kortikosteroidas/D
 kortizolis/D
 kovidas/D
+kovidinis/BUN
 kreatininas/D
 krioprotektorius/D
 ksenofobija/D
@@ -307,6 +319,7 @@ meningokokas/D
 menopauzė/D
 metabolitas/D
 metabolizmas/D
+metadonas/D
 metaplazija/D
 meteorizmas/D
 metioninas/D
@@ -347,6 +360,8 @@ orgazmas/D
 osteochondrozė/D
 osteomaliacija/D
 osteoporozė/D
+otorinolaringologas/D
+otorinolaringologė/D
 ovuliacija/D
 paliatyvus/BQN
 palpacija/D
@@ -355,9 +370,11 @@ palpuoja/ENX
 palpuoti/TNX
 pandemija/D
 pankreatitas/D
+papiloma/D
 paracetamolis/D
 paramedikas/D
 paramedikė/D
+parotitas/D
 patogenas/D
 pedikuliozė/D
 penis/D
@@ -366,6 +383,7 @@ periodontas/D
 pielonefritas/D
 placebas/D
 plazmaferezė/D
+pneumokokinis/BUN
 poliartritas/D
 policistozė/D
 polifenolis/D
@@ -411,6 +429,7 @@ rinitas/D
 rivanolis/D
 rodopsinas/D
 rotavirusas/D
+salicilas/D
 salmonelė/D
 sąkandis/D
 salmoneliozė/D
@@ -449,7 +468,9 @@ supinatorius/D
 surdopedagogas/D
 surdopedagogė/D
 šienligė/D
+šuntavimas/D
 tachikardija/D
+telemedicina/D
 telomera/D
 teofilinas/D
 testosteronas/D
