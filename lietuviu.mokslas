@@ -129,8 +129,17 @@ ciklotronas/D
 citoplazma/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
 daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
+deaktyvavo/PNX
+deaktyvuoja/ENX
+deaktyvuoti/TNX
 debesija/D
 degintuvas/D
+dehidratavo/PNX
+dehidratuoja/ENX
+dehidratuoti/TNX
+dekarbonizavo/PNX
+dekarbonizuoja/ENX
+dekarbonizuoti/TNX
 delfinariumas/D
 denitrifikacija/D
 deratizacija/D
@@ -293,6 +302,9 @@ kalingumas/D
 karvamėšlis/D
 karveliniai/D
 kaštonmedis/D
+katalizavo/PNX
+katalizuoja/ENX
+katalizuoti/TNX
 kilokalorija/D
 kinologija/D
 kivis/D
@@ -334,8 +346,14 @@ kvarkas/D
 laboratoriškai
 laminatas/D
 lateksas/D
+legiravo/PNX
+legiruoja/ENX
+legiruoti/TNX
 lignitas/D
 linolenas/D
+liofilizavo/PNX
+liofilizuoja/ENX
+liofilizuoti/TNX
 litologija/D
 litosfera/D
 logistika/D
