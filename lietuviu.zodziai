@@ -133,6 +133,7 @@ aisbergas/D
 aistė/DL
 aistis/DL
 aiškybė/D
+aiškyn
 aiškintoja/D
 aiškintojas/D
 aiškus/BQN
@@ -421,6 +422,7 @@ anksčiau
 ankstybė/D
 ankštas/BQN
 ankštybė/D
+ankštyn
 ankštinis/BUN
 ankstyvas/BQN
 anksto
@@ -1168,6 +1170,7 @@ bailys/D
 bailus/BQN
 baimė/D
 baisenybė/D
+baisyn
 baisuolė/D
 baisuolis/D
 baisus/BQN
@@ -1223,6 +1226,7 @@ baltaskruostis/BUND
 baltybė/G
 baltijietė/DL
 baltijietis/DL
+baltyn
 baltiniai/D
 baltašonis/BUD
 baltiškas/BQN
@@ -1515,11 +1519,13 @@ bizantinis/BUN
 biznis/D
 byla/D
 bylutė/D
+bjauryn
 bjauris/D
 bjaurus/BQN
 blaivystė/D
 blaivus/BQN
 blakstiena/D
+blankyn
 blankus/BQN
 blaškymas/D
 blauzda/D
@@ -1588,6 +1594,7 @@ branduolinis/BUN
 branduolys/D
 brangakmenis/D
 brangybė/D
+brangyn
 brangus/BQN
 brangutis/BUND
 braškė/D
@@ -1991,6 +1998,7 @@ daugiavaikis/BUN
 daugiavartotojiškas/BQN
 daugiaveidis/BUN
 daugiklis/D
+daugyn
 daugiskaita/D
 daugiskaitinis/BUN
 daugybė/D
@@ -2200,6 +2208,7 @@ dichromatinis/BUN
 #didelis/BN
 #didis/BN
 didaktas/D
+didyn
 didlietuvė/DL
 didlietuvis/DL
 didį
@@ -2413,9 +2422,14 @@ frankofonas/D
 froidistas/D
 garliavietė/DL
 garliavietis/DL
+garsyn
+girtyn
 globalistas/D
 gnostikas/D
 golistas/D
+gražyn
+greityn
+griežtyn
 gvardijonas/D
 hedonistas/D
 hedonistė/D
@@ -2441,12 +2455,17 @@ išklausytoja/D
 išklausytojas/D
 išsisukinėtoja/D
 išsisukinėtojas/D
+jaunyn
 jautruolė/D
 jautruolis/D
+juodyn
 kagėbistas/D
 kamikadzė/D
+karštyn
 kaštelionas/D
 katechetė/D
+keistyn
+kietyn
 kinematografininkas/D
 kolaborantas/D
 kolaborantė/D
@@ -2465,18 +2484,24 @@ kulautuvietė/DL
 kulautuvietis/DL
 kultūristas/D
 kultūristė/D
+kvailyn
+labyn
 landsbergininkas/D
 latgalietė/DL
 latgalietis/DL
 latifundininkas/D
 lengvatininkas/D
+lengvyn
 lentvariškė/DL
 lentvariškis/DL
 lesbietė/DL
 lesbietis/DL
+lėtyn
 liberalcentristas/D
 liberalsąjūdietė/DL
 liberalsąjūdietis/DL
+liesyn
+linksmyn
 literatūrologas/D
 literatūrologė/D
 livonietė/DL
@@ -2491,12 +2516,14 @@ maskvėnas/DL
 maskvėnė/DL
 maskviškė/DL
 maskviškis/DL
+mažyn
 mažmenininkas/D
 mažmenininkė/D
 medievistas/D
 medituotoja/D
 medituotojas/D
 memuaristas/D
+menkyn
 mentalistas/D
 mentorė/D
 mentorius/D
@@ -7305,6 +7332,7 @@ niūfaundlendas/D
 niujietė/DL
 niujietis/DL
 niūrybė/D
+niūryn
 niurneklis/D
 niujorkietė/DL
 niujorkietis/DL
@@ -8287,6 +8315,7 @@ pievagrybis/D
 pievelė/D
 pievokšnis/D
 pievutė/D
+pigyn
 pigmėjiškas/BQN
 pigmentinis/BUN
 pigmentuotas/BQN
@@ -8310,6 +8339,7 @@ piktažodžiautojas/D
 piktdagis/D
 piktybinis/BUN
 piktybiškas/BQN
+piktyn
 piktograma/D
 piktšašis/D
 piktžolė/D
@@ -8525,6 +8555,7 @@ plomba/D
 plombinės/D
 plonas/BQN
 plonybė/D
+plonyn
 plonytis/BUN
 plonutis/BUD
 plotas/D
@@ -8753,6 +8784,7 @@ prancūzė/DL
 pranciškoniškas/BQN
 prancūziškas/BNQ
 praraja/DF
+prastyn
 prašeiva/D
 prastybė/D
 prarastis/MI
@@ -9159,10 +9191,19 @@ purvinas/BQN
 pusantro
 pusantros
 pusantrų
+pusaštunto
+pusaštuntos
+pusaštuntų
 pusbangis/D
 pusbrolis/D
 pusdalyvinis/BUN
 pusdalyvis/D
+pusdešimto
+pusdešimtos
+pusdešimtų
+pusdevinto
+pusdevintos
+pusdevintų
 pusdienis/D
 pusdubenis/D
 pusdurės/D
@@ -9176,8 +9217,20 @@ pusiaujas/D
 pusiaukelė/D
 pusiausvyra/D
 puskailiniai/D
+pusketvirto
+pusketvirtos
+pusketvirtų
 pusnaga/D
 puspatė/D
+puspenkto
+puspenktos
+puspenktų
+pusseptinto
+pusseptintos
+pusseptintų
+pusšešto
+pusšeštos
+pusšeštų
 pusveltis/BUN
 puskilograminis/BUN
 pušis/MK
@@ -9538,6 +9591,7 @@ restoranas/D
 restoranėlis/D
 resursas/D
 retas/BQN
+retyn
 retkarčiais
 retorinis/BUN
 retrofleksinis/BUN
@@ -9594,6 +9648,7 @@ ribotumas/D
 riboženklis/D
 ribulys/D
 riebalai/D
+riebyn
 riebus/BQN
 riedlentė/D
 riedulininkas/D
@@ -9615,6 +9670,7 @@ rikis/D
 riksmas/D
 rimtas/BQN
 rimtybė/D
+rimtyn
 rimtis/MIL
 #rimtumas/D                     # yra rimtas/.*Q
 ringas/D
@@ -9823,6 +9879,7 @@ senbartelemietė/DL
 senbartelemietis/DL
 senegalietė/DL
 senegalietis/DL
+senyn
 senystė/G
 senkapis/D
 senmartenietė/DL
@@ -9831,6 +9888,7 @@ sentlusietė/DL
 sentlusietis/DL
 siaubėja/D
 siaubėjas/D
+siauryn
 siekėja/D
 siekėjas/D
 senuolė/D
@@ -9841,14 +9899,17 @@ septynženklis/BUN
 serinis/BUN
 sieraleonietė/DL
 sieraleonietis/DL
+silpnyn
 singapūrietė/DL
 singapūrietis/DL
 sinkliai/D
 sintmartenietė/DL
 sintmartenietis/DL
 skaisgijos/D
+skaistyn
 skerstuvės/D
 skrysčiai/D
+skurdyn
 skutenos/D
 slastai/D
 skalvė/DL
@@ -9872,6 +9933,9 @@ skutėja/D
 skutėjas/D
 slėpėja/D
 slėpėjas/D
+smagyn
+smailyn
+smarkyn
 smaugėja/D
 smaugėjas/D
 siurbikas/D
@@ -9913,9 +9977,12 @@ soma/D
 somalė/DL
 somalietė/DL
 somalietis/DL
+spartyn
 specdrabužiai/D
 sportinukai/D
 sruogliai/D
+statyn
+storyn
 straubliniai/D
 strėnos/D
 stumdynės/D
@@ -9977,6 +10044,7 @@ sukūrėjas/D
 sukikas/D
 sukikė/D
 sunkybė/D
+sunkyn
 sūrybė/G
 sultonatas/D
 sumišas/B
@@ -10163,6 +10231,7 @@ samai/DL
 šaltas/BQN
 šaltibarščiai/D
 šaltybė/G
+šaltyn
 šaltinėlis/D
 šaltinis/D
 šaltis/D
@@ -10563,6 +10632,7 @@ silpnas/BQN
 silpnybė/D
 šiltadaržinis/BUN
 šiltas/BQN
+šiltyn
 šiltininis/BUN
 šiltnamis/D
 siluetas/D
@@ -11450,6 +11520,7 @@ sviedinys/D
 šviesybė/D
 šviesietė/DL
 šviesietis/DL
+šviesyn
 šviesoforas/D
 šviesolaidis/D
 sviestas/D
@@ -11530,12 +11601,14 @@ tamprus/BQN
 tamsa/DF
 tamsiaodis/BUN
 tamsybė/DF
+tamsyn
 tamsoka
 tamsus/BQN
 tandeminis/BUN
 tangentinis/BUN
 tango
 tankas/D
+tankyn
 tankis/D
 #tankumas/D                     # yra tankus/.*Q
 tankumynas/D
@@ -11849,6 +11922,7 @@ tikslingas/BQN
 tikslinis/BUN
 tiksliukas/D
 tikslus/BQN
+tylyn
 tiltas/D
 tiltelis/D
 tiltukas/D
@@ -11887,6 +11961,7 @@ tironė/D
 tirpalas/D
 tirpus/BQN
 tirštas/BQN
+tirštyn
 tiškalai/D
 tirštybė/G
 tirštimas/D
@@ -12114,6 +12189,7 @@ trumparegis/BUD			# LKŽ pateikia ir dkt. formą
 trumpas/BQN
 trumpasnapis/BUN
 trumpikės/D
+trumpyn
 trumputėlis/BUN
 trumputis/BUD
 trūnėsis/D
@@ -12176,6 +12252,7 @@ tuščias/BQN
 tušinis/BUN
 tušinukas/D
 tuštybė/D
+tuštyn
 tuštuma/DF
 tuvalietė/DL
 tuvalietis/DL
@@ -12207,6 +12284,7 @@ tvenkinukas/D
 tvėrėja/D
 tvėrėjas/D
 tvirtas/BQN
+tvirtyn
 tvirtovė/DF
 tvirtybė/D
 tvora/DF
@@ -14389,6 +14467,7 @@ zootechninis/BUN
 žaliaukės/D
 žaliava/D
 žalibarščiai/D
+žalyn
 žalingas/BQN
 #žaliumas/D                     # tik LKŽ	# yra žalias/.*Q
 žaliuzė/D
