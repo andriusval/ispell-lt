@@ -2413,9 +2413,11 @@ frankofonas/D
 froidistas/D
 garliavietė/DL
 garliavietis/DL
+gelžgalis/D
 globalistas/D
 gnostikas/D
 golistas/D
+guitynės/D
 gvardijonas/D
 hedonistas/D
 hedonistė/D
@@ -2439,12 +2441,15 @@ imunologė/D
 infekcionistas/D
 išklausytoja/D
 išklausytojas/D
+išnaktės/D
 išsisukinėtoja/D
 išsisukinėtojas/D
 jautruolė/D
 jautruolis/D
 kagėbistas/D
+kailiamautis/D
 kamikadzė/D
+kastinys/D
 kaštelionas/D
 katechetė/D
 kinematografininkas/D
@@ -2463,12 +2468,14 @@ krišnaistas/DL
 krišnaistė/DL
 kulautuvietė/DL
 kulautuvietis/DL
+kūliavirstis/D
 kultūristas/D
 kultūristė/D
 landsbergininkas/D
 latgalietė/DL
 latgalietis/DL
 latifundininkas/D
+ledujai/D
 lengvatininkas/D
 lentvariškė/DL
 lentvariškis/DL
@@ -2509,6 +2516,7 @@ miruolis/D
 mistifikatorius/D
 motyvatorė/D
 motyvatorius/D
+muitinimas/D
 munistas/D
 musteikiškė/DL
 musteikiškis/DL
@@ -8774,6 +8782,7 @@ pratybos/D
 prausėja/D
 prausėjas/D
 prausykla/D
+prausynos/D
 pravardė/D
 praviras/BQN
 pražanga/D
@@ -9900,6 +9909,7 @@ skivytas/D
 skobnis/MI
 slėpsna/D
 smilkalas/D
+sniaukrojimas/D
 soboras/D
 skaistaturgis/D
 skaldinėlis/D
@@ -9915,6 +9925,7 @@ somalietė/DL
 somalietis/DL
 specdrabužiai/D
 sportinukai/D
+sprogstamumas/D
 sruogliai/D
 straubliniai/D
 strėnos/D
@@ -11598,6 +11609,7 @@ tarpsnis/D
 tarpstotė/D
 tarpšakinis/BUN
 tarptautinis/BUN
+tarpuausis/D
 tarpueilinis/BUN
 tarpukaris/D
 tarpukiškis/D                   # tarpkojis, vieta tarp kiškų; tik LKŽ
@@ -13943,6 +13955,7 @@ vėlokai
 velomobilis/D
 velsietė/DL
 velsietis/DL
+veltuvai/D
 vėluma/D
 vėlus/BQN
 velžietė/DL
