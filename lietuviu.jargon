@@ -2,6 +2,7 @@ apskaitė/YNX                     # VLKK 130: kanceliarinis, geriau traukti į a
 apskaito/ENX                     # VLKK 130: kanceliarinis, geriau traukti į apskaitą
 autentikacija/D                 # ??
 antblauzdinis/BU
+babytė/D                         # VLKK: senoji svetimybė, močiutė, senelė
 babkė/D                          # šnekamosios kalbos: senė; pinigai
 baneris/D                        # VLKK: neteiktina, reklamjuostė, reklaminė juosta
 bardakas/D                       # šnekamosios kalbos: netvarka
@@ -10,6 +11,7 @@ benzas/D                         # šnekamosios kalbos: benzinas
 bybis/D                          # vulgarus žodis
 biškis/G                         # VLKK 398: neteiktina, geriau truputis
 bliūdas/D                        # VLKK: neteiktina, dubuo
+bliuzelė/D                       # VLKK: senoji svetimybė, palaidinukė
 bomžas/D
 bomžė/D
 boileris/D
@@ -20,6 +22,7 @@ bravoras/D                       # VLKK 448: neteiktina, geriau darykla
 bukmekeris/D                     # VLKK: neteiktina, lažybininkas
 bulkutė/D
 burgeris/D                       # VLKK 510: neteiktina, geriau suvožtinis, mėsainis
+chebrytė/D                       # šnekamosios kalbos: draugų būrelis
 čiombė/D
 daikčiukas/D
 daugiafunkcinis/BUN              # VLKK 3749: geriau daugiafunkcis
@@ -80,14 +83,17 @@ lūzeris/D                        # žargonas: nevykėlis
 maudymukas/D
 mentas/D                         # žargonas: policininkas
 mielaširdingas/BQN               # VLKK: neteiktina, gailestingas
+mikriukas/D                      # šnekamosios kalbos: mikroautobusas
 mikseris/D                       # VLKK: neteiktina, maišytuvas
 mikšeris/D
 myžalas/D
 naratyvas/D
+nėštukė/D                        # šnekamosios kalbos: nėščioji
 opcionas/D                       # VLKK 7823: geriau pasirinkimo sandoris
 pakelys/D
 #pavašuokietis/D                # ??
 parkingas/D                      # VLKK 2098: vengtina, geriau aikštelė
+paruoštukas/D                    # šnekamosios kalbos: špargalė
 pederastas/D                     # VLKK 14805: menkinamas žodis
 pimpalas/D
 pimpaliukas/D
