@@ -17,7 +17,7 @@
 # naudojama: + + + + + + + + + + + + + + + + + + + + + + + + - -
 #
 #            A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
-# naudojama: + + + + + - + + + - + - + + + + + + + + + + + + + -
+# naudojama: + + + + + + + + + - + - + + + + + + + + + + + + + -
 #
 
 compoundwords   off
@@ -1047,6 +1047,30 @@ suffixes
 
 
 
+
+
+                #####################################
+                #####################################
+
+                               flag F:
+
+                #####################################
+                #####################################
+
+##############################################################################
+# Vidaus einamasis vietininkas (iliatyvas): miškan, aikštėn, širdin.
+#
+# Dedama prie D, G, V ar M tik tiems daiktavardžiams, kurių iliatyvas vartojamas.
+# Tik vienaskaita; be * – su priešdėliais (ne-) nejungiama.
+#
+
+        A S             >       -S,N            # miškas > miškan
+        I S             >       -S,N            # širdis > širdin
+        Y S             >       -YS,IN          # kambarys > kambarin
+        U S             >       -S,N            # turgus > turgun
+        A               >       -A,ON           # galva > galvon
+        Ė               >       N               # aikštė > aikštėn
+        U O             >       -UO,ENIN        # vanduo > vandenin
 
 
 ##############################################################################

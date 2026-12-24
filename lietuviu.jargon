@@ -33,7 +33,7 @@ inicializacija/D
 junjoratas/D
 kaifas/DL
 kapšis/D
-karčema/D
+karčema/DF
 #komdanda/D
 kompromatas/D
 konkurentabilus/BQN
@@ -997,7 +997,7 @@ parkavo/POSXchjklorv             # VLKK 2098: šalutinis variantas, geriau staty
 parkuoja/ERSXchjklorv            # VLKK 2098: šalutinis variantas, geriau statyti
 parkuoti/TRSXchjklorv            # VLKK 2098: šalutinis variantas, geriau statyti
 pečiukas/D                       # svetimybė, krosnelė
-pekla/D                          # svetimybė, pragaras
+pekla/DF                         # svetimybė, pragaras
 pijokauja/ENX                    # VLKK 5549: senoji svetimybė, girtauti
 pijokauti/TNX                    # VLKK 5549: senoji svetimybė, girtauti
 pijokavo/PNX                     # VLKK 5549: senoji svetimybė, girtauti
