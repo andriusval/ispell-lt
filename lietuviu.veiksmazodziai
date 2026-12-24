@@ -499,9 +499,9 @@ belsti/TRSXfnpqrvb
 bendradarbiauja/ENXf
 bendradarbiauti/NTXf
 bendradarbiavo/NPXf
-bendrauja/ENXf
-bendrauti/TNXf
-bendravo/PNXf
+bendrauja/ENXfw
+bendrauti/TNXfw
+bendravo/PNXfw
 bėrė/PRSXcbedfhkjmlonqprutwvx
 #bėrėsi/P                       # sngr. bėrė/.*R
 beria/ERSXcbedfhkjmlonqprutwvx
@@ -2335,11 +2335,11 @@ koegzistuoti/TNX
 kolekcionavo/PNX
 kolekcionuoja/ENX
 kolekcionuoti/TNX
-kombinavo/POSXfj
+kombinavo/POSXfjk
 #kombinavosi/P                  # sngr. kombinavo/.*O
-kombinuoja/ERSXfj
+kombinuoja/ERSXfjk
 #kombinuojasi/E                 # sngr. kombinuoja/.*R
-kombinuoti/TRSXfj
+kombinuoti/TRSXfjk
 #kombinuotis/T                  # sngr. kombinuoti/.*R
 komentavo/PNXbfjl
 komentuoja/ENXbfjl
@@ -2489,9 +2489,9 @@ kopijuoti/STReXhkqtv
 #kopijuotis/T                   # sngr. kopijuoti/.*R
 kopti/TSXbcdhjl
 korė/PRNXScbefhlorx
-koregavo/POSXfk
-koreguoja/ERSXfk
-koreguoti/TRSXfk
+koregavo/POSXfkr
+koreguoja/ERSXfkr
+koreguoti/TRSXfkr
 korespondavo/PNX
 koresponduoja/ENX
 koresponduoti/TNX
@@ -3010,9 +3010,9 @@ mano/ENXcdefiklqux
 margina/ENXdefjpr
 margino/PNXdefjpr
 marginti/TNXdefjpr
-marinavo/POSXlx
-marinuoja/ERSXlx
-marinuoti/TRSXlx
+marinavo/POSXflx
+marinuoja/ERSXflx
+marinuoti/TRSXflx
 markstė/YNXrw
 markstyti/TWNXrw
 marksto/ENXrw
@@ -4527,9 +4527,9 @@ skėsteli/ENX
 skėstelti/TNX
 skiedė/PNXbhijknquv
 skiedžia/ENXbhijknquv
-skiemenavo/PNXk
-skiemenuoja/ENXk
-skiemenuoti/TNXk
+skiemenavo/PNXdk
+skiemenuoja/ENXdk
+skiemenuoti/TNXdk
 skiemuo/V
 skiesti/TNXbhijknquv
 skilo/PNXbcehik
@@ -4585,9 +4585,9 @@ skolino/POSXdfimoruv
 #skolinosi/P                    # sngr. skolino/.*O
 skolinti/TRSXdfimoruv
 #skolintis/T                    # sngr. skolinti/.*R
-skraidina/ERSXbefg
-skraidino/POSXbefg
-skraidinti/TRSXbefg
+skraidina/ERSXbcefg
+skraidino/POSXbcefg
+skraidinti/TRSXbcefg
 skrenda/ENXabcdefghijkl
 skriaudė/PNXe
 skriaudžia/ENXe
@@ -4771,14 +4771,14 @@ spindi/ENXbfklnv
 spirgina/ENXafjr
 spirgino/PNXafjr
 spirginti/TNXafjr
-spiria/ERSXcdefhjnopqrx
+spiria/ERSXcdefhjnopqrvx
 spirteli/ENX
 spirtelti/TNX
 #spiriasi/E                     # sngr. spiria/.*R
-spirti/TRSXcdefhjnopqrx
+spirti/TRSXcdefhjnopqrvx
 spygteli/ENX
 #spirtis/T                      # sngr. spirti/.*R
-spyrė/PRSXcdefhjnopqrx
+spyrė/PRSXcdefhjnopqrvx
 #spyrėsi/P                      # sngr. spyrė/.*R
 spokso/ENXfinovx
 spoksojo/PNXfinovx
@@ -5903,12 +5903,12 @@ vandalizavo/PNX
 vandalizuoja/ENX
 vandalizuoti/TNX
 vapteli/ENX
-vardija/ENXcdf
-vardijo/PNXcdf
+vardija/ENXcdfo
+vardijo/PNXcdfo
 vardina/ENXcdfhjou
 vardino/PNXcdfhjo
 vardinti/TNXcdfhjo
-vardyti/TWNXcdf
+vardyti/TWNXcdfo
 varė/SYOXabcdefghjklmnoqsuvw
 #varėsi/Y                       # sngr. varė/.*O
 vargina/ERSXdehjkqrtv
@@ -6108,11 +6108,11 @@ viksteli/ENX
 #vijosi/P                       # sngr. vijo/.*O
 vilia/ERSXaemq
 #viliasi/E                      # sngr. vilia/.*R
-vilioja/ERSXabcdefghjknopqrsvw
+vilioja/ERSXabcdefghjknopqrstvw
 #viliojasi/E                    # sngr. vilioja/.*R
-viliojo/POSXabcdefghjknopqrsvw
+viliojo/POSXabcdefghjknopqrstvw
 #viliojosi/P                    # sngr. viliojo/.*O
-vilioti/TRSXabcdefghjknopqrsvw
+vilioti/TRSXabcdefghjknopqrstvw
 #viliotis/T                     # sngr. vilioti/.*R
 vilkėjo/PNX
 vilkėti/TNX
@@ -6203,9 +6203,9 @@ zvimbteli/ENX
 žadinti/TNXfjkrv
 žagteli/ENX
 žagtelti/TNX
-žaidė/PSeXfiknovwx
-žaidžia/ESeXfiknovwx
-žaisti/STeXfiknovwx
+žaidė/PSeXafiknorvwx
+žaidžia/ESeXafiknorvwx
+žaisti/STeXafiknorvwx
 žaloja/ERSXkw
 #žalojasi/E                     # sngr. žaloja/.*R
 žalojo/POSXkw
