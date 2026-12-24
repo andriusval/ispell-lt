@@ -33,7 +33,7 @@ get dlkz-lemos.parquet https://huggingface.co/datasets/andriusval/dml6-hunspell/
 get matas-anotacija.parquet https://huggingface.co/datasets/andriusval/matas-v3/resolve/e97320428759f326556d453e3f757b50b0b8c988/derived/anotacija.parquet d4eaac705e38a8086631ba21a22274b7d375470ced428b0cbc06b8ea856207ae
 get simas-anotacija.parquet https://huggingface.co/datasets/andriusval/simas-word-frequencies/resolve/d294bea719a3c733c72f70a8c62400d9d3cc550f/derived/anotacija.parquet f471d2e882d7fee54b949103fdc90b11212999f1fa93df4cfdf5b845cb2468b3
 # VLKK neteiktinų žodžių sąrašas: tik žyma ir REP pasiūlymas, ne atmetimo priežastis.
-get neteiktini.parquet https://huggingface.co/datasets/andriusval/vlkk-language-errors/resolve/fae452ff393f92fade2efe245fdb3ae9fed5253d/derived/neteiktini.parquet 54f012894956a19397ddd49ab81db3db9e4d3057a7f56fff4c61cdacd976d727
+get neteiktini.parquet https://huggingface.co/datasets/andriusval/vlkk-language-errors/resolve/4f7e86c576240b504e571727dc6bd812e2a261f6/derived/neteiktini.parquet ce496510a733681357f13b500f358fdef1d0b6f1d07f52ed902a9956bca2849c
 
 # Į podėlį dedamas tik pilnas rinkinys, nes to paties rakto podėlio vėliau papildyti negalima.
 if [ "$nepavyko" = 0 ] && [ -n "${GITHUB_OUTPUT:-}" ]; then echo "pilni=1" >> "$GITHUB_OUTPUT"; fi
