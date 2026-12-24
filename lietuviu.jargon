@@ -3,21 +3,28 @@ apskaito/ENX                     # VLKK 130: kanceliarinis, geriau traukti į ap
 autentikacija/D                 # ??
 antblauzdinis/BU
 babkė/D                          # šnekamosios kalbos: senė; pinigai
+baneris/D                        # VLKK: neteiktina, reklamjuostė, reklaminė juosta
+bardakas/D                       # šnekamosios kalbos: netvarka
 bendrasavininkis/D              # vlkk: http://www.vlkk.lt/lit/594
 benzas/D                         # šnekamosios kalbos: benzinas
 bybis/D                          # vulgarus žodis
 biškis/G                         # VLKK 398: neteiktina, geriau truputis
+bliūdas/D                        # VLKK: neteiktina, dubuo
 bomžas/D
 bomžė/D
 boileris/D
+bonusas/D                        # VLKK: neteiktina, premija, priedas
+bordelis/D                       # VLKK: neteiktina, viešieji namai
 bordiūras/D                      # VLKK: nevartotinas vietoj apvadas; statybos terminas
 bravoras/D                       # VLKK 448: neteiktina, geriau darykla
+bukmekeris/D                     # VLKK: neteiktina, lažybininkas
 bulkutė/D
 burgeris/D                       # VLKK 510: neteiktina, geriau suvožtinis, mėsainis
 čiombė/D
 daikčiukas/D
 daugiafunkcinis/BUN              # VLKK 3749: geriau daugiafunkcis
 didžėjus/D
+distributorius/D                 # VLKK: neteiktina, platintojas
 diversifikuoti/TN
 diversifikuoja/EN
 diversifikavo/PN
@@ -31,6 +38,8 @@ failiukas/D
 fainas/BQN                       # VLKK 4829: geriau šaunus, puikus
 fitnesas/D                       # VLKK 903: vengtina, geriau kūno rengyba
 fotopinis/BUN
+fundatorius/D                    # VLKK: senoji svetimybė, įsteigėjas, įkūrėjas
+fūra/D                           # VLKK: neteiktina, vilkikas
 galeganė/DL
 galeganas/DL
 galeganiškas/BQN
@@ -39,17 +48,23 @@ gaspadorinė/D
 gaspadorius/D
 griekas/D
 guarana/D
+hostelis/D                       # VLKK: neteiktina, nakvynės namai
 įdiegiklis/D
 implementacija/D
 influencerė/D                    # terminų bankas: neteiktina
 influenceris/D                   # terminų bankas: neteiktina
 inicializacija/D
+isteblišmentas/D                 # VLKK: neteiktina, aukštuomenė
+jomarkas/D                       # senoji svetimybė: turgus, mugė
 junjoratas/D
 kaifas/DL
+kaldra/D                         # VLKK: neteiktina, antklodė
 kapšis/D
 karčema/DF
 #komdanda/D
+karčiama/D                       # VLKK: senoji svetimybė, užeiga, smuklė
 kermošius/D                      # VLKK: senoji svetimybė, geriau turgus, mugė, atlaidai
+klapčiukas/D                     # VLKK: senoji svetimybė, patarnautojas
 kompromatas/D
 konkurentabilus/BQN
 kontroleris/D
@@ -64,9 +79,12 @@ lokalė/D
 lūzeris/D                        # žargonas: nevykėlis
 maudymukas/D
 mentas/D                         # žargonas: policininkas
+mielaširdingas/BQN               # VLKK: neteiktina, gailestingas
+mikseris/D                       # VLKK: neteiktina, maišytuvas
 mikšeris/D
 myžalas/D
 naratyvas/D
+opcionas/D                       # VLKK 7823: geriau pasirinkimo sandoris
 pakelys/D
 #pavašuokietis/D                # ??
 parkingas/D                      # VLKK 2098: vengtina, geriau aikštelė
@@ -75,6 +93,7 @@ pimpalas/D
 pimpaliukas/D
 pimpis/D
 pimpukas/D
+pletkas/D                        # VLKK: neteiktina, apkalbos
 popsas/D                         # žargonas: popmuzika
 portabilus/BQN
 #priešpastata/D                 # ??
@@ -86,10 +105,13 @@ rekursyvus/B
 repozitorija/D
 riedmuo/V                       # lkž nepažįsta, tekstyne tik 2...
 rokiškėnė/DL
+rubežius/D                       # VLKK: neteiktina, siena
 sarija/D                        # upės pavadinimas?
 seniokiškas/BQN
 stambiagabaritis/BUN             # VLKK: geriau stambusis, didžiagabaritis
+steikas/D                        # VLKK: neteiktina, kepsnys
 superinis/BUN                    # šnekamosios kalbos: puikus
+supermarketas/D                  # VLKK: neteiktina, prekybos centras
 šeštakursis/D
 skleistė/D
 spalvumas/D
@@ -97,7 +119,12 @@ sponsorius/D
 stipendijėlė/D
 subkontraktorius/D
 superkonkursas/D
+šliūbas/D                        # senoji svetimybė: santuoka
+štamas/D                         # VLKK: neteiktina, padermė
+štuka/D                          # VLKK: neteiktina, vienetas, dalykas
 šūdinas/BQ                       # vulgarus žodis (BKŽ)
+švogeris/D                       # svetimybė: svainis
+tablo                            # VLKK: neteiktina, švieslentė
 talpyklė/D
 technikinė/D
 technologizuotas/BQN
@@ -108,6 +135,7 @@ terbelė/D
 toroidinis/BU
 tranzuotoja/D
 tranzuotojas/D
+triusikai/D                      # VLKK: neteiktina, kelnaitės
 triusikėliai/D
 ultrailgas/BN
 vatnikas/D                       # menkinamas žodis
