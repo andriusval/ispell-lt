@@ -1,10 +1,17 @@
+apskaitė/YNX                     # VLKK 130: kanceliarinis, geriau traukti į apskaitą
+apskaito/ENX                     # VLKK 130: kanceliarinis, geriau traukti į apskaitą
 autentikacija/D                 # ??
 antblauzdinis/BU
+babkė/D                          # šnekamosios kalbos: senė; pinigai
 bendrasavininkis/D              # vlkk: http://www.vlkk.lt/lit/594
+bybis/D                          # vulgarus žodis
+biškis/G                         # VLKK 398: neteiktina, geriau truputis
 bomžas/D
 bomžė/D
 boileris/D
+bravoras/D                       # VLKK 448: neteiktina, geriau darykla
 bulkutė/D
+burgeris/D                       # VLKK 510: neteiktina, geriau suvožtinis, mėsainis
 čiombė/D
 daikčiukas/D
 didžėjus/D
@@ -18,6 +25,8 @@ dura                            # nekaitomas: duros, duras slėptų klaidas (dur
 dūšia/D
 dvidešimtkapeikis/D
 failiukas/D
+fainas/BQN                       # VLKK 4829: geriau šaunus, puikus
+fitnesas/D                       # VLKK 903: vengtina, geriau kūno rengyba
 fotopinis/BUN
 galeganė/DL
 galeganas/DL
@@ -29,6 +38,8 @@ griekas/D
 guarana/D
 įdiegiklis/D
 implementacija/D
+influencerė/D                    # terminų bankas: neteiktina
+influenceris/D                   # terminų bankas: neteiktina
 inicializacija/D
 junjoratas/D
 kaifas/DL
@@ -46,16 +57,21 @@ kvartalynė/D
 legalas/DL
 legalė/DL
 lokalė/D
+lūzeris/D                        # žargonas: nevykėlis
 maudymukas/D
+mentas/D                         # žargonas: policininkas
 mikšeris/D
 myžalas/D
 naratyvas/D
 pakelys/D
 #pavašuokietis/D                # ??
+parkingas/D                      # VLKK 2098: vengtina, geriau aikštelė
+pederastas/D                     # VLKK 14805: menkinamas žodis
 pimpalas/D
 pimpaliukas/D
 pimpis/D
 pimpukas/D
+popsas/D                         # žargonas: popmuzika
 portabilus/BQN
 #priešpastata/D                 # ??
 pėstysis			# tarminis
@@ -68,6 +84,7 @@ riedmuo/V                       # lkž nepažįsta, tekstyne tik 2...
 rokiškėnė/DL
 sarija/D                        # upės pavadinimas?
 seniokiškas/BQN
+superinis/BUN                    # šnekamosios kalbos: puikus
 šeštakursis/D
 skleistė/D
 spalvumas/D
@@ -75,10 +92,12 @@ sponsorius/D
 stipendijėlė/D
 subkontraktorius/D
 superkonkursas/D
+šūdinas/BQ                       # vulgarus žodis (BKŽ)
 talpyklė/D
 technikinė/D
 technologizuotas/BQN
 tekstualus/BQ
+telikas/D                        # šnekamosios kalbos: televizorius
 terba/D
 terbelė/D
 toroidinis/BU
@@ -86,11 +105,14 @@ tranzuotoja/D
 tranzuotojas/D
 triusikėliai/D
 ultrailgas/BN
+vatnikas/D                       # menkinamas žodis
 veganas/D
 veganiškas/BN
 ventiliatoriukas/D
 vertalas/D
 viršaibis/D
+vodka/D                          # VLKK 3389: neteiktina, geriau degtinė
+zekas/D                          # žargonas: kalinys
 žiūryklė/D
 
 AB
