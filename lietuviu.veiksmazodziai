@@ -1121,7 +1121,7 @@ džiūna/ENXadefhijkl
 džiūsta/ENXacedfihkjl
 džiūti/TUNXaedfhkqpsrutwv
 džiūva/ENXaedfhkqpsrutwv
-džiuvo/PNXaedfhkqpsrutwv
+džiūvo/PNXacdefhijklpqrstuvw
 efektyvina/ENXk
 efektyvino/PNXk
 efektyvinti/TNXk
@@ -1676,6 +1676,9 @@ hermetizuoti/TNlp
 hierarchizavo/PNX
 hierarchizuoja/ENX
 hierarchizuoti/TNX
+hiperbolizavo/PNX
+hiperbolizuoja/ENX
+hiperbolizuoti/TNX
 hipnotizavo/PNXlx
 hipnotizuoja/ENXlx
 hipnotizuoti/TNXlx
@@ -1842,6 +1845,8 @@ izoliuoti/TNX
 įtaigojo/PNX
 įtaigoti/TNX
 yra
+esti
+būsiant
 yrė/PRSXbejqv
 #yrėsi/P                        # sngr. yrė/.*R
 jaučia/ERSXbefjlord
@@ -2445,6 +2450,7 @@ kremuoja/ERSXadefhijklmprtvw
 kremuoti/TRSXadefhijklmprtvw
 #kremuotis/T                    # sngr. kremuoti/.*R
 krenta/ENXabcdegijkl
+krinta/ENXabcdegijkl
 krepšteli/ENX
 krėsti/TNXacdefjklmopqvwx
 krėtė/PNXacdefjklmopqvwx
@@ -3236,6 +3242,7 @@ nuteikinėti/TNX
 nuterioja/ENX
 nuteriojo/PNX
 nuterioti/TNX
+nuvertėja/ENX
 objektyvizavo/PNX
 objektyvizuoja/ENX
 objektyvizuoti/TNX

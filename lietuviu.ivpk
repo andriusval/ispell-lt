@@ -13730,8 +13730,6 @@ džiūti/TUNXaedfihkprtw
 džiūtis/MI
 džiūvėsis/D
 džiūvinys/D
-džiuvo/PNXacedfihkjl
-džiuvo/PNXaedfihkprtw
 džyravo/PNX
 džyruoja/ENX
 džyruoti/TNX
@@ -29189,6 +29187,7 @@ kepliojo/PNX
 keplioti/TNX
 kepo/PNX
 kepsninė/D
+kėpso/ENX
 kėpsojo/PNX
 kėpsoti/TNX
 kepšėjo/PNX
@@ -30607,6 +30606,7 @@ kliaukia/ERNX
 #kliaukiasi/E                   # sngr. kliaukia/.*R
 kliaukti/TRNX
 #kliauktis/T                    # sngr. kliaukti/.*R
+kliauja/ERSXfr
 kliauna/ERSXfr
 #kliaunasi/E                    # sngr. kliauna/.*R
 kliauti/TRSXfr
@@ -31852,6 +31852,7 @@ kosčioti/TNX
 kosekantas/D
 koserė/D
 kosi/E
+kosti/ENX
 kosinusas/D
 kosmėja/D
 kosmodromas/D
@@ -34844,6 +34845,7 @@ liaudinis/BUN
 #liaudiškumas/D                 # yra liaudiškas/.*Q
 liauka/D
 liaukingas/BQN
+liauja/ERSX
 liauna/ERSX
 liaunas/BQN
 #liaunasi/E                     # sngr. liauna/.*R
@@ -36868,6 +36870,7 @@ mėnulžuvė/D
 #mėnuo/V
 menuva/D
 menzūra/D
+merdėja/ENX
 merdėjo/PNX
 merdėti/TNX
 merdi/ENX
@@ -44845,7 +44848,7 @@ pagnybti/TNX
 pagoda/D
 pagonė/DL
 pagonija/D
-pagonis/DL
+pagonis/DLVI
 pagoniškas/BQN
 pagonybė/D
 pagonystė/D
@@ -45536,6 +45539,7 @@ pakitėjo/PNX
 pakitėti/TNX
 pakito/PNX
 pakyla/ENZ
+pakylėja/ENX
 pakylėjo/PNX
 pakylėti/TNX
 pakyli/ENX
@@ -47100,6 +47104,7 @@ papurėlis/D
 papurgalvė/D
 papurgalvis/D
 papurjo/PNX
+papuro/PNX
 papurkšti/TNX
 papursta/ENX
 papursti/TNX
@@ -51941,8 +51946,8 @@ perdrėko/PNX
 perdrėksta/ENX
 perdrėksti/TNX
 perdrėkti/TNX
-perdreskė/PNX
 perdreskia/ENX
+perdrėskė/PNX
 perdūko/PNX
 perdūksta/ENX
 perdūkti/TNX
@@ -64894,6 +64899,7 @@ savitarna/D
 savitarpiškas/BQN
 #savitarpiškumas/D              # yra savitarpiškas/.*Q
 savitepis/BUN
+savitikslis/BUN
 savitikslis/D
 savityra/D
 savitramda/D
@@ -69848,6 +69854,7 @@ sublįsta/ENX
 sublįsti/TNX
 subliūkšta/ENX
 subliūkšti/TNX
+subliūško/PNX
 subliuško/PNX
 subliūti/TUNX
 subliūva/ENX
@@ -90111,6 +90118,7 @@ vienrankis/D
 vienratis/BUN
 vienratis/D
 viensėdis/BUN
+viensėdis/D
 viensėklis/BUN
 viensienis/BUN
 viensiūlis/BUN
