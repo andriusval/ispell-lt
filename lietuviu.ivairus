@@ -51,6 +51,9 @@ anas/C
 katras/C
 kažkatras/C
 kieno
+niekieno
+kitkam
+kitkuo
 kažkas/C
 abejoks/C
 abejokia/C
@@ -318,6 +321,12 @@ juosius
 jaisiais
 juosiuose
 šisai
+toksai
+šitoksai
+šitasai
+patsai
+tatai
+tat
 šiojo
 šiajam
 šįjį
@@ -394,6 +403,8 @@ anuosius
 anaisiais
 anuosiuose
 toji
+šitoji
+šitąją
 tosios
 tajai
 tąją
@@ -803,6 +814,10 @@ treji
 trejiems
 trejais
 trejus
+trejoms
+trejas
+trejomis
+trejose
 trejų
 keturi/H
 ketveri/H
@@ -1238,6 +1253,41 @@ paskutiniąsias/N
 paskutiniosiomis/N
 paskutiniosiose/N
 
+vidurinysis
+viduriniojo
+viduriniajam
+vidurinįjį
+viduriniuoju
+viduriniajame
+vidurinieji
+viduriniųjų
+viduriniesiems
+viduriniuosius
+viduriniaisiais
+viduriniuosiuose
+vidurinioji
+viduriniosios
+viduriniajai
+viduriniąją
+viduriniąja
+viduriniojoje
+viduriniosioms
+viduriniąsias
+viduriniosiomis
+viduriniosiose
+
+nėščioji
+nėščiosios
+nėščiajai
+nėščiąją
+nėščiąja
+nėščiojoje
+nėščiųjų
+nėščiosioms
+nėščiąsias
+nėščiosiomis
+nėščiosiose
+
 
 
 
@@ -1255,6 +1305,7 @@ mėnuo
 šunys
 šuns
 šunis
+šunims
 šunimis
 šuniui
 šunimi
@@ -1288,6 +1339,13 @@ teigiamas/BQN
 įtikimas/BQN
 įtikinamas/BQN
 žinomas/BQN
+gerbiamas/BQN
+lankomas/BQN
+laukiamas/BQN
+pažeidžiamas/BQN
+perkamas/BQN
+skaitomas/BQN
+žiūrimas/BQN
 
 
 

@@ -1612,6 +1612,7 @@ broileris/D
 brokas/D
 brolienė/D
 brolija/D
+brolau
 brolis/D
 broliškas/BQN
 broliukas/D
@@ -1965,6 +1966,7 @@ daug
 daugelis/D
 #daugiaaukštis/BUD		# bdv.
 daugiaaukštis/BUN
+daugiaaukštis/D
 daugiabriaunis/BUN
 daugiabutis/BUD
 daugiadienis/BUN
@@ -2010,6 +2012,7 @@ dažnis/D
 debatai/D
 debesėlis/D
 debesis/VK
+debesys/D
 debesuotas/BQN
 debetas/D
 debetinis/BUN
@@ -2577,7 +2580,7 @@ impresionistiškas/BQN
 indėniškas/BQN
 indiškas/BQN
 infantiliškas/BQN
-infraraudonas/BN
+infraraudonas/BQN
 inovatyvus/BQN
 instituciškai
 išdykėliškas/BQN
@@ -2956,6 +2959,7 @@ dukra/D
 dukrelė/D
 dukrytė/D
 duktė/M
+dukteria
 dukterėčia/D
 dūlėsiai/D
 dulkelė/D
@@ -3096,6 +3100,7 @@ eilinis/D
 eiliškumas/D
 eilutė/D
 eismas/D
+eime
 eite
 eitynės/D
 ėjėja/D
@@ -5114,7 +5119,7 @@ kėlėjas/D
 kelelis/D
 keletas/D
 kelias/D
-keliasdešimt
+keliasdešimt/H
 keliasdešimtas/H
 keliauninkas/D
 keliautojas/D
@@ -5751,7 +5756,7 @@ kriaušė/D
 kriaušinis/BUN
 kriautė/D
 krikščionė/DL
-krikščionis/DL
+krikščionis/DLVI
 krikščioniškas/BQN
 krikščionybė/D
 krikštas/D
@@ -7460,6 +7465,7 @@ nutartis/MI
 nutrūktgalviškas/BQN
 oazė/D
 obelis/MK
+obels
 objektas/D
 objektinis/BUN
 objektiškas/BQN
@@ -8089,7 +8095,7 @@ pavojus/D
 pažadas/D
 pažanga/D
 pažangus/BQN
-pažastis/MI
+pažastis/MK
 pažeidėja/D
 pažeidėjas/D
 pažygys/D
@@ -10492,6 +10498,7 @@ sėslus/BQN
 šeštadieninis/BUN
 šeštadienis/D
 šeštokas/D
+seseria
 sesuo/M
 sesutė/D
 sezonas/D
@@ -12981,6 +12988,7 @@ gyvenimėlis/D
 gyvulėlis/D
 gyvuliukas/D
 glaustinukė/D
+gleivės/D
 gniužulėlis/D
 gorgona/D
 gorgonė/D
@@ -13083,6 +13091,7 @@ kajakas/D
 kaktytė/D
 kalašnikovas/D
 kalvelė/D
+kamanos/D
 kamaraitė/D
 kamarėlė/D
 kambariūkštis/D
@@ -13402,6 +13411,7 @@ pabirutis/D
 pačiutė/D
 padarėlis/D
 pagalvėlė/D
+pagardas/D
 pakeičiamumas/DL
 pakilumėlė/D
 pakraštėlis/D
@@ -13409,6 +13419,7 @@ palestra/D
 palyginamumas/DL
 paltelis/D
 paltukas/D
+pamazgos/D
 pameistrystė/D
 paminklėlis/D
 paminklotvarka/D
@@ -13577,6 +13588,7 @@ ruselis/D
 rusiukas/D
 rūkelis/D
 rūpestėlis/D
+sakai/D
 sakura/D
 saliamis/D
 salsa/D
@@ -13824,6 +13836,7 @@ užutekis/D
 vabalėlis/D
 vabaliukas/D
 vabaliūkštis/D
+vadelės/D
 vaikiukas/D
 vaiknamis/D
 valandžiukė/D
@@ -14061,6 +14074,8 @@ viešnia/D
 viešpatė/D
 viešpatis/D
 viešpatystė/D
+viešpatie
+viešpaties
 viešpats
 viesulas/D
 viešbutėlis/D
