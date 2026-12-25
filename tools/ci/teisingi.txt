@@ -33,3 +33,6 @@ C
 µm
 kWh
 mm
+EUR
+BVP
+ŽIV

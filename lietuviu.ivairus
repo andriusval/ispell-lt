@@ -1491,6 +1491,163 @@ perkamas/BQN
 skaitomas/BQN
 žiūrimas/BQN
 
+# Didžiųjų raidžių santrumpos. Jos rašomos be taškų ir paprastai nelinksniuojamos (VLKK rašybos taisyklės, T 10.1).
+# Atrinktos dažnos santrumpos (apie 5 ir daugiau pavartojimų milijonui žodžių).
+
+# kodeksai, įstatymai, teisės aktai
+ABTĮ    # Administracinių bylų teisenos įstatymas
+ANK     # Administracinių nusižengimų kodeksas
+ATPK    # Administracinių teisės pažeidimų kodeksas
+BDAR    # Bendrasis duomenų apsaugos reglamentas
+BK      # Baudžiamasis kodeksas
+BPK     # Baudžiamojo proceso kodeksas
+BVK     # Bausmių vykdymo kodeksas
+CK      # Civilinis kodeksas
+CPK     # Civilinio proceso kodeksas
+DK      # Darbo kodeksas
+EN      # Europos standartas
+HN      # higienos norma
+KET     # Kelių eismo taisyklės
+LST     # Lietuvos standartas
+MAĮ     # Mokesčių administravimo įstatymas
+OL      # Oficialusis leidinys
+ROIK    # administracinio nusižengimo identifikacinis kodas
+SESV    # Sutartis dėl Europos Sąjungos veikimo
+TAR     # Teisės aktų registras
+TFAS    # tarptautiniai finansinės atskaitomybės standartai
+TS      # techninė specifikacija; Tėvynės sąjunga
+VAĮ     # Viešojo administravimo įstatymas
+VPĮ     # Viešųjų pirkimų įstatymas
+
+# valstybės ir tarptautinės institucijos
+AVMI    # apskrities valstybinė mokesčių inspekcija
+AVPK    # apskrities vyriausiasis policijos komisariatas
+BUSP    # bendra užsienio ir saugumo politika
+CEN     # Europos standartizacijos komitetas
+CPO     # Centrinė perkančioji organizacija
+CPVA    # Centrinė projektų valdymo agentūra
+CŽV     # Centrinė žvalgybos valdyba
+EB      # Europos bendrija
+EBPO    # Ekonominio bendradarbiavimo ir plėtros organizacija
+ECB     # Europos Centrinis Bankas
+EEB     # Europos ekonominė bendrija
+EEE     # Europos ekonominė erdvė
+EESRK   # Europos ekonomikos ir socialinių reikalų komitetas
+EIB     # Europos investicijų bankas
+EK      # Europos Komisija
+ELPA    # Europos laisvosios prekybos asociacija
+EP      # Europos Parlamentas
+ESBO    # Europos saugumo ir bendradarbiavimo organizacija
+EŽTT    # Europos Žmogaus Teisių Teismas
+FM      # Finansų ministerija
+FNTT    # Finansinių nusikaltimų tyrimo tarnyba
+FTB     # Federalinis tyrimų biuras
+JK      # Jungtinė Karalystė
+JTO     # Jungtinių Tautų Organizacija
+KU      # Klaipėdos universitetas
+LAT     # Lietuvos Aukščiausiasis Teismas
+LDK     # Lietuvos Didžioji Kunigaikštystė
+LR      # Lietuvos Respublika
+LRT     # Lietuvos nacionalinis radijas ir televizija
+LSMU    # Lietuvos sveikatos mokslų universitetas
+LVAT    # Lietuvos vyriausiasis administracinis teismas
+MRU     # Mykolo Romerio universitetas
+NASA    # JAV nacionalinė aeronautikos ir kosmoso administracija
+NMA     # Nacionalinė mokėjimo agentūra
+NSGK    # Nacionalinio saugumo ir gynybos komitetas
+NVSC    # Nacionalinis visuomenės sveikatos centras
+NŽT     # Nacionalinė žemės tarnyba
+OPEC    # Naftą eksportuojančių šalių organizacija
+PAR     # Pietų Afrikos Respublika
+PK      # policijos komisariatas
+PPO     # Pasaulio prekybos organizacija
+PSO     # Pasaulio sveikatos organizacija
+SADM    # Socialinės apsaugos ir darbo ministerija
+SAM     # Sveikatos apsaugos ministerija
+SS      # nacių Vokietijos sukarinta organizacija
+STT     # Specialiųjų tyrimų tarnyba
+TLK     # teritorinė ligonių kasa
+TSRS    # Tarybų Socialistinių Respublikų Sąjunga
+TVF     # Tarptautinis valiutos fondas
+UNESCO  # Jungtinių Tautų švietimo, mokslo ir kultūros organizacija
+URM     # Užsienio reikalų ministerija
+VDI     # Valstybinė darbo inspekcija
+VLK     # Valstybinė ligonių kasa
+VMI     # Valstybinė mokesčių inspekcija
+VMVT    # Valstybinė maisto ir veterinarijos tarnyba
+VPK     # vyriausiasis policijos komisariatas
+VPT     # Viešųjų pirkimų tarnyba
+VRM     # Vidaus reikalų ministerija
+VSAT    # Valstybės sienos apsaugos tarnyba
+VSD     # Valstybės saugumo departamentas
+VSDFV   # Valstybinio socialinio draudimo fondo valdyba
+VST     # Viešojo saugumo tarnyba
+VTEK    # Vyriausioji tarnybinės etikos komisija
+ŽŪM     # Žemės ūkio ministerija
+
+# bendrinės sąvokos
+AE      # atominė elektrinė
+ASPĮ    # asmens sveikatos priežiūros įstaiga
+BAB     # bankrutuojanti (bankrutavusi) akcinė bendrovė
+BVP     # bendrasis vidaus produktas
+COVID   # koronaviruso liga
+CV      # gyvenimo aprašymas
+CVP     # centriniai viešieji pirkimai (CVP IS – Centrinė viešųjų pirkimų informacinė sistema)
+DI      # dirbtinis intelektas
+DNR     # deoksiribonukleorūgštis
+DVS     # dokumentų valdymo sistema
+EBVPD   # Europos bendrasis viešųjų pirkimų dokumentas
+EUR     # euras (valiutos kodas)
+GMP     # greitoji medicinos pagalba
+GPM     # gyventojų pajamų mokestis
+IS      # informacinė sistema
+LED     # šviesos diodas
+LGBT    # lesbietės, gėjai, biseksualūs ir translyčiai asmenys
+MMA     # minimalioji mėnesinė alga
+MTEP    # moksliniai tyrimai ir eksperimentinė plėtra
+MVĮ     # mažosios ir vidutinės įmonės
+NPD     # neapmokestinamasis pajamų dydis
+NVO     # nevyriausybinė organizacija
+NVŠ     # neformalusis vaikų švietimas
+PSD     # privalomasis sveikatos draudimas
+PSDF    # Privalomojo sveikatos draudimo fondas
+SGD     # suskystintosios gamtinės dujos
+SMS     # trumpoji žinutė
+ŠESD    # šiltnamio efektą sukeliančios dujos
+TI      # tardymo izoliatorius; tiesioginės investicijos
+USD     # JAV doleris (valiutos kodas)
+VDU     # vidutinis darbo užmokestis; Vytauto Didžiojo universitetas
+VP      # vertybiniai popieriai
+VPS     # vietos plėtros strategija
+ŽIV     # žmogaus imunodeficito virusas
+
+# partijos ir sporto organizacijos
+ATP     # Teniso profesionalų asociacija
+FIBA    # Tarptautinė krepšinio federacija
+FIFA    # Tarptautinė futbolo federacija
+KD      # krikščionys demokratai; Kalėjimų departamentas
+LFF     # Lietuvos futbolo federacija
+LKD     # Lietuvos krikščionys demokratai
+LKF     # Lietuvos krepšinio federacija
+LKL     # Lietuvos krepšinio lyga
+LLRA    # Lietuvos lenkų rinkimų akcija
+LSDP    # Lietuvos socialdemokratų partija
+LTOK    # Lietuvos tautinis olimpinis komitetas
+LVŽS    # Lietuvos valstiečių ir žaliųjų sąjunga
+NHL     # Nacionalinė ledo ritulio lyga
+NKL     # Nacionalinė krepšinio lyga
+UEFA    # Europos futbolo asociacijų sąjunga
+WTA     # Moterų teniso asociacija
+
+# žiniasklaida ir prekių ženklai
+AFP     # naujienų agentūra „Agence France-Presse“
+BBC     # Didžiosios Britanijos transliuotojas
+BMW     # automobilių gamintojas
+BNS     # naujienų agentūra „Baltic News Service“
+CNN     # JAV televizija
+LNK     # televizija „Laisvas ir nepriklausomas kanalas“
+TASS    # Rusijos naujienų agentūra
+
 # romėniški skaičiai 1–100 (didesni tekstuose dažniausiai yra santrumpos)
 I
 II
