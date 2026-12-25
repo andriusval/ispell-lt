@@ -692,8 +692,8 @@ angliavo/PONX
 anglicizmas/D
 anglija/ENX
 anglijo/PNX
-anglikonas/D
-anglikonė/D
+anglikonas/DL
+anglikonė/DL
 anglikonybė/D
 anglina/ENX
 anglinas/BQN
@@ -8570,8 +8570,8 @@ bokštinis/BUN
 bokštytė/D
 bokštuotas/BQN
 bolavo/PNX
-bolševikas/D
-bolševikė/D
+bolševikas/DL
+bolševikė/DL
 bolševikina/ENX
 bolševikinis/BUN
 bolševikino/PNX
@@ -14404,8 +14404,8 @@ fasuoti/TNX
 fasuotoja/D
 fasuotojas/D
 fašina/D
-fašistas/D
-fašistė/D
+fašistas/DL
+fašistė/DL
 fašistinis/BUN
 fašizmas/D
 fatalistas/D
@@ -19538,8 +19538,8 @@ imlus/BQN
 įmovė/PNX
 imperatyvas/D
 imperatorė/D
-imperialistas/D
-imperialistė/D
+imperialistas/DL
+imperialistė/DL
 imperialistinis/BUN
 imperializmas/D
 impilas/D
@@ -31586,7 +31586,7 @@ komunaras/D
 komunarė/D
 #komunikabilumas/D              # yra komunikabilus/.*Q
 komunikatas/D
-komunistė/D
+komunistė/DL
 komunistinis/BUN
 komunistiškas/BQN
 komunizmas/D
@@ -34862,7 +34862,7 @@ liaupsino/PNXd
 liaupsinti/TNXd
 liauti/TRSX
 #liautis/T                      # sngr. liauti/.*R
-liberalė/D
+liberalė/DL
 liberalinis/BUN
 liberališkas/BQN
 liberalizmas/D
@@ -36126,8 +36126,8 @@ markina/ENX
 markino/PNX
 markinti/TNX
 markizetas/D
-marksistas/D
-marksistė/D
+marksistas/DL
+marksistė/DL
 marksistinis/BUN
 marksistiškas/BQN
 marksizmas/D
@@ -37789,7 +37789,7 @@ morkienė/D
 morkinis/BUN
 morklapis/D
 morkvenė/D
-mormonas/D
+mormonas/DL
 mortyra/D
 mosčioja/ENX
 mosčiojo/PNX
@@ -38173,8 +38173,8 @@ nabagas/D
 nabagė/D
 nacė/D
 nacija/D
-nacionalistas/D
-nacionalistė/D
+nacionalistas/DL
+nacionalistė/DL
 nacionalistinis/BUN
 nacionališkas/BQN
 nacionalizavo/PNX
@@ -43573,8 +43573,8 @@ orsraigtis/D
 ortakis/D
 ortarpis/D
 ortenzija/D
-ortodoksas/D
-ortodoksė/D
+ortodoksas/DL
+ortodoksė/DL
 ortodoksija/D
 ortoepija/D
 ortopedija/D
@@ -56890,8 +56890,8 @@ pravirkti/TNX
 praviro/PNX
 pravirti/TNX
 pravyra/ENX
-pravoslavas/D
-pravoslavė/D
+pravoslavas/DL
+pravoslavė/DL
 pravožė/PNX
 pravožia/ENX
 pravožti/TNX
@@ -61842,8 +61842,8 @@ račiauti/TNX
 račiavo/PNX
 račius/D
 radasta/D
-radikalas/D
-radikalė/D
+radikalas/DL
+radikalė/DL
 radikalinis/BUN
 radikalizmas/D
 #radikalumas/D                  # yra radikalus/.*Q
@@ -62305,8 +62305,8 @@ raseiniškis/DL
 rasena/ENX
 raseno/PNX
 rasenti/TNX
-rasistas/D
-rasistė/D
+rasistas/DL
+rasistė/DL
 rasit
 rasizmas/D
 rasnoja/ENX
@@ -63048,8 +63048,8 @@ respektavo/PNX
 respektuoja/ENX
 respektuoti/TNX
 respiratorius/D
-respublikonas/D
-respublikonė/D
+respublikonas/DL
+respublikonė/DL
 restauracija/D
 restauratorė/D
 restauratorius/D
@@ -65120,8 +65120,8 @@ seksologija/D
 sekstetas/D
 #seksualumas/D                  # yra seksualus/.*Q
 sekta/D
-sektantas/D
-sektantė/D
+sektantas/DL
+sektantė/DL
 sekti/TRNX
 #sektis/T                       # sngr. sekti/.*R
 sekuliarizacija/D
@@ -65674,8 +65674,8 @@ sintetinti/TRSX
 sintetiškas/BQN
 sinusas/D
 sinusoidė/D
-sionistas/D
-sionistė/D
+sionistas/DL
+sionistė/DL
 sionizmas/D
 siras/DL
 sirė/DL
@@ -66187,8 +66187,8 @@ skaudžia/ENXc
 #skausmingumas/D                # yra skausmingas/.*Q
 skausta/ENXc
 skausti/TNXc
-skautas/D
-skautė/D
+skautas/DL
+skautė/DL
 skautininkas/D
 skautininkė/D
 skečia/ERNX
@@ -67758,8 +67758,8 @@ snūstelėjo/PNX
 snustelėti/TNX
 snūstelėti/TNX
 socialdemokratija/D
-socialistas/D
-socialistė/D
+socialistas/DL
+socialistė/DL
 socialistinis/BUN
 socializmas/D
 #socialumas/D                   # yra socialus/.*Q
