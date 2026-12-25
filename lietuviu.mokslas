@@ -17,13 +17,16 @@ agroturizmas/D
 akytkūnis/D
 akomodacija/D
 akras/D
+akrilamidas/D
 akrilas/D
 aktyvacija/D
 aktyvatorius/D
 akvakultūra/D
 akvamarinas/D
 albedas/D
+albuminas/D
 aldehidas/D
+alelis/D
 aleuritas/D
 alkaloidas/D
 alkotesteris/D
@@ -37,14 +40,17 @@ amplifikacija/D
 anabiozė/D
 anaerobas/D
 andragogika/D
+anhidridas/D
 anhidritas/D
 antiblokavimas/D
 antimaterija/D
 antipirenas/D
+antracenas/D
 antropocenas/D
 antropoidas/D
 apšvieta/D
 arabistika/D
+arboristas/D
 aritmetiškai
 arkliamėšlis/D
 armavo/PNXek
@@ -58,6 +64,7 @@ astrofizikas/D
 astrofizikė/D
 atitvara/D
 atlėpausis/D
+atliekynas/D
 atosekundė/D
 atpažintis/MI
 atsekamumas/D
@@ -74,6 +81,7 @@ automatizacija/D
 automechanika/D
 automechanikas/D
 automechanikė/D
+autotransformatorius/D
 balista/D
 baribalas/D
 bekerelis/D
@@ -81,6 +89,7 @@ benzenas/D
 bepilotis/BUD
 bifenilas/D
 biocenozė/D
+biocidas/D
 biodegalai/D
 biodinaminis/BUN
 biodyzelinas/D
@@ -96,9 +105,11 @@ bioinžinerija/D
 bioįvairovė/D
 biomasė/D
 biomedžiaga/D
+biometanas/D
 biometrinis/BUN
 biopolimeras/D
 bioproduktas/D
+bioreaktorius/D
 biosauga/D
 biosintezė/D
 biosistema/D
@@ -126,6 +137,7 @@ chlorino/PNX
 chlorinti/TNX
 chlorkalkės/D
 chloroplastas/D
+chromatografija/D
 chromosominis/BUN
 chronometravo/PNX
 chronometruoja/ENX
@@ -137,6 +149,7 @@ ciklograma/D
 ciklotronas/D
 cinoberis/D
 citoplazma/D
+citratas/D
 dalbergija/D
 daltonas/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
@@ -147,10 +160,12 @@ deaktyvuoti/TNX
 debesija/D
 decilitras/D
 deciteksas/D
+defliatorius/D
 degintuvas/D
 dehidratavo/PNX
 dehidratuoja/ENX
 dehidratuoti/TNX
+dekarbonizacija/D
 dekarbonizavo/PNX
 dekarbonizuoja/ENX
 dekarbonizuoti/TNX
@@ -162,12 +177,14 @@ dermatinas/D                     # VLKK 674: ne dermantinas
 detalizacija/D
 deuteris/D
 diaprojektorius/D
+difuzorius/D
 dioksinas/D
 disgrafija/D
 disociacija/D
 dispersija/D
 distiliatas/D
 diukeris/D
+dozimetrija/D
 dronas/D
 droselis/D
 džeržgesys/D
@@ -177,15 +194,19 @@ edukologė/D
 edukologija/D
 egiptologija/D
 egzoplaneta/D
+ekonomaizeris/D
 ekosistema/D
 eksabaitas/D
 eksplikacija/D
+ekstrahavimas/D
 ekstrakcija/D
 ekstrapoliacija/D
 ekstrapoliavimas/D
 ekstrapoliavo/PNX
 ekstrapoliuoja/ENX
 ekstrapoliuoti/TNX
+ekstruzija/D
+elastomeras/D
 elektriškai
 elektrizavo/PNX
 elektrizuoja/ENX
@@ -193,6 +214,7 @@ elektrizuoti/TNX
 elektrochemija/D
 elektroforezė/D
 elektrokaras/D
+elektrolizeris/D
 elektronvoltas/D
 emulgatorius/D                   # VLKK 839
 emulsiklis/D
@@ -204,6 +226,7 @@ erdvėlaikis/D
 ergonomika/D
 erikiniai/D
 esteris/D
+estuarija/D
 etanolis/D
 etilas/D
 etilenas/D
@@ -221,6 +244,7 @@ fenilalaninas/D
 fenilketonurija/D
 fenolis/D
 fenomenologija/D
+fenotipas/D
 filtracija/D
 fitodizainas/D
 fitoftora/D
@@ -245,6 +269,7 @@ fraktalas/D
 freonas/D
 ftalatas/D
 fungicidas/D
+furanas/D
 gagatas/D
 gaiviklis/D
 galukiemis/D
@@ -260,9 +285,11 @@ geofizika/D
 geoinformatika/D
 geoinžinerija/D
 geologiškai
+geomokslai/D
 geomorfologija/D
 geosfera/D
 geosistema/D
+geotekstilė/D
 gigadžaulis/D
 gigaelektronvoltas/D
 gigakalorija/D
@@ -275,6 +302,7 @@ glicerolis/D
 glikolis/D
 gliseris/D
 gliucitolis/D                    # VLKK terminų bankas: chemija
+gliukanas/D
 gliukonatas/D
 grandynas/D
 gravitavo/PNXe
@@ -288,11 +316,13 @@ hadronas/D
 hektolitras/D
 hektopaskalis/D
 henris/D
+hidratacija/D
 hidrauliškai
 hidrina/ENX
 hidrino/PNX
 hidrinti/TNX
 hidrochloridas/D
+hidroenergetika/D
 hidrogeologija/D
 hidroizoliacija/D
 hidrokarbonatas/D
@@ -321,14 +351,19 @@ introdukavo/PNX
 introdukcija/D
 introdukuoja/ENX
 introdukuoti/TNX
+inulinas/D
 iradijavo/PNX
 iradijuoja/ENX
 iradijuoti/TNX
 įnulinimas/D
 irbis/D
 istoriosofija/D
+izogliukozė/D
 izoliatas/D
+izomeras/D
 izopropilas/D
+įtempis/D
+įžemintuvas/D
 įžuvina/ENX
 įžuvino/PNX
 įžuvinti/TNX
@@ -341,6 +376,8 @@ kaštonmedis/D
 katalizavo/PNX
 katalizuoja/ENX
 katalizuoti/TNX
+kaupinys/D
+kernas/D
 kilodžaulis/D
 kiloelektronvoltas/D
 kilokalorija/D
@@ -355,6 +392,7 @@ klasteris/D
 klimatologas/D
 klimatologė/D
 klimatologija/D
+klinkeris/D
 kofermentas/D
 kogeneracija/D
 kogeneracinis/BUN
@@ -364,6 +402,7 @@ kompiuterizavimas/D
 kompiuterizavo/PNX
 kompiuterizuoja/ENX
 kompiuterizuoti/TNX
+kompozitas/D
 kompozitinis/BUN
 komunikatorius/D
 konservacija/D
@@ -378,6 +417,7 @@ koreliavo/PNXkw
 koreliuoja/ENXkw
 koreliuoti/TNXkw
 kosmologinis/BUN
+krekingas/D
 kreozotas/D
 krepdešinas/D
 kriminologas/D
@@ -386,7 +426,9 @@ kriminologija/D
 kriptovaliuta/D
 kubitas/D
 kulonas/D
+kumarinas/D
 kvarkas/D
+kvazaras/D
 laboratoriškai
 laminatas/D
 lateksas/D
@@ -394,6 +436,7 @@ legiravo/PNX
 legiruoja/ENX
 legiruoti/TNX
 lignitas/D
+likopenas/D
 linolenas/D
 liofilizavo/PNX
 liofilizuoja/ENX
@@ -420,10 +463,13 @@ megapaskalis/D
 megapikselis/D
 megatona/D
 megavatvalandė/D
+melaminas/D
 melsvabakterė/D
 metaanalizė/D
 metanolis/D
 metavisata/D
+mezofitas/D
+mikotoksinas/D
 mikroamperas/D
 mikroaplinka/D
 mikroekonomika/D
@@ -498,6 +544,7 @@ nukleorūgštis/MI
 nukleotidas/D
 nuklidas/D
 nuokrytis/D
+nuotakynas/D
 ocelotas/D
 odometras/D
 okeanografija/D
@@ -509,6 +556,7 @@ orimulsija/D
 osciliacija/D
 osmosas/D
 panda/D
+pantografas/D
 paraboloidas/D
 peloidas/D
 perfojuosta/D
@@ -527,14 +575,18 @@ pleistocenas/D
 plokštikalnė/D
 podoktorantūra/D
 pogumburis/D
+poliamidas/D
 poliesteris/D
 poligrafas/D
+polikarbonatas/D
 polimerazė/D
+polimerizacija/D
 polimerizavo/POSX
 polimerizuoja/ERSX
 polimerizuoti/TRSX
 polinomas/D
 polipropilenas/D
+polisacharidas/D
 polistirenas/D
 polistireninis/BUN
 politologija/D
@@ -555,6 +607,7 @@ psichofiziologija/D
 psichografija/D
 psichotechnika/D
 puansonas/D
+pulsaras/D
 radianas/D
 radioelektronika/D
 radionuklidas/D
@@ -569,6 +622,7 @@ resiveris/D
 riedis/D
 rinchosporiozė/D
 rinkotyra/D
+rišiklis/D
 robinija/D
 robotika/D
 robotinis/BUN
@@ -579,8 +633,10 @@ robotizuoti/TNX
 rotveileris/D
 rūgtiniai/D
 saldiklis/D
+sapropelis/D
 savigriova/D
 saviveiksmingumas/D
+sąveikumas/D
 sedimentacija/D
 segmentacija/D
 segmentavo/PNXdkw
@@ -621,15 +677,19 @@ sociobiologija/D
 sociolingvistinis/BUN
 sociumas/D
 sonaras/D
+sorbentas/D
 sorbitas/D
 sorbitolis/D                     # VLKK terminų bankas: chemija
 spektrometras/D
+spektrometrija/D
 spektroskopija/D
+srovėlaidis/D
 statorius/D
 stebėsena/D
 stegozauras/D
 steradianas/D
 stiebalūžė/D
+stirenas/D
 stratifikacija/D
 stratifikavo/PNX
 stratifikuoja/ENX
@@ -639,6 +699,7 @@ subproduktas/D
 subsistema/D
 sugertis/MI
 sulfidas/D
+sulfitas/D
 supernova/D
 šaldiklis/D
 šaltiniotyra/D
@@ -678,6 +739,7 @@ tinklaveika/D
 tiranozauras/D
 tirozinas/D
 titnagžemis/D
+titravimas/D
 toluenas/D
 transmutacija/D
 transpiracija/D
@@ -707,6 +769,8 @@ vizualizavo/PNX
 vizualizuoja/ENX
 vizualizuoti/TNX
 vulkanologija/D
+zarinas/D
 zetabaitas/D
 zizifas/D                        # VLKK 1305: ne jujuba
 zonavimas/D
+žėlinys/D
