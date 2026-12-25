@@ -351,6 +351,7 @@ amnestija/D
 amoralus/BQN
 amorfinis/BUN
 amorfiškas/BQN
+amoritas/D
 amortizacija/D
 amortizacinis/BUN
 ampyras/G
@@ -551,6 +552,7 @@ antiseptinis/BUN
 antis/IM
 antiseptiškai
 antisocialinis/BUN
+antisocialus/BQN
 antisovietinis/BUN
 antitarybinis/BUN
 antitezinis/BUN
@@ -623,6 +625,7 @@ aortokoronarinis/BUN
 apačia/D
 apačion
 aparatas/D
+aparatčikas/D
 aparatinis/BUN
 aparatūra/D
 aparatūrinis/BUN
@@ -1300,6 +1303,7 @@ balansas/D
 balansinis/BUN
 balastinis/BUN
 baldas/D
+baldelis/D
 baldinis/BUN
 baldžius/D
 baletas/D
@@ -1467,6 +1471,7 @@ belgas/DL
 belgiškas/BQN
 belizietė/DL
 belizietis/DL
+belstukas/D
 bemintis/BUN
 bemiškis/BUN
 bemolinis/BUN
@@ -1769,6 +1774,7 @@ brendis/D
 brezentinis/BUN
 brėžinys/D
 brigada/D
+brikelis/D
 briliantinis/BUN
 britas/DL
 britė/DL
@@ -2280,6 +2286,7 @@ deliuvinis/BUN
 delnas/DF
 delninis/BUN
 delninukas/D
+delnukas/D
 delsa/D
 delsėja/D
 delsėjas/D
@@ -2668,6 +2675,7 @@ eseistas/D
 eseistė/D
 esesininkas/D
 esesininkė/D
+esinys/D
 espreso
 etnologas/D
 etnologė/D
@@ -2683,6 +2691,7 @@ evangelizavo/PNX
 evangelizuoja/ENX
 evangelizuoti/TNX
 evoliucionistas/D
+evoliucionizmas/D
 fado
 falas/D
 fankas/G
@@ -2758,6 +2767,7 @@ gražumėlis/D
 gražuoliukas/D
 gražuoliukė/D
 greityn
+griausmavaldis/D
 grybukas/D
 griežtyn
 grigališkas/BQN
@@ -2781,6 +2791,7 @@ hematologė/D
 hermetinis/BUN
 heterogeniškumas/D
 heteroseksualus/BQN
+hibridiškumas/D
 hidžabas/D
 higienistė/D
 hindi
@@ -2841,6 +2852,7 @@ instagramas/D
 instrumentalistas/D
 instrumentalistė/D
 instrumentuotė/D
+internalizavimas/D
 interseksualus/BQN
 intertekstualumas/D
 intervalinis/BUN
@@ -2876,6 +2888,7 @@ ištransliuoja/ENX
 ištransliuoti/TNX
 įtraukus/BQN
 įvairialypiškumas/D
+įvaizdinimas/D
 įveiklina/ENX
 įveiklino/PNX
 įveiklinti/TNX
@@ -2885,6 +2898,7 @@ jaunalietuvė/D
 jaunalietuvis/D
 jaunimėlis/D
 jaunyn
+jautelis/D
 jautruolė/D
 jautruolis/D
 ješiva/D
@@ -2895,6 +2909,7 @@ kabukis/G
 kagėbistas/DL
 kailiamautis/D
 kaitlentė/D
+kakadu
 kalanetika/D
 kalbelė/D
 kalifornietė/DL
@@ -2912,6 +2927,7 @@ kamufliažinis/BUN
 kandeliabras/D
 kankinystė/D
 kanonizacija/D
+kanopėlė/D
 kaparėlis/D
 kapelmeisteris/D
 kapišonas/D
@@ -2921,6 +2937,7 @@ karamelizavo/PONX
 karamelizuoja/ERNX
 karamelizuoti/TRNX
 karaokė/D
+karavansarajus/D
 kareivukas/D
 karija/D
 kariljonas/D
@@ -2955,6 +2972,8 @@ kepalėlis/D
 kepyklėlė/D
 kepsnelis/D
 kerlingas/G
+keturvėjininkas/D
+kiaurasamtis/D
 kibinas/D
 kiborgas/D
 kičas/G
@@ -2976,6 +2995,7 @@ kliošas/D
 knibždėte
 koala/D
 kojotas/D
+kojukė/D
 kolaborantas/DL
 kolaborantė/DL
 kolapsas/D
@@ -2988,6 +3008,7 @@ komfortabilus/BQN
 kompostinis/BUN
 kompoziciškai
 komunalininkas/D
+konceptualizacija/D
 koncertina/D
 konditerė/D
 konditeris/D
@@ -3028,11 +3049,13 @@ kraštotvarkininkas/D
 kraštotvarkininkė/D
 kraujasiurbis/BU
 kraujasiurbys/D
+kregždžiukas/D
 krekeris/D
 kriketas/G
 krinolinas/D
 krišnaistas/DL
 krišnaistė/DL
+kriticizmas/D
 kryždirbystė/D
 kryžiukas/D
 kronprincas/D
@@ -3069,6 +3092,7 @@ lėkte
 lengvatininkas/D
 lengvyn
 lenkakalbis/BUN
+lenktyninkas/D
 lentvariškė/DL
 lentvariškis/DL
 lesbietė/DL
@@ -3103,6 +3127,7 @@ maištautojas/D
 makadamija/D
 makedonietė/DL
 makedonietis/DL
+makrolygmuo/V
 malajas/DL
 malajė/DL
 malajietė/DL
@@ -3160,6 +3185,7 @@ miestovaizdis/D
 mikrobiologas/D
 mikrobiologė/D
 mikrofilmas/D
+mikrolygmuo/V
 mylista/D
 mindžiukavo/PNX
 mindžiukuoja/ENX
@@ -3214,6 +3240,7 @@ naktinėtoja/D
 naktinėtojas/D
 naktinukas/D
 naminukė/D
+naratologija/D
 naratorė/D
 naratorius/D
 narcisistinis/BUN
@@ -7858,6 +7885,7 @@ nebulinis/BUN
 necenzūriškas/BQ
 nedaug
 nedaugelis/D
+nedidutis/BUD
 nedimensinis/BUN
 nedorėlė/D
 nedorėlis/D
@@ -7884,6 +7912,7 @@ neišpasakytas/BQ
 nejučia
 nejučiomis
 nekaltybė/D
+nekaltutis/BUD
 nekentėja/D
 nekentėjas/D
 nekompetencija/D
@@ -8336,6 +8365,7 @@ ožiaragis/D
 ožiukas/D
 ožys/D
 ožka/D
+ožkutė/D
 paakys/D
 paantraštė/D
 paatvirauja/ENX
@@ -8819,6 +8849,7 @@ patroškina/ENX
 patroškino/PNX
 patroškinti/TNX
 patrulis/D
+patvaldys/D
 patvorinis/BUN
 patvorys/DF
 paukštė/D
@@ -9461,6 +9492,7 @@ ponas/D
 ponia/D
 ponis/D
 pontifikas/D
+ponulis/D
 poodinis/BUN
 popamokinis/BUN
 popartas/D
@@ -9519,6 +9551,7 @@ posovietinis/BUN
 posrautis/D
 postas/D
 postfiksinis/BU
+postmodernas/D
 postmodernistas/D
 postmodernus/BQN
 postindustrinis/BUN
@@ -9652,6 +9685,7 @@ preciziškas/BQN
 precizika/D
 predikatas/D
 predikatinis/BUN
+predispozicija/D
 preferencinis/BUN
 prefiksas/D
 prekė/D
@@ -9855,6 +9889,7 @@ profesija/D
 profesinis/BUN
 profesionalas/DL
 profesionalė/DL
+profesionalizacija/D
 profesionalus/BQN
 profesiškai
 profesorė/D
@@ -10161,6 +10196,7 @@ ragana/D
 raganiškas/BQN
 ragas/DF
 ragelis/DF
+ragiukas/D
 ragožius/D
 raibas/BQN
 raibulys/D
@@ -10471,6 +10507,7 @@ retas/BQN
 retyn
 retkarčiais
 retorinis/BUN
+retransliuotojas/D
 retriveris/D
 retro
 retrofleksinis/BUN
@@ -10757,6 +10794,7 @@ salvinis/BUN
 sambaris/D
 sambo
 sambrėškis/D
+samnitas/D
 samojietė/DL
 samojietis/DL
 samovaras/D
@@ -10813,11 +10851,13 @@ sėmėjas/D
 sekikas/D
 sekikė/D
 sėlena/D
+semtuvėlis/D
 senagalys/D
 senbartelemietė/DL
 senbartelemietis/DL
 senegalietė/DL
 senegalietis/DL
+seneliokas/D
 senyn
 senystė/G
 seniukas/D
@@ -10848,6 +10888,7 @@ sieraleonietis/DL
 signifikantas/D
 silikoninis/BUN
 silpnyn
+simonija/D
 simuliacinis/BUN
 simuliakras/D
 singapūrietė/DL
@@ -10956,6 +10997,7 @@ somalietė/DL
 somalietis/DL
 someljė
 soulas/G
+sovietizavimas/D
 spalviškai
 spanielis/D
 spartietiškas/BQN
@@ -10991,6 +11033,7 @@ stresavo/PNX
 stresuoja/ENX
 stresuoti/TNX
 stumdynės/D
+subregionas/D
 subtropikai/D
 spaudėja/D
 spaudėjas/D
@@ -11610,6 +11653,7 @@ servetėlė/D
 servisas/D
 sesė/D
 seselė/D
+šerpas/D
 šešėlinis/BUN
 šešėlis/DF
 šešiasdešimtinis/BUN
@@ -11745,6 +11789,7 @@ sintoninis/BUN
 sionistinis/BUN
 šipšynas/D
 šion
+šipuliukas/D
 širdelė/D
 širdgėla/D
 širdis/MIF
@@ -12544,6 +12589,7 @@ svarus/BQN
 svečias/BQN
 svečias/D                       ##->išmesti(yra svečias/BQN) - kas čia per '-iouse', aff klaida?
 švarutėlis/BUN
+švarutis/BUND
 švedas/DL
 švedė/DL
 švarutėlaitis/BUN
@@ -13219,6 +13265,7 @@ trauminis/BUN
 trečdalis/D
 trečiadienis/D
 #trečiakursis/D			# bdv.
+trečiafrontininkas/D
 trečiakursis/BU
 trečiokas/D
 trečiokė/D
@@ -13272,6 +13319,7 @@ triukšmas/D
 triukšmelis/D
 triukšmingas/BQN
 triumfališkas/BQN
+triumviras/D
 triūsas/D
 triušiena/D
 triušis/D
@@ -13773,6 +13821,7 @@ varinas/B
 varikozinis/BUN
 varinis/BUN
 varis/D
+varliukas/D
 varmė/DL
 varmis/DL
 varliukė/D
@@ -13870,6 +13919,7 @@ veja/D
 vėjaraupiai/D
 vėjas/D
 vėjelis/D
+vėjukas/D
 vėjuotas/BQN
 vektorinis/BUN
 vėlai
@@ -15597,6 +15647,7 @@ vorienė/D
 voriukas/D
 voveraitė/D
 voverė/D
+voverėlė/D
 voverytė/D
 voveriukas/D
 vožtuvas/D
@@ -15604,6 +15655,7 @@ vožtuvėlis/D
 vudu
 vulgarus/BQN
 vulkanizacija/D
+vulkanizmas/D
 vunderkindas/D
 vunderkindė/D
 zambietė/DL
