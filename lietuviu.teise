@@ -5,6 +5,7 @@
 
 administracinėn
 administraciškai
+akceptas/D
 akcizinis/BUN
 aktuaras/D
 aktuarė/D
@@ -141,18 +142,24 @@ antidempingas/D
 antikorupcija/D
 anuitetas/D
 apartheidas/D
+apginamumas/D
 apyrašas/D
 atestacinis/BUN
+atidėjinys/D
+atlygintinumas/DL
 atsiskaitomybė/D
 auditavo/PNXdf
 audituoja/ENXdf
 audituoti/TNXdf
 baudžiamumas/DL
+baustumas/D
+bendraatsakovis/D
 bendrasavininkas/D
 bendrasavininkė/D
 bolševikmetis/D
 bolševizacija/D
 butpinigiai/D
+dalyvumas/D
 debitorinis/BUN
 deinstitucionalizacija/D
 deinstitucionalizavimas/D
@@ -186,6 +193,7 @@ destabilizuoti/TNX
 destalinizacija/D
 direktoratas/D
 diskrecija/D
+dispozityvumas/D
 distriktas/D
 egalitarizmas/D
 ekstradicija/D
@@ -229,15 +237,20 @@ išlaikytoja/D
 išlaikytojas/D
 įgijėja/D
 įgijėjas/D
+įrodytumas/DL
 jurisprudencija/D
+kasatorė/D
+kasatorius/D
 kofinansavimas/D
 kolaboravo/PNX                   # VLKK 12872: tik apie okupantų talkininkus
 kolaboruoja/ENX                  # VLKK 12872: tik apie okupantų talkininkus
 kolaboruoti/TNX                  # VLKK 12872: tik apie okupantų talkininkus
 komandiruotpinigiai/D
+komanditorius/D
 komercializacija/D
 komercinimas/D
 kompartija/D
+konosamentas/D
 konservatyvizmas/D
 konsignacija/D
 konstitucionalizmas/D
@@ -310,6 +323,7 @@ nepotizmas/D
 nomenklatūrininkas/D
 nomenklatūrininkė/D
 notariškai
+notifikavimas/D
 novacija/D
 nuompinigiai/D
 oferta/D
@@ -333,6 +347,7 @@ pateikėja/D
 pateikėjas/D
 paveldosauga/D
 paveldosauginis/BUN
+perdraudikas/D
 perestroika/D
 perkeliamumas/D
 perleidėja/D
@@ -348,12 +363,15 @@ politkalinys/D
 politkorektiškumas/D
 politvadovas/D
 populistiškai
+posesija/D
+poskirsnis/D
 postsovietinis/BUN
 preambulė/D
 precedentinis/BUN
 prejudicinis/BUN
 prieškrizinis/BUN
 priešpėstinis/BUN
+priskirtinumas/DL
 privatizavo/POSXdehkw
 privatizuoja/ERSXdehkw
 privatizuoti/TRSXdehkw
@@ -365,6 +383,7 @@ prohibicija/D
 prokremliškas/BQN
 prokuristas/D
 prokuristė/D
+prokūra/D
 promaskvietiškas/BQN
 protekcionizmas/D
 pučistas/D
@@ -379,6 +398,7 @@ radikalizuoja/ERSXw
 radikalizuoti/TRSXw
 rangovinis/BUN
 rankpinigiai/D
+readmisija/D
 reeksportas/D
 reeksportavo/PNX
 reeksportuoja/ENX
@@ -414,9 +434,11 @@ rusofobija/D
 sąjūdietė/DL
 sąjūdietis/DL
 savalaikiškumas/DL
+savavaldžiavimas/D
 savireguliavimas/D
 segregacija/D
 sekuliarizmas/D
+sekvestracija/D
 seniūnaitė/D
 seniūnaitis/D
 socdemas/DL
@@ -428,12 +450,17 @@ stalinistinis/BUN
 stalinizmas/D
 subjektinis/BUN
 subranga/D
+subrogacija/D
 subsidiariai
 subsidiarumas/D
+subtiekėja/D
+subtiekėjas/D
+subtiekimas/D
 subvencija/D
 supervalstybė/D
 taikdarė/D
 taikdarys/D
+taikytinumas/DL
 talibas/D
 tarifikacija/D
 tarnybinėn
@@ -464,8 +491,10 @@ vienasmeniškai
 vienmandatininkas/D
 vienmandatininkė/D
 viktimizacija/D
+vindikacija/D
 vyresnumas/G
 viršvalstybinis/BUN
+vykdytinumas/D
 voldemarininkas/D
 žemėnauda/D
 žemėvalda/D
