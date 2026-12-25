@@ -30,6 +30,7 @@ alstremerija/D                   # VLKK 11372: ne alstromerija
 altitudė/D
 aminas/D
 amonis/D
+ampervalandė/D
 amplifikacija/D
 anaerobas/D
 andragogika/D
@@ -53,6 +54,7 @@ astrofizikas/D
 astrofizikė/D
 atitvara/D
 atlėpausis/D
+atosekundė/D
 atpažintis/MI
 atsekamumas/D
 audiosistema/D
@@ -70,6 +72,7 @@ automechanikas/D
 automechanikė/D
 balista/D
 baribalas/D
+bekerelis/D
 benzenas/D
 bepilotis/BUD
 bifenilas/D
@@ -127,12 +130,15 @@ ciferblatas/D
 ciklograma/D
 ciklotronas/D
 citoplazma/D
+daltonas/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
 daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
 deaktyvavo/PNX
 deaktyvuoja/ENX
 deaktyvuoti/TNX
 debesija/D
+decilitras/D
+deciteksas/D
 degintuvas/D
 dehidratavo/PNX
 dehidratuoja/ENX
@@ -160,6 +166,7 @@ edukologija/D
 egiptologija/D
 egzoplaneta/D
 ekosistema/D
+eksabaitas/D
 eksplikacija/D
 ekstrakcija/D
 ekstrapoliacija/D
@@ -174,6 +181,7 @@ elektrizuoti/TNX
 elektrochemija/D
 elektroforezė/D
 elektrokaras/D
+elektronvoltas/D
 emulgatorius/D                   # VLKK 839
 emulsiklis/D
 entomofagas/D
@@ -194,6 +202,7 @@ eukariotas/D
 europidas/D
 eutrofikacija/D
 evoliuciškai
+femtosekundė/D
 fenolis/D
 fenomenologija/D
 filtracija/D
@@ -237,6 +246,12 @@ geologiškai
 geomorfologija/D
 geosfera/D
 geosistema/D
+gigadžaulis/D
+gigaelektronvoltas/D
+gigakalorija/D
+gigapaskalis/D
+gigatona/D
+gigavatvalandė/D
 girdimumas/D
 giroskopas/D
 glicerolis/D
@@ -248,10 +263,14 @@ grandynas/D
 gravitavo/PNXe
 gravituoja/ENXe
 gravituoti/TNXe
+grėjus/D
 grindlentė/D
 grotažymė/D
 gruzdintuvė/D
 hadronas/D
+hektolitras/D
+hektopaskalis/D
+henris/D
 hidrauliškai
 hidrina/ENX
 hidrino/PNX
@@ -305,7 +324,13 @@ kaštonmedis/D
 katalizavo/PNX
 katalizuoja/ENX
 katalizuoti/TNX
+kilodžaulis/D
+kiloelektronvoltas/D
 kilokalorija/D
+kiloniutonas/D
+kilopaskalis/D
+kilotona/D
+kilovoltas/D
 kinologija/D
 kivis/D
 klasterinis/BUN
@@ -342,6 +367,7 @@ kriminologė/D
 kriminologija/D
 kriptovaliuta/D
 kubitas/D
+kulonas/D
 kvarkas/D
 laboratoriškai
 laminatas/D
@@ -368,27 +394,42 @@ makrosistema/D
 marsaeigis/D
 mašinograma/D
 mediana/D
+megadžaulis/D
+megaelektronvoltas/D
+megahercas/D
+megapaskalis/D
 megapikselis/D
+megatona/D
 megavatvalandė/D
 melsvabakterė/D
 metaanalizė/D
 metanolis/D
 metavisata/D
+mikroamperas/D
 mikroaplinka/D
 mikroekonomika/D
 mikroelektronika/D
+mikrofaradas/D
 mikroforma/D
+mikrogramas/D
 mikrogranulė/D
 mikrogravitacija/D
 mikroklimatas/D
 mikrolitras/D
 mikrolygis/D
 mikromicetas/D
+mikromolis/D
 mikropasaulis/D
 mikroplastikas/D
 mikropluoštas/D
 mikroreljefas/D
 mikrorobotas/D
+mikrosivertas/D
+miliamperas/D
+miliampervalandė/D
+milimolis/D
+milisivertas/D
+milivoltas/D
 milžtuvė/D
 moniliozė/D
 monochrominis/BUN
@@ -405,8 +446,11 @@ mutuoti/TNXh
 naktužė/D
 nanodalelė/D
 nanoelektronika/D
+nanofaradas/D
+nanogramas/D
 nanomedžiaga/D
 nanometras/D
+nanosekundė/D
 nanotechnologija/D
 natūrfilosofija/D
 naujinys/D
@@ -451,6 +495,10 @@ perfokorta/D
 permanganatas/D
 permas/D
 pernaša/D
+petabaitas/D
+petadžaulis/D
+pikofaradas/D
+pikosekundė/D
 pinavija/D
 pinčeris/D
 plazmidė/D
@@ -486,6 +534,7 @@ psichofiziologija/D
 psichografija/D
 psichotechnika/D
 puansonas/D
+radianas/D
 radioelektronika/D
 radionuklidas/D
 radiotechninis/BUN
@@ -530,12 +579,14 @@ sigma/D
 signalizatorius/D
 silikagelis/D
 silikonas/D
+simensas/D
 simondsija/D                     # VLKK 1301: ne jojoba
 sinergiškai
 singuliarumas/G
 sintezavo/POSXk
 sintezuoja/ERSXk
 sintezuoti/TRSXk
+sivertas/D
 skaitmenina/ENXk
 skaitmenino/PNXk
 skaitmeninti/TNXk
@@ -556,6 +607,7 @@ spektroskopija/D
 statorius/D
 stebėsena/D
 stegozauras/D
+steradianas/D
 stiebalūžė/D
 stratifikacija/D
 stratifikavo/PNX
@@ -584,7 +636,11 @@ tektonika/D
 telematika/D
 telferis/D
 telktuvas/D                      # VLKK 5056: ne koncentratorius
+teradžaulis/D
+teraelektronvoltas/D
+terahercas/D
 terariumas/D
+teravatas/D
 teravatvalandė/D
 tereftalatas/D
 terikonas/D
@@ -593,6 +649,7 @@ termokarstas/D
 termoreguliacija/D
 termoreguliatorius/D
 termovizorius/D
+tesla/D
 tetrachloridas/D
 tetraedras/D
 tinklaveika/D
@@ -609,6 +666,8 @@ ultravioletas/D
 urbanistas/D
 urbanistė/D
 vandenvala/D
+vatvalandė/D
+vėberis/D
 vėdryniniai/D
 vėjarodė/D
 videoaparatūra/D
@@ -623,5 +682,6 @@ vizualizavo/PNX
 vizualizuoja/ENX
 vizualizuoti/TNX
 vulkanologija/D
+zetabaitas/D
 zizifas/D                        # VLKK 1305: ne jujuba
 zonavimas/D
