@@ -8,6 +8,8 @@ absorbentas/D
 acetilsalicilas/D
 adenoidas/D
 adenovirusas/D
+adenozinas/D
+agorafobija/D
 aknė/D
 alergologija/D
 alopecija/D
@@ -52,6 +54,7 @@ autistiškas/BQN
 autizmas/D
 autopsija/D
 barbitūratas/D
+benzodiazepinas/D
 besimptomis/BU
 biblioterapija/D
 bicepsas/D
@@ -146,6 +149,7 @@ elastinas/D
 elektroencefalograma/D
 elektrokardiograma/D
 embolija/D
+emfizema/D
 encefalitas/D
 encefalopatija/D
 endarteritas/D
@@ -159,6 +163,7 @@ enterokokas/D
 epidemiologiškai
 epidermis/D
 epigenetinis/BUN
+epinefrinas/D
 epitelis/D
 erekcija/D
 ergoterapeutas/D
@@ -218,6 +223,7 @@ glutamatas/D
 gonada/D
 gonadotropinas/D
 haliucinavo/PNX
+haliucinogenas/D
 haliucinuoja/ENX
 haliucinuoti/TNX
 hematologija/D
@@ -246,8 +252,10 @@ hipertenzija/D
 hipertonikas/D
 hipertonikė/D
 hipertrofija/D
+hiperventiliacija/D
 hipnotikas/D
 hipochondrija/D
+hipochondrikas/D
 hipofizė/D
 hipoglikemija/D
 hipokampas/D
@@ -261,6 +269,7 @@ histaminas/D
 histeroskopija/D
 histologinis/BUN
 homeostazė/D
+homocisteinas/D
 homoseksualas/D
 homoseksualė/D
 hospisas/D
@@ -297,13 +306,16 @@ kariesas/D
 karotenas/D                      # VLKK 377
 karotenoidas/D                   # VLKK terminų bankas: chemija
 karotinoidas/D
+katatonija/D
 katechinas/D
 kateteris/D
 kateterizavo/PNX
 kateterizuoja/ENX
 kateterizuoti/TNX
 keratinas/D
+ketaminas/D
 ketogeninis/BUN
+ketonas/D
 ketozė/D
 kifozė/D
 kineziterapeutas/D
@@ -323,6 +335,7 @@ kontraindikacija/D
 koronavirusas/D
 kortikosteroidas/D
 kortizolis/D
+kortizonas/D
 kovidas/D
 kovidinis/BUN
 kreatininas/D
@@ -370,6 +383,7 @@ melanoma/D
 melatoninas/D
 meningokokas/D
 menopauzė/D
+meskalinas/D
 metabolitas/D
 metabolizmas/D
 metadonas/D
@@ -420,12 +434,14 @@ obsesija/D
 obsesinis/BUN
 obstipacija/D
 oksigenacija/D
+oksikodonas/D
 oksitocinas/D
 oksolis/D
 oligurija/D
 omikron
 onichomikozė/D
 onkohematologija/D
+opioidas/D
 optometrija/D
 orgazmas/D
 osteoartritas/D
@@ -474,6 +490,7 @@ proktologija/D
 prolaktinas/D
 prostata/D
 provitaminas/D
+prozektoriumas/D
 pseudoefedrinas/D
 psichoaktyvus/BQN
 psichokorekcija/D
@@ -540,8 +557,10 @@ steroidas/D
 steroidinis/BUN
 stetoskopas/D
 stimuliacija/D
+stimuliantas/D
 stresorius/D
 strija/D
+stuporas/D
 sugestionavo/PNX
 sugestionuoja/ENX
 sugestionuoti/TNX
@@ -555,6 +574,7 @@ surdopedagogė/D
 tachikardija/D
 telemedicina/D
 telomera/D
+telomerazė/D
 teofilinas/D
 testosteronas/D
 tetrahidrokanabinolis/D
@@ -586,6 +606,7 @@ vaginozė/D
 vakcinacija/D
 varikozė/D
 vaskulitas/D
+vazektomija/D
 veloergometrija/D
 venulė/D
 vinpocetinas/D

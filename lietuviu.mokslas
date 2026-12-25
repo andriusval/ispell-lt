@@ -31,8 +31,10 @@ alstremerija/D                   # VLKK 11372: ne alstromerija
 altitudė/D
 aminas/D
 amonis/D
+amonitas/D
 ampervalandė/D
 amplifikacija/D
+anabiozė/D
 anaerobas/D
 andragogika/D
 anhidritas/D
@@ -117,6 +119,7 @@ brontozauras/D
 buivolė/D
 butanas/D
 butilas/D
+chitinas/D
 chloraminas/D
 chlorina/ENX
 chlorino/PNX
@@ -132,7 +135,9 @@ cidonija/D
 ciferblatas/D
 ciklograma/D
 ciklotronas/D
+cinoberis/D
 citoplazma/D
+dalbergija/D
 daltonas/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
 daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
@@ -149,6 +154,7 @@ dehidratuoti/TNX
 dekarbonizavo/PNX
 dekarbonizuoja/ENX
 dekarbonizuoti/TNX
+dekompresija/D
 delfinariumas/D
 denitrifikacija/D
 deratizacija/D
@@ -165,6 +171,7 @@ diukeris/D
 dronas/D
 droselis/D
 džeržgesys/D
+echolokacija/D
 edukologas/D
 edukologė/D
 edukologija/D
@@ -191,6 +198,7 @@ emulgatorius/D                   # VLKK 839
 emulsiklis/D
 endorfinas/D
 entomofagas/D
+enzimas/D
 epistemologija/D
 erdvėlaikis/D
 ergonomika/D
@@ -237,6 +245,7 @@ fraktalas/D
 freonas/D
 ftalatas/D
 fungicidas/D
+gagatas/D
 gaiviklis/D
 galukiemis/D
 gameta/D
@@ -369,6 +378,7 @@ koreliavo/PNXkw
 koreliuoja/ENXkw
 koreliuoti/TNXkw
 kosmologinis/BUN
+kreozotas/D
 krepdešinas/D
 kriminologas/D
 kriminologė/D
@@ -399,6 +409,7 @@ makroelementas/D
 makrokosmosas/D
 makrolygis/D
 makrosistema/D
+malachitas/D
 marsaeigis/D
 mašinograma/D
 mediana/D
@@ -627,6 +638,7 @@ strobilurinas/D
 subproduktas/D
 subsistema/D
 sugertis/MI
+sulfidas/D
 supernova/D
 šaldiklis/D
 šaltiniotyra/D
@@ -663,6 +675,7 @@ tesla/D
 tetrachloridas/D
 tetraedras/D
 tinklaveika/D
+tiranozauras/D
 tirozinas/D
 titnagžemis/D
 toluenas/D
@@ -677,6 +690,7 @@ ultravioletas/D
 urbanistas/D
 urbanistė/D
 vandenvala/D
+varanas/D
 vatvalandė/D
 vėberis/D
 vėdryniniai/D
