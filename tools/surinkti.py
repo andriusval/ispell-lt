@@ -11,6 +11,7 @@ Tikslai: all (numatytasis), lietuviu.dict, myspell, lietuviu.hash, install,
 aspell, sort, clean, dists, dist-src, dist-myspell, dist-hyph, dist-xpi,
 dist-oxt, dist-aspell.
 """
+import itertools
 import os
 import re
 import shutil
@@ -67,8 +68,14 @@ def zipas(path, files):
                 z.write(src, name)
 
 
+def romeniski():
+    # Visi skaičiai 1–3999. Hunspell COMPOUNDRULE netinka, nes atmeta junginius, panašius į žodyno žodžius (MDII dėl MIDI).
+    dalys = ("M MM MMM", "C CC CCC CD D DC DCC DCCC CM", "X XX XXX XL L LX LXX LXXX XC", "I II III IV V VI VII VIII IX")
+    return "".join("".join(d) + "\n" for d in itertools.product(*(["", *x.split()] for x in dalys)) if any(d))
+
+
 def lietuviu_dict():
-    data = b"".join(Path(d).read_bytes() for d in DICTS)
+    data = b"".join(Path(d).read_bytes() for d in DICTS) + romeniski().encode("ascii")
     run(PY, "tools/sutrauka.py", input=data, out="lietuviu.dict")
 
 
