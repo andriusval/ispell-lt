@@ -1456,7 +1456,7 @@ bekontaktis/BUN
 belaipsnis/BUN
 belaisvė/D
 belaisvis/D
-belangė/DLF
+belangė/DF
 belangis/BUN
 belgas/DL
 belgiškas/BQN
@@ -2319,7 +2319,7 @@ dendrologas/D
 dendrologė/D
 dentalinis/BUN
 departamentas/D
-depiliacija/DL
+depiliacija/D
 departamentinis/BUN
 depiliacinis/BUN
 depresija/DF
@@ -4886,7 +4886,7 @@ imitacinis/BUN
 imituotoja/D
 imituotojas/D
 impedansas/D
-įmoka/DL
+įmoka/D
 įmonė/D
 imperatorius/D
 imperija/D
@@ -8698,7 +8698,7 @@ pasienietė/DL
 pasienietis/DL
 pasienis/DF
 pasirinktis/IM
-pasiūla/DL
+pasiūla/D
 paširdžiai/D
 pašiūrė/DF
 pasyvus/BQN
@@ -8974,7 +8974,7 @@ perkusininkas/D
 perkusininkė/D
 perkusinis/BUN
 permaina/D
-permoka/DL
+permoka/D
 permanentiškas/BQN
 pernai
 pernykštis/BUN
@@ -11915,7 +11915,7 @@ skulptūra/D
 skundas/D
 skundikas/D
 skundikė/D
-skurdas/DL
+skurdas/D
 skustagalvis/BUD			# LKŽ pateikia ir dkt. formą
 skutas/D
 skutelis/D
