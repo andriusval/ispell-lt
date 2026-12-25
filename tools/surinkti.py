@@ -83,6 +83,9 @@ def myspell():
     words = Path("lietuviu.dict").read_bytes()
     (d / "lt_LT.dic").write_bytes(b"%d\n" % words.count(b"\n") + words)
     afiksai("UTF-8", d / "lt_LT.aff")
+    # Graikiškos μ nėra Aspell koduotėje, todėl keitimas į mikro ženklą µ dedamas tik Hunspell.
+    with open(d / "lt_LT.aff", "a", encoding="utf-8", newline="\n") as f:
+        f.write("\nICONV 1\nICONV μ µ\n")
 
 
 def lietuviu_hash():
@@ -113,7 +116,8 @@ def aspell():
     lietuviu_dict()
     d = BUILD / "aspell"
     d.mkdir(parents=True, exist_ok=True)
-    shutil.copy("etc/aspell/lt.dat", d)
+    # Aspell duomenų failus skaito žodyno koduote, o ne UTF-8.
+    (d / "lt.dat").write_bytes(Path("etc/aspell/lt.dat").read_text(encoding="utf-8").encode("iso-8859-13"))
     words = Path("lietuviu.dict").read_text(encoding="utf-8")
     (d / "lt.wl").write_bytes(words.encode("iso-8859-13"))
     afiksai("ISO-8859-13", d / "lt_affix.dat")

@@ -54,14 +54,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LETTERS = "aąbcčdeęėfghiįyjklmnoprsštuųūvzž"
 
 
-# Raidės q, w, x pasitaiko tik svetimuose terminuose, varduose ir vienetuose, todėl leidžiamos tik tų failų įrašuose.
+# Raidės q, w, x ir mikro ženklas µ pasitaiko tik svetimuose terminuose, varduose ir vienetuose, todėl leidžiamos tik tų failų įrašuose.
 FOREIGN_OK = {"lietuviu.jargon", "lietuviu.ivairus", "lietuviu.vardai"}
 
 
 OK_CHARS = set(LETTERS + LETTERS.upper())
 
 
-OK_FOREIGN = OK_CHARS | set("qwxQWX")
+OK_FOREIGN = OK_CHARS | set("qwxQWXµ")
 ALPHABET = "aąbcčdeęėfghiįyjklmnoprsštuųūvzž"
 
 

@@ -1,5 +1,6 @@
 name lt
 charset iso-8859-13
+special µ **-
 affix lt
 affix-compress true
 
