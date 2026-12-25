@@ -23,7 +23,8 @@ from pathlib import Path
 os.chdir(Path(__file__).resolve().parent.parent)
 PY = sys.executable
 BUILD, DIST, TMP = Path("build"), Path("dist"), Path("tmp")
-MY_AFF = "etc/myspell/myspell.aff"
+# Failai, kurie dedami į kiekvieną Hunspell paketą.
+BENDRI = {"README": "README.EN", "AUTHORS": "AUTHORS", "COPYING": "COPYING"}
 
 
 def makefile_var(name):
@@ -71,14 +72,17 @@ def lietuviu_dict():
     run(PY, "tools/sutrauka.py", input=data, out="lietuviu.dict")
 
 
+def afiksai(koduote, out):
+    run(PY, "tools/ispell2myspell.py", "-c", "etc/myspell/myspell.aff", "-e", koduote, "-s", "lietuviu.aff", out=out)
+
+
 def myspell():
     lietuviu_dict()
     d = BUILD / "myspell"
     d.mkdir(parents=True, exist_ok=True)
     words = Path("lietuviu.dict").read_bytes()
     (d / "lt_LT.dic").write_bytes(b"%d\n" % words.count(b"\n") + words)
-    run(PY, "tools/ispell2myspell.py", "-c", MY_AFF, "-e", "UTF-8", "-s", "lietuviu.aff",
-        out=d / "lt_LT.aff")
+    afiksai("UTF-8", d / "lt_LT.aff")
 
 
 def lietuviu_hash():
@@ -112,8 +116,7 @@ def aspell():
     shutil.copy("etc/aspell/lt.dat", d)
     words = Path("lietuviu.dict").read_text(encoding="utf-8")
     (d / "lt.wl").write_bytes(words.encode("iso-8859-13"))
-    run(PY, "tools/ispell2myspell.py", "-c", MY_AFF, "-e", "ISO-8859-13", "-s", "lietuviu.aff",
-        out=d / "lt_affix.dat")
+    afiksai("ISO-8859-13", d / "lt_affix.dat")
     (d / "info").write_bytes(versija("etc/aspell/info.in"))
     shutil.copy("tools/proc.pl", d)
     shutil.copy("COPYING", d / "Copyright")
@@ -131,9 +134,8 @@ def sort():
 def clean():
     for d in (BUILD, DIST, TMP):
         shutil.rmtree(d, ignore_errors=True)
-    for f in [Path("lietuviu.dict"), Path("lietuviu.stat"), Path("lietuviu.hash")] + list(Path().glob("liet-utf8.*")):
-        if f.exists():
-            f.unlink()
+    for f in ("lietuviu.dict", "lietuviu.stat", "lietuviu.hash"):
+        Path(f).unlink(missing_ok=True)
 
 
 def sources():
@@ -155,16 +157,15 @@ def dist_src():
 
 def dist_myspell():
     myspell()
-    p = f"myspell-lt-{VERSION}/"
-    zipas(DIST / "myspell" / f"myspell-lt-{VERSION}.zip", {
-        p + "lt_LT.dic": BUILD / "myspell/lt_LT.dic",
-        p + "lt_LT.aff": BUILD / "myspell/lt_LT.aff",
-        p + "README": "README.EN",
-        p + "AUTHORS": "AUTHORS",
-        p + "COPYING": "COPYING",
-        p + "ChangeLog": "ChangeLog",
-        p + "dictionary.lst": "etc/myspell/dictionary.lst",
-    })
+    files = {
+        "lt_LT.dic": BUILD / "myspell/lt_LT.dic",
+        "lt_LT.aff": BUILD / "myspell/lt_LT.aff",
+        **BENDRI,
+        "ChangeLog": "ChangeLog",
+        "dictionary.lst": "etc/myspell/dictionary.lst",
+    }
+    zipas(DIST / "myspell" / f"myspell-lt-{VERSION}.zip",
+          {f"myspell-lt-{VERSION}/{name}": src for name, src in files.items()})
 
 
 def dist_hyph():
@@ -180,9 +181,7 @@ def dist_xpi():
         "dictionaries/lt.dic": BUILD / "myspell/lt_LT.dic",
         "dictionaries/lt.aff": BUILD / "myspell/lt_LT.aff",
         "manifest.json": versija("etc/mozilla/manifest.json.in"),
-        "README": "README.EN",
-        "AUTHORS": "AUTHORS",
-        "COPYING": "COPYING",
+        **BENDRI,
     })
 
 
@@ -196,9 +195,7 @@ def dist_oxt():
         "description.xml": versija("etc/openoffice/description.xml.in"),
         "hyph_lt.dic": "etc/hyph/hyph_lt.dic.utf-8",
         "README_hyph": "etc/hyph/README_hyph_lt.txt",
-        "README": "README.EN",
-        "AUTHORS": "AUTHORS",
-        "COPYING": "COPYING",
+        **BENDRI,
     })
 
 
