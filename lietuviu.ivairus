@@ -1016,25 +1016,111 @@ viskuo
 viską
 
 
-# Keletas sutrumpinimų
+# Matavimo vienetų simboliai (VLKK rašybos taisyklės, T 10.3.2–10.3.3)
+# Rašomi be taško, po skaičiaus paliekamas tarpas: 5 mm, 20 kWh.
+# µ yra ženklas U+00B5; graikišką μ (U+03BC) Hunspell pakeičia juo pats.
 
-cm
+# ilgis, plotas, tūris, masė
 m
 km
+dm
+cm
+mm
+µm
+nm
 a
 ha
-mg
-g
-kg
-ct
-t
-W
-AG
-kW
 l
+hl
+dal
 cl
 ml
+µl
+ktm
+g
+kg
+mg
+µg
+ng
+t
+ct
+# laikas, dažnis
 h
+ms
+µs
+ns
+Hz
+kHz
+GHz
+# jėga, slėgis
+kN
+Pa
+hPa
+kPa
+MPa
+bar
+mbar
+atm
+# energija, galia
+kJ
+MJ
+GJ
+TJ
+PJ
+Wh
+kWh
+MWh
+GWh
+TWh
+kcal
+eV
+keV
+MeV
+GeV
+W
+mW
+kW
+MW
+GW
+TW
+AG
+# elektra, magnetizmas, garsas
+mA
+µA
+Ah
+mAh
+mV
+kV
+pF
+nF
+µF
+Wb
+dB
+# medžiagos kiekis, šviesa, spinduliuotė
+mol
+mmol
+cd
+lm
+lx
+Bq
+Gy
+Sv
+mSv
+µSv
+# duomenys
+TB
+Mb
+Gb
+kbit
+Mbit
+Gbit
+Mbps
+Gbps
+# kitų sistemų vienetai
+ft
+yd
+lb
+oz
 
 # santrumpos iš http://www.vlkk.lt/lt/article.poo/61
 adv

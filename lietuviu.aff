@@ -41,6 +41,7 @@ stringchar ų Ų
 stringchar ū Ū
 wordchars [v-z] [V-Z]
 stringchar ž Ž
+stringchar µ
 
 altstringtype "latin7" "TeX" ".latin7"
 
@@ -62,6 +63,7 @@ altstringchar \360 š
 altstringchar \370 ų
 altstringchar \373 ū
 altstringchar \376 ž
+altstringchar \265 µ
 #altstringchar \245 „
 #altstringchar \264 “
 
