@@ -1491,6 +1491,69 @@ perkamas/BQN
 skaitomas/BQN
 žiūrimas/BQN
 
+# Dažnos santrumpos, po kurių rašomas taškas (VLKK rašybos taisyklės, T 10.2). Žodyne jos be taško.
+
+# bendros
+proc    # procentas
+šv      # šventasis, šventoji
+švč     # švenčiausiasis, švenčiausioji
+vnt     # vienetas
+kv      # kvadratinis
+kub     # kubinis
+trln    # trilijonas
+vid     # vidurys; vidutinis
+pab     # pabaiga
+amž     # amžius
+ketv    # ketvirtis
+dol     # doleris
+prom    # promilė
+
+# duomenys ir raštvedyba
+gyv     # gyvenantis; gyventojas
+valst   # valstybinis
+raj     # rajonas
+apyl    # apylinkė
+kab     # kabinetas
+mob     # mobilusis (telefonas)
+reg     # registracijos; regionas
+psl     # puslapis
+pn      # punktas
+asm     # asmuo; asmens
+įm      # įmonė
+adm     # administracinis
+sąsk    # sąskaita
+atsisk  # atsiskaitomoji (sąskaita)
+koef    # koeficientas
+soc     # socialinis
+habil   # habilituotas
+žem     # žemėlapis
+ibid    # lot. ibidem – ten pat
+ib      # lot. ibidem – ten pat
+
+# kalbos ir gramatika
+angl    # angliškai, anglų
+pranc   # prancūziškai, prancūzų
+isp     # ispaniškai, ispanų
+latv    # latviškai, latvių
+vard    # vardininkas
+kilm    # kilmininkas
+
+# kultūra ir buitis
+rež     # režisierius, režisierė
+past    # pastaba
+valg    # valgomasis (šaukštas)
+
+# sporto suvestinės
+tšk     # taškas
+atk     # atkovotas
+rez     # rezultatyvus
+perd    # perdavimas
+trit    # tritaškis
+dvit    # dvitaškis
+baud    # bauda
+naud    # naudingumas; naudininkas
+bal     # balas
+
 # Didžiųjų raidžių santrumpos. Jos rašomos be taškų ir paprastai nelinksniuojamos (VLKK rašybos taisyklės, T 10.1).
 # Atrinktos dažnos santrumpos (apie 5 ir daugiau pavartojimų milijonui žodžių).
 

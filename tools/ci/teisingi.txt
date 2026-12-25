@@ -36,3 +36,6 @@ mm
 EUR
 BVP
 ŽIV
+proc
+šv
+vnt
