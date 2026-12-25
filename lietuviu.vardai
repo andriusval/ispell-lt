@@ -21835,7 +21835,9 @@ Abelis/D
 Adamas/D
 Agilė/D
 Agnesė/D
+Agnius/D
 Aiva/D
+Aleksejus/D
 Aleksijus/D
 Aleksis/D
 Alis/D
@@ -21844,8 +21846,10 @@ Anabelė/D
 Andris/D
 Aneta/D
 Angela/D
+Anika/D
 Antonas/D
 Arielis/D
+Arina/D
 Arnė/D
 Aronas/D
 Artemidė/D
@@ -21861,10 +21865,13 @@ Danielis/D
 Deivas/D
 Demetrius/D
 Dezdemona/D
+Dija/D
 Dima/D
 Dimitrijus/D
 Dita/D
+Donas/D
 Džimas/D
+Džordanas/D
 Egilis/D
 Elijas/D
 Elis/D
@@ -21876,6 +21883,7 @@ Ernstas/D
 Eva/D
 Evita/D
 Galatėja/D
+Geda/D
 Gedeonas/D
 Genadijus/D
 Genutė/D
@@ -21885,6 +21893,7 @@ Gordijus/D
 Gotfrydas/D
 Grasilda/D
 Gregas/D
+Gregoras/D
 Grigorijus/D
 Gunaras/D
 Hansas/D
@@ -21911,9 +21920,11 @@ Kama/D
 Karilė/D
 Karla/D
 Karlis/D
+Karmena/D
 Kazimiras/D
 Ketė/D
 Klementas/D
+Klimas/D
 Knutas/D
 Kristiana/D
 Kristoferis/D
@@ -21923,6 +21934,7 @@ Lenė/D
 Lenis/D
 Linda/D
 Linutė/D
+Liudvė/D
 Liūnė/D
 Liveta/D
 Lola/D
@@ -21931,6 +21943,7 @@ Mara/D
 Margareta/D
 Matijas/D
 Meinardas/D
+Mikė/D
 Milena/D
 Milita/D
 Miranda/D
@@ -21951,8 +21964,10 @@ Platonas/D
 Pranutė/D
 Ragnaras/D
 Rebeka/D
+Redžinaldas/D
 Reinoldijus/D
 Roaldas/D
+Robinas/D
 Rolfas/D
 Ronaldas/D
 Samanta/D
@@ -21960,10 +21975,12 @@ Semas/D
 Sidonija/D
 Solveiga/D
 Svetlana/D
+Šarlota/D
 Taironas/D
 Tatjana/D
 Teofilas/D
 Timūras/D
+Tomis/D
 Tonis/D
 Uranija/D
 Vaclavas/D
@@ -21976,20 +21993,27 @@ Virgis/D
 Zbignevas/D
 
 # Užsienio vardai: paminėti VLKK perrašos taisyklėse arba įsigalėję (dažnis tekstynuose ≥ 5000, knygose ≥ 1000).
+Albrechtas/D
 Aliona/D
 Andžejus/D
 Andžela/D
 Angelina/D
+Antuanas/D
+Armanas/D
 Bilas/D
 Bilis/D
 Bobis/D
 Briusas/D
+Čarlis/D
+Čarlzas/D
 Dantė/D
 Džastinas/D
 Džefris/D
 Džeinė/D
 Džekas/D
+Džema/D
 Džeraldas/D
+Džeris/D
 Džiuzepė/D
 Džoana/D
 Džuljeta/D
@@ -21999,10 +22023,12 @@ Eltonas/D
 Entonis/D
 Francas/D
 Fransis/D
+Fransua                         # nekaitomas
 Frenkas/D
 Giunteris/D
 Jensas/D
 Ježis/D
+Joachimas/D
 Johanesas/D
 Josifas/D
 Jozefas/D
@@ -22027,6 +22053,7 @@ Mišelis/D
 Muamaras/D
 Mustafa/D
 Nadia/D
+Nataša/D
 Nikolajus/D
 Nikolė/D
 Nilsas/D
@@ -22037,10 +22064,12 @@ Ramzis/D
 Raulis/D
 Reksas/D
 Roberas/D
+Robina/D
 Rodžeris/D
 Saša/D
 Seržas/D
 Siorenas/D
+Siuzana/D
 Sonia/D
 Stefanas/D
 Sviatoslavas/D
@@ -22107,6 +22136,7 @@ Peresas/D
 Petersonas/D
 Petrovas/D
 Pikasas/D
+Pilsudskis/D
 Poteris/D
 Ribentropas/D
 Riversas/D
@@ -22138,15 +22168,23 @@ Vulfas/D
 
 # Istoriniai, mitologiniai ir literatūros vardai, dažnis tekstynuose ≥ 0,02 ppm.
 Agamemnonas/D
+Ajantas/D
 Antigonas/D
+Aristofanas/D
 Asklepijas/D
+Atropė/D
 Augėjas/D
 Avalokitešvara/D
+Bakchas/D
 Brahma/D
 Brutas/D
 Dzeusas/D
 Edipas/D
+Efraimas/D
 Empedoklis/D
+Enkidu                          # nekaitomas
+Enkis/D
+Enlilis/D
 Epikūras/D
 Erotas/D
 Ezopas/D
@@ -22155,38 +22193,58 @@ Figaras/D
 Gavrošas/D
 Hamletas/D
 Hanibalas/D
+Hefaistas/D
+Helijas/D
+Hera/D
 Heraklitas/D
 Herkulis/D
+Herodotas/D
 Herostratas/D
+Hesiodas/D
 Homeras/D
+Ikaras/D
+Iliada/G
+Inana/D
 Izaijas/D
 Jafetas/D
 Jehova/D
 Jobas/D
 Judas/D
 Karakala/D
+Karolingai/D
 Kazanova/D
+Kichotas/D                      # Don Kichotas
 Kritijas/D
+Kronas/D
 Ksenofontas/D
 Kserksas/D
+Lachesė/D
+Lepidas/D
 Liuciferis/D
+Magdalietė/D
 Mahometas/D
 Maironis/D
 Mefistofelis/D
 Menelajus/D
 Merkucijus/D
+Minotauras/D
 Nefertitė/D
 Neronas/D
+Oktavianas/D
 Orfėjus/D
 Osiris/D
 Otelas/D
+Ozyris/D
 Paracelsas/D
+Pegasas/D
 Periklis/D
 Perpetua/D
+Persėjas/D
 Pigmalionas/D
 Pinokis/D
 Pitagoras/D
 Plinijus/D
+Plutarchas/D
 Pontijus/D
 Poseidonas/D
 Praamžis/D
@@ -22194,25 +22252,32 @@ Praamžius/D
 Priamas/D
 Prokrustas/D
 Prometėjas/D
+Ptolemajas/D
 Ptolemėjas/D
 Raudonkepuraitė/D
+Rembrantas/D
 Rigoletas/D
 Scilė/D
+Seleukidai/D
 Sizifas/D
 Sokratas/D
+Sovijus/D
 Šakjamunis/D
 Švarnas/D
 Tacitas/D
 Tartiufas/D
 Tarzanas/D
 Tertulijonas/D
+Tesėjas/D
 Timajas/D
+Toras/D
 Trajanas/D
 Treniota/D
 Ulisas/D
 Višnus/D
 Zaratustra/D
 Žemynėlė/D
+Žuanas/D                        # Don Žuanas
 
 # Mažybinės vardų formos, dažnis tekstynuose ≥ 0,02 ppm.
 Agnytė/D
@@ -22347,6 +22412,7 @@ Butkienė/D
 Butkutė/D
 Butkuvienė/D
 Bužinskas/D
+Būga/D
 Chodkevičius/D
 Cholina/D
 Cicėnas/D
@@ -22626,6 +22692,7 @@ Lipniūnas/D
 Lisauskas/D
 Liutkevičienė/D
 Liutkevičius/D
+Lizdeika/D
 Lopata/D
 Lukauskas/D
 Lukošaitis/D
@@ -22728,6 +22795,7 @@ Nekrašas/D
 Nekrošius/D
 Neniškis/D
 Neverauskas/D
+Niliūnas/D
 Noreikienė/D
 Norkienė/D
 Norkūnas/D
@@ -22740,6 +22808,7 @@ Orlauskas/D
 Ozolas/D
 Oželytė/D
 Pabrėža/D
+Pacas/D
 Pacevičius/D
 Pakėnas/D
 Pakštas/D
@@ -22790,6 +22859,7 @@ Popovičius/D
 Povilaitis/D
 Povilaitytė/D
 Poviliūnas/D
+Požela/D
 Požėla/D
 Pranckevičius/D
 Pranckietis/D
@@ -27063,3 +27133,24 @@ Zverevas/G                      # miestas, Rusija
 Ždanovas/G                      # miestas, Ukraina
 Žukas/D                         # miestas, Prancūzija
 Žukovskis/G                     # miestas, Rusija
+
+# Vietovardžiai ir istoriniai pavadinimai iš KLASIUS tekstyno: VLKK Pasaulio vietovardžių duomenų bazė ir
+# Visuotinė lietuvių enciklopedija, dažnis tekstynuose ≥ 0,02 ppm.
+Asirija/G                       # senovės valstybė; VLE
+Batavija/G                      # buvęs Džakartos pavadinimas
+Čerėja/G                        # gyvenvietė, Gudija
+Daugyvenė/G                     # upė, Lietuva; VLE
+Fontenblo                       # miestas, Prancūzija, nekaitomas
+Herkulanumas/G                  # senovės miestas, Italija
+Java/G                          # sala, Indonezija
+Krakatau                        # ugnikalnis, Indonezija, nekaitomas
+Lateranas/G                     # pastatų ansamblis Romoje; VLE
+Luodis/G                        # ežeras, Lietuva; VLE
+Marengas/G                      # gyvenvietė
+Namibas/G                       # Namibo dykuma
+Paderbornas/G                   # miestas, Vokietija
+Reichstagas/G                   # Vokietijos parlamentas; VLE
+Šamboras/G                      # gyvenvietė ir pilis, Prancūzija
+Tirėnai/D                       # Tirėnų jūra
+Urukas/G                        # istorinis miestas
+Volfenbiutelis/G                # miestas, Vokietija
