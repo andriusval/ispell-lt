@@ -63,39 +63,28 @@
 # http://donelaitis.vdu.lt/publikacijos/Dazninis_zodynas.pdf
 TRY iastnokreuldvėmgpjšbyžūczfčhąįųęwxq
 
-REP 29
-REP ą a         # vowels
-REP a ą
-REP ę e
-REP e ę
-REP ė e
-REP e ė
-REP į i
-REP i į
-REP į y
-REP y į
-REP y i
-REP i y
-REP ų u
-REP u ų
-REP ų ū
-REP ū ų
-REP ū u
+# Radęs žodį pagal REP, Hunspell kitų pasiūlymų nebeieško, todėl čia tik dažnos klaidos.
+REP 14
 REP u ū
-REP o uo        # diphtongs and other compounds
-REP e ie
-REP e ia
-REP ia e
-REP ė ie
-REP š s         # consonants
-REP š ž
-REP k g
-REP g k
-REP z s
-REP s z
+REP u ų
+REP ū u
+REP ū ų
+REP c č
+REP i į
+REP i y
+REP z ž
+REP s š
+REP e ė
+REP ė e
+REP a ą
+REP y i
+REP uo o
 
-MAP 4
+MAP 7
 MAP aą          # related chars; TODO: add nearby mistype relations
 MAP eęė
 MAP iįy
 MAP uūų
+MAP cč
+MAP sš
+MAP zž
