@@ -34014,9 +34014,9 @@ laisvamanystė/D
 laisvanorė/D
 laisvanoris/D
 laisvanoriškas/BQN
-laisvėja/ENXd
-laisvėjo/PNXd
-laisvėti/TNXd
+laisvėja/ENXbd
+laisvėjo/PNXbd
+laisvėti/TNXbd
 laisvina/ERNXfp
 #laisvinasi/E                   # sngr. laisvina/.*R
 laisvingas/BQN
@@ -53947,9 +53947,9 @@ plafonas/D
 plagiatas/D
 plagiatorė/D
 plagiatorius/D
-plagijavo/PNX
-plagijuoja/ENX
-plagijuoti/TNX
+plagijavo/PNXe
+plagijuoja/ENXe
+plagijuoti/TNXe
 plaikstė/YONX
 plaikstė/YOSXacbedgfihkjmlonqpsrutwvx
 plaikstė/PRSX
@@ -55118,12 +55118,12 @@ poreiškis/D
 poretis/BUN
 porevoliucinis/BUN
 porfyras/D
-porina/ENXf
+porina/ENXfk
 poringas/BQN
 poringė/D
 #poringumas/D                   # yra poringas/.*Q
-porino/PNXf
-porinti/TNXf
+porino/PNXfk
+porinti/TNXfk
 pornografinis/BUN
 pornografiškas/BQN
 #pornografiškumas/D             # yra pornografiškas/.*Q
@@ -83185,7 +83185,7 @@ turklė/D
 turklys/D
 turkmėnas/DL
 turkmėnė/DL
-turkšti/TNX
+turkšti/TRNX
 turkti/TNX
 turlena/ERNX
 #turlenasi/E                    # sngr. turlena/.*R
@@ -83232,8 +83232,8 @@ tursuoja/ENX
 tursuoti/TNX
 turšė/PNX
 turšia/ENX
-turškė/PNX
-turškia/ENX
+turškė/PONX
+turškia/ERNX
 turšti/TNX
 turtė/D
 #turtingumas/D                  # yra turtingas/.*Q
