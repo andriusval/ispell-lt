@@ -36,7 +36,7 @@ dūdonietė/D
 dujinė/D
 duombazė/D
 dura                            # nekaitomas: duros, duras slėptų klaidas (durys, duris)
-dūšia/D
+dūšia/DF
 dvidešimtkapeikis/D
 failiukas/D
 fainas/BQN                       # VLKK 4829: geriau šaunus, puikus
@@ -67,7 +67,7 @@ kapšis/D
 karčema/DF
 #komdanda/D
 karčiama/D                       # VLKK: senoji svetimybė, užeiga, smuklė
-kermošius/D                      # VLKK: senoji svetimybė, geriau turgus, mugė, atlaidai
+kermošius/DF                      # VLKK: senoji svetimybė, geriau turgus, mugė, atlaidai
 klapčiukas/D                     # VLKK: senoji svetimybė, patarnautojas
 kompromatas/D
 konkurentabilus/BQN
@@ -128,7 +128,7 @@ sponsorius/D
 stipendijėlė/D
 subkontraktorius/D
 superkonkursas/D
-šliūbas/D                        # senoji svetimybė: santuoka
+šliūbas/DF                        # senoji svetimybė: santuoka
 štamas/D                         # VLKK: neteiktina, padermė
 štuka/D                          # VLKK: neteiktina, vienetas, dalykas
 šūdinas/BQ                       # vulgarus žodis (BKŽ)
@@ -139,7 +139,7 @@ technikinė/D
 technologizuotas/BQN
 tekstualus/BQ
 telikas/D                        # šnekamosios kalbos: televizorius
-terba/D
+terba/DF
 terbelė/D
 toroidinis/BU
 tranzuotoja/D
@@ -1037,7 +1037,7 @@ kabakas/D                        # VLKK 5000: svetimybė, geriau kavinė, baras
 kaifavo/PNXfl                    # žargonas
 kaifuoja/ENXfl                   # žargonas
 kaifuoti/TNXfl                   # žargonas
-kaliūzė/D                        # svetimybė, kalėjimas
+kaliūzė/DF                        # svetimybė, kalėjimas
 kipišas/D                        # žargonas: sumaištis
 kombikormas/D                    # VLKK: neteiktina, geriau kombinuotieji pašarai
 komplektacija/D                  # svetimybė, komplektas, komplektavimas
@@ -1105,7 +1105,7 @@ sėdėjo/PONX
 sėdi/EONX
 siaubiakas/D                     # žargonas: siaubo filmas
 singlas/D                        # svetimybė, viena daina, vienos dainos plokštelė
-sklepas/D                        # VLKK: svetimybė, geriau rūsys
+sklepas/DF                        # VLKK: svetimybė, geriau rūsys
 skripka/D                        # svetimybė, smuikas
 specas/D                         # žargonas: specialistas
 sponsoriauja/ENXfv              # http://www.vlkk.lt/lit/3130
