@@ -3,8 +3,10 @@
 #  žodžiai, bet dauguma jų pavartojimų yra mokslo ir technikos tekstuose.
 #
 
+abiotinis/BUN
 abrazija/D
 absorbcija/D
+absorbcinis/BUN
 acetaldehidas/D
 adjunktas/D
 adjunktė/D
@@ -43,6 +45,7 @@ andragogika/D
 anhidridas/D
 anhidritas/D
 antiblokavimas/D
+anticiklinis/BUN
 antimaterija/D
 antipirenas/D
 antracenas/D
@@ -90,6 +93,7 @@ bepilotis/BUD
 bifenilas/D
 biocenozė/D
 biocidas/D
+biocidinis/BUN
 biodegalai/D
 biodinaminis/BUN
 biodyzelinas/D
@@ -150,6 +154,7 @@ ciklotronas/D
 cinoberis/D
 citoplazma/D
 citratas/D
+daktiloskopinis/BUN
 dalbergija/D
 daltonas/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
@@ -161,6 +166,7 @@ debesija/D
 decilitras/D
 deciteksas/D
 defliatorius/D
+deformacinis/BUN
 degintuvas/D
 dehidratavo/PNX
 dehidratuoja/ENX
@@ -171,6 +177,7 @@ dekarbonizuoja/ENX
 dekarbonizuoti/TNX
 dekompresija/D
 delfinariumas/D
+dendrologinis/BUN
 denitrifikacija/D
 deratizacija/D
 dermatinas/D                     # VLKK 674: ne dermantinas
@@ -194,11 +201,17 @@ edukologė/D
 edukologija/D
 egiptologija/D
 egzoplaneta/D
+ekogeologinis/BUN
 ekonomaizeris/D
+ekonometrinis/BUN
 ekosistema/D
 eksabaitas/D
+eksplicitinis/BUN
 eksplikacija/D
 ekstrahavimas/D
+ekstrahavo/PNXd
+ekstrahuoja/ENXd
+ekstrahuoti/TNXd
 ekstrakcija/D
 ekstrapoliacija/D
 ekstrapoliavimas/D
@@ -211,6 +224,7 @@ elektriškai
 elektrizavo/PNX
 elektrizuoja/ENX
 elektrizuoti/TNX
+elektroakustinis/BUN
 elektrochemija/D
 elektroforezė/D
 elektrokaras/D
@@ -261,6 +275,7 @@ fosforingumas/D
 fosilija/D
 fotochemija/D
 fotomedžiaga/D
+fotometrinis/BUN
 fotonas/D
 fotonika/D
 fotoobjektyvas/D
@@ -280,6 +295,7 @@ genetikas/D
 genetikė/D
 genofondas/D
 genomas/D
+genominis/BUN
 genotipas/D
 geofizika/D
 geoinformatika/D
@@ -327,14 +343,24 @@ hidrogeologija/D
 hidroizoliacija/D
 hidrokarbonatas/D
 hidroksidas/D
+hidrolizavo/PNX
+hidrolizuoja/ENX
+hidrolizuoti/TNX
+hidrometeorologinis/BUN
 hidrosfera/D
 hifas/D
+hipergarsinis/BUN
 hipocentras/D
 hipochloritas/D
 hominidas/D
 humifikacija/D
+ichtiologinis/BUN
 ikonografija/D
+implicitinis/BUN
 implicitiškas/BQN
+inaktyvavo/PNX
+inaktyvuoja/ENX
+inaktyvuoti/TNX
 induktorius/D
 ingredientas/D
 inkaravimas/D
@@ -406,6 +432,7 @@ kompozitas/D
 kompozitinis/BUN
 komunikatorius/D
 konservacija/D
+konservacinis/BUN
 kontaktorius/D
 kontinuumas/D
 kontraforsas/D
@@ -423,6 +450,7 @@ krepdešinas/D
 kriminologas/D
 kriminologė/D
 kriminologija/D
+kriogeninis/BUN
 kriptovaliuta/D
 kubitas/D
 kulonas/D
@@ -451,6 +479,7 @@ makroekonomika/D
 makroelementas/D
 makrokosmosas/D
 makrolygis/D
+makroprudencinis/BUN
 makrosistema/D
 malachitas/D
 marsaeigis/D
@@ -473,6 +502,7 @@ mikotoksinas/D
 mikroamperas/D
 mikroaplinka/D
 mikroekonomika/D
+mikroekonominis/BUN
 mikroelektronika/D
 mikrofaradas/D
 mikroforma/D
@@ -561,6 +591,7 @@ paraboloidas/D
 peloidas/D
 perfojuosta/D
 perfokorta/D
+perimetrinis/BUN
 permanganatas/D
 permas/D
 pernaša/D
@@ -710,8 +741,10 @@ supernova/D
 švitesys/D
 tachografas/D
 tachometras/D
+taksacinis/BUN
 tanatologija/D
 tarpdiscipliniškumas/D
+tarpsisteminis/BUN
 teflonas/D
 tekamumas/D
 tekstolitas/D
@@ -719,6 +752,7 @@ tektonika/D
 telematika/D
 telferis/D
 telktuvas/D                      # VLKK 5056: ne koncentratorius
+telmologinis/BUN
 teradžaulis/D
 teraelektronvoltas/D
 terahercas/D
@@ -740,6 +774,9 @@ tiranozauras/D
 tirozinas/D
 titnagžemis/D
 titravimas/D
+titravo/PNXe
+titruoja/ENXe
+titruoti/TNXe
 toluenas/D
 transmutacija/D
 transpiracija/D

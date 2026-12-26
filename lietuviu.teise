@@ -193,7 +193,9 @@ destabilizuoti/TNX
 destalinizacija/D
 direktoratas/D
 diskrecija/D
+diskrecinis/BUN
 dispozityvumas/D
+dispozityvus/BQN
 distriktas/D
 egalitarizmas/D
 ekstradicija/D
@@ -218,6 +220,7 @@ identifikacinis/BUN
 ideologizavo/PNXk
 ideologizuoja/ENXk
 ideologizuoti/TNXk
+ikisutartinis/BUN
 imperatyvus/BQN
 indoktrinacija/D
 indoktrinavo/PNX
@@ -225,6 +228,7 @@ indoktrinuoja/ENX
 indoktrinuoti/TNX
 inkasacinis/BUN
 inspektoratas/D
+instancinis/BUN
 institucionalizacija/D
 institucionalizavo/PONX          # VLKK 15414
 institucionalizuoja/ERNX         # VLKK 15414
@@ -238,6 +242,7 @@ išlaikytojas/D
 įgijėja/D
 įgijėjas/D
 įrodytumas/DL
+jurisdikcinis/BUN
 jurisprudencija/D
 kasatorė/D
 kasatorius/D
@@ -250,6 +255,7 @@ komanditorius/D
 komercializacija/D
 komercinimas/D
 kompartija/D
+konkliudentinis/BUN
 konosamentas/D
 konservatyvizmas/D
 konsignacija/D
@@ -324,6 +330,9 @@ nomenklatūrininkas/D
 nomenklatūrininkė/D
 notariškai
 notifikavimas/D
+notifikavo/PNX
+notifikuoja/ENX
+notifikuoti/TNX
 novacija/D
 nuompinigiai/D
 oferta/D
@@ -426,6 +435,7 @@ restruktūrizacija/D
 restruktūrizavo/POSX
 restruktūrizuoja/ERSX
 restruktūrizuoti/TRSX
+retroaktyvus/BQN
 rezervistas/D
 rezervistė/D
 rezoliucinis/BUN
@@ -441,6 +451,7 @@ sekuliarizmas/D
 sekvestracija/D
 seniūnaitė/D
 seniūnaitis/D
+servitutinis/BUN
 socdemas/DL
 socdemė/DL
 sociopolitinis/BUN
@@ -449,10 +460,14 @@ sovietizacija/D
 stalinistinis/BUN
 stalinizmas/D
 subjektinis/BUN
+subnuomoja/ENX
+subnuomojo/PNX
+subnuomoti/TNX
 subranga/D
 subrogacija/D
 subsidiariai
 subsidiarumas/D
+subsidiarus/BQN
 subtiekėja/D
 subtiekėjas/D
 subtiekimas/D

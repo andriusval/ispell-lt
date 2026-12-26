@@ -1883,6 +1883,9 @@ cvakteli/ENX
 čiuptelti/TNX
 čiurkšteli/ENX
 čiūžteli/ENX
+depresavo/PNX
+depresuoja/ENX
+depresuoti/TNX
 dėbteli/ENX
 dėbtelti/TNX
 dilgteli/ENX
@@ -1907,6 +1910,9 @@ dvilkteli/ENX
 dvokteli/ENX
 dzingteli/ENX
 džerkšteli/ENX
+etapavo/PNX
+etapuoja/ENX
+etapuoti/TNX
 gargteli/ENX
 gąsteli/ENX
 glusteli/ENX
@@ -1923,6 +1929,9 @@ gurkštelti/TNX
 gurkteli/ENX
 gūžteli/ENX
 gūžtelti/TNX
+imobilizavo/PNX
+imobilizuoja/ENX
+imobilizuoti/TNX
 yrė/PRSXbejqv
 #yrėsi/P                        # sngr. yrė/.*R
 jaučia/ERSXbefjlord
@@ -2251,9 +2260,9 @@ klampojo/POSXbcdefhj
 klampoti/TRSXbcdefhj
 klapteli/ENX
 #klampotis/T                    # sngr. klampoti/.*R
-klasifikavo/PNX
-klasifikuoja/ENX
-klasifikuoti/TNX
+klasifikavo/PNXh
+klasifikuoja/ENXh
+klasifikuoti/TNXh
 klasteli/ENX
 klausė/NPSYXadefhijlnortvwx
 #klausėsi/Y                     # sngr. klausė/.*O
@@ -3076,6 +3085,9 @@ mažėti/TNXaefk
 mažina/ENXafjkw
 mažino/PNXafjkw
 mažinti/TNXafjkw
+mecenavo/PNX
+mecenuoja/ENX
+mecenuoti/TNX
 meditavo/PNXf
 medituoja/ENXf
 medituoti/TNXf
@@ -3156,6 +3168,9 @@ minkštėja/ENXk
 minkštėjo/PNXk
 minkštėti/TNXk
 minti/TRNSXabcdefgijklnoqvwxu
+minusavo/PNX
+minusuoja/ENX
+minusuoti/TNX
 #mintis/T                       # sngr. minti/.*R
 mirė/PNXadelr
 mirga/ENXek
@@ -4598,9 +4613,9 @@ skolino/POSXdfimoruv
 #skolinosi/P                    # sngr. skolino/.*O
 skolinti/TRSXdfimoruv
 #skolintis/T                    # sngr. skolinti/.*R
-skraidina/ERSXbcefg
-skraidino/POSXbcefg
-skraidinti/TRSXbcefg
+skraidina/ERSXbcefgh
+skraidino/POSXbcefgh
+skraidinti/TRSXbcefgh
 skrenda/ENXabcdefghijkl
 skriaudė/PNXe
 skriaudžia/ENXe
@@ -5847,6 +5862,9 @@ urbanizavo/POSX
 urbanizuoja/ERSX
 urbanizuoti/TRSX
 urgzteli/ENX
+užslaptina/ENX
+užslaptino/PNX
+užslaptinti/TNX
 ūgteli/ENX
 ūgtelti/TNX
 ūkteli/ENX
