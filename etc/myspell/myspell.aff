@@ -65,7 +65,7 @@ TRY iastnokreuldvėmgpjšbyžūczfčhąįųęwxq
 
 # Radęs žodį pagal REP, Hunspell kitų pasiūlymų nebeieško, todėl čia tik dažnos klaidos.
 # Pirmos eina viso žodžio (^...$) ir žodžio pradžios (^...) klaidos: sulieti žodžiai ir VLKK neteiktinos formos.
-REP 94
+REP 98
 REP ^perdaug$ per_daug
 REP ^permažai$ per_mažai
 REP ^neužilgo$ netrukus
@@ -141,6 +141,10 @@ REP ^kurlink$ kur_link
 REP ^neveltui$ ne_veltui
 REP ^nepakeliui$ ne_pakeliui
 REP ^negėda$ ne_gėda
+REP ^juodviejų$ jųdviejų
+REP ^juodviem$ jiedviem
+REP ^nejuokais$ ne_juokais
+REP ^grūšia$ kriaušė
 REP ^enkavedist enkavėdist
 REP ^taipjau$ taip_jau
 REP biaur bjaur
