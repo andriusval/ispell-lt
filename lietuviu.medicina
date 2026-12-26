@@ -10,11 +10,14 @@ adenoidas/D
 adenoma/D
 adenovirusas/D
 adenozinas/D
+aferezė/D
+agonistas/D
 agorafobija/D
 aknė/D
 akromegalija/D
 alergologija/D
 alicinas/D
+alogeninis/BUN
 alopecija/D
 alveolė/D
 amenorėja/D
@@ -73,6 +76,7 @@ bifidobakterija/D
 bilirubinas/D
 biobankas/D
 biomedicininis/BUN
+biopsichosocialinis/BUN
 biopsija/D
 biotinas/D
 biožymuo/V
@@ -162,6 +166,7 @@ donorinis/BUN
 dopaminas/D
 dozuotė/D
 dražetė/D
+echinokokozė/D
 echoskopas/D
 echoskopija/D
 edema/D
@@ -245,6 +250,7 @@ fuzariozė/D
 gastroenteritas/D
 gastroenterologija/D
 gastroskopija/D
+gastrostoma/D
 geltonkūnis/D
 genitalijos/D
 gentamicinas/D
@@ -353,6 +359,7 @@ inhibitorinis/BUN
 inhibitorius/D
 inseminacija/D
 interferonas/D
+intubacija/D
 išangė/DF
 jersiniozė/D
 kampilobakteriozė/D
@@ -388,6 +395,7 @@ kineziterapeutas/D
 kineziterapeutė/D
 klaustrofobija/D
 klitoris/D
+koaguliacija/D
 kolagenas/D
 kolika/D
 kolonoskopija/D
@@ -408,6 +416,7 @@ kovidas/D
 kovidinis/BUN
 kreatininas/D
 krioprotektorius/D
+krioterapija/D
 ksenofobija/D
 kurkuminas/D
 laktatas/D
@@ -421,6 +430,7 @@ laringitas/D
 lecitinas/D
 legionelė/D
 legioneliozė/D
+leptospirozė/D
 lidokainas/D
 lieknėjimas/D
 limbinis/BUN
@@ -474,6 +484,7 @@ mezotelioma/D
 mezoterapija/D
 mieloleukemija/D
 mieloma/D
+mielominis/BUN
 mikobakterija/D
 mikozė/D
 mikrobiomas/D
@@ -555,6 +566,7 @@ paracetamolis/D
 paramedikas/D
 paramedikė/D
 parazitologinis/BUN
+parenterinis/BUN
 parezė/D
 parotitas/D
 patogenas/D
@@ -563,11 +575,13 @@ patogeniškas/BQN
 pedikuliozė/D
 penis/D
 peptidas/D
+perimenopauzė/D
 periodontas/D
 periodontitas/D
 pielonefritas/D
 placebas/D
 plazmaferezė/D
+plokščiapėdystė/D
 pneumokokas/D
 pneumokokinis/BUN
 pogimdyvinis/BUN
@@ -727,6 +741,7 @@ trombocitas/D
 tromboembolija/D
 tromboflebitas/D
 trombolizė/D
+tuliaremija/D
 turniketas/D
 uodegikaulis/D
 uremija/D
