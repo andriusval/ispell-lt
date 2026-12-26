@@ -65,7 +65,7 @@ TRY iastnokreuldvėmgpjšbyžūczfčhąįųęwxq
 
 # Radęs žodį pagal REP, Hunspell kitų pasiūlymų nebeieško, todėl čia tik dažnos klaidos.
 # Pirmos eina viso žodžio (^...$) ir žodžio pradžios (^...) klaidos: sulieti žodžiai ir VLKK neteiktinos formos.
-REP 108
+REP 140
 REP ^perdaug$ per_daug
 REP ^permažai$ per_mažai
 REP ^neužilgo$ netrukus
@@ -157,6 +157,38 @@ REP ^rudenio$ rudens
 REP ^akmenio$ akmens
 REP ^šunies$ šuns
 REP ^taipjau$ taip_jau
+REP ^susiekim susisiekim
+REP ^nurodam nurodom
+REP ^apskirtai$ apskritai
+REP ^svartyt svarstyt
+REP ^bedrov bendrov
+REP ^petrauk pertrauk
+REP ^gręsi gresi
+REP ^atisak atsisak
+REP ^sotinė sostinė
+REP ^neskebt neskelbt
+REP ^atkle atskle
+REP ^prisijunti$ prisijungti
+REP ^pareikėj pareiškėj
+REP ^pavydžiui$ pavyzdžiui
+REP ^daugau$ daugiau
+REP ^ankčiau$ anksčiau
+REP ^atkeip atkreip
+REP ^sitem sistem
+REP ^atsikait atsiskait
+REP ^atžvilgu$ atžvilgiu
+REP ^atatink atitink
+REP ^dažiausi dažniausi
+REP ^išpręst išspręst
+REP ^apsipręst apsispręst
+REP ^iškirtin išskirtin
+REP ^įvirtin įtvirtin
+REP ^užmegst užmegzt
+REP ^strapsn straipsn
+REP ^patekint patenkint
+REP ^dainink daininink
+REP ^koktel kokteil
+REP ^skanuo skenuo
 REP biaur bjaur
 REP piau pjau
 REP piov pjov
