@@ -64,7 +64,52 @@
 TRY iastnokreuldvėmgpjšbyžūczfčhąįųęwxq
 
 # Radęs žodį pagal REP, Hunspell kitų pasiūlymų nebeieško, todėl čia tik dažnos klaidos.
-REP 14
+# Pirmos eina viso žodžio (^...$) ir žodžio pradžios (^...) klaidos: sulieti žodžiai ir VLKK neteiktinos formos.
+REP 58
+REP ^perdaug$ per_daug
+REP ^permažai$ per_mažai
+REP ^neužilgo$ netrukus
+REP ^ištikrųjų$ iš_tikrųjų
+REP ^ištiesų$ iš_tiesų
+REP ^išanksto$ iš_anksto
+REP ^begalo$ be_galo
+REP ^beto$ be_to
+REP ^poto$ po_to
+REP ^dėlko$ dėl_ko
+REP ^kolkas$ kol_kas
+REP ^vistik$ vis_tik
+REP ^kaikada$ kai_kada
+REP ^kaiką$ kai_ką
+REP ^kaikur kai_kur
+REP ^betk bet_k
+REP ^netaip$ ne_taip
+REP ^netok ne_tok
+REP ^nevien ne_vien
+REP ^nelaiku$ ne_laiku
+REP ^neitin$ ne_itin
+REP ^tretysis$ trečiasis
+REP ^vat$ štai
+REP ^konsens konsensus
+REP ^technikin technin
+REP ^dalomoj dalijamoj
+REP ^atsiek pasiek
+REP ^spageti$ spagečiai
+REP ^čips traškuči
+REP ^popkorn spragėsi
+REP ^kastingas$ atranka
+REP ^daugiaprofilin daugiaprofil
+REP ^daugiakultūrin daugiakultūr
+REP ^daugiakriterin daugiakriter
+REP ^beprocentin beprocent
+REP ^beprecedentin beprecedent
+REP ^išelimin elimin
+REP ^bendrafinansav kofinansav
+REP ^atremont suremont
+REP ^puzl dėlion
+REP ^podkastas$ tinklalaidė
+REP ^helikopter sraigtasparn
+REP ^sensorius$ jutiklis
+REP ^tenderis$ konkursas
 REP u ū
 REP u ų
 REP ū u
