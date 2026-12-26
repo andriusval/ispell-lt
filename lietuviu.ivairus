@@ -14,10 +14,13 @@ abudviem
 akysna
 antron
 aš
+aštuoniom
 atviron
 aukštybėsna
+bepiga
 darkart
 dausosna
+devyniom
 dienąnakt
 geron
 gilion
@@ -25,10 +28,14 @@ jodvi
 judviejose
 judviejuose
 juodvi
+kaipsyk
 kelintąkart
+keliom
+kitokiom
 krūmuosna
 laukuosna
 manęs
+many
 mano
 man
 mane
@@ -47,17 +54,28 @@ mumyse
 mūsuose
 naguosna
 namuosna
+nebėr
 nėkart
 palengvo
+pamažėli
+penkiom
 pietuosna
 rankinėn
 rankosna
 ratuosna
 rytuosna
+savy
+septyniom
+sudieu
 svečiuosna
+šešiom
 šiodvi
+šitokiom
 šiuodvi
+tavy
+tebėr
 todvi
+tokiuos
 tu
 tavęs
 tavo
@@ -102,6 +120,8 @@ joks/C
 tuodvi
 vakaruosna
 vestuvėsna
+vieneriom
+vienokiom
 visiškon
 visoks/C
 #visokiausias/C		# būdvardis
@@ -647,6 +667,7 @@ toliman
 tolimon
 trečion
 tuščion
+visuos
 žalion
 
 # jungtukai
