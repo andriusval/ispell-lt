@@ -33,6 +33,9 @@ agitavo/POSX
 agituoja/ERSX
 #agituojasi/E                   # sngr. agituoja/.*R
 agituoti/TRSX
+agresyvėja/ENX
+agresyvėjo/PNX
+agresyvėti/TNX
 aikteli/ENX
 aiktelti/TNX
 #agituotis/T                    # sngr. agituoti/.*R
@@ -562,10 +565,10 @@ blykstelti/TNX
 blogina/ENXefkrvw
 blogino/PNXefkrvw
 bloginti/TNXefkrvw
-blokavo/POSXbklnwx
+blokavo/POSXbjklnwx
 blokšti/TNXbegjq
-blokuoja/ERSXbklnwx
-blokuoti/TRSXbklnwx
+blokuoja/ERSXbjklnwx
+blokuoti/TRSXbjklnwx
 bloškė/PNXbegjq
 bloškia/ENXbegjq
 braižė/SXYOacdefhjknopqrtvx
@@ -983,9 +986,12 @@ domino/PNXfk
 dominti/TNXfk
 dominuoja/ENX
 dominuoti/NTX
-doroja/ESXabfkmnrw
-dorojo/PSXabfkmnrw
-doroti/TSXabfkmnrw
+donavo/PNX
+donuoja/ENX
+donuoti/TNX
+doroja/ESXabdfkmnrw
+dorojo/PSXabdfkmnrw
+doroti/TSXabdfkmnrw
 dotavo/PNX
 dotuoja/ENX
 dotuoti/TNX
@@ -1446,11 +1452,11 @@ gieda/ENXabdefijlnv
 giedojo/PNXabdefijlnv
 giedoti/TNXabdefijlnv
 gijo/NPXabcdefjklo
-gilina/ERSXfrc
+gilina/ERSXcdfr
 #gilinasi/E                     # sngr. gilina/.*R
-gilino/POSXfrc
+gilino/POSXcdfr
 #gilinosi/P                     # sngr. gilino/.*O
-gilinti/TRSXfrc
+gilinti/TRSXcdfr
 #gilintis/T                     # sngr. gilinti/.*R
 gimdė/YONXbdfjrv
 #gimdėsi/Y                      # sngr. gimdė/.*O
@@ -1526,6 +1532,9 @@ gyvuoti/TSXfo
 glaistė/YNXaefkltwvx
 glaistyti/TWNXaefkltwvx
 glaisto/ENXaefkltwvx
+globalėja/ENX
+globalėjo/PNX
+globalėti/TNX
 globalizavo/POSX
 globalizuoja/ERSX
 globalizuoti/TRSX
@@ -2480,6 +2489,9 @@ kontroliuoja/ERSXfkqvw
 #kontroliuojasi/E               # sngr. kontroliuoja/.*R
 kontroliuoti/TRSXfkqvw
 #kontroliuotis/T                # sngr. kontroliuoti/.*R
+kontūravo/PNX
+kontūruoja/ENX
+kontūruoti/TNX
 konvergavo/POSXefkw
 #konvergavosi/P                 # sngr. konvergavo/.*O
 konverguoja/ERSXefkw
@@ -4372,6 +4384,9 @@ sekė/PRSXbcefkqr
 sekioja/ENXfh
 sekiojo/NPXfh
 sekioti/NTXfh
+seksualizavo/PNX
+seksualizuoja/ENX
+seksualizuoti/TNX
 sekti/TRSXbcefkqr
 #sektis/T                       # sngr. sekti/.*R
 sėmė/PRSXadefjklprvw
@@ -5647,6 +5662,9 @@ toleruoti/TNX
 tolo/PNXbe
 tolsta/ENXbe
 tolti/TNXbe
+tonavo/PNX
+tonuoja/ENX
+tonuoti/TNX
 topteli/ENX
 toptelti/TNX
 trakšteli/ENX
