@@ -77,11 +77,20 @@ def afiksai(koduote, out):
     run(PY, "tools/ispell2myspell.py", "-c", "etc/myspell/myspell.aff", "-e", koduote, "-s", "lietuviu.aff", out=out)
 
 
+def skaitmenu_galunes():
+    # Hunspell taisyklė priima „1-asis“, o „asis“ ir „-asis“ be skaitmens toliau pabraukia.
+    eil = Path("etc/myspell/galunes.txt").read_text(encoding="utf-8").splitlines()
+    galunes = dict.fromkeys(g for e in eil if not e.startswith("#") for g in e.split())
+    dic = [f"{s}/0" for s in "0123456789"] + [f"-{g}/12" for g in galunes]
+    return dic, "\nCOMPOUNDMIN 1\nONLYINCOMPOUND 2\nCOMPOUNDRULE 1\nCOMPOUNDRULE 00*1\n"
+
+
 def myspell():
     lietuviu_dict()
     d = BUILD / "myspell"
     d.mkdir(parents=True, exist_ok=True)
-    words = Path("lietuviu.dict").read_bytes()
+    galunes, taisykle = skaitmenu_galunes()
+    words = Path("lietuviu.dict").read_bytes() + "".join(f"{g}\n" for g in galunes).encode("utf-8")
     (d / "lt_LT.dic").write_bytes(b"%d\n" % words.count(b"\n") + words)
     afiksai("UTF-8", d / "lt_LT.aff")
     # Graikiškos μ nėra Aspell koduotėje, todėl keitimas į mikro ženklą µ dedamas tik Hunspell.
@@ -93,6 +102,7 @@ def myspell():
     with open(d / "lt_LT.aff", "a", encoding="utf-8", newline="\n") as f:
         f.write(f"\nICONV {len(keitimai)}\n" + "".join(f"ICONV {a} {b}\n" for a, b in keitimai))
         f.write(f"\nIGNORE {nepaisyti}\n")
+        f.write(taisykle)
 
 
 def lietuviu_hash():

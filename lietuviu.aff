@@ -17,7 +17,7 @@
 # naudojama: + + + + + + + + + + + + + + + + + + + + + + + + - -
 #
 #            A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
-# naudojama: + + + + + + + + + - + + + + + + + + + + + + + + + -
+# naudojama: + + + + + + + + + + + + + + + + + + + + + + + + + -
 #
 
 compoundwords   off
@@ -599,6 +599,7 @@ suffixes
         T Ė S           >       -TĖS,ČIŲ        # kelnaitės > kelnaičių
         D Ė S           >       -ĖS,ŽIŲ         # slidės > slidžių
         Ė S             >       -S,MS
+        Ė S             >       -S,M            # šnek. kelnėm
         Ė S             >       -ĖS,ES
         Ė S             >       -S,MIS
         Ė S             >       E
@@ -812,6 +813,7 @@ suffixes
         I S             >       -S,MS
         #I S            >       -IS,IS
         I S             >       -S,MIS
+        I S             >       -S,M            # šnek. žvėrim
         I S             >       -IS,YSE
 
 
@@ -845,6 +847,7 @@ suffixes
         [^NŠ] U O       >      -UO,ENIMS
         [^NŠ] U O       >      -UO,ENIS
         [^NŠ] U O       >      -UO,ENIMIS
+        [^NŠ] U O       >       -UO,ENIM        # šnek. akmenim
         [^NŠ] U O       >      -UO,ENYSE
 
 
@@ -901,6 +904,7 @@ suffixes
         Y S             >      -YS,IMS
         Y S             >      -YS,IS
         Y S             >      -YS,IMIS
+        Y S             >       -YS,IM          # šnek.
         Y S             >      E
 
 
@@ -942,6 +946,7 @@ suffixes
         I S             >       -S,MS
         #I S            >       -IS,IS
         I S             >       -S,MIS
+        I S             >       -S,M            # šnek. širdim
         I S             >       -IS,YSE
 
 
@@ -970,6 +975,7 @@ suffixes
         Ė               >       -Ė,ERIMS
         Ė               >       -Ė,ERIS
         Ė               >       -Ė,ERIMIS
+        Ė               >       -Ė,ERIM         # šnek. dukterim
         Ė               >       -Ė,ERYSE
 
         U O             >       -UO,ERYS        # seserys
@@ -977,6 +983,7 @@ suffixes
         U O             >       -UO,ERIMS
         U O             >       -UO,ERIS
         U O             >       -UO,ERIMIS
+        U O             >       -UO,ERIM        # šnek. seserim
         U O             >       -UO,ERYSE
 
 
@@ -989,6 +996,7 @@ suffixes
         Y S             >       -YS,IMS         # sultys > sultims
         Y S             >       -YS,IS
         Y S             >       -YS,IMIS
+        Y S             >       -YS,IM          # šnek. durim
         Y S             >       E
 
 
@@ -1073,6 +1081,26 @@ suffixes
         A               >       -A,ON           # galva > galvon
         Ė               >       N               # aikštė > aikštėn
         U O             >       -UO,ENIN        # vanduo > vandenin
+
+
+
+                #####################################
+                #####################################
+
+                               flag J:
+
+                #####################################
+                #####################################
+
+##############################################################################
+# Trumpasis vyriškosios giminės vietininkas: pasauly, miestely, viešbuty.
+#
+# Dedama prie D tik tiems -is ir -ys daiktavardžiams, kurių trumpoji forma vartojama.
+# Be * – su priešdėliais (ne-) nejungiama.
+#
+
+        I S             >       -IS,Y           # pasaulis > pasauly
+        Y S             >       -S,""           # viešbutys > viešbuty
 
 
 ##############################################################################
@@ -1364,6 +1392,7 @@ suffixes
         I S             >       -IS,ĖMS
         I S             >       -IS,ES
         I S             >       -IS,ĖMIS
+        I S             >       -IS,ĖM          # šnek. medinėm
         I S             >       -IS,ĖSE
 
 
@@ -1473,6 +1502,7 @@ suffixes
         [^DJT] U S      >       -US,IOMS
         [^DJT] U S      >       -US,IAS
         [^DJT] U S      >       -US,IOMIS
+        [^DJT] U S      >       -US,IOM         # šnek. gražiom
         [^DJT] U S      >       -US,IOSE
 
         #D U S          >       -US,ŽIOS        # saldžios
@@ -1480,6 +1510,7 @@ suffixes
         D U S           >       -US,ŽIOMS
         D U S           >       -US,ŽIAS
         D U S           >       -US,ŽIOMIS
+        D U S           >       -US,ŽIOM        # šnek.
         D U S           >       -US,ŽIOSE
 
         #J U S          >       -US,OS          # gajos
@@ -1487,6 +1518,7 @@ suffixes
         J U S           >       -US,OMS
         J U S           >       -US,AS
         J U S           >       -US,OMIS
+        J U S           >       -US,OM          # šnek.
         J U S           >       -US,OSE
 
         #T U S          >       -TUS,ČIOS       # plačios
@@ -1494,6 +1526,7 @@ suffixes
         T U S           >       -TUS,ČIOMS
         T U S           >       -TUS,ČIAS
         T U S           >       -TUS,ČIOMIS
+        T U S           >       -TUS,ČIOM       # šnek.
         T U S           >       -TUS,ČIOSE
 
 
@@ -6461,12 +6494,18 @@ suffixes
 
         # Vnsk., I asm.
         [^SŠZŽ] T I     >       -TI,SIUOSI      # imti > imsiuosi
+        [^SŠZŽ] T I     >       -TI,SIUOS       # šnek.
         [SŠ] T I        >       -TI,IUOSI       # vesiuosi, nešiuosi
+        [SŠ] T I        >       -TI,IUOS        # šnek.
         Z T I           >       -ZTI,SIUOSI     # megsiuosi
+        Z T I           >       -ZTI,SIUOS      # šnek.
         Ž T I           >       -ŽTI,ŠIUOSI     # vešiuosi
+        Ž T I           >       -ŽTI,ŠIUOS      # šnek.
         # sngr.
         [^SŠZŽ] T I S   >       -TIS,SIUOSI
+        [^SŠZŽ] T I S   >       -TIS,SIUOS      # šnek.
         [SŠ] T I S      >       -TIS,IUOSI      # ropštis
+        [SŠ] T I S      >       -TIS,IUOS       # šnek.
 #~N6~   Z T I S         >       -ZTIS,SIUOSI
 #~N7~   Ž T I S         >       -ŽTIS,ŠIUOSI
 
@@ -6625,9 +6664,11 @@ suffixes
 
         # Vnsk., I asm.
         A               >       -A,UOSI         # supa > supuosi
+        A               >       -A,UOS          # šnek.
         O               >       -O,AUSI         # bijo > bijausi
         # sngr.
         A S I           >       -ASI,UOSI
+        A S I           >       -ASI,UOS        # šnek.
         O S I           >       -OSI,AUSI
 
         # Vnsk., II asm.
@@ -6823,13 +6864,20 @@ suffixes
 
         # Vnsk., I asm.
         [^DST] I        >       UOSI            # tiki > tikiuosi
+        [^DST] I        >       UOS             # šnek.
         [^ĖIO] S I      >       UOSI            # ilsiuosi
+        [^ĖIO] S I      >       UOS             # šnek.
         D I             >       -I,ŽIUOSI       # girdi > girdžiuosi
+        D I             >       -I,ŽIUOS        # šnek.
         T I             >       -TI,ČIUOSI      # šlykšti > šlykščiuosi
+        T I             >       -TI,ČIUOS       # šnek.
         # sngr.
         [^DT] I S I     >       -SI,UOSI
+        [^DT] I S I     >       -SI,UOS         # šnek.
         D I S I         >       -ISI,ŽIUOSI
+        D I S I         >       -ISI,ŽIUOS      # šnek.
         T I S I         >       -TISI,ČIUOSI
+        T I S I         >       -TISI,ČIUOS     # šnek.
 
         # Vnsk., II asm.
         [^S] I          >       ESI             # tiki > tikiesi
