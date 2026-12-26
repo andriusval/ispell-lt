@@ -42,6 +42,7 @@ antidepresantas/D
 antiestrogenas/D
 antikoaguliantas/D
 antiseptika/D
+antiseptikas/D
 antocianinas/D
 apendektomija/D
 apnėja/D
@@ -76,6 +77,7 @@ biopsija/D
 biotinas/D
 biožymuo/V
 borelija/D
+boreliozė/D
 botoksas/D
 botulinas/D
 botulizmas/D
@@ -98,6 +100,7 @@ cirkadinis/BUN
 cista/D
 cistinis/BU
 cistitas/D
+citalopramas/D
 citokinas/D
 darboholizmas/D
 dedveitas/D
@@ -168,6 +171,7 @@ ejakuliacija/D
 ejakuliatas/D
 ekscizija/D
 ekskrementai/D
+ekstirpacija/D
 eksudatas/D
 elastinas/D
 elektroencefalograma/D
@@ -188,6 +192,7 @@ endoskopas/D
 endoskopija/D
 endotelis/D
 enterokokas/D
+enzootinis/BUN
 epidemiologiškai
 epidermis/D
 epigenetinis/BUN
@@ -312,6 +317,7 @@ hipovitaminozė/D
 hirudinas/D
 histaminas/D
 histeroskopija/D
+histologija/D
 histologinis/BUN
 homeostazė/D
 homocisteinas/D
@@ -343,6 +349,7 @@ infekuoja/ENX
 infekuoti/TNX
 infiltratas/D
 infuzija/D
+inhibitorinis/BUN
 inhibitorius/D
 inseminacija/D
 interferonas/D
@@ -384,6 +391,7 @@ klitoris/D
 kolagenas/D
 kolika/D
 kolonoskopija/D
+kolorektalinis/BUN
 kolposkopija/D
 kompulsinis/BUN
 kompulsyvus/BQN
@@ -520,6 +528,8 @@ oligurija/D
 omikron
 onichomikozė/D
 onkohematologija/D
+onkohematologinis/BUN
+oocitas/D
 opioidas/D
 opioidinis/BUN
 optometrija/D
@@ -544,6 +554,7 @@ papiloma/D
 paracetamolis/D
 paramedikas/D
 paramedikė/D
+parazitologinis/BUN
 parezė/D
 parotitas/D
 patogenas/D
@@ -573,6 +584,7 @@ prediabetas/D
 preeklampsija/D
 prionas/D
 probiotikas/D
+probiotinis/BUN
 progesteronas/D
 progestogenas/D                  # VLKK 14883: ne progestagenas
 prokreacija/D
@@ -587,6 +599,7 @@ pseudoefedrinas/D
 psichoaktyvus/BQN
 psichokorekcija/D
 psichomotorika/D
+psichoneurologinis/BUN
 psichopatologija/D
 psichosomatika/D
 psilocibinas/D
@@ -594,6 +607,7 @@ psoriazė/D
 pulmonologija/D
 pulpa/D
 punktatas/D
+radiofarmacinis/BUN
 radiologija/D
 radioterapeutas/D
 receptinis/BUN
@@ -701,6 +715,7 @@ transplantantas/D
 transplantologas/D
 transplantologė/D
 transplantologija/D
+transseksualumas/D
 tremoras/D
 triazolas/D
 trichologė/D
