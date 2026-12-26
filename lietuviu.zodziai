@@ -520,6 +520,7 @@ antialerginis/BUN
 antialkoholinis/BUN
 antibakterinis/BUN
 antibiotikas/D
+anticarinis/BUN
 anticiklonas/D
 anticivilizacinis/BUN
 antidemokratinis/BUN
@@ -1108,6 +1109,7 @@ atvaizdis/D
 atvarslai/D
 atvejis/D
 atviras/BQN
+atviraširdiškas/BQ
 atvirkščias/BQN
 atvirkštinis/BUN
 atvirukas/D
@@ -1399,6 +1401,7 @@ baltiniai/D
 baltašonis/BUD
 baltiškas/BQN
 baltutėlis/BUN
+baltutis/BUD
 balutė/D
 balzaminis/BUN
 bamba/D
@@ -1741,6 +1744,7 @@ bjauris/D
 bjaurus/BQN
 blaivystė/D
 blaivus/BQN
+blaivutėlis/BUN
 blakstiena/D
 blankyn
 blankus/BQN
@@ -1949,6 +1953,7 @@ būrėja/D
 būrelis/DJF
 būriavimas/G
 būrys/DF
+būriškas/BQ
 buritas/D
 buriuotoja/D
 buriuotojas/D
@@ -2176,6 +2181,7 @@ dailininkas/D
 dailininkė/D
 dailus/BQN
 dailutėlis/BUN
+dailutis/BUD
 daina/DF
 dainelė/D
 dainingas/BQN
@@ -3482,11 +3488,13 @@ mentis/IM
 mentorė/D
 mentorystė/D
 mentorius/D
+mergiotiškas/BQN
 mėnuliukas/D
 mėsainis/D
 mesianistinis/BUN
 mesjė/D
 meškutis/D
+metafiziškas/BQN
 meteliai/D
 metodologas/D
 metrdotelis/D
@@ -8303,6 +8311,7 @@ nėriniuotas/BQN
 nervas/D
 nervingas/BNQ
 nervinis/BUN
+nerviškas/BQN
 nesavanaudis/BUN
 nėsyk
 nesteroidinis/BUN
@@ -8901,6 +8910,7 @@ palminis/BUN
 paltas/D
 palūkanos/D
 pamaina/D
+pamaiviškas/BQN
 pamaldos/D
 pamatas/DF
 pamatinis/BUN
@@ -9519,6 +9529,7 @@ pigmentuotas/BQN
 pigus/BQN
 pikantiškas/BQN
 pikas/D
+pikdžiugiškas/BN
 pikenrolas/D
 piketuotoja/D
 piketuotojas/D
@@ -13111,6 +13122,7 @@ sveikutėlis/BU
 šveicorius/D
 švelnybė/D
 švelnus/BQN
+švelnutis/BUD
 šventadienis/DL
 šventas/BQN
 šventė/DF
