@@ -16,6 +16,9 @@ aeracija/D
 aeratorius/D
 aerobas/D
 aerobinis/BUN
+aerofotografavo/PNX
+aerofotografuoja/ENX
+aerofotografuoti/TNX
 aerokosminis/BUN
 aflatoksinas/D
 aglomeravo/PNX
@@ -63,6 +66,7 @@ antipirenas/D
 antracenas/D
 antropocenas/D
 antropoidas/D
+apdailinis/BUN
 apyrubė/D
 apšvieta/D
 arabistika/D
@@ -82,6 +86,7 @@ asfaltinis/BUN
 askorbo
 astrofizikas/D
 astrofizikė/D
+atitiktinis/BUN
 atitvara/D
 atitvarinis/BUN
 atlėpausis/D
@@ -92,6 +97,7 @@ atsekamumas/D
 atvejinis/BUN
 audiosistema/D
 aukštingumas/D
+aukštynkryptis/BUN
 autentifikavo/PNX
 autentifikuoja/ENX
 autentifikuoti/TNX
@@ -114,6 +120,7 @@ bekerelis/D
 benzenas/D
 benzoatas/D
 bepilotis/BUD
+bešvinis/BU
 bifenilas/D
 bioalyva/D
 biocenozė/D
@@ -158,6 +165,7 @@ biotipas/D
 biotopas/D
 bisfenolis/D
 bitkoinas/D
+bjefas/D
 boilerinis/BUN
 boksitas/D
 boninis/BUN
@@ -256,8 +264,10 @@ dronas/D
 droselis/D
 dūmingumas/D
 dvikelis/BUN
+dvilapis/BUN
 džeržgesys/D
 echolokacija/D
+echolotas/D
 edukologas/D
 edukologė/D
 edukologija/D
@@ -294,12 +304,14 @@ elektrizavo/PNX
 elektrizuoja/ENX
 elektrizuoti/TNX
 elektroakustinis/BUN
+elektrobusas/D
 elektrochemija/D
 elektroforezė/D
 elektrokaras/D
 elektrolizeris/D
 elektronvoltas/D
 elektrosauga/D
+elevatorinis/BUN
 emolientas/D
 emulgatorius/D                   # VLKK 839
 emulsiklis/D
@@ -355,6 +367,7 @@ fosfatazė/D
 fosforingumas/D
 fosilija/D
 fotochemija/D
+fotoelementas/D
 fotomedžiaga/D
 fotometrinis/BUN
 fotonas/D
@@ -381,6 +394,7 @@ genomas/D
 genomika/D
 genominis/BUN
 genotipas/D
+geoerdvinis/BUN
 geofizika/D
 geoinformatika/D
 geoinžinerija/D
@@ -519,6 +533,7 @@ kalibracinis/BUN
 kalibratorius/D
 kalingumas/D
 kancerogeniškumas/D
+karuselinis/BUN
 karvamėšlis/D
 karveliniai/D
 kaštonmedis/D
@@ -540,7 +555,9 @@ kilopaskalis/D
 kilotona/D
 kilovoltas/D
 kinologija/D
+kiuvetė/D
 kivis/D
+klampa/D
 klasterinis/BUN
 klasteris/D
 klasterizacija/D
@@ -571,6 +588,7 @@ kontraforsas/D
 konvekcinis/BUN
 konvektorius/D
 konvergencija/D
+kopijuoklis/D
 kopolimeras/D
 kordas/D
 koreliatas/D
@@ -593,6 +611,7 @@ kubitas/D
 kulonas/D
 kumarinas/D
 kuokštelinis/BUN
+kupolinis/BUN
 kvarkas/D
 kvazaras/D
 laboratoriškai
@@ -769,6 +788,7 @@ peloidas/D
 penetracija/D
 pentanas/D
 perchloratas/D
+perdirbamumas/D
 perfojuosta/D
 perfokorta/D
 perimetrinis/BUN
@@ -823,6 +843,7 @@ prekursorius/D
 premiksas/D
 priekalnė/D
 priešprojektinis/BUN
+prietaika/D
 priimtuvas/D
 procentilis/D
 produkcinis/BUN
@@ -909,6 +930,7 @@ silikonas/D
 simensas/D
 simondsija/D                     # VLKK 1301: ne jojoba
 sincitinis/BUN
+sinergiklis/D
 sinergiškai
 singuliarumas/G
 sintezavo/POSXk
@@ -926,6 +948,7 @@ skardina/ENXa
 skardino/PNXa
 skardinti/TNXa
 skersgalis/D
+skriemulinis/BUN
 slėginis/BUN
 sociobiologija/D
 sociolingvistinis/BUN
@@ -957,6 +980,7 @@ suboksidas/D
 subproduktas/D
 subsistema/D
 sugertis/MI
+sujungiamumas/D
 sulfidas/D
 sulfitas/D
 supernova/D
@@ -973,6 +997,7 @@ supernova/D
 švitesys/D
 tachografas/D
 tachometras/D
+taikomumas/D
 taksacinis/BUN
 taksonas/D
 tanatologija/D
@@ -1042,6 +1067,7 @@ videomonitorius/D
 videotechnika/D
 viksvuoliniai/D
 vinilchloridas/D
+virintinis/BUN
 viršįtampis/D
 viršlangis/D
 viršslėgis/D
