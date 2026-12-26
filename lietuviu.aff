@@ -1364,6 +1364,7 @@ suffixes
         I S             >       -IS,ĖMS
         I S             >       -IS,ES
         I S             >       -IS,ĖMIS
+        I S             >       -IS,ĖM          # šnek. medinėm
         I S             >       -IS,ĖSE
 
 
@@ -1473,6 +1474,7 @@ suffixes
         [^DJT] U S      >       -US,IOMS
         [^DJT] U S      >       -US,IAS
         [^DJT] U S      >       -US,IOMIS
+        [^DJT] U S      >       -US,IOM         # šnek. gražiom
         [^DJT] U S      >       -US,IOSE
 
         #D U S          >       -US,ŽIOS        # saldžios
@@ -1480,6 +1482,7 @@ suffixes
         D U S           >       -US,ŽIOMS
         D U S           >       -US,ŽIAS
         D U S           >       -US,ŽIOMIS
+        D U S           >       -US,ŽIOM        # šnek.
         D U S           >       -US,ŽIOSE
 
         #J U S          >       -US,OS          # gajos
@@ -1487,6 +1490,7 @@ suffixes
         J U S           >       -US,OMS
         J U S           >       -US,AS
         J U S           >       -US,OMIS
+        J U S           >       -US,OM          # šnek.
         J U S           >       -US,OSE
 
         #T U S          >       -TUS,ČIOS       # plačios
@@ -1494,6 +1498,7 @@ suffixes
         T U S           >       -TUS,ČIOMS
         T U S           >       -TUS,ČIAS
         T U S           >       -TUS,ČIOMIS
+        T U S           >       -TUS,ČIOM       # šnek.
         T U S           >       -TUS,ČIOSE
 
 
