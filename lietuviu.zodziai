@@ -69,6 +69,7 @@ adytojas/D
 administracija/D
 administracinis/BUN
 administratorė/D
+administratorium
 administratorius/D
 adoracija/D
 adrenalinas/D
@@ -209,6 +210,7 @@ aktyvus/BQN
 aktorė/D
 aktorinis/BUN
 aktoriškas/BNQ
+aktorium
 aktorius/D
 aktorystė/D
 aktualija/D
@@ -216,6 +218,7 @@ aktualus/BQN
 aktuarinis/BUN
 akumuliacinis/BUN
 akumuliatorinis/BUN
+akumuliatorium
 akumuliatorius/D
 akuotuotas/BNQ
 akušerė/D
@@ -323,6 +326,7 @@ altininkas/D
 altininkė/D
 altinis/BUN
 altorėlis/D
+altorium
 altruistinis/BUN
 altruistiškas/BQN
 aludė/DF
@@ -343,6 +347,7 @@ amatininkiškas/BNQ
 #amatininkiškumas/D             # yra amatininkiškas/.*Q
 ambasada/D
 ambasadorė/D
+ambasadorium
 ambasadorius/D
 ambicija/D
 ambicingas/BQN
@@ -376,6 +381,7 @@ amžinas/BQN
 amžinatilsis/D
 amžininkas/D
 amžinybė/DF
+amžium
 amžius/D
 anabolinis/BUN
 anaerobinis/BUN
@@ -1251,6 +1257,7 @@ autoritariškas/BQN
 autoritetas/D
 autoritetingas/BQN
 autoritetinis/BUN
+autorium
 autorius/D
 autorizacija/D
 autosalonas/D
@@ -2607,6 +2614,7 @@ diktatas/D
 diktatorė/D
 diktatorinis/BUN
 diktatoriškas/BQN
+diktatorium
 diktatorius/D
 dilbis/D
 diletantiškas/BQN
@@ -2639,6 +2647,7 @@ dirbtuvė/DF
 direkcija/D
 direktyva/D
 direktorė/D
+direktorium
 direktorius/D
 dirigentas/D
 dirigentė/D
@@ -2989,6 +2998,7 @@ grigališkas/BQN
 grizlis/D
 grobuonis/VI
 grogas/D
+gubernatorium
 guitynės/D
 gulbelė/D
 gūnelė/D
@@ -3064,6 +3074,7 @@ iliustratorius/D
 iliuzionistas/D
 iliuzionistė/D
 imperatorienė/D
+imperatorium
 implikavo/PNX
 implikuoja/ENX
 implikuoti/TNX
@@ -3081,7 +3092,9 @@ iniciacija/D
 inovatorė/D
 inovatorius/D
 insignija/D
+inspektorium
 instagramas/D
+instruktorium
 instrumentalistas/D
 instrumentalistė/D
 instrumentuotė/D
@@ -3093,6 +3106,8 @@ intertekstualumas/D
 intervalinis/BUN
 inuitas/DL
 inuitė/DL
+inventorium
+inžinierium
 iranietiškas/BQN
 irklentė/D
 irzulys/D
@@ -3196,6 +3211,7 @@ kapitelis/D
 kapšiukas/D
 kapučinas/D
 kapučino
+karalium
 karamelizavo/PONX
 karamelizuoja/ERNX
 karamelizuoti/TRNX
@@ -3229,6 +3245,7 @@ katinukas/D
 katpėdėlė/D
 kaukazietė/DL
 kaukazietis/DL
+kavalierium
 kavinaitė/D
 kebabas/D
 kebabinė/D
@@ -3296,6 +3313,7 @@ komfortabilus/BQN
 komodoras/D
 kompostinis/BUN
 kompoziciškai
+kompozitorium
 komunalininkas/D
 konceptualizacija/D
 koncertina/D
@@ -3306,6 +3324,7 @@ konferencinis/BUN
 konkistadoras/D
 konkursantas/D
 konkursantė/D
+konservatorium
 konsteblė/D
 konsteblis/D
 konsteliacija/D
@@ -3320,6 +3339,7 @@ kontraktininkas/D
 kontraktininkė/D
 kontratenoras/D
 kontrkultūra/D
+kontrolierium
 kontroliuotoja/D
 kontroliuotojas/D
 konventualas/DL
@@ -3332,6 +3352,7 @@ koprodukcija/D
 kopūstėlis/D
 korida/D
 koridoriukas/D
+koridorium
 korintietė/DL
 korintietis/DL
 korona/D
@@ -3351,6 +3372,7 @@ kraštotvarkininkas/D
 kraštotvarkininkė/D
 kraujasiurbis/BU
 kraujasiurbys/D
+kreditorium
 kregždžiukas/D
 krekeris/D
 kreolas/D
@@ -3364,6 +3386,7 @@ kriterijum
 kriticizmas/D
 kryždirbystė/D
 kryžiukas/D
+kryžium
 kronprincas/D
 krosoveris/D
 kruasanas/D
@@ -3383,6 +3406,7 @@ kumščiukas/D
 kuodukas/D
 kuokštelė/D
 kuprelė/D
+kuratorium
 kurfiurstas/D
 kūrybininkas/D
 kūrybininkė/D
@@ -3552,6 +3576,7 @@ mikrokreditas/D
 mikrolygmuo/V
 mikroprocesorinis/BUN
 miledi
+milijonierium
 mylista/D
 milordas/D
 mindžiukavo/PNX
@@ -8676,6 +8701,7 @@ opaligė/D
 opalinis/BUN
 opartas/G
 operantinis/BUN
+operatorium
 opiatas/D
 operacija/D
 operacinė/DF
@@ -8722,6 +8748,7 @@ organinis/BUN
 organizacija/DF
 organizacinis/BUN
 organizatorė/D
+organizatorium
 organizatorius/D
 organizmas/DF
 organizuotoja/D
@@ -9043,6 +9070,7 @@ paragvajietis/DL
 paraiška/D
 paralimpinis/BUN
 paralyžinis/BUN
+paralyžium
 paralyžiuotas/BQN
 paralyžius/D
 parama/D
@@ -9351,6 +9379,7 @@ pažyma/D
 pažymys/D
 pažintuvės/D
 pečiuitas/BQN
+pečium
 pėda/DF
 pedagogas/D
 pedagogė/D
@@ -9503,6 +9532,7 @@ perteikėja/D
 perteikėjas/D
 perteklingas/BN
 perteklingumas/D
+perteklium
 perteklius/D
 pertrauka/D
 pertraukėlė/D
@@ -9949,11 +9979,13 @@ popdainininkas/D
 popdainininkė/D
 popgrupė/D
 popierinis/BUN
+popierium
 popierius/DF
 popierizmas/D
 popiermalkės/D
 popiet
 popietė/D
+popiežium
 popiežius/D
 popkultūra/D
 popmuzika/D
@@ -10361,6 +10393,7 @@ profesionalizacija/D
 profesionalus/BQN
 profesiškai
 profesorė/D
+profesorium
 profesorius/D
 profilaktika/D
 profilaktinis/BUN
@@ -10830,6 +10863,7 @@ receptūra/D
 recirkuliacija/D
 redakcija/DF
 redaktorė/D
+redaktorium
 redaktorius/D
 redaninis/BUN
 redukcija/D
@@ -10914,6 +10948,7 @@ rekrūtas/D
 rėkte
 rektoratas/D
 rektorė/D
+rektorium
 rektorius/D
 rekultivacija/D
 rekuperacinis/BUN
@@ -11039,6 +11074,7 @@ režimas/D
 rėžis/D
 režisierė/D
 režisierinis/BUN
+režisierium
 režisierius/D
 rezistencija/D
 režisūra/D
@@ -11350,8 +11386,10 @@ seišelietis/DL
 sėklytė/D
 sekoskaita/D
 sekreteras/D
+sekretorium
 seksistinis/BUN
 seksizmas/D
+sektorium
 sekuliarus/BQN
 sekundėlė/D
 selektyvus/BQN
@@ -11428,6 +11466,7 @@ siuntinėlis/D
 siuntinukas/D
 siurrealistiškas/BQN
 siuzerenas/D
+skaičium
 skaipas/D
 skaisgijos/D
 skaistyn
@@ -11447,6 +11486,7 @@ skriste
 skrudintuvas/D
 skruostukas/D
 skruzdėlytė/D
+skulptorium
 skulptūriškas/BQN
 skurdyn
 skutenos/D
@@ -11488,6 +11528,7 @@ skrodikė/D
 skutikas/D
 skutikė/D
 smiginis/D
+smilium
 smirdas/D
 smogikas/D
 smogikė/D
@@ -11561,6 +11602,7 @@ stigmatizacija/D
 stigmatizavo/PNX
 stigmatizuoja/ENX
 stigmatizuoti/TNX
+stilium
 stipriklis/D
 stiuardas/D
 storakamienis/BUN
@@ -13504,6 +13546,7 @@ telepatiškas/BQN
 televizija/D
 televizininkas/D
 televizinis/BU
+televizorium
 televizorius/D
 telkėja/D
 telkėjas/D
@@ -13801,6 +13844,7 @@ traktierius/D
 traktorininkas/D
 traktorininkė/D
 traktoriukas/D
+traktorium
 traktuotė/D                     # DLKŽ nėra, bet donelaitis rodo 118
 tramplynas/D
 tramvajum
@@ -14315,6 +14359,7 @@ vairas/D
 vairenis/D
 vairuotoja/D
 vairuotojas/D
+vaisium
 vaistažolinis/BUN
 vaišės/D
 vaisingas/BQN
