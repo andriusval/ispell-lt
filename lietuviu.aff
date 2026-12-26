@@ -5839,6 +5839,12 @@ suffixes
 # (mot. g. dgsk. kilmininkas sutampa su vyr. g. dgsk. kilmininku)
 #
 
+        # padalyvis
+        [^SŠZŽ] T I     >       -TI,SIANT       # būti > būsiant
+        [SŠ] T I        >       -TI,IANT        # vesiant, nešiant
+        Z T I           >       -ZTI,SIANT      # megsiant
+        Ž T I           >       -ŽTI,ŠIANT      # vešiant
+
         # vnsk., vyr. gim.
         [^SŠZŽ] T I     >       -TI,SIĄS        # būti > būsiąs
         [^SZŠŽ] T I     >       -TI,SIANTIS     # būti > būsiantis
