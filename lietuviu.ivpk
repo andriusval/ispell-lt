@@ -201,6 +201,12 @@ aikštijasi/R
 besiaikštija/E
 nesiaikštija/E
 nebesiaikštija/E
+pasistiepė/PN
+pasistiepia/EN
+pasistiepti/TN
+stiepėsi/R
+stiepiasi/R
+stieptis/R
 tesiaikštija/E
 tebesiaikštija/E
 aikštijosi/O
@@ -49769,11 +49775,11 @@ pasnausti/TNX
 pasnigo/PNX
 pasnigti/TNX
 pasninga/ENX
-pasninkauja/ENX
-pasninkauti/TNX
+pasninkauja/ENXf
+pasninkauti/TNXf
 pasninkautoja/D
 pasninkautojas/D
-pasninkavo/PNX
+pasninkavo/PNXf
 pasninkinis/BUN
 pasnyguriavo/PNX
 pasnyguriuoja/ENX
@@ -60938,7 +60944,7 @@ prozopopėja/D
 prožiklė/D
 prožirnis/D
 prūdas/D
-prunkščia/ENX
+prunkščia/ENXq
 prunkščioja/ENX
 prunkščiojo/PNX
 prunkščioti/TNX
@@ -60946,11 +60952,11 @@ prunkšt
 prunkštauja/ENX
 prunkštauti/TNX
 prunkštavo/PNX
-prunkštė/PNX
+prunkštė/PNXq
 prunkštelėja/ENX
 prunkštelėjo/PNX
 prunkštelėti/TNX
-prunkšti/TNX
+prunkšti/TNXq
 prusa/D
 prūsas/DL
 prūsė/DL
@@ -62077,7 +62083,7 @@ raivulys/D
 raizgalioja/ENX
 raizgaliojo/PNX
 raizgalioti/TNX
-raizgė/YONXo
+raizgė/YONXmo
 #raizgėsi/Y                     # sngr. raizgė/.*O
 raizginys/D
 raizgioja/ERNX
@@ -62087,9 +62093,9 @@ raizgiojo/PONX
 raizgioti/TRNX
 #raizgiotis/T                   # sngr. raizgioti/.*R
 raizgynas/D
-raizgyti/TRWNXo
+raizgyti/TRWNXmo
 #raizgytis/T                    # sngr. raizgyti/.*R
-raizgo/ERNXo
+raizgo/ERNXmo
 raizgoja/ENX
 raizgojo/PNX
 #raizgosi/E                     # sngr. raizgo/.*R
@@ -65330,13 +65336,13 @@ sergalioti/TNX
 sergaliuoja/ENX
 sergaliuoti/TNX
 sergamumas/D
-sergėjo/POSX
+sergėjo/POSXh
 #sergėjosi/P                    # sngr. sergėjo/.*O
-sergėti/TRSX
+sergėti/TRSXh
 #sergėtis/T                     # sngr. sergėti/.*R
 sergėtoja/D
 sergėtojas/D
-sergi/EOSX
+sergi/EOSXh
 #sergisi/E                      # sngr. sergi/.*O
 sergykla/D
 serijinis/BUN
@@ -69268,9 +69274,9 @@ strakalioti/TNX
 strakčioja/ENX
 strakčiojo/PNX
 strakčioti/TNX
-straksėjo/PNXe
-straksėti/TNXe
-straksi/ENXe
+straksėjo/PNXde
+straksėti/TNXde
+straksi/ENXde
 strakt
 straktelėja/ENX
 straktelėjo/PNX
