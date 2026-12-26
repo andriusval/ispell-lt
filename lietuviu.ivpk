@@ -12882,11 +12882,11 @@ dūja/ENX
 dujėja/ENX
 dujėjo/PNX
 dujėti/TNX
-dujina/ENX
+dujina/ENXd
 dujingas/BQN
 dujininkystė/D
-dujino/PNX
-dujinti/TNX
+dujino/PNXd
+dujinti/TNXd
 dujintuvas/D
 dujo/PNX
 dujodaris/D
@@ -13048,11 +13048,11 @@ dumia/ERNX
 #dumiasi/E                      # sngr. dumia/.*R
 dūmija/ENX
 dūmijo/PNX
-dūmina/ENX
+dūmina/ENXl
 dūminė/D
 dūminis/BUN
-dūmino/PNX
-dūminti/TNX
+dūmino/PNXl
+dūminti/TNXl
 dūmyti/TWNX
 dūmoja/ENX
 dūmojo/PNX
@@ -13501,9 +13501,9 @@ dviskaita/D
 dviskiemenis/BUN
 dviskiltis/BUN
 dvisluoksnis/BUN
-dviso/PNX
+dviso/PNXi
 dvisparnis/BUN
-dvisti/TNX
+dvisti/TNXi
 dvistiebis/BUN
 dvistygis/BUN
 dvisus/BQN
@@ -13562,7 +13562,7 @@ dvylinti/TNX
 dvylis/D
 dvynas/BQN
 dvyndantė/D
-dvysta/ENX
+dvysta/ENXi
 dvogzti/TNX
 dvokavo/PNX
 dvokina/ENX
@@ -14397,10 +14397,10 @@ farširavo/PNX
 farširuoja/ENX
 farširuoti/TNX
 farvateris/D
-fasavo/PNX
+fasavo/PNXdk
 fasonas/D
-fasuoja/ENX
-fasuoti/TNX
+fasuoja/ENXdk
+fasuoti/TNXdk
 fasuotoja/D
 fasuotojas/D
 fašina/D
@@ -27780,9 +27780,9 @@ kalėti/TRSX
 kali/EOSX
 kaliadruskė/D
 kaliaropė/D
-kalibravo/PNX
-kalibruoja/ENX
-kalibruoti/TNX
+kalibravo/PNXk
+kalibruoja/ENXk
+kalibruoti/TNXk
 kalifas/D
 kalifornis/D
 kaligrafija/D
@@ -28014,9 +28014,9 @@ kanabėkas/D
 kanabėkavo/PNX
 kanabėkuoja/ENX
 kanabėkuoti/TNX
-kanalizavo/PNX
-kanalizuoja/ENX
-kanalizuoti/TNX
+kanalizavo/PNXe
+kanalizuoja/ENXe
+kanalizuoti/TNXe
 kanapa/D
 kanapėtas/BQN
 kanapgrūdis/D
@@ -35544,11 +35544,11 @@ lukšas/BQN
 lukštas/D
 lukštavaisis/D
 lukštavo/PNX
-lukštena/ERNX
+lukštena/ERNXe
 #lukštenasi/E                   # sngr. lukštena/.*R
-lukšteno/PONX
+lukšteno/PONXe
 #lukštenosi/P                   # sngr. lukšteno/.*O
-lukštenti/TRNX
+lukštenti/TRNXe
 #lukštentis/T                   # sngr. lukštenti/.*R
 lukštentuvas/D
 lukštuoja/ENX
@@ -56965,10 +56965,10 @@ prefektas/D
 prefektūra/D
 preferansas/D
 preikšas/D
-prekiauja/ENX
-prekiauti/TNX
+prekiauja/ENXk
+prekiauti/TNXk
 prekiautoja/D
-prekiavo/PNX
+prekiavo/PNXk
 prekingas/BQN
 #prekingumas/D                  # yra prekingas/.*Q
 prekininkas/D
@@ -63981,11 +63981,11 @@ rungia/ERSX
 rungti/TRNX
 rungti/TRSX
 #rungtis/T                      # sngr. rungti/.*R
-rungtyniauja/ENX
-rungtyniauti/TNX
+rungtyniauja/ENXf
+rungtyniauti/TNXf
 rungtyniautoja/D
 rungtyniautojas/D
-rungtyniavo/PNX
+rungtyniavo/PNXf
 rungtynininkas/D
 rungtynininkė/D
 runka/ENX
@@ -81779,14 +81779,14 @@ tironiškas/BQN
 tirpčioja/ENX
 tirpčiojo/PNX
 tirpčioti/TNX
-tirpdė/YONXb
+tirpdė/YONXab
 #tirpdėsi/Y                     # sngr. tirpdė/.*O
 tirpdina/ENX
 tirpdino/PNX
 tirpdinti/TNX
-tirpdyti/TRWNXb
+tirpdyti/TRWNXab
 #tirpdytis/T                    # sngr. tirpdyti/.*R
-tirpdo/ERNXb
+tirpdo/ERNXab
 #tirpdosi/E                     # sngr. tirpdo/.*R
 tirpė/YNX
 tirpiklis/D

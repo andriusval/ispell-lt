@@ -14163,6 +14163,7 @@ aštuntukas/D
 aštuondienis/D
 atbėgėlis/D
 atkarpėlė/D
+atliekinis/BUN
 atliktis/MI
 atobalsis/D
 atraižėlė/D
@@ -14172,6 +14173,7 @@ atsiperkamumas/DL
 atsiskaitomumas/DL
 atsivertėlė/D
 atsivertėlis/D
+atskaitinis/BUN
 atsuktuvėlis/D
 atvirlaiškis/D
 audėjėlė/D
@@ -14227,6 +14229,7 @@ beplaukis/BUN
 beprotnamis/D
 bernvakaris/D
 beržynėlis/D
+besiūlis/BUN
 beskonybė/D
 besparnis/BUN
 bestseleris/D
@@ -14328,6 +14331,7 @@ daržiukas/D
 daugiabalsumas/D
 daugialypiškumas/D
 daugiasluoksniškas/BQN
+daugiatikslis/BUN
 daužytoja/D
 davatkėlė/D
 dažasvydis/D
@@ -14349,6 +14353,7 @@ dharma/D
 diaspora/D
 didaktizmas/D
 didkepsnis/D
+didžiagabaritis/BUN
 diecezija/D
 dienelė/D
 dievažmogis/D
@@ -14564,6 +14569,7 @@ ilgalaikiškas/BQN
 iliuziškas/BQN
 imanencija/D
 imanentiškas/BQN
+imigracinis/BUN
 imtuvėlis/D
 indiferencija/D
 induizmas/D
@@ -14586,6 +14592,7 @@ intravertė/D
 introvertas/D
 introvertė/D
 intuityvizmas/D
+invazyvus/BQN
 invokacija/D
 islamofobija/D
 istorijėlė/D
@@ -14681,6 +14688,7 @@ kauburėlis/D
 kavalkada/D
 kedas/D
 kelnytės/D
+keltiškas/BQN
 kepaliukas/D
 kepinukas/D
 kertelė/D
@@ -14714,6 +14722,7 @@ koadjutorius/D
 koegzistencija/D
 kokteilinis/BUN
 kola/D
+koleginis/BUN
 koliažas/D
 koljė
 kolumbariumas/D
@@ -14735,11 +14744,13 @@ konsjeržas/D
 konstatacija/D
 konstruktas/D
 konstruktyvizmas/D
+kontempliatyvus/BQN
 kontorėlė/D
 kontrargumentas/D
 kontražvalgyba/D
 kontroversija/D
 kontrreformacija/D
+kontržvalgybinis/BUN
 konungas/D
 konvojininkas/D
 kordebaletas/D
@@ -14846,6 +14857,7 @@ liumpenas/D
 liūlia
 lydekaitė/D
 loftas/D
+logopedinis/BUN
 lojalistas/D
 lokacija/D
 lomelė/D
@@ -14902,6 +14914,7 @@ mažulėlis/D
 medija/D
 medutis/D
 megapolis/D
+meldinis/BUN
 melodika/D
 melomanas/D
 melomanė/D
@@ -14996,6 +15009,7 @@ nelyg
 nendrelė/D
 nenoromis
 neofroidizmas/D                 # VLE: psichologijos kryptis
+neogotikinis/BUN
 neopagonizmas/D
 nepasotinamumas/D
 nepažeidžiamumas/D
@@ -15138,6 +15152,7 @@ piltuvėlis/D
 pirkelė/DF
 pirmapradiškas/BQN
 pirmeiga/D
+pirmenybinis/BUN
 pirmokėlė/D
 pirmokėlis/D
 pirštinaitė/D
@@ -15159,6 +15174,7 @@ poetizmas/D
 poilsėlis/D
 pokštelis/D
 poliariškas/BQN
+polichrominis/BUN
 policmeisteris/D
 pončas/D
 poniabudė/D
@@ -15167,6 +15183,7 @@ pontifikatas/D
 popierėlis/D
 popieriukas/D
 popžvaigždė/D
+portfelinis/BUN
 portretėlis/D
 poručikas/D
 postilė/D
@@ -15186,6 +15203,8 @@ pretorionas/D
 priebėga/D
 priedelis/D
 priemenėlė/D
+priešlaivinis/BUN
+priešmininis/BUN
 priešmokyklinukas/D
 priešpienis/D
 priešpietė/D
@@ -15198,6 +15217,7 @@ prokuratorius/D
 prolegomenas/D
 promenada/D
 proskripcija/D
+prosovietinis/BUN
 protežė
 pseudoreligija/D
 pseudovertybė/D
@@ -15246,6 +15266,7 @@ rezidentė/DL
 rezistentiškas/BQN
 riekelė/D
 riekutė/D
+rinkodarinis/BUN
 ritelė/D
 ryšelis/D
 ryšulėlis/D
@@ -15326,6 +15347,7 @@ sėkliukė/D
 siauralūpis/BUN
 siekiamybė/D
 sielovadininkas/D
+sielovadinis/BUN
 sijelė/D
 sijonukas/D
 silabotonika/D
@@ -15466,6 +15488,7 @@ svarelis/D
 šiaudadūšis/D
 šienelis/D
 šifruotė/D
+šiitiškas/BQN
 šilkelis/D
 šimtgramis/D
 šinjonas/D
@@ -15499,6 +15522,7 @@ tantra/D
 tantrizmas/D
 taoizmas/D
 tarpkrūtis/D
+tarpsektorinis/BUN
 tartaras/D
 tašelis/D
 taškutis/D
@@ -15553,6 +15577,7 @@ trumpalaikiškas/BQN
 trupinukas/D
 trupučiukas/D
 tuaregas/D
+turbodyzelinis/BUN
 tuščiagarbiškas/BQN
 tutsis/D
 tūžmastis/MI
@@ -15800,6 +15825,7 @@ vienodas/BQN
 viensėdininkas/D
 viensėdininkė/D
 vienodybė/D
+vienpakopis/BUN
 vientisybė/D
 vientulystė/G
 viensėdija/D
@@ -15826,6 +15852,7 @@ vienuolija/D
 vienuolikmetis/BUN
 vienuoliktukas/D
 vienuoliktukė/D
+vienuolinis/BUN
 vienuolis/DL
 vienuoliškas/BQN
 vienuolynas/DF

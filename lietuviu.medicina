@@ -41,6 +41,7 @@ antocianinas/D
 apendektomija/D
 apnėja/D
 aromaterapija/D
+artroskopinis/BUN
 artrozė/D
 aseptika/D
 aspartamas/D
@@ -264,6 +265,7 @@ hiperkalemija/D
 hiperlipidemija/D
 hiperplazija/D
 hipertenzija/D
+hipertenzinis/BUN
 hipertonikas/D
 hipertonikė/D
 hipertrofija/D
@@ -288,6 +290,7 @@ homocisteinas/D
 homoseksualas/D
 homoseksualė/D
 hospisas/D
+hospitalinis/BUN
 hospitalizacija/D
 ibuprofenas/D
 ichtiolas/D
@@ -469,6 +472,7 @@ omikron
 onichomikozė/D
 onkohematologija/D
 opioidas/D
+opioidinis/BUN
 optometrija/D
 orgazmas/D
 osteoartritas/D
@@ -492,6 +496,7 @@ paramedikas/D
 paramedikė/D
 parotitas/D
 patogenas/D
+patogeniškas/BQN
 pedikuliozė/D
 penis/D
 peptidas/D
@@ -650,6 +655,7 @@ virškinamumas/D
 virusologas/D
 virusologė/D
 virusologija/D
+virusologinis/BUN
 vulva/D
 vulvovaginitas/D
 zeaksantinas/D
