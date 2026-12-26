@@ -160,6 +160,7 @@ akademinis/BUN
 akademiškas/BQN
 akcelerantas/D
 akcentas/D
+akcentinis/BUN
 akcija/D
 akcininkas/D
 akcinis/BUN
@@ -966,6 +967,7 @@ astrologinis/BUN
 astronautinis/BUN
 astronomija/D
 ašmuo/V
+ašramas/D
 aštrus/BQN
 aštuntadalis/D
 aštuntainis/BU
@@ -1234,6 +1236,7 @@ autoklubas/D
 autokopėčios/D
 autokratinis/BUN
 autokratiškas/BQN
+autolenktynininkas/D
 autologinis/BUN
 automagistralė/D
 automagnetola/D
@@ -1459,6 +1462,7 @@ barbekiu
 bareljefas/D
 barjeras/D
 barjerinis/BUN
+barkentina/D
 barklainietė/DL
 barklainietis/DL
 barklainiškė/DL
@@ -1622,6 +1626,7 @@ beprotis/D
 beprotiškas/BQN
 berčiūnietė/DL
 berčiūnietis/DL
+bergamotė/D
 beribis/BUN
 berlynietė/DL
 berlynietis/DL
@@ -2543,6 +2548,7 @@ dėtuvė/D
 dėvėtoja/D
 dėvėtojas/D
 devyniaragis/BUN
+devyniasdešimtmetis/BUD
 devizas/D
 devynaukštis/D
 devynaukštis/BUN
@@ -2700,6 +2706,7 @@ diskursiškas/BQN
 diskursyvus/BQN
 diskursyvinis/BUN
 diskusija/DF
+diskvalifikacinis/BUN
 disonansas/D
 disonansiškas/BQN
 dispečerė/D
@@ -2983,6 +2990,7 @@ gimtakalbis/BUND
 ginėja/D
 ginkdie
 girtyn
+gitarinis/BUN
 glamūrinis/BUN
 glaudės/D
 glėbelis/D
@@ -3139,6 +3147,7 @@ irzulys/D
 įskrieja/ENX
 įskriejo/PNX
 įskrieti/TNX
+islandiškas/BQN
 ispanakalbis/BUND
 išblaivė/YNX
 išblaivyti/TWNX
@@ -3286,6 +3295,7 @@ keistyn
 kelynas/D
 kelmelis/D
 kemperis/D
+kenesa/D
 kenkėjiškas/BQN
 kepalėlis/D
 kepyklėlė/D
@@ -3346,6 +3356,9 @@ kompostinis/BUN
 kompoziciškai
 kompozitorium
 komunalininkas/D
+koncelebravo/PNX
+koncelebruoja/ENX
+koncelebruoti/TNX
 konceptualizacija/D
 koncertina/D
 konditerė/D
@@ -3381,6 +3394,8 @@ konvojum
 kopagūbris/D
 kopėtėlės/D
 kopiklis/D
+koprodiuserė/D
+koprodiuseris/D
 koprodukcija/D
 kopūstėlis/D
 korgis/D
@@ -3419,6 +3434,7 @@ krišnaistė/DL
 kriterijum
 kriterinis/BUN
 kriticizmas/D
+kryždirbys/D
 kryždirbystė/D
 kryžiukas/D
 kryžium
@@ -3546,6 +3562,7 @@ marcipanas/D
 marginalas/D
 marginalė/D
 marginalizacija/D
+marimba/D
 marinatas/D
 marinistas/D
 markgrafas/D
@@ -3659,16 +3676,19 @@ mokyklinukas/D
 mokyklinukė/D
 moksluos
 monospektaklis/D
+monotipija/D
 morengas/D
 morfijum
 morkytė/D
 moterytė/D
+motetas/D
 motin
 motyvatorė/D
 motyvatorius/D
 motokrosas/D
 motokrosininkas/D
 motoriukas/D
+motosportas/D
 motut
 mudžahedas/DL
 muedzinas/D
@@ -8508,6 +8528,7 @@ nigerietė/DL
 nigerietis/DL
 nigerietiškas/BQN
 nihilistinis/BUN
+nikabas/D
 nikaragvietė/DL
 nikaragvietis/DL
 nykybė/D
@@ -8817,6 +8838,7 @@ originalus/BQN
 orka/D
 orkestras/D
 orkestrinis/BUN
+orkestruotė/D
 orlaidė/D
 orlaivis/D
 ornamentas/D
@@ -10354,6 +10376,7 @@ priešpensinis/BUN
 priešpiečiai/D
 priešpriešais
 priešrūkinis/BUN
+priešsezoninis/BUN
 prieššventinis/BUN
 prieštaringas/BQN
 priestatas/D
@@ -11050,6 +11073,9 @@ rėmėja/D
 rėmėjas/D
 rėmelis/D
 remiksas/D
+remiksavo/PNX
+remiksuoja/ENX
+remiksuoti/TNX
 remisinis/BUN
 remontantinis/BUN
 remontas/D
@@ -11270,6 +11296,7 @@ rodyklinis/BUN
 rodytojas/D
 rodytuvas/D
 rodmuo/V
+rodsteris/D
 rogelės/D
 rogės/D
 rogutės/D
@@ -11537,6 +11564,7 @@ silpnyn
 simonija/D
 simuliacinis/BUN
 simuliakras/D
+sinefilas/D
 singapūrietė/DL
 singapūrietis/DL
 sinjora/D
@@ -11559,6 +11587,7 @@ skambalėlis/D
 skardinėlė/D
 skautija/D
 skautiškas/BQN
+skeletonas/D
 skerstuvės/D
 skiautinis/BUN
 skiepobusas/D
@@ -11666,6 +11695,7 @@ spartietiškas/BQN
 spartyn
 spąstuos
 specdrabužiai/D
+spektakliukas/D
 spelta/D
 spinalinis/BUN
 spintutė/D
@@ -11716,6 +11746,9 @@ subregionas/D
 subrodiklis/D
 subsektorius/D
 subskalė/D
+subtitravo/PNX
+subtitruoja/ENX
+subtitruoti/TNX
 subtropikai/D
 spaudėja/D
 spaudėjas/D
@@ -12093,6 +12126,7 @@ sargybinis/D
 saris/D
 sąryšinis/BUN
 sąryšis/DJ
+šansona/D
 šariatas/D
 šarkakojis/D
 šarlatanas/D
@@ -14056,6 +14090,7 @@ triskart
 tryškiškė/DL
 tryškiškis/DL
 trišuolininkė/D
+tritaškininkas/D
 tritaškis/D
 triterpeninis/BUN
 triukas/D
