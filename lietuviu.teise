@@ -17,6 +17,7 @@ antiglobalistė/D
 antiimigracinis/BUN
 antikonkurencinis/BUN
 antinacinis/BUN
+antisubsidija/D
 antiteroristinis/BUN
 apeliantas/D
 apeliantė/D
@@ -37,6 +38,7 @@ bešeimininkis/BU
 biurokratizavo/PNX
 biurokratizuoja/ENX
 biurokratizuoti/TNX
+blanketinis/BU
 Bundestagas/D
 civilinėn
 čekistinis/BUN
@@ -96,6 +98,7 @@ euroskeptiškas/BQN
 evakuacinis/BUN
 faktoringas/D
 federalizacija/D
+fiduciarinis/BUN
 frachtavimas/D
 frachtuotoja/D
 frachtuotojas/D
@@ -111,10 +114,12 @@ hipotekinis/BUN
 įgyvendinamumas/DL
 ikikrizinis/BUN
 ikipramoninis/BUN
+įmokinis/BUN
 inauguravo/PNX
 inauguruoja/ENX
 inauguruoti/TNX
 indeksacija/D
+inkasacija/D
 intifada/D
 inventorinis/BUN
 įpirka/D
@@ -288,6 +293,7 @@ kriminogeninis/BUN
 kvotėjas/D
 laikytoja/D
 laikytojas/D
+legislatyvinis/BUN
 legitimacija/D
 legitimavo/PNX
 legitimizavo/PNX
@@ -318,6 +324,7 @@ mažareikšmiškumas/D
 mediacija/D
 mediatorė/D
 merija/D
+mikrofinansai/D
 mikroįmonė/D
 mitinguotoja/D
 mitinguotojas/D
@@ -357,6 +364,7 @@ nuompinigiai/D
 oferta/D
 ombudsmenas/D
 ombudsmenė/D
+omisija/D
 omonininkas/D
 ordinariatas/D
 ordinatūra/D
@@ -371,8 +379,10 @@ papildomumas/D
 papirkėja/D
 papirkėjas/D
 parafavo/PNX
+parafiskalinis/BUN
 parafuoja/ENX
 parafuoti/TNX
+pareiškinis/BUN
 partorgas/D
 partorgė/D
 pateikėja/D
@@ -435,6 +445,7 @@ radikalizuoja/ERSXw
 radikalizuoti/TRSXw
 rangovinis/BUN
 rankpinigiai/D
+ratifikacinis/BUN
 readmisija/D
 reeksportas/D
 reeksportavo/PNX
@@ -503,6 +514,8 @@ subsąskaita/D
 subsidiariai
 subsidiarumas/D
 subsidiarus/BQN
+subteikėja/D
+subteikėjas/D
 subtiekėja/D
 subtiekėjas/D
 subtiekimas/D
