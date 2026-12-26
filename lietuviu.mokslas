@@ -98,6 +98,7 @@ avionika/D
 bakteriofagas/D
 balista/D
 baribalas/D
+bėginis/BUN
 bekerelis/D
 benzenas/D
 bepilotis/BUD
@@ -218,6 +219,7 @@ deuteris/D
 deviacija/D
 diaprojektorius/D
 diastazė/D
+didmaišis/D
 difrakcija/D
 difuzorius/D
 dykumėjimas/D
@@ -230,6 +232,7 @@ diukeris/D
 dozimetrija/D
 dronas/D
 droselis/D
+dūmingumas/D
 džeržgesys/D
 echolokacija/D
 edukologas/D
@@ -310,6 +313,8 @@ fitodizainas/D
 fitoftora/D
 fitoplanktonas/D
 fitosanitarija/D
+flanšas/D
+flanšinis/BUN
 fliuktuacija/D
 fliusas/D
 fluorescencija/D
@@ -362,6 +367,7 @@ gigakalorija/D
 gigapaskalis/D
 gigatona/D
 gigavatvalandė/D
+gijinis/BUN
 girdimumas/D
 giroskopas/D
 glicerolis/D
@@ -443,6 +449,7 @@ iradijuoti/TNX
 įnulinimas/D
 irbis/D
 istoriosofija/D
+išmetalas/D
 izogliukozė/D
 izoliatas/D
 izomeras/D
@@ -465,6 +472,7 @@ katalizavo/PNX
 katalizuoja/ENX
 katalizuoti/TNX
 katijonas/D
+kaupykla/D
 kaupinys/D
 kernas/D
 kilodžaulis/D
@@ -506,6 +514,7 @@ konvekcinis/BUN
 konvektorius/D
 konvergencija/D
 kopolimeras/D
+kordas/D
 koreliatas/D
 koreliavo/PNXkw
 koreliuoja/ENXkw
@@ -524,6 +533,7 @@ ksilanazė/D
 kubitas/D
 kulonas/D
 kumarinas/D
+kuokštelinis/BUN
 kvarkas/D
 kvazaras/D
 laboratoriškai
@@ -558,6 +568,7 @@ malachitas/D
 maltodekstrinas/D
 marsaeigis/D
 mašinograma/D
+mažataršis/BUN
 mediana/D
 megadžaulis/D
 megaelektronvoltas/D
@@ -674,6 +685,7 @@ osmosas/D
 panda/D
 pantografas/D
 paraboloidas/D
+parkomatas/D
 peloidas/D
 penetracija/D
 pentanas/D
@@ -698,6 +710,7 @@ plastifikatorius/D
 plazmidė/D
 pleistocenas/D
 plokštikalnė/D
+plotinis/BU
 podoktorantūra/D
 pogumburis/D
 poliamidas/D
@@ -724,10 +737,14 @@ precipitacija/D
 prekursorius/D
 premiksas/D
 priekalnė/D
+priešprojektinis/BUN
 procentilis/D
 produktotiekis/D
+profiliuotis/D
 prokariotas/D
 propolis/D
+provėžotas/BQ
+provėžuotas/BQ
 pseudomorfozė/D
 psichofiziologija/D
 psichografija/D
@@ -765,6 +782,7 @@ rotveileris/D
 rūgtiniai/D
 saldiklis/D
 sapropelis/D
+sąveikus/BQ
 savigriova/D
 saviveiksmingumas/D
 sąveikumas/D
@@ -845,6 +863,7 @@ supernova/D
 šilumnešis/D
 šonaslydis/D
 šurfas/D
+šviesogrąžis/BUN
 šviesolaidinis/BUN
 švitesys/D
 tachografas/D
