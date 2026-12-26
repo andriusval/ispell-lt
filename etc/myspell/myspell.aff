@@ -65,7 +65,7 @@ TRY iastnokreuldvėmgpjšbyžūczfčhąįųęwxq
 
 # Radęs žodį pagal REP, Hunspell kitų pasiūlymų nebeieško, todėl čia tik dažnos klaidos.
 # Pirmos eina viso žodžio (^...$) ir žodžio pradžios (^...) klaidos: sulieti žodžiai ir VLKK neteiktinos formos.
-REP 58
+REP 98
 REP ^perdaug$ per_daug
 REP ^permažai$ per_mažai
 REP ^neužilgo$ netrukus
@@ -110,6 +110,46 @@ REP ^podkastas$ tinklalaidė
 REP ^helikopter sraigtasparn
 REP ^sensorius$ jutiklis
 REP ^tenderis$ konkursas
+REP ^stovyl statul
+REP ^zubr stumbr
+REP ^šlang žarn
+REP ^kleck kukuli
+REP ^rolik rieduči
+REP ^liuos laisv
+REP ^arend nuom
+REP ^obals šūk
+REP ^tapkės$ šlepetės
+REP ^leščius$ karšis
+REP ^britva$ skustuvas
+REP ^bonka$ butelis
+REP ^paduška$ pagalvė
+REP ^biskį$ truputį
+REP ^biškutį$ truputį
+REP ^biškelį$ truputį
+REP ^biskis$ truputis
+REP ^bankuchenas$ šakotis
+REP ^printeris$ spausdintuvas
+REP ^taimeris$ laikmatis
+REP ^koriandras$ kalendra
+REP ^kalnierius$ apykaklė
+REP ^forelė$ upėtakis
+REP ^hotelis$ viešbutis
+REP ^ženytis$ tuoktis
+REP ^baranka$ riestainis
+REP ^baronka$ riestainis
+REP ^kurlink$ kur_link
+REP ^neveltui$ ne_veltui
+REP ^nepakeliui$ ne_pakeliui
+REP ^negėda$ ne_gėda
+REP ^juodviejų$ jųdviejų
+REP ^juodviem$ jiedviem
+REP ^nejuokais$ ne_juokais
+REP ^grūšia$ kriaušė
+REP ^enkavedist enkavėdist
+REP ^taipjau$ taip_jau
+REP biaur bjaur
+REP piau pjau
+REP piov pjov
 REP u ū
 REP u ų
 REP ū u
