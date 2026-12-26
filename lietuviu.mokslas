@@ -45,6 +45,7 @@ alkenas/D
 alkotesteris/D
 alstremerija/D                   # VLKK 11372: ne alstromerija
 altitudė/D
+amalgamacija/D
 aminas/D
 amonis/D
 amonitas/D
@@ -62,6 +63,7 @@ antipirenas/D
 antracenas/D
 antropocenas/D
 antropoidas/D
+apyrubė/D
 apšvieta/D
 arabistika/D
 arboristas/D
@@ -87,6 +89,7 @@ atliekynas/D
 atosekundė/D
 atpažintis/MI
 atsekamumas/D
+atvejinis/BUN
 audiosistema/D
 aukštingumas/D
 autentifikavo/PNX
@@ -157,8 +160,10 @@ bisfenolis/D
 bitkoinas/D
 boilerinis/BUN
 boksitas/D
+boninis/BUN
 boratas/D
 bozonas/D
+briuselinis/BUN
 bromidas/D
 brontozauras/D
 buivolė/D
@@ -166,6 +171,7 @@ bunkeriavimas/D
 butanas/D
 butanolis/D
 butilas/D
+centruotė/D
 ceolitas/D
 chitinas/D
 chloraminas/D
@@ -223,6 +229,7 @@ denuklearizacija/D
 deratizacija/D
 derivacija/D
 dermatinas/D                     # VLKK 674: ne dermantinas
+desinchronizacija/D
 deskriptorius/D
 desorbcija/D
 detalizacija/D
@@ -244,9 +251,11 @@ distiliatas/D
 diukeris/D
 dolomitinis/BUN
 dozimetrija/D
+dreifinis/BUN
 dronas/D
 droselis/D
 dūmingumas/D
+dvikelis/BUN
 džeržgesys/D
 echolokacija/D
 edukologas/D
@@ -262,6 +271,7 @@ ekonometrinis/BUN
 ekosistema/D
 eksabaitas/D
 ekscentricitetas/D
+ekshibicionizmas/D
 eksikatorius/D
 eksplantas/D
 eksplicitinis/BUN
@@ -358,6 +368,7 @@ fumigacija/D
 fungicidas/D
 furanas/D
 gagatas/D
+gaištamumas/D
 gaiviklis/D
 galukiemis/D
 gameta/D
@@ -482,6 +493,8 @@ iradijuoti/TNX
 įnulinimas/D
 irbis/D
 istoriosofija/D
+iškvieta/D
+išlauka/D
 išmetalas/D
 izogliukozė/D
 izoliatas/D
@@ -546,6 +559,7 @@ kompiuterizavimas/D
 kompiuterizavo/PNX
 kompiuterizuoja/ENX
 kompiuterizuoti/TNX
+komplektinis/BUN
 kompozitas/D
 kompozitinis/BUN
 komunikatorius/D
@@ -582,6 +596,7 @@ kuokštelinis/BUN
 kvarkas/D
 kvazaras/D
 laboratoriškai
+laidis/D
 laminatas/D
 laminavo/PNX
 laminuoja/ENX
@@ -738,6 +753,7 @@ oksidacinis/BUN
 oksidatorius/D
 oleinas/D
 oligopolija/D
+omikronas/D
 optoelektronika/D
 organoidas/D
 orimulsija/D
@@ -748,6 +764,7 @@ panda/D
 pantografas/D
 paraboloidas/D
 parkomatas/D
+pelėausis/D
 peloidas/D
 penetracija/D
 pentanas/D
@@ -796,6 +813,7 @@ polistireninis/BUN
 politologija/D
 polivinilchloridas/D
 pomedis/D
+poregistracinis/BUN
 portlandcementis/D
 posritis/D
 pošakis/D
@@ -807,6 +825,7 @@ priekalnė/D
 priešprojektinis/BUN
 priimtuvas/D
 procentilis/D
+produkcinis/BUN
 produktotiekis/D
 profiliuotis/D
 prokariotas/D
@@ -815,11 +834,15 @@ propolis/D
 provėžotas/BQ
 provėžuotas/BQ
 pseudomorfozė/D
+psichodelika/D
 psichofiziologija/D
 psichografija/D
 psichotechnika/D
 puansonas/D
 pulsaras/D
+pusėja/ENX
+pusėjo/PNX
+pusėti/TNX
 radianas/D
 radioelektronika/D
 radionuklidas/D
@@ -872,6 +895,7 @@ sekatorius/D
 sekvenavimas/D
 sekvencija/D
 sekvoja/D
+selektyvinis/BUN
 semiotikas/D
 semiotikė/D
 sensorika/D
@@ -884,6 +908,7 @@ silikagelis/D
 silikonas/D
 simensas/D
 simondsija/D                     # VLKK 1301: ne jojoba
+sincitinis/BUN
 sinergiškai
 singuliarumas/G
 sintezavo/POSXk
@@ -905,6 +930,7 @@ slėginis/BUN
 sociobiologija/D
 sociolingvistinis/BUN
 sociumas/D
+soliarinis/BUN
 sonaras/D
 sorbatas/D
 sorbentas/D
@@ -936,6 +962,7 @@ sulfitas/D
 supernova/D
 šaldiklis/DJ
 šaltiniotyra/D
+šenilinis/BUN
 šilauogynas/D
 šilumnešis/D
 šonaslydis/D
