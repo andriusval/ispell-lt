@@ -1,0 +1,24 @@
+# Galūnės, kurios rašomos po skaitmens ir brūkšnelio: 1-asis, 12-os, 6-ių, 2003-iaisiais, 5-erių, 80-mečio.
+# Lietuvių kalbos rašybos taisyklės (2022), 11.1.8 punktas.
+
+# kiekiniai skaitvardžiai: 6-i, 10-ies, 12-os, 6-ių
+i ies ios ių ioms iems ias is ims iomis iose iuose
+a os ai ą oje
+
+# kuopiniai ir dauginiai skaitvardžiai: 2-ejų, 5-eri
+eji ejų ejiems ejus ejais ejuose ejos ejoms ejas ejomis ejose
+eri erių eriems erius eriais eriuose erios erioms erias eriomis eriose
+
+# kelintiniai skaitvardžiai: 1-as, 3-ias, 1-a, 3-ia
+as o am u ame ų us ais uose oms omis ose
+io iam ią iu iame iems ius iais ia iai ioje
+
+# įvardžiuotiniai kelintiniai skaitvardžiai: 1-asis, 3-iasis, 2003-iaisiais
+asis ojo ajam ąjį uoju ajame ieji ųjų iesiems uosius aisiais uosiuose
+oji osios ajai ąją ąja ojoje osioms ąsias osiomis osiose
+iasis iojo iajam iąjį iuoju iajame iųjų iuosius iaisiais iuosiuose
+ioji iosios iajai iąją iąja iojoje iosioms iąsias iosiomis iosiose
+
+# metų trukmė: 50-metis, 80-mečio
+metis mečio mečiui metį mečiu metyje mečiai mečių mečiams mečius mečiais mečiuose
+metė metės metei metę mete metėje metėms metes metėmis metėse
