@@ -13,6 +13,7 @@ adjunktas/D
 adjunktė/D
 adsorbcija/D
 aeracija/D
+aeratorius/D
 aerobas/D
 aerobinis/BUN
 aerokosminis/BUN
@@ -61,6 +62,7 @@ antipirenas/D
 antracenas/D
 antropocenas/D
 antropoidas/D
+apskardinimas/D
 apšvieta/D
 arabistika/D
 arboristas/D
@@ -75,10 +77,12 @@ aromatizatorius/D
 aromatizavo/PNX
 aromatizuoja/ENX
 aromatizuoti/TNX
+asfaltinis/BUN
 askorbo
 astrofizikas/D
 astrofizikė/D
 atitvara/D
+atitvarinis/BUN
 atlėpausis/D
 atliekynas/D
 atosekundė/D
@@ -91,6 +95,7 @@ autentifikuoja/ENX
 autentifikuoti/TNX
 autoatsakiklis/D
 autofurgonas/D
+autogreideris/D
 autoklavas/D
 autokrautuvas/D
 automatizacija/D
@@ -151,6 +156,7 @@ biotipas/D
 biotopas/D
 bisfenolis/D
 bitkoinas/D
+boilerinis/BUN
 boksitas/D
 boratas/D
 bozonas/D
@@ -181,6 +187,7 @@ ciklograma/D
 ciklotronas/D
 cinoberis/D
 cisteinas/D
+cisterninis/BUN
 citoplazma/D
 citratas/D
 daktiloskopinis/BUN
@@ -236,6 +243,7 @@ disociacija/D
 dispersija/D
 distiliatas/D
 diukeris/D
+dolomitinis/BUN
 dozimetrija/D
 dronas/D
 droselis/D
@@ -310,6 +318,7 @@ eukariotas/D
 europidas/D
 eutrofikacija/D
 evoliuciškai
+faktūrinis/BUN
 femtosekundė/D
 fenilalaninas/D
 fenilketonurija/D
@@ -373,6 +382,7 @@ geosfera/D
 geosistema/D
 geotekstilė/D
 geotinklas/D
+gigabitinis/BUN
 gigadžaulis/D
 gigaelektronvoltas/D
 gigakalorija/D
@@ -380,6 +390,7 @@ gigapaskalis/D
 gigatona/D
 gigavatvalandė/D
 gijinis/BUN
+gipskartonis/D
 girdimumas/D
 giroskopas/D
 glicerolis/D
@@ -410,11 +421,13 @@ heksanas/D
 hektolitras/D
 hektopaskalis/D
 henris/D
+hermetikas/D
 hidratacija/D
 hidrauliškai
 hidrina/ENX
 hidrino/PNX
 hidrinti/TNX
+hidroagregatas/D
 hidrochloridas/D
 hidroenergetika/D
 hidrogeologija/D
@@ -447,6 +460,7 @@ inaktyvavo/PNX
 inaktyvuoja/ENX
 inaktyvuoti/TNX
 induktorius/D
+infragarsas/D
 ingredientas/D
 inkaravimas/D
 inkubavo/POSXd
@@ -489,6 +503,8 @@ kalcinavo/PNX
 kalcinuoja/ENX
 kalcinuoti/TNX
 kalcitas/D
+kalibracinis/BUN
+kalibratorius/D
 kalingumas/D
 kancerogeniškumas/D
 karvamėšlis/D
@@ -501,7 +517,9 @@ katijonas/D
 kaupykla/D
 kaupinys/D
 kazeinatas/D
+kermetas/D
 kernas/D
+keturšlaitis/BUN
 kilodžaulis/D
 kiloelektronvoltas/D
 kilokalorija/D
@@ -566,6 +584,9 @@ kvarkas/D
 kvazaras/D
 laboratoriškai
 laminatas/D
+laminavo/PNX
+laminuoja/ENX
+laminuoti/TNX
 lateksas/D
 legiravo/PNX
 legiruoja/ENX
@@ -632,6 +653,7 @@ mikrogranulė/D
 mikrogravitacija/D
 mikrojudumas/D
 mikroklimatas/D
+mikrokompiuteris/D
 mikrolitras/D
 mikrolygis/D
 mikromicetas/D
@@ -750,6 +772,7 @@ pirolizė/D
 plakiravo/PNX
 plakiruoja/ENX
 plakiruoti/TNX
+plantacinis/BUN
 plastifikatorius/D
 plazmidė/D
 pleistocenas/D
@@ -801,6 +824,7 @@ pulsaras/D
 radianas/D
 radioelektronika/D
 radionuklidas/D
+radiorelinis/BUN
 radiotechninis/BUN
 radiotelefonas/D
 rafija/D
@@ -845,6 +869,7 @@ seismografas/D
 seismologas/D
 seismologė/D
 seismologija/D
+sekatorius/D
 sekvenavimas/D
 sekvencija/D
 sekvoja/D
@@ -913,6 +938,7 @@ supernova/D
 šilumnešis/D
 šonaslydis/D
 šurfas/D
+šviesinis/BUN
 šviesogrąžis/BUN
 šviesolaidinis/BUN
 švitesys/D
@@ -943,6 +969,7 @@ termoforas/D
 termokarstas/D
 termoreguliacija/D
 termoreguliatorius/D
+termovizorinis/BUN
 termovizorius/D
 tesla/D
 tetrachloridas/D
@@ -956,6 +983,7 @@ titravo/PNXe
 titruoja/ENXe
 titruoti/TNXe
 toluenas/D
+trampinis/BUN
 transeksualas/D
 transmutacija/D
 transpiracija/D
@@ -1000,3 +1028,5 @@ zetabaitas/D
 zizifas/D                        # VLKK 1305: ne jujuba
 zonavimas/D
 žėlinys/D
+
+židininis/BUN
