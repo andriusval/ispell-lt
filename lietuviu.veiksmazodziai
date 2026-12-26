@@ -1711,9 +1711,9 @@ identifikuoja/ERSX
 #identifikuojasi/E              # sngr. identifikuoja/.*R
 identifikuoti/TRSX
 #identifikuotis/T               # sngr. identifikuoti/.*R
-ieško/ENXadfkr
-ieškojo/PNXadfkr
-ieškoti/TNXadfkr
+ieško/ENXadfkpr
+ieškojo/PNXadfkpr
+ieškoti/TNXadfkpr
 įgalina/ENX
 įgalino/PNX
 įgalinti/TNX
@@ -2351,6 +2351,9 @@ koduoti/TRSXbcdhlntx
 koegzistavo/PNX
 koegzistuoja/ENX
 koegzistuoti/TNX
+kofinansavo/PNX
+kofinansuoja/ENX
+kofinansuoti/TNX
 kolekcionavo/PNX
 kolekcionuoja/ENX
 kolekcionuoti/TNX
