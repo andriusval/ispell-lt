@@ -264,6 +264,7 @@ aliarminis/BUN
 aliejingas/BNQ
 aliejinis/BUN
 aliejukas/D
+aliejum
 aliejuotas/BQN
 aliejus/D
 alifatinis/BUN
@@ -322,6 +323,7 @@ altorėlis/D
 altruistinis/BUN
 altruistiškas/BQN
 aludė/DF
+alum
 alumnas/D
 alumnė/D
 alūninis/BUN
@@ -1986,6 +1988,7 @@ crescendo
 cukatos/D
 cukrašvendrė/D
 cukrelis/D
+cukrum
 čadietė/DL
 čadietis/DL
 chirurgiškai
@@ -2196,6 +2199,7 @@ dangoraižis/D
 dangtelis/D
 dangtinis/BUN
 dangtis/D
+dangum
 dangus/DF
 danielius/D
 daniškas/BQN
@@ -2874,11 +2878,13 @@ garliavietis/DL
 garliaviškė/DL
 garliaviškis/DL
 garsyn
+gėjum
 garsovaizdis/D
 gelinis/BUN
 gelžgalis/D
 generalvikaras/D
 generolienė/D
+genijum
 geoekologinis/BUN
 geotechninis/BUN
 gestacinis/BUN
@@ -2938,6 +2944,7 @@ helenistas/D
 hematologas/D
 hematologė/D
 hermetinis/BUN
+herojum
 heterogeniškumas/D
 heteroseksualus/BQN
 hibridiškumas/D
@@ -3071,6 +3078,7 @@ javainis/D
 jazidas/DL
 jazidė/DL
 ješiva/D
+jubiliejum
 junionistas/DL
 juodyn
 juvelyrika/D
@@ -3232,6 +3240,7 @@ kontroliuotoja/D
 kontroliuotojas/D
 konventualas/DL
 konvertitas/D
+konvojum
 kopagūbris/D
 kopėtėlės/D
 kopiklis/D
@@ -3264,6 +3273,7 @@ krinolinas/D
 kriptoturtas/D
 krišnaistas/DL
 krišnaistė/DL
+kriterijum
 kriticizmas/D
 kryždirbystė/D
 kryžiukas/D
@@ -3325,6 +3335,7 @@ liberalsąjūdietis/DL
 liesyn
 likerinis/BUN
 linksmyn
+liokajum
 lipte
 literatūrologas/D
 literatūrologė/D
@@ -3402,6 +3413,7 @@ medievistas/D
 meditatyvus/BQN
 medituotoja/D
 medituotojas/D
+medum
 megažvaigždė/D
 melagiena/D
 memas/D
@@ -3420,6 +3432,7 @@ metodologas/D
 metrdotelis/D
 metrologiškas/BN
 metronomas/D
+midum
 micelinis/BUN
 miegelis/D
 miesteliūkštis/DJ
@@ -3468,6 +3481,7 @@ mokyklinukas/D
 mokyklinukė/D
 monospektaklis/D
 morengas/D
+morfijum
 morkytė/D
 moterytė/D
 motyvatorė/D
@@ -3490,6 +3504,7 @@ musteikiškė/DL
 musteikiškis/DL
 mutantas/D
 mutantė/D
+muziejum
 nacionalumas/D
 naktinėtoja/D
 naktinėtojas/D
@@ -8553,6 +8568,7 @@ operatorė/D
 operatorius/D
 operetė/D
 operinis/BUN
+opijum
 opinis/BUN
 oponentas/D
 oponentė/D
@@ -9190,6 +9206,7 @@ pavyzdinis/BUN
 pavyzdys/D
 pavyzdukas/D
 pavojingas/BQN
+pavojum
 pavojus/DF
 pažadas/D
 pažanga/D
@@ -9384,6 +9401,7 @@ peštynės/D
 petankė/D
 petarda/D
 peties
+petim
 petimi
 petin
 petis
@@ -10952,6 +10970,7 @@ ritinys/D
 ritmas/D
 ritmenbliuzas/D
 ritmingas/BQN
+rytojum
 ritualas/D
 rituališkas/BQN
 ritulininkas/D
@@ -10993,6 +11012,7 @@ rogutės/D
 rohinjas/DL
 rojalistas/D
 rojalistinis/BUN
+rojum
 rojus/DF
 rokas/D
 rokenrolas/D
@@ -11162,6 +11182,7 @@ savikūra/D
 savimasažas/D
 savirefleksija/D
 savireguliacinis/BUN
+scenarijum
 secesija/D
 sefardas/DL
 sefardė/DL
@@ -11476,6 +11497,7 @@ sumuštinukas/D
 sunkybė/D
 sunkyn
 sunkvežimiukas/D
+sūnum
 superautomobilis/D
 superelitinis/BUN
 superfinalas/D
@@ -13602,6 +13624,7 @@ traktorininkė/D
 traktoriukas/D
 traktuotė/D                     # DLKŽ nėra, bet donelaitis rodo 118
 tramplynas/D
+tramvajum
 tramvajus/D
 tranas/D
 trankus/BQN
@@ -13731,6 +13754,7 @@ troba/DF
 trobelė/DF
 trochėjinis/BUN
 trockistas/DL
+trofėjum
 trofinis/BUN
 trokšte
 troleibusas/D
@@ -13801,6 +13825,8 @@ turėklas/D
 turėtoja/D
 turėtojas/D
 turgavietė/D
+turgelis/D
+turgum
 turgelis/DJ
 turgus/DF
 turiningas/BQN
@@ -14270,6 +14296,7 @@ vasara/DF
 vasarėlė/D
 vasarinis/BUN
 vasaris/D
+vasarojum
 vasarojus/D
 vąšelis/D
 vaškas/D
@@ -16043,6 +16070,8 @@ videoteka/D
 videožaidimas/D
 vidinis/BUN
 vidujybė/D
+vidum
+vidurdienis/D
 vidurdienis/DJ
 vidurinis/BUN
 vidurys/DF
@@ -16583,6 +16612,7 @@ zombis/D
 žmogelis/D
 žmogėnas/D
 žmogiškas/BQN
+žmogum
 žmogus/D
 žmogutis/D
 žmogžudystė/D
