@@ -540,6 +540,7 @@ antiizraelietiškas/BQ
 antika/D
 antikarinis/BUN
 antikinis/BUN
+antiklerikalinis/BUN
 antikomunistas/D
 antikomunistinis/BUN
 antikonstitucinis/BUN
@@ -1951,6 +1952,7 @@ burdoninis/BUN
 burė/D
 būrėja/D
 būrelis/DJF
+burgundiškas/BQ
 būriavimas/G
 būrys/DF
 būriškas/BQ
@@ -1989,6 +1991,7 @@ būtinybė/D
 būtis/MIL
 būtybė/D
 buveinė/DF
+celofanuotas/BQN
 centurionas/D
 chanatas/D
 charakteristinis/BUN
@@ -2151,6 +2154,7 @@ citrusinis/BUN
 čiuožėjas/D
 čiuožėja/D
 čiuožykla/D
+čiuplutis/BUD
 čiurna/D
 čiurninis/BUN
 čiužinys/D
@@ -2748,12 +2752,14 @@ dublis/D
 dugnelis/D
 dūdorius/D
 duonutė/D
+dvariškas/BQ
 dvaselė/D
 dvasiškė/DL
 dvasiškis/DL
 dvibutis/BUD
 dvyliktukas/D
 dvyliktukė/D
+dvilitrinis/BUN
 dvisektoris/BUN
 dzenbudistas/DL
 dzenbudistė/DL
@@ -2958,6 +2964,7 @@ gražumėlis/D
 gražuoliukas/D
 gražuoliukė/D
 greityn
+greitutis/BUD
 griausmavaldis/D
 grybukas/D
 griežtyn
@@ -3126,6 +3133,7 @@ ješiva/D
 jubiliejum
 junionistas/DL
 juodyn
+juodmarškinis/BUN
 juvelyrika/D
 juvelyriškai
 kabalistas/D
@@ -3337,6 +3345,7 @@ kronprincas/D
 krosoveris/D
 kruasanas/D
 krucifiksas/D
+krumplėtas/BQN
 ksenofobinis/BUN
 ksenofobiškas/BQN
 kukuliukas/D
@@ -3362,6 +3371,7 @@ kvapiklis/D
 kvestorius/D
 labyn
 labradoras/D
+laibutis/BUD
 laidelė/D
 laikiškumas/D
 laiptukas/D
@@ -3394,6 +3404,7 @@ liesyn
 likerinis/BUN
 linamarka/D
 linksmyn
+linksmutis/BUD
 liokajum
 lipte
 literatūrologas/D
@@ -3467,6 +3478,7 @@ mažyn
 mažmenininkas/D
 mažmenininkė/D
 mažuliukas/D
+mažutytis/BUD
 mecenatystė/D
 mecenavimas/D
 mediateka/D
@@ -10723,6 +10735,7 @@ ratukas/D
 rauda/D
 raudonas/BQN
 raudonpilvė/D
+raudonžandis/BUN
 raukčiai/D
 raudonkeršis/BUN
 raudonarmietė/DL
@@ -11504,6 +11517,7 @@ stigmatizuoja/ENX
 stigmatizuoti/TNX
 stipriklis/D
 stiuardas/D
+storakamienis/BUN
 storyn
 strategavo/PNX
 strateguoja/ENX
@@ -12550,6 +12564,7 @@ slaptažodis/D
 slauga/D
 slaugytoja/D
 slaugytojas/D
+šlaputėlis/BUN
 šlapžemė/D
 šlaunelė/D
 šlaunikaulis/D
@@ -13652,6 +13667,7 @@ tyrėja/D
 tyrėjas/D
 tyrinėtojas/D
 tituluotas/BQN
+tiulinis/BUN
 tobulas/BQN
 tobulybė/DL
 todėl
@@ -16102,6 +16118,7 @@ verslininkas/D
 verslininkė/D
 versliškumas/D
 vertėja/D
+vertelgiškas/BQ
 vertybiškai
 vertikas/D
 vertikė/D
