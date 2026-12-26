@@ -158,6 +158,7 @@ brontozauras/D
 buivolė/D
 bunkeriavimas/D
 butanas/D
+butanolis/D
 butilas/D
 ceolitas/D
 chitinas/D
@@ -227,6 +228,7 @@ didmaišis/D
 difrakcija/D
 difuzorius/D
 dykumėjimas/D
+dinatrio
 dioksinas/D
 disgrafija/D
 disociacija/D
@@ -426,6 +428,9 @@ hipergarsinis/BUN
 hipocentras/D
 hipochloritas/D
 hominidas/D
+homogenizavo/PNX
+homogenizuoja/ENX
+homogenizuoti/TNX
 homologacija/D
 humifikacija/D
 ichtiologinis/BUN
@@ -470,9 +475,15 @@ izopropilas/D
 įžuvina/ENX
 įžuvino/PNX
 įžuvinti/TNX
+jodavo/PNX
 jodidas/D
+joduoja/ENX
+joduoti/TNX
 jonizacija/D
 kalandravimas/D
+kalcinavo/PNX
+kalcinuoja/ENX
+kalcinuoti/TNX
 kalcitas/D
 kalingumas/D
 kancerogeniškumas/D
@@ -485,6 +496,7 @@ katalizuoti/TNX
 katijonas/D
 kaupykla/D
 kaupinys/D
+kazeinatas/D
 kernas/D
 kilodžaulis/D
 kiloelektronvoltas/D
@@ -597,6 +609,7 @@ metalizuoja/ENX
 metalizuoti/TNX
 metanolis/D
 metavisata/D
+metilbromidas/D
 metilinimas/D
 mezofitas/D
 mikologas/D
@@ -636,6 +649,7 @@ monochrominis/BUN
 monoksidas/D
 monokultūra/D
 monomeras/D
+mononatrio
 monosacharidas/D
 morfolinas/D
 morfometrija/D
@@ -677,6 +691,9 @@ neutralizatorius/D
 nitrifikavo/PNX
 nitrifikuoja/ENX
 nitrifikuoti/TNX
+nitrina/ENX
+nitrino/PNX
+nitrinti/TNX
 nitritas/D
 notacija/D
 nukleorūgštis/MI
@@ -688,6 +705,8 @@ ocelotas/D
 odometras/D
 okeanografija/D
 okeanologija/D
+oksalatas/D
+oksalo
 oksidacinis/BUN
 oleinas/D
 oligopolija/D
@@ -696,6 +715,7 @@ organoidas/D
 orimulsija/D
 osciliacija/D
 osmosas/D
+ovalbuminas/D
 panda/D
 pantografas/D
 paraboloidas/D
@@ -747,6 +767,7 @@ polistireninis/BUN
 politologija/D
 polivinilchloridas/D
 pomedis/D
+portlandcementis/D
 posritis/D
 pošakis/D
 prausiklis/D
@@ -786,6 +807,7 @@ reperis/D
 replikacija/D
 resiveris/D
 resveratrolis/D
+ricinas/D
 riedis/D
 rinchosporiozė/D
 rinkotyra/D
