@@ -17,6 +17,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import unicodedata
 import zipfile
 from pathlib import Path
 
@@ -84,8 +85,14 @@ def myspell():
     (d / "lt_LT.dic").write_bytes(b"%d\n" % words.count(b"\n") + words)
     afiksai("UTF-8", d / "lt_LT.aff")
     # Graikiškos μ nėra Aspell koduotėje, todėl keitimas į mikro ženklą µ dedamas tik Hunspell.
+    keitimai = [("μ", "µ"), ("\N{LATIN SMALL LIGATURE FI}", "fi"), ("\N{LATIN SMALL LIGATURE FL}", "fl")]
+    # Iš PDF nukopijuotame tekste raidė ir jos diakritinis ženklas būna du atskiri simboliai.
+    keitimai += [(unicodedata.normalize("NFD", r), r) for r in "ąčęėįšųūžĄČĘĖĮŠŲŪŽ"]
+    # Minkštasis brūkšnelis ir kirčio ženklai žodžio nekeičia.
+    nepaisyti = "\N{SOFT HYPHEN}\N{COMBINING GRAVE ACCENT}\N{COMBINING ACUTE ACCENT}\N{COMBINING TILDE}"
     with open(d / "lt_LT.aff", "a", encoding="utf-8", newline="\n") as f:
-        f.write("\nICONV 1\nICONV μ µ\n")
+        f.write(f"\nICONV {len(keitimai)}\n" + "".join(f"ICONV {a} {b}\n" for a, b in keitimai))
+        f.write(f"\nIGNORE {nepaisyti}\n")
 
 
 def lietuviu_hash():
