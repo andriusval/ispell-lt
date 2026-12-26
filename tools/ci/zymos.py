@@ -278,8 +278,8 @@ def transfer(analog, entries, lemma):
         nh = c_root + h[len(a_root):]
         if "N" in fl and neg_flag(fl, nh) == "L":
             fl = fl.replace("N", "L")
-        # Iliatyvas (F) dedamas tik žodžiui, kurio iliatyvas vartojamas, todėl iš analogo jo neimame.
-        fl = fl.replace("F", "")
+        # Iliatyvas (F) ir trumpasis vietininkas (J) dedami tik ten, kur vartojami, todėl iš analogo jų neimame.
+        fl = fl.replace("F", "").replace("J", "")
         out.append(nh + ("/" + fl if fl else ""))
     return tuple(sorted(out))
 

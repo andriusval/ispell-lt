@@ -1676,7 +1676,7 @@ apyankstis/BUN
 apyaštris/BUN
 apyaukštis/BUN
 apyausis/D
-apyaušris/D
+apyaušris/DJ
 apybaltis/BUN
 apybernis/D
 apybjauris/BUN
@@ -4106,7 +4106,7 @@ asocijuoti/TRSX
 asonansas/D
 ąsotas/BQN
 ąsoti/TNX
-ąsotis/DF
+ąsotis/DJF
 aspiracija/D
 aspirantas/D
 aspirantė/D
@@ -4141,7 +4141,7 @@ ašarotas/BQN
 ašarotekis/D
 ašaroti/TNX
 ašigalinis/BUN
-ašigalis/D
+ašigalis/DJ
 ašigališkas/BQN
 ašinis/BUN
 aširatis/D
@@ -7501,7 +7501,7 @@ tesibazuoti/T
 tebesibazuoti/T
 bažnytininkas/D
 bažnytininkė/D
-bažnytkaimis/DF
+bažnytkaimis/DJF
 beadatis/BUN
 beaistris/BUN
 beatodairiškas/BQN
@@ -9248,7 +9248,7 @@ bumerangas/D
 bunda/ERNX
 #bundasi/E                      # sngr. bunda/.*R
 bunka/ENX
-bunkeris/DF
+bunkeris/DJF
 buolas/BQN
 buolė/D
 buolis/D
@@ -11604,7 +11604,7 @@ dieglys/D
 diegti/TRNX
 #diegtis/T                      # sngr. diegti/.*R
 diemedis/D
-diendaržis/DF
+diendaržis/DJF
 diengalis/BUN
 dienijasi/R
 besidienija/E
@@ -11913,7 +11913,7 @@ dirvonuoti/TNX
 dirvotyra/D
 dirvožemininkas/D
 dirvožemininkė/D
-dirvožemis/D
+dirvožemis/DJ
 dirvuolė/D
 diržavo/PNX
 diržėja/ENX
@@ -14585,7 +14585,7 @@ fosforas/D
 fosforinis/BUN
 fosforitas/D
 fotas/D
-fotelis/DF
+fotelis/DJF
 fotoblykstė/D
 fotogeniškas/BQN
 #fotogeniškumas/D               # yra fotogeniškas/.*Q
@@ -14963,7 +14963,7 @@ tesigalynėti/T
 tebesigalynėti/T
 galudienis/BUN
 galudirvis/D
-galugerklis/D
+galugerklis/DJ
 galukaimis/D
 galulaukė/D
 galūninis/BUN
@@ -15226,7 +15226,7 @@ garkso/ENX
 garksojo/PNX
 garksoti/TNX
 garlaidė/D
-garlaivis/D
+garlaivis/DJ
 garma/ENXb
 garmėjo/PNXb
 garmėti/TNXb
@@ -15479,7 +15479,7 @@ gegūnė/D
 gegutė/D
 gegužėtas/BQN
 gegužinis/BUN
-gegužis/D
+gegužis/DJ
 gegužlinis/D
 gegužraibė/D
 gegužraibis/BUN
@@ -19045,7 +19045,7 @@ ik
 įkaršė/PNX
 įkaršia/ENX
 įkaršti/TNX
-įkarštis/D
+įkarštis/DJ
 įkarta/D
 įkarti/TNX
 įkarto/PNX
@@ -20134,7 +20134,7 @@ irzus/BQN
 įsąmonina/ENX
 įsąmonino/PNX
 įsąmoninti/TNX
-įsaulis/D
+įsaulis/DJ
 įsauliui
 įsaulus/BQN
 įsauso/PNX
@@ -28259,7 +28259,7 @@ karboliuoti/TNX
 karbonadas/D
 karbonatas/D
 karbunkulas/D
-karceris/DF
+karceris/DJF
 karčioklė/D
 karčiuotas/BQN
 kardanas/D
@@ -30907,7 +30907,7 @@ klojo/PONX
 #klojosi/P                      # sngr. klojo/.*O
 klomba/D
 kloniau
-klonis/DF
+klonis/DJF
 klostas/D
 klostavo/PNX
 klostė/D
@@ -31432,7 +31432,7 @@ kojena/D
 kojinis/BUN
 kojinis/D
 kojokas/D
-kojūgalis/D
+kojūgalis/DJ
 kojūkas/D
 kokamedis/D
 kokarda/D
@@ -34034,7 +34034,7 @@ laiškinis/BUN
 laiškulys/D
 #laiškumas/D                    # yra laiškus/.*Q
 laiškus/BQN
-laivagalis/DF
+laivagalis/DJF
 laivagraužis/D
 laivakelis/D
 laivakrovys/D
@@ -38413,7 +38413,7 @@ naujakurys/D
 naujakurystė/D
 naujamadis/BUN
 naujamadiškas/BQN
-naujamiestis/D
+naujamiestis/DJ
 naujasėdė/D
 naujasėdija/D
 naujasėdys/D
@@ -41106,7 +41106,7 @@ nuostovus/BQN
 nuosusa/D
 nuosvyra/D
 nuosvoris/D
-nuošalis/DF
+nuošalis/DJF
 nuošalybė/D
 #nuošalumas/D                   # yra nuošalus/.*Q
 nuošimtis/D
@@ -45306,7 +45306,7 @@ pakamba/ENX
 pakampiauja/ENX
 pakampiauti/TNX
 pakampiavo/PNX
-pakampis/D
+pakampis/DJ
 pakamšė/YNX
 pakamšyti/TWNX
 pakamšo/ENX
@@ -46176,7 +46176,7 @@ palošia/ENX
 palošti/TNX
 paloti/TNX
 palovė/DF
-palovis/DF
+palovis/DJF
 palšas/BQN
 palšavo/PNX
 palšė/D
@@ -46833,7 +46833,7 @@ papetė/D
 papietauja/ENX
 papietauti/TNX
 papietavo/PNX
-papievis/D
+papievis/DJ
 papigina/ENX
 papigino/PNX
 papiginti/TNX
@@ -49633,7 +49633,7 @@ paskubino/PNX
 paskubinti/TNX
 paskubom
 paskučiausias/BN
-paskuigalis/DF
+paskuigalis/DJF
 paskundė/PNX
 paskundžia/ENX
 paskusti/TNX
@@ -50020,7 +50020,7 @@ pastūmi/ENX
 pastumia/ENX
 pastumti/TNX
 pasturgalinis/BUN
-pasturgalis/DF
+pasturgalis/DJF
 pasturlaka/D
 pastvėrė/PNX
 pastveria/ENX
@@ -50491,7 +50491,7 @@ patamsėti/TNX
 patamsina/ENX
 patamsino/PNX
 patamsinti/TNX
-patamsis/DF
+patamsis/DJF
 patankėja/ENX
 patankėjo/PNX
 patankėti/TNX
@@ -53741,7 +53741,7 @@ pirmdėlė/D
 pirmeivė/D
 pirmeivis/D
 #pirmesnis/BWN                   # yra pirmas/BQN
-pirmgalis/D
+pirmgalis/DJ
 #pirmiausias/BN			 # yra pirmas/BQN
 pirmiena/D
 pirmininkauja/ENX
@@ -54898,7 +54898,7 @@ pobūris/D
 pocūgė/D
 podagra/D
 podaugiai
-podėlis/DF
+podėlis/DJF
 podidis/BUN
 podirvinis/BUN
 podirvis/D
@@ -54956,7 +54956,7 @@ pokyliauti/TNX
 pokyliautoja/D
 pokyliautojas/D
 pokyliavo/PNX
-pokylis/DF
+pokylis/DJF
 poklius/D
 pokostas/D
 pokraštis/D
@@ -55246,7 +55246,7 @@ pozuotojas/D
 požemininkas/D
 požemininkė/D
 požemis/BUN
-požemis/DF
+požemis/DJF
 praalko/PNX
 praalksta/ENX
 praalkti/TNX
@@ -57427,7 +57427,7 @@ pridžiovinti/TNX
 pridžiūsta/ENX
 pridžiūti/TUNX
 pridžiuvo/PNX
-prieangis/DF
+prieangis/DJF
 prieauga/D
 priebalsė/D
 priebalsinis/BUN
@@ -57437,7 +57437,7 @@ priebėgom
 priebėgomis
 priebraukas/D
 priebrukas/D
-priebutis/DF
+priebutis/DJF
 priėda/ENX
 priedainis/D
 priėdė/PNX
@@ -57488,7 +57488,7 @@ priekelė/D
 priekėpis/D
 priekiemis/D
 priekin
-prieklėtis/D
+prieklėtis/DJ
 prieklojimis/D
 priekluonis/D
 priekrantinis/BUN
@@ -57672,7 +57672,7 @@ prietema/DF
 prietėmiauja/ENX
 prietėmiauti/TNX
 prietėmiavo/PNX
-prietėmis/D
+prietėmis/DJ
 prietiltis/D
 prietrumpis/BUN
 prietvanka/D
@@ -62386,7 +62386,7 @@ rata/D
 ratainytė/D
 ratavo/PNX
 ratdirbys/D
-ratelis/DF
+ratelis/DJF
 ratenas/D
 ratifikacija/D
 ratilas/D
@@ -64114,7 +64114,7 @@ rūstino/PONX
 #rūstinosi/P                    # sngr. rūstino/.*O
 rūstinti/TRNX
 #rūstintis/T                    # sngr. rūstinti/.*R
-rūstis/D
+rūstis/DJ
 #rūstumas/D                     # yra rūstus/.*Q
 rūstuolė/D
 rūstuolis/D
@@ -66343,7 +66343,7 @@ skersuotas/BQN
 skersuoti/TRNX
 #skersuotis/T                   # sngr. skersuoti/.*R
 skersvagė/D
-skersvėjis/D
+skersvėjis/DJ
 skėsčioja/ERNX
 #skėsčiojasi/E                  # sngr. skėsčioja/.*R
 skėsčiojo/PONX
@@ -80704,7 +80704,7 @@ tarpdenis/D
 tarpdirvis/D
 tarpdrenis/D
 tarpeilis/D
-tarpeklis/DF
+tarpeklis/DJF
 tarpežeris/D
 tarpežis/D
 tarpgamyklinis/BUN
@@ -80721,7 +80721,7 @@ tarpiškas/BQN
 tarpkalėdis/D
 tarpkalnė/D
 tarpkaris/D
-tarpkojis/DF
+tarpkojis/DJF
 tarpkontinentinis/BUN
 tarpkrumplis/D
 tarplangė/D
@@ -80766,7 +80766,7 @@ tarptautiškas/BQN
 #tarptautiškumas/D              # yra tarptautiškas/.*Q
 tarpti/TNX
 tarptrobis/D
-tarpuakis/DF
+tarpuakis/DJF
 tarpuangis/D
 tarpuašis/D
 tarpubamblis/D
@@ -80780,7 +80780,7 @@ tarpukarė/D
 tarpukelė/D
 tarpūkinis/BUN
 #tarpukiškis/D                  # tik LKŽ, perkelta į lietuviu.zodziai
-tarpukojis/DF
+tarpukojis/DJF
 tarpulangė/D
 #tarpumas/D                     # yra tarpus/.*Q
 tarpumatis/D
@@ -82533,7 +82533,7 @@ trigubinti/TNX
 trijeris/D
 trikalbis/BUN
 trikampis/BUN
-trikampis/D
+trikampis/DJ
 trikampiškas/BQN
 trikapeikis/D
 trikartinis/BUN
@@ -84916,7 +84916,7 @@ užjuosta/ENX
 užjuosti/TNX
 užjuostis/D
 užjūrinis/BUN
-užjūris/DF
+užjūris/DJF
 užjusti/TNX
 užjuto/PNX
 užkaba/D
@@ -85367,7 +85367,7 @@ užkriokia/ENX
 užkriokti/TNX
 užkristi/TNX
 užkrito/PNX
-užkrosnis/DF
+užkrosnis/DJF
 užkrova/D
 užkrovė/PNX
 užkruopščia/ENX
@@ -85837,7 +85837,7 @@ užnovija/ENX
 užnovijo/PNX
 užnovyti/TWNX
 užnugarinis/BUN
-užnugaris/DF
+užnugaris/DJF
 užnuodija/ENX
 užnuodijo/PNX
 užnuodyti/TWNX
@@ -87560,7 +87560,7 @@ užuovada/D
 užuovėjinis/BUN
 užupinis/BUN
 užupis/D
-užutėkis/D
+užutėkis/DJ
 užūžė/PNX
 užūžia/ENX
 užužpernai
@@ -88955,7 +88955,7 @@ vasariškas/BQN
 vasaryn
 vasarkelis/D
 vasarmetis/D
-vasarnamis/D
+vasarnamis/DJ
 vasaroja/ENX
 vasarojiena/D
 vasarojinis/BUN
@@ -89731,7 +89731,7 @@ vėstelėti/TNX
 vesternas/D
 vėsti/TNX
 vesti/TRNX
-vestibiulis/DF
+vestibiulis/DJF
 #vestis/T                       # sngr. vesti/.*R
 vestuvininkas/D
 vestuvininkė/D
@@ -89858,8 +89858,8 @@ vidybė/D
 vidmatis/D
 vidpadinis/BUN
 vidpadis/D
-viduaslis/DF
-vidudienis/D
+viduaslis/DJF
+vidudienis/DJ
 vidudirvis/D
 vidugiris/D
 viduje
@@ -89871,7 +89871,7 @@ vidukliškė/DL
 vidukliškis/DL
 vidulaukė/D
 vidumiegis/D
-vidunaktis/D
+vidunaktis/DJ
 vidupenis/BUN
 vidupievis/D
 vidupys/D
@@ -89885,7 +89885,7 @@ vidurietė/D
 vidurietis/D
 viduriuoja/ENX
 viduriuoti/TNX
-vidurkelis/D
+vidurkelis/DJ
 vidurkina/ENX
 vidurkinis/BUN
 vidurkino/PNX
