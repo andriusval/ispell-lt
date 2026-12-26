@@ -812,6 +812,7 @@ suffixes
         I S             >       -S,MS
         #I S            >       -IS,IS
         I S             >       -S,MIS
+        I S             >       -S,M            # šnek. žvėrim
         I S             >       -IS,YSE
 
 
@@ -845,6 +846,7 @@ suffixes
         [^NŠ] U O       >      -UO,ENIMS
         [^NŠ] U O       >      -UO,ENIS
         [^NŠ] U O       >      -UO,ENIMIS
+        [^NŠ] U O       >       -UO,ENIM        # šnek. akmenim
         [^NŠ] U O       >      -UO,ENYSE
 
 
@@ -901,6 +903,7 @@ suffixes
         Y S             >      -YS,IMS
         Y S             >      -YS,IS
         Y S             >      -YS,IMIS
+        Y S             >       -YS,IM          # šnek.
         Y S             >      E
 
 
@@ -942,6 +945,7 @@ suffixes
         I S             >       -S,MS
         #I S            >       -IS,IS
         I S             >       -S,MIS
+        I S             >       -S,M            # šnek. širdim
         I S             >       -IS,YSE
 
 
@@ -970,6 +974,7 @@ suffixes
         Ė               >       -Ė,ERIMS
         Ė               >       -Ė,ERIS
         Ė               >       -Ė,ERIMIS
+        Ė               >       -Ė,ERIM         # šnek. dukterim
         Ė               >       -Ė,ERYSE
 
         U O             >       -UO,ERYS        # seserys
@@ -977,6 +982,7 @@ suffixes
         U O             >       -UO,ERIMS
         U O             >       -UO,ERIS
         U O             >       -UO,ERIMIS
+        U O             >       -UO,ERIM        # šnek. seserim
         U O             >       -UO,ERYSE
 
 
@@ -989,6 +995,7 @@ suffixes
         Y S             >       -YS,IMS         # sultys > sultims
         Y S             >       -YS,IS
         Y S             >       -YS,IMIS
+        Y S             >       -YS,IM          # šnek. durim
         Y S             >       E
 
 
