@@ -599,6 +599,7 @@ suffixes
         T Ė S           >       -TĖS,ČIŲ        # kelnaitės > kelnaičių
         D Ė S           >       -ĖS,ŽIŲ         # slidės > slidžių
         Ė S             >       -S,MS
+        Ė S             >       -S,M            # šnek. kelnėm
         Ė S             >       -ĖS,ES
         Ė S             >       -S,MIS
         Ė S             >       E
