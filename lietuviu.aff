@@ -6498,15 +6498,21 @@ suffixes
 
         # Vnsk., I asm.
         T I             >       -TI,DAVAUSI     # imti > imdavausi
+        T I             >       -TI,DAVAUS
         T I S           >       -TIS,DAVAUSI    # sngr.; elgtis
+        T I S           >       -TIS,DAVAUS
 
         # Vnsk., II asm.
         T I             >       -TI,DAVAISI     # imdavaisi
+        T I             >       -TI,DAVAIS
         T I S           >       -TIS,DAVAISI    # sngr.
+        T I S           >       -TIS,DAVAIS
 
         # Vnsk./Dgsk., III asm.
         T I             >       -TI,DAVOSI      # imdavosi
+        T I             >       -TI,DAVOS
         T I S           >       -TIS,DAVOSI     # sngr.
+        T I S           >       -TIS,DAVOS
 
         # Dgsk., I asm.
         T I             >       -TI,DAVOMĖS     # imdavomės
@@ -6542,12 +6548,18 @@ suffixes
 
         # Vnsk., II asm.
         [^SŠZŽ] T I     >       -TI,SIESI       # imsiesi
+        [^SŠZŽ] T I     >       -TI,SIES
         [SŠ] T I        >       -TI,IESI        # vesiesi, nešiesi
+        [SŠ] T I        >       -TI,IES
         Z T I           >       -ZTI,SIESI      # megsiesi
+        Z T I           >       -ZTI,SIES
         Ž T I           >       -ŽTI,ŠIESI      # vešiesi
+        Ž T I           >       -ŽTI,ŠIES
         # sngr.
         [^SŠZŽ] T I S   >       -TIS,SIESI
+        [^SŠZŽ] T I S   >       -TIS,SIES
         [SŠ] T I S      >       -TIS,IESI
+        [SŠ] T I S      >       -TIS,IES
 #~N6~   Z T I S         >       -ZTIS,SIESI
 #~N7~   Ž T I S         >       -ŽTIS,ŠIESI
 
@@ -6592,7 +6604,9 @@ suffixes
 
         # Vnsk., I asm.
         T I             >       -TI,ČIAUSI      # rinkti > rinkčiausi
+        T I             >       -TI,ČIAUS
         T I S           >       -TIS,ČIAUSI     # sngr.; ropščiausi
+        T I S           >       -TIS,ČIAUS
 
         # Vnsk., II asm.
         T I             >       -I,UMEISI       # rinktumeisi, rinktumeis
@@ -6688,6 +6702,7 @@ suffixes
 
         # Sngr. forma iš šakninio žodžio (-ė iš būtojo laiko skilties)
         [AOĖ]           >       SI              # nešasi, rašosi, nešėsi
+        [AOĖ]           >       S
 
 
         # Vnsk./dgsk. III asm.: šakninis žodis
@@ -6696,26 +6711,40 @@ suffixes
         A               >       -A,UOSI         # supa > supuosi
         A               >       -A,UOS          # šnek.
         O               >       -O,AUSI         # bijo > bijausi
+        O               >       -O,AUS
         # sngr.
         A S I           >       -ASI,UOSI
         A S I           >       -ASI,UOS        # šnek.
         O S I           >       -OSI,AUSI
+        O S I           >       -OSI,AUS
 
         # Vnsk., II asm.
         [^I] A          >       -A,IESI         # supa > supiesi
+        [^I] A          >       -A,IES
         [^ČŽ] I A       >       -A,ESI          # traukia > traukiesi
+        [^ČŽ] I A       >       -A,ES
         Č I A           >       -ČIA,TIESI      # pučia > putiesi
+        Č I A           >       -ČIA,TIES
         [^D] Ž I A      >       -A,ESI          # graužiesi, veržiesi
+        [^D] Ž I A      >       -A,ES
         D Ž I A         >       -ŽIA,IESI       # beldžia > beldiesi
+        D Ž I A         >       -ŽIA,IES
         # sngr.
         [^I] A S I      >       -ASI,IESI
+        [^I] A S I      >       -ASI,IES
         [^ČŽ] I A S I   >       -ASI,ESI
+        [^ČŽ] I A S I   >       -ASI,ES
         Č I A S I       >       -ČIASI,TIESI
+        Č I A S I       >       -ČIASI,TIES
         [^D] Ž I A S I  >       -ASI,ESI
+        [^D] Ž I A S I  >       -ASI,ES
         D Ž I A S I     >       -ŽIASI,IESI
+        D Ž I A S I     >       -ŽIASI,IES
 
         O               >       -O,AISI         # moko > mokaisi
+        O               >       -O,AIS
         O S I           >       -OSI,AISI       # sngr.
+        O S I           >       -OSI,AIS
 
 
         # -ė(si) iš būtojo laiko skilties
@@ -6758,16 +6787,24 @@ suffixes
 
         # Vnsk., I asm.
         [^DT] Ė         >       -Ė,IAUSI        # nešė  > nešiausi
+        [^DT] Ė         >       -Ė,IAUS
         D Ė             >       -Ė,ŽIAUSI       # beldė > beldžiausi
+        D Ė             >       -Ė,ŽIAUS
         T Ė             >       -TĖ,ČIAUSI      # keitė > keičiausi
+        T Ė             >       -TĖ,ČIAUS
         # sngr.
         [^DT] Ė S I     >       -ĖSI,IAUSI
+        [^DT] Ė S I     >       -ĖSI,IAUS
         D Ė S I         >       -ĖSI,ŽIAUSI
+        D Ė S I         >       -ĖSI,ŽIAUS
         T Ė S I         >       -TĖSI,ČIAUSI
+        T Ė S I         >       -TĖSI,ČIAUS
 
         # Vnsk., II asm.
         Ė               >       -Ė,EISI         # keiteisi
+        Ė               >       -Ė,EIS
         Ė S I           >       -ĖSI,EISI       # sngr.
+        Ė S I           >       -ĖSI,EIS
 
 
         # Perkelta į esamojo laiko skiltį
@@ -6888,7 +6925,9 @@ suffixes
 
         # Sngr. forma iš esamojo laiko (šakninis žodis)
         [^S] I          >       SI              # tikisi
+        [^S] I          >       S
         [^ĖIO] S I      >       SI              # ilsisi
+        [^ĖIO] S I      >       S
 
         # Vnsk./dgsk. III asm.: šakninis žodis
 
@@ -6911,8 +6950,11 @@ suffixes
 
         # Vnsk., II asm.
         [^S] I          >       ESI             # tiki > tikiesi
+        [^S] I          >       ES
         [^ĖIO] S I      >       ESI             # ilsiesi
+        [^ĖIO] S I      >       ES
         I S I           >       -SI,ESI         # sngr.; domiesi
+        I S I           >       -SI,ES
 
 
         # Dgsk., I asm.
@@ -6948,28 +6990,41 @@ suffixes
 
         # Sngr. forma iš būtojo laiko (šakninis žodis)
         [ĖO]            >       SI              # dirbosi, vijosi, mylėjosi
+        [ĖO]            >       S
 
 
         # Vnsk./dgsk. III asm.: šakninis žodis
 
         # Vnsk., I asm.
         [^DT] Ė         >       -Ė,IAUSI        # nešė  > nešiausi
+        [^DT] Ė         >       -Ė,IAUS
         D Ė             >       -Ė,ŽIAUSI       # beldė > beldžiausi
+        D Ė             >       -Ė,ŽIAUS
         T Ė             >       -TĖ,ČIAUSI      # keitė > keičiausi
+        T Ė             >       -TĖ,ČIAUS
         # sngr.
         [^DT] Ė S I     >       -ĖSI,IAUSI
+        [^DT] Ė S I     >       -ĖSI,IAUS
         D Ė S I         >       -ĖSI,ŽIAUSI
+        D Ė S I         >       -ĖSI,ŽIAUS
         T Ė S I         >       -TĖSI,ČIAUSI
+        T Ė S I         >       -TĖSI,ČIAUS
 
         O               >       -O,AUSI         # dirbausi, vijausi
+        O               >       -O,AUS
         O S I           >       -OSI,AUSI       # sngr.
+        O S I           >       -OSI,AUS
 
         # Vnsk., II asm.
         Ė               >       -Ė,EISI         # keiteisi
+        Ė               >       -Ė,EIS
         O               >       -O,AISI         # dirbaisi, vijaisi
+        O               >       -O,AIS
         # sngr.
         Ė S I           >       -ĖSI,EISI
+        Ė S I           >       -ĖSI,EIS
         O S I           >       -OSI,AISI
+        O S I           >       -OSI,AIS
 
 
         # Dgsk., I asm.
