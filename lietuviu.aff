@@ -6703,6 +6703,7 @@ suffixes
         # Sngr. forma iš šakninio žodžio (-ė iš būtojo laiko skilties)
         [AOĖ]           >       SI              # nešasi, rašosi, nešėsi
         [AOĖ]           >       S
+        [AOĖ] S I       >       -I,""           # juokias, džiaugės
 
 
         # Vnsk./dgsk. III asm.: šakninis žodis
