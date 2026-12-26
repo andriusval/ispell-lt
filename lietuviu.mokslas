@@ -17,6 +17,9 @@ aerobas/D
 aerobinis/BUN
 aerokosminis/BUN
 aflatoksinas/D
+aglomeravo/PNX
+aglomeruoja/ENX
+aglomeruoti/TNX
 agregacija/D
 agregavimas/D
 agroservisas/D
@@ -320,6 +323,9 @@ fliusas/D
 fluorescencija/D
 fluorescencinis/BUN
 fluoridas/D
+fluorina/ENX
+fluorino/PNX
+fluorinti/TNX
 foksterjeras/D
 formaldehidas/D
 fosforingumas/D
@@ -390,6 +396,9 @@ grindlentė/D
 grotažymė/D
 gruzdintuvė/D
 hadronas/D
+halogenina/ENX
+halogenino/PNX
+halogeninti/TNX
 heksanas/D
 hektolitras/D
 hektopaskalis/D
@@ -581,6 +590,9 @@ melaminas/D
 melsvabakterė/D
 merserizavimas/D
 metaanalizė/D
+metalizavo/PNX
+metalizuoja/ENX
+metalizuoti/TNX
 metanolis/D
 metavisata/D
 metilinimas/D
@@ -706,6 +718,9 @@ pinavija/D
 pinčeris/D
 pirenas/D
 pirolizė/D
+plakiravo/PNX
+plakiruoja/ENX
+plakiruoti/TNX
 plastifikatorius/D
 plazmidė/D
 pleistocenas/D
@@ -738,6 +753,7 @@ prekursorius/D
 premiksas/D
 priekalnė/D
 priešprojektinis/BUN
+priimtuvas/D
 procentilis/D
 produktotiekis/D
 profiliuotis/D
