@@ -46,6 +46,7 @@ abreviatūra/D
 abriedėlis/D
 abriedukas/D
 abrinas/D
+abrisas/D
 absentas/D
 absoliutiškas/BQN
 absoliutus/BQN
@@ -292,6 +293,7 @@ alkakalnis/D
 alkanas/BQN
 alkierius/D
 alkis/D
+alkoblokas/D
 alkoholikas/D
 alkoholikė/D
 alkoholinis/BUN
@@ -3270,6 +3272,7 @@ kėdelė/D
 kedrinis/BUN
 keirinas/D
 keistyn
+kelynas/D
 kelmelis/D
 kemperis/D
 kenkėjiškas/BQN
@@ -3357,6 +3360,7 @@ kontraktininkas/D
 kontraktininkė/D
 kontratenoras/D
 kontrkultūra/D
+kontrmobilumas/D
 kontrolierium
 kontroliuotoja/D
 kontroliuotojas/D
@@ -8695,6 +8699,7 @@ odinis/BUN
 odiozinis/BUN
 odontologinis/BUN
 oficialus/BQN
+oficina/D
 oficinalinis/BUN
 ofisas/D
 ofsetinis/BUN
@@ -9181,6 +9186,7 @@ partija/DF
 partizanas/D
 partizanė/D
 partnerė/D
+partnerinis/BUN
 partneris/D
 partnerystė/D
 partneriškas/BQN
@@ -10972,6 +10978,7 @@ rekolekcijos/D
 rekombinantinis/BUN
 rekomendacija/D
 rekonstrukcija/D
+rekonstruktorius/D
 rekordas/D
 rekordininkas/D
 rekordininkė/D
@@ -11506,6 +11513,7 @@ sintmartenietė/DL
 sintmartenietis/DL
 siuntinėlis/D
 siuntinukas/D
+siurprizinis/BUN
 siurrealistiškas/BQN
 siuzerenas/D
 skaičium
