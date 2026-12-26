@@ -5533,10 +5533,16 @@ suffixes
 #
 
 
+        # Būdinys: plaukte plaukia, gerte geria.
+        T I             >       -I,E
+
         # Vnsk., II asm.
         [^KG] T I       >       -TI,K           # eiti > eik
+        [^KG] T I       >       -TI,KI          # žinoki
         K T I           >       -TI,""          # verkti > verk
+        K T I           >       -TI,I           # verki
         G T I           >       -GTI,K          # rengti > renk
+        G T I           >       -GTI,KI         # renki
 
         # Dgsk., I asm.
         [^KG] T I       >       -TI,KIME        # eikime, eikim
