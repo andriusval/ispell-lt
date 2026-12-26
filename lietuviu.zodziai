@@ -589,6 +589,7 @@ antisemitiškas/BNQ
 antiseptinis/BUN
 antis/IM
 antiseptiškai
+antisisteminis/BUN
 antisocialinis/BUN
 antisocialus/BQN
 antisovietinis/BUN
@@ -2322,6 +2323,7 @@ daugianacionalinis/BUN
 daugiakultūris/BUN
 daugiapartinis/BUN
 daugiaplanis/BUN
+daugiapolis/BUN
 daugiarūšis/BUN
 daugiaserijinis/BUN
 daugiatautiškumas/D
@@ -2418,6 +2420,7 @@ dekoracija/D
 dekoratyvinis/BUN
 dekoruotoja/D
 dekoruotojas/D
+dekriminalizacija/D
 dėkui
 dekupažas/D
 delegacija/D
@@ -2441,6 +2444,9 @@ delsikė/D
 delspinigiai/D
 deltinis/BUN
 demagogė/D
+demarkavo/PNX
+demarkuoja/ENX
+demarkuoti/TNX
 dembavietė/DL
 dembavietis/DL
 dembaviškietė/DL
@@ -2891,6 +2897,7 @@ fankas/G
 fantasmagoriškas/BQN
 farmakologas/D
 farmakologė/D
+federalistas/D
 feisbukas/D
 fejerija/D
 feldfebelis/D
@@ -3060,6 +3067,7 @@ homilija/D
 homofobas/D
 homofobė/D
 homofobija/D
+homofobinis/BUN
 homofobiškas/BQN
 homoseksualumas/D
 homoseksualus/BQN
@@ -3110,6 +3118,9 @@ instagramas/D
 instruktorium
 instrumentalistas/D
 instrumentalistė/D
+instrumentalizavo/PNX
+instrumentalizuoja/ENX
+instrumentalizuoti/TNX
 instrumentuotė/D
 intermodalinis/BUN
 internalizavimas/D
@@ -3406,6 +3417,7 @@ kriptoturtas/D
 krišnaistas/DL
 krišnaistė/DL
 kriterijum
+kriterinis/BUN
 kriticizmas/D
 kryždirbystė/D
 kryžiukas/D
@@ -3439,6 +3451,7 @@ kvadrantas/D
 kvailyn
 kvakeris/D
 kvapiklis/D
+kvartilis/D
 kvestorius/D
 labyn
 labradoras/D
@@ -3513,6 +3526,7 @@ makedonietis/DL
 makrofinansinis/BUN
 makrolygmuo/V
 makroregionas/D
+makroregioninis/BUN
 malajas/DL
 malajė/DL
 malajietė/DL
@@ -3663,6 +3677,7 @@ multiinstrumentalistas/D
 multiinstrumentalistė/D
 multikultūrinis/BUN
 multikultūriškumas/D
+multimodalinis/BUN
 multisensorinis/BUN
 mumifikavo/PNX
 mumifikuoja/ENX
@@ -8686,6 +8701,7 @@ objektas/D
 objektinis/BUN
 objektiškas/BQN
 objektyvas/D
+objektyvinis/BUN
 objektyvus/BQN
 objektukas/D
 obsidianas/D
@@ -9958,6 +9974,7 @@ pokytis/D
 poklasis/D
 pokomunistinis/BUN
 pokovidinis/BUN
+pokrizinis/BUN
 pokštas/D
 polaidis/D
 poledinis/BUN
@@ -10233,6 +10250,9 @@ preliminarus/BQN
 premenstruacinis/BUN
 premija/D
 premjeras/D
+premjerauja/ENX
+premjerauti/TNX
+premjeravo/PNX
 premjerinis/BUN
 prenatalinis/BUN
 prenumerata/D
@@ -10394,6 +10414,9 @@ privatizacija/D
 privatus/BQN
 priverstinis/BUN
 privilegija/D
+privilegijavo/PNX
+privilegijuoja/ENX
+privilegijuoti/TNX
 prizas/D
 prizininkas/D
 prizininkė/D
@@ -10401,6 +10424,7 @@ prizinis/BUN
 prižiūrėtoja/D
 prižiūrėtojas/D
 proaktyvus/BQN
+proamerikietiškas/BQN
 problema/D
 problematika/D
 problematiškas/BQN
@@ -10415,6 +10439,7 @@ procentas/D
 procentinis/BUN
 procesas/D
 procesorius/D
+prociklinis/BUN
 prodekanas/D
 prodekanė/D
 prodemokratinis/BUN
@@ -10959,8 +10984,14 @@ reikmė/D
 reikmuo/V
 reikšmė/D
 reikšmingas/BNQ
+reimportavo/PNX
+reimportuoja/ENX
+reimportuoti/TNX
 reindžeris/D
 reintegracija/D
+reintegravo/PONX
+reintegruoja/ERNX
+reintegruoti/TRNX
 reisas/D
 reiškėja/D
 reiškėjas/D
@@ -11422,6 +11453,7 @@ savikūra/D
 savimasažas/D
 savirefleksija/D
 savireguliacinis/BUN
+savirūpa/D
 scenarijum
 secesija/D
 sefardas/DL
@@ -11643,6 +11675,7 @@ spurgytė/D
 sruogliai/D
 staccato
 stacija/D
+stagfliacija/D
 staigmenėlė/D
 stalagmitas/D
 stalaktitas/D
@@ -11674,6 +11707,8 @@ stumdynės/D
 subalansuotumas/D
 subfondas/D
 subindeksas/D
+subjektyvinis/BUN
+subkriterijus/D
 submodulis/D
 subnacionalinis/BUN
 subpozicija/D
@@ -13465,9 +13500,11 @@ tarpininkas/D
 tarpininkė/D
 tarpinis/BUN
 tarpkolūkinis/BU
+tarpkonfesinis/BUN
 tarpkultūrinis/BUN
 tarpnacionalinis/BUN
 tarpoperacinis/BUN
+tarppartinis/BUN
 tarppirštinis/BUN
 tarpregioninis/BUN
 tarpreisinis/BUN
@@ -14496,6 +14533,7 @@ valka/D
 valkata/D
 valkatėlė/D
 valkšnos/D
+valorizacija/D
 valstietė/DL
 valstietis/DL
 valstija/D
@@ -14630,6 +14668,7 @@ veikėja/D
 veikėjas/D
 veikla/DF
 #veiklumas/DN                   # yra veiklus/.*Q
+veiklavietė/D
 veiklus/BQN
 veiksena/D
 veikslas/D
@@ -16272,6 +16311,9 @@ verpėjas/D
 verpetas/DF
 verpstukas/D
 verslamonė/D
+verslauja/ENX
+verslauti/TNX
+verslavo/PNX
 versliškas/BQN
 versliukas/D
 veršelis/D
@@ -16548,6 +16590,7 @@ viršelis/DJ
 viršininkas/D
 viršininkė/D
 viršininkėlis/D
+viršnacionalinis/BUN
 viršsutartinis/BUN
 viršsvoris/D
 viršugalvinis/BUN
