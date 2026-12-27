@@ -20,12 +20,15 @@ aerofotografavo/PNX
 aerofotografuoja/ENX
 aerofotografuoti/TNX
 aerokosminis/BUN
+afalina/D
 aflatoksinas/D
 aglomeravo/PNX
 aglomeruoja/ENX
 aglomeruoti/TNX
 agregacija/D
 agregavimas/D
+agroekologija/D
+agrokultūra/D
 agroservisas/D
 agroturizmas/D
 akytkūnis/D
@@ -52,6 +55,7 @@ amalgamacija/D
 aminas/D
 amonis/D
 amonitas/D
+amorfofalas/D
 ampervalandė/D
 amplifikacija/D
 anabiozė/D
@@ -71,9 +75,11 @@ apdailinis/BUN
 apyrubė/D
 apšvieta/D
 arabistika/D
+araukarija/D
 arboristas/D
 arboristika/D
 architektūrologas/D
+arionas/D
 aritmetiškai
 arkliamėšlis/D
 armavo/PNXek
@@ -122,6 +128,7 @@ bekerelis/D
 benzenas/D
 benzoatas/D
 bepilotis/BUD
+bertoletija/D
 bešvinis/BU
 bifenilas/D
 bioalyva/D
@@ -141,6 +148,7 @@ bioetika/D
 biofarmacija/D
 biofiltras/D
 biogeocenozė/D
+biogeografinis/BUN
 bioinformatika/D
 bioinžinerija/D
 bioįvairovė/D
@@ -191,7 +199,9 @@ chlorina/ENX
 chlorino/PNX
 chlorinti/TNX
 chlorkalkės/D
+chlorofitas/D
 chloroplastas/D
+chrizolitas/D
 chromatografija/D
 chromosominis/BUN
 chronometravo/PNX
@@ -208,11 +218,13 @@ cisteinas/D
 cisterninis/BUN
 citoplazma/D
 citratas/D
+civeta/D
 daktiloskopinis/BUN
 dalbergija/D
 daltonas/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
 daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
+daugiaryžis/D
 deaktyvavo/PNX
 deaktyvuoja/ENX
 deaktyvuoti/TNX
@@ -266,10 +278,12 @@ distiliatas/D
 diukeris/D
 dolomitinis/BUN
 dozimetrija/D
+dracena/D
 dreifinis/BUN
 dronas/D
 droselis/D
 dūmingumas/D
+durklažuvė/D
 dvikelis/BUN
 dvilapis/BUN
 džeržgesys/D
@@ -281,6 +295,7 @@ edukologija/D
 egiptologija/D
 egzoplaneta/D
 egzosoma/D
+ekocidas/D
 ekogeologinis/BUN
 ekoinovacija/D
 ekonomaizeris/D
@@ -306,6 +321,7 @@ ekstrapoliuoti/TNX
 ekstruzija/D
 elastanas/D
 elastomeras/D
+eleboras/D
 elektriškai
 elektrizavo/PNX
 elektrizuoja/ENX
@@ -318,11 +334,13 @@ elektrokaras/D
 elektrolizeris/D
 elektronvoltas/D
 elektrosauga/D
+eleuterokokas/D
 elevatorinis/BUN
 emolientas/D
 emulgatorius/D                   # VLKK 839
 emulsiklis/D
 endorfinas/D
+endospermas/D
 entomofagas/D
 enzimas/D
 epistemologija/D
@@ -354,11 +372,13 @@ femtosekundė/D
 fenilalaninas/D
 fenilketonurija/D
 fenolis/D
+fenologinis/BUN
 fenomenologija/D
 fenotipas/D
 filtracija/D
 fitodizainas/D
 fitoftora/D
+fitohormonas/D
 fitoplanktonas/D
 fitosanitarija/D
 flanšas/D
@@ -398,6 +418,7 @@ gaiviklis/D
 galukiemis/D
 gameta/D
 gamtamokslinis/BUN
+garcinija/D
 generinis/BUN
 genetikas/D
 genetikė/D
@@ -406,6 +427,7 @@ genomas/D
 genomika/D
 genominis/BUN
 genotipas/D
+geocheminis/BUN
 geoerdvinis/BUN
 geofizika/D
 geoinformatika/D
@@ -457,6 +479,7 @@ heksafluoridas/D
 heksanas/D
 hektolitras/D
 hektopaskalis/D
+hematitas/D
 henris/D
 hermetikas/D
 hidratacija/D
@@ -465,6 +488,7 @@ hidrina/ENX
 hidrino/PNX
 hidrinti/TNX
 hidroagregatas/D
+hidrocheminis/BUN
 hidrochloridas/D
 hidroenergetika/D
 hidrogeologija/D
@@ -481,6 +505,7 @@ hifas/D
 hipergarsinis/BUN
 hipocentras/D
 hipochloritas/D
+holocenas/D
 hominidas/D
 homininas/D
 homogenizavo/PNX
@@ -526,6 +551,7 @@ istoriosofija/D
 iškvieta/D
 išlauka/D
 išmetalas/D
+įvairiaamžis/BUN
 izogliukozė/D
 izoliatas/D
 izomeras/D
@@ -546,11 +572,14 @@ kalcinavo/PNX
 kalcinuoja/ENX
 kalcinuoti/TNX
 kalcitas/D
+kaldera/D
 kalibracinis/BUN
 kalibratorius/D
 kalingumas/D
+kananga/D
 kancerogeniškumas/D
 kaolinas/D
+kapibara/D
 karnitinas/D
 karuselinis/BUN
 karvamėšlis/D
@@ -573,6 +602,7 @@ kiloniutonas/D
 kilopaskalis/D
 kilotona/D
 kilovoltas/D
+kinkanas/D
 kinologija/D
 kiuvetė/D
 kivis/D
@@ -580,6 +610,7 @@ klampa/D
 klasterinis/BUN
 klasteris/D
 klasterizacija/D
+klifas/D
 klimatologas/D
 klimatologė/D
 klimatologija/D
