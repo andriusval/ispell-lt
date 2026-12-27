@@ -1162,7 +1162,9 @@ sensorika/D
 septikas/D
 septoriozė/D
 servalas/D
+siaurajuostis/BUN
 sicista/D
+sietuvas/D
 sigma/D
 signalizatorius/D
 silikagelis/D
@@ -1190,6 +1192,7 @@ skardino/PNXa
 skardinti/TNXa
 skersgalis/D
 skriemulinis/BUN
+skruberis/D
 skujuotis/D
 slėginis/BUN
 sociobiologija/D
@@ -1199,13 +1202,17 @@ sociumas/D
 soliarinis/BUN
 sonaras/D
 sorbatas/D
+sorbcinis/BUN
 sorbentas/D
 sorbitas/D
 sorbitolis/D                     # VLKK terminų bankas: chemija
 spektrofotometras/D
 spektrometras/D
 spektrometrija/D
+spektrometrinis/BUN
 spektroskopija/D
+spektroskopinis/BUN
+srautmatis/D
 srovėlaidis/D
 statorius/D
 stebėsena/D
@@ -1219,16 +1226,20 @@ stratifikavo/PNX
 stratifikuoja/ENX
 stratifikuoti/TNX
 stratigrafija/D
+strypynas/D
 strobilurinas/D
+stroboskopas/D
 subkontinentas/D
 suboksidas/D
 subproduktas/D
 subsistema/D
+sugeriamumas/D
 sugertis/MI
 sujungiamumas/D
 sukcesija/D
 sulfidas/D
 sulfitas/D
+sulfitinis/BUN
 supernova/D
 surikata/D
 šaldiklis/DJ
@@ -1238,6 +1249,7 @@ surikata/D
 šilauogynas/D
 šilumnešis/D
 šonaslydis/D
+šuntas/D
 šurfas/D
 šviesinis/BUN
 šviesogrąžis/BUN
@@ -1255,6 +1267,7 @@ tarpdiscipliniškumas/D
 tarplaboratorinis/BUN
 tarpsisteminis/BUN
 teflonas/D
+tefloninis/BUN
 tekamumas/D
 tekstolitas/D
 tektonika/D
@@ -1263,6 +1276,7 @@ telerinkodara/D
 telferis/D
 telktuvas/D                      # VLKK 5056: ne koncentratorius
 telmologinis/BUN
+tempiklis/D
 teradžaulis/D
 teraelektronvoltas/D
 terahercas/D
@@ -1271,8 +1285,11 @@ teravatas/D
 teravatvalandė/D
 tereftalatas/D
 terikonas/D
+termodinaminis/BUN
 termoforas/D
 termokarstas/D
+termoplastikas/D
+termopora/D
 termoreguliacija/D
 termoreguliatorius/D
 termovizorinis/BUN
@@ -1295,6 +1312,7 @@ transeksualas/D
 transmutacija/D
 transpiracija/D
 transpozicija/D
+traversa/D
 travertinas/D
 treniruotumas/D
 trioksidas/D
@@ -1308,6 +1326,7 @@ ultratrumpas/BQN
 ultravioletas/D
 urbanistas/D
 urbanistė/D
+valdytuvas/D
 validacija/D
 vandensauga/D
 vandenvala/D
@@ -1315,6 +1334,7 @@ vanilinas/D
 varanas/D
 variatorius/D
 varietetas/D
+varžinis/BUN
 vatvalandė/D
 vėberis/D
 vėdryniniai/D
@@ -1322,6 +1342,8 @@ vėjarodė/D
 videoaparatūra/D
 videomonitorius/D
 videotechnika/D
+viengyslis/BUN
+viensluoksnis/BUN
 viksvuoliniai/D
 vilkešeris/D
 vilnamedis/D
@@ -1331,6 +1353,7 @@ viroidas/D
 viršįtampis/D
 viršlangis/D
 viršslėgis/D
+viršsrovis/D
 virtualizacija/D
 visatekstis/BUN
 vitrifikacija/D
@@ -1344,5 +1367,7 @@ zetabaitas/D
 zizifas/D                        # VLKK 1305: ne jujuba
 zonavimas/D
 zooplanktonas/D
+žakardas/D
+žakardinis/BUN
 žėlinys/D
 židininis/BUN
