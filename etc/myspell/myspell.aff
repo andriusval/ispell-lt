@@ -65,7 +65,7 @@ TRY iastnokreuldvėmgpjšbyžūczfčhąįųęwxq
 
 # Radęs žodį pagal REP, Hunspell kitų pasiūlymų nebeieško, todėl čia tik dažnos klaidos.
 # Pirmos eina viso žodžio (^...$) ir žodžio pradžios (^...) klaidos: sulieti žodžiai ir VLKK neteiktinos formos.
-REP 157
+REP 165
 REP ^perdaug$ per_daug
 REP ^permažai$ per_mažai
 REP ^neužilgo$ netrukus
@@ -206,6 +206,14 @@ REP ^karitatyvinė$ labdaringa
 REP ^antikūnis$ antikūnas
 REP ^saviizoli izoli
 REP ^agrovers žemės_ūkio_vers
+REP ^parapijin parapin
+REP ^mulč mulči
+REP ^prabals bals
+REP ^tripleksas$ trisluoksnis_stiklas
+REP ^suportas$ apkaba
+REP ^suportai$ apkabos
+REP ^rekorderis$ rašytuvas
+REP ^elektorin elektronin
 REP biaur bjaur
 REP piau pjau
 REP piov pjov
