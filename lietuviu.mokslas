@@ -56,6 +56,7 @@ ampervalandė/D
 amplifikacija/D
 anabiozė/D
 anaerobas/D
+analitė/D
 andragogika/D
 anhidridas/D
 anhidritas/D
@@ -86,6 +87,7 @@ asfaltinis/BUN
 askorbo
 astrofizikas/D
 astrofizikė/D
+aštriašnipis/D
 atitiktinis/BUN
 atitvara/D
 atitvarinis/BUN
@@ -176,6 +178,7 @@ bromidas/D
 brontozauras/D
 buivolė/D
 bunkeriavimas/D
+butadienas/D
 butanas/D
 butanolis/D
 butilas/D
@@ -183,6 +186,7 @@ centruotė/D
 ceolitas/D
 chitinas/D
 chloraminas/D
+chloratas/D
 chlorina/ENX
 chlorino/PNX
 chlorinti/TNX
@@ -196,6 +200,7 @@ chronometruoti/TNX
 cianidas/D
 cidonija/D
 ciferblatas/D
+ciklamatas/D
 ciklograma/D
 ciklotronas/D
 cinoberis/D
@@ -219,6 +224,8 @@ defliatorius/D
 defoliacija/D
 deformacinis/BUN
 degintuvas/D
+degligė/D
+deguoninis/BUN
 dehidratavo/PNX
 dehidratuoja/ENX
 dehidratuoti/TNX
@@ -324,6 +331,8 @@ ergonomika/D
 erikiniai/D
 esteris/D
 estuarija/D
+etanas/D
+etanolaminas/D
 etanolis/D
 etilas/D
 etilenas/D
@@ -338,6 +347,7 @@ etnosas/D
 eukariotas/D
 europidas/D
 eutrofikacija/D
+eutrofinis/BUN
 evoliuciškai
 faktūrinis/BUN
 femtosekundė/D
@@ -364,6 +374,8 @@ fluorinti/TNX
 foksterjeras/D
 formaldehidas/D
 fosfatazė/D
+fosfatinis/BUN
+fosfogipsas/D
 fosforingumas/D
 fosilija/D
 fotochemija/D
@@ -441,6 +453,7 @@ hadronas/D
 halogenina/ENX
 halogenino/PNX
 halogeninti/TNX
+heksafluoridas/D
 heksanas/D
 hektolitras/D
 hektopaskalis/D
@@ -469,6 +482,7 @@ hipergarsinis/BUN
 hipocentras/D
 hipochloritas/D
 hominidas/D
+homininas/D
 homogenizavo/PNX
 homogenizuoja/ENX
 homogenizuoti/TNX
@@ -483,9 +497,11 @@ implicitiškas/BQN
 inaktyvavo/PNX
 inaktyvuoja/ENX
 inaktyvuoti/TNX
+indolas/D
 induktorius/D
 infragarsas/D
 ingredientas/D
+inhaliacinis/BUN
 inkaravimas/D
 inkubavo/POSXd
 inkubuoja/ERSXd
@@ -515,6 +531,7 @@ izoliatas/D
 izomeras/D
 izopropilas/D
 įtempis/D
+izotopinis/BUN
 įžemintuvas/D
 įžuvina/ENX
 įžuvino/PNX
@@ -533,6 +550,8 @@ kalibracinis/BUN
 kalibratorius/D
 kalingumas/D
 kancerogeniškumas/D
+kaolinas/D
+karnitinas/D
 karuselinis/BUN
 karvamėšlis/D
 karveliniai/D
@@ -614,6 +633,7 @@ kuokštelinis/BUN
 kupolinis/BUN
 kvarkas/D
 kvazaras/D
+kvercetinas/D
 laboratoriškai
 laidis/D
 laminatas/D
@@ -662,6 +682,7 @@ megatona/D
 megavatvalandė/D
 melaminas/D
 melsvabakterė/D
+merlangas/D
 merserizavimas/D
 metaanalizė/D
 metalizavo/PNX
@@ -791,6 +812,7 @@ perchloratas/D
 perdirbamumas/D
 perfojuosta/D
 perfokorta/D
+perfuzija/D
 perimetrinis/BUN
 perlitas/D
 permanganatas/D
@@ -833,6 +855,7 @@ polistireninis/BUN
 politologija/D
 polivinilchloridas/D
 pomedis/D
+populiacinis/BUN
 poregistracinis/BUN
 portlandcementis/D
 posritis/D
@@ -949,6 +972,7 @@ skardino/PNXa
 skardinti/TNXa
 skersgalis/D
 skriemulinis/BUN
+skujuotis/D
 slėginis/BUN
 sociobiologija/D
 sociolingvistinis/BUN
