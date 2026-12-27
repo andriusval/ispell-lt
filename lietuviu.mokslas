@@ -328,7 +328,11 @@ droselis/D
 dualumas/D
 dūmingumas/D
 duomenynas/D
+dupleksinis/BUN
 durklažuvė/D
+dvifazis/BUN
+dvigrandis/BUN
+dvijuostis/BUN
 dvikelis/BUN
 dvilapis/BUN
 dviveidystė/D
@@ -371,6 +375,7 @@ ekstrapoliuoja/ENX
 ekstrapoliuoti/TNX
 ekstrateritorinis/BUN
 ekstruzija/D
+ekstruzinis/BUN
 elastanas/D
 elastomeras/D
 eleboras/D
@@ -382,12 +387,17 @@ elektroakustinis/BUN
 elektrobusas/D
 elektrochemija/D
 elektroforezė/D
+elektrohidraulinis/BUN
+elektroimpulsinis/BUN
 elektrokaras/D
 elektrolizeris/D
 elektronvoltas/D
+elektrooptinis/BUN
 elektrosauga/D
+elektroterminis/BUN
 eleuterokokas/D
 elevatorinis/BUN
+emisinis/BUN
 emolientas/D
 emulgatorius/D                   # VLKK 839
 emulsiklis/D
@@ -429,7 +439,10 @@ fenolis/D
 fenologinis/BUN
 fenomenologija/D
 fenotipas/D
+ferosilicis/D
+fideris/D
 filtracija/D
+filtrinis/BUN
 fitodizainas/D
 fitoftora/D
 fitohormonas/D
@@ -439,6 +452,8 @@ flanšas/D
 flanšinis/BUN
 fliuktuacija/D
 fliusas/D
+flokuliantas/D
+flotacinis/BUN
 fluorescencija/D
 fluorescencinis/BUN
 fluoridas/D
@@ -477,6 +492,8 @@ galukiemis/D
 gameta/D
 gamtamokslinis/BUN
 garcinija/D
+gateris/D
+generatorinis/BUN
 generinis/BUN
 genetikas/D
 genetikė/D
@@ -520,11 +537,16 @@ gliukanas/D
 gliukanazė/D
 gliukonatas/D
 grafenas/D
+gramatūra/D
 grandynas/D
+granulinis/BUN
+gravimetrinis/BUN
 gravitavo/PNXe
 gravituoja/ENXe
 gravituoti/TNXe
 greideriavimas/D
+greitapjovis/BUN
+greitaveikis/BUN
 grėjus/D
 grindlentė/D
 grotažymė/D
@@ -549,6 +571,7 @@ hidroagregatas/D
 hidrocheminis/BUN
 hidrochloridas/D
 hidroenergetika/D
+hidrogeneratorius/D
 hidrogeologija/D
 hidroizoliacija/D
 hidrokarbonatas/D
@@ -576,9 +599,12 @@ ichtiologinis/BUN
 ikigarsinis/BUN
 ikonografija/D
 ilgavaisis/BU
+imersinis/BUN
+įmirkis/D
 imobilizatorius/D
 implicitinis/BUN
 implicitiškas/BQN
+impregnantas/D
 inaktyvavo/PNX
 inaktyvuoja/ENX
 inaktyvuoti/TNX
@@ -588,12 +614,14 @@ infantilizmas/D
 infragarsas/D
 ingredientas/D
 inhaliacinis/BUN
+injektorius/D
 inkaravimas/D
 inkubavo/POSXd
 inkubuoja/ERSXd
 inkubuoti/TRSXd
 inkunabulas/D
 insoliacija/D
+integratorius/D
 integrinis/BUN
 interferencija/D
 interiorizavo/PNX
@@ -615,7 +643,9 @@ istoriosofija/D
 iškvieta/D
 išlauka/D
 išmetalas/D
+įtempiklis/D
 įvairiaamžis/BUN
+įvairiakryptis/BUN
 izogliukozė/D
 izoliatas/D
 izomeras/D
@@ -631,6 +661,7 @@ jodidas/D
 joduoja/ENX
 joduoti/TNX
 jonizacija/D
+jonizatorius/D
 kalandravimas/D
 kalcinavo/PNX
 kalcinuoja/ENX
