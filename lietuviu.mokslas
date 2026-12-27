@@ -232,6 +232,8 @@ chlorofitas/D
 chloroplastas/D
 chrizolitas/D
 chromatografija/D
+chromatografinis/BUN
+chromatograma/D
 chromosominis/BUN
 chronometravo/PNX
 chronometruoja/ENX
@@ -319,6 +321,7 @@ dispersija/D
 distiliatas/D
 diukeris/D
 dividendinis/BUN
+dodekaedras/D
 dolomitinis/BUN
 dozimetrija/D
 dracena/D
@@ -397,6 +400,7 @@ elektrosauga/D
 elektroterminis/BUN
 eleuterokokas/D
 elevatorinis/BUN
+elipsoidas/D
 emisinis/BUN
 emolientas/D
 emulgatorius/D                   # VLKK 839
@@ -456,6 +460,7 @@ flokuliantas/D
 flotacinis/BUN
 fluorescencija/D
 fluorescencinis/BUN
+fluorescentinis/BUN
 fluoridas/D
 fluorina/ENX
 fluorino/PNX
@@ -472,10 +477,13 @@ fotoagentūra/D
 fotochemija/D
 fotodokumentas/D
 fotoelementas/D
+fotogrametrija/D
 fotomedžiaga/D
+fotometrija/D
 fotometrinis/BUN
 fotonas/D
 fotonika/D
+fotoninis/BUN
 fotoobjektyvas/D
 frakcionavimas/D
 fraktalas/D
@@ -596,6 +604,7 @@ homogenizuoti/TNX
 homologacija/D
 humifikacija/D
 ichtiologinis/BUN
+įgeriamumas/D
 ikigarsinis/BUN
 ikonografija/D
 ilgavaisis/BU
@@ -638,6 +647,7 @@ iradijuoja/ENX
 iradijuoti/TNX
 įnulinimas/D
 irbis/D
+įsisavinamumas/D
 įskaitomumas/D
 istoriosofija/D
 iškvieta/D
@@ -646,6 +656,7 @@ išmetalas/D
 įtempiklis/D
 įvairiaamžis/BUN
 įvairiakryptis/BUN
+izobata/D
 izogliukozė/D
 izoliatas/D
 izomeras/D
@@ -662,6 +673,7 @@ joduoja/ENX
 joduoti/TNX
 jonizacija/D
 jonizatorius/D
+jungiamumas/D
 kalandravimas/D
 kalcinavo/PNX
 kalcinuoja/ENX
@@ -675,7 +687,9 @@ kananga/D
 kancerogeniškumas/D
 kaolinas/D
 kapibara/D
+kaptažas/D
 karnitinas/D
+kartotinumas/D
 karuselinis/BUN
 karvamėšlis/D
 karveliniai/D
@@ -716,7 +730,9 @@ kogeneracija/D
 kogeneracinis/BUN
 kohorta/D
 kokainmedis/D
+koksinis/BUN
 kolokacija/D
+kolorimetrinis/BUN
 komparatyvistika/D
 kompendiumas/D
 kompensatorius/D
@@ -725,9 +741,12 @@ kompiuterizavo/PNX
 kompiuterizuoja/ENX
 kompiuterizuoti/TNX
 komplektinis/BUN
+komponuotė/D
 kompozitas/D
 kompozitinis/BUN
+kompresorinis/BUN
 komunikatorius/D
+kondensatorinis/BUN
 konkordansas/D
 konservacija/D
 konservacinis/BUN
@@ -747,6 +766,7 @@ koreliavo/PNXkw
 koreliuoja/ENXkw
 koreliuoti/TNXkw
 kosmologinis/BUN
+kraftpopieris/D
 krantotvarka/D
 krekingas/D
 kreozotas/D
@@ -782,6 +802,8 @@ lauramedis/D
 legiravo/PNX
 legiruoja/ENX
 legiruoti/TNX
+leistuvė/D
+lidaras/D
 lignitas/D
 likopenas/D
 linolenas/D
@@ -790,9 +812,11 @@ liofilizuoja/ENX
 liofilizuoti/TNX
 litologija/D
 litosfera/D
+liuminoforas/D
 logistika/D
 lokusas/D
 lonžeronas/D
+magnetometras/D
 magnetosfera/D
 magnezitas/D
 magnitudė/D
@@ -802,6 +826,7 @@ makroelementas/D
 makrofitas/D
 makrokosmosas/D
 makrolygis/D
+makromolekulė/D
 makroprudencinis/BUN
 makrosistema/D
 malachitas/D
