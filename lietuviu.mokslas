@@ -6,13 +6,16 @@
 aberacija/D
 abiotinis/BUN
 abrazija/D
+abrazyvas/D
 absorbcija/D
 absorbcinis/BUN
+absorberis/D
 acetaldehidas/D
 adjunktas/D
 adjunktė/D
 adsorbcija/D
 aeracija/D
+aeracinis/BUN
 aeratorius/D
 aerobas/D
 aerobinis/BUN
@@ -20,6 +23,7 @@ aerofotografavo/PNX
 aerofotografuoja/ENX
 aerofotografuoti/TNX
 aerokosminis/BUN
+aerotankas/D
 afalina/D
 aflatoksinas/D
 aglomeravo/PNX
@@ -31,6 +35,7 @@ agroekologija/D
 agrokultūra/D
 agroservisas/D
 agroturizmas/D
+akcelerometras/D
 akytkūnis/D
 akmenslydis/D
 akomodacija/D
@@ -39,6 +44,7 @@ akrilamidas/D
 akrilas/D
 aktyvacija/D
 aktyvatorius/D
+aktyviklis/D
 aktuarijus/D
 akultūracija/D
 akvakultūra/D
@@ -66,6 +72,7 @@ analitė/D
 andragogika/D
 anhidridas/D
 anhidritas/D
+anteninis/BUN
 antiblokavimas/D
 anticiklinis/BUN
 antimaterija/D
@@ -74,6 +81,7 @@ antracenas/D
 antropocenas/D
 antropoidas/D
 apdailinis/BUN
+apertūra/D
 apyrubė/D
 apokrifas/D
 apšvieta/D
@@ -82,6 +90,8 @@ araukarija/D
 arboristas/D
 arboristika/D
 architektūrologas/D
+ardynas/D
+areometras/D
 arionas/D
 aritmetiškai
 arkliamėšlis/D
@@ -97,17 +107,22 @@ askorbo
 asmenvardinis/BUN
 astrofizikas/D
 astrofizikė/D
+ašidėžė/D
 aštriašnipis/D
 atitiktinis/BUN
 atitvara/D
 atitvarinis/BUN
+atkabiklis/D
 atlėpausis/D
 atliekynas/D
 atosekundė/D
 atpažintis/MI
 atsekamumas/D
+atšakinis/BUN
+atšvaitinis/BUN
 atvejinis/BUN
 audiosistema/D
+aukštadažnis/BUN
 aukštingumas/D
 aukštynkryptis/BUN
 autentifikavo/PNX
@@ -117,22 +132,26 @@ autoatsakiklis/D
 autofurgonas/D
 autogreideris/D
 autoklavas/D
+autokranas/D
 autokrautuvas/D
 automatizacija/D
 automechanika/D
 automechanikas/D
 automechanikė/D
+automotrisė/D
 autotransformatorius/D
 avionika/D
 bakteriofagas/D
 balista/D
 baribalas/D
+beatliekis/BU
 bėginis/BUN
 bekerelis/D
 benzenas/D
 benzoatas/D
 bepilotis/BUD
 bertoletija/D
+beslėgis/BU
 bešvinis/BU
 bibliobusas/D
 bifenilas/D
@@ -181,6 +200,7 @@ biotipas/D
 biotopas/D
 bisfenolis/D
 bitkoinas/D
+biuretė/D
 bjefas/D
 boilerinis/BUN
 boksitas/D
@@ -194,6 +214,7 @@ brontozauras/D
 buivolė/D
 bundesveras/D
 bunkeriavimas/D
+bunkerinis/BUN
 butadienas/D
 butanas/D
 butanolis/D
@@ -230,14 +251,20 @@ civeta/D
 daktiloskopinis/BUN
 dalbergija/D
 daltonas/D
+daugiaašis/BUN
+daugiagyslis/BUN
+daugiakomponentis/BUN
+daugiakryptis/BUN
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
 daugialypumas/D
 daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
 daugiaryžis/D
+deaeratorius/D
 deaktyvavo/PNX
 deaktyvuoja/ENX
 deaktyvuoti/TNX
 debesija/D
+debitmatis/D
 decilitras/D
 deciteksas/D
 deflektorius/D
@@ -263,6 +290,7 @@ dendrologinis/BUN
 denitrifikacija/D
 denuklearizacija/D
 deratizacija/D
+derintuvas/D
 derivacija/D
 dermatinas/D                     # VLKK 674: ne dermantinas
 desinchronizacija/D
@@ -280,9 +308,12 @@ dietetika/D
 difrakcija/D
 difuzorius/D
 dykumėjimas/D
+dinamometrinis/BUN
 dinatrio
+diodinis/BUN
 dioksinas/D
 disgrafija/D
+diskretinis/BUN
 disociacija/D
 dispersija/D
 distiliatas/D
