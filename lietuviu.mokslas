@@ -481,6 +481,7 @@ fliuktuacija/D
 fliusas/D
 flokuliantas/D
 flotacinis/BUN
+fluorantenas/D
 fluorescencija/D
 fluorescencinis/BUN
 fluorescentinis/BUN
@@ -488,11 +489,14 @@ fluoridas/D
 fluorina/ENX
 fluorino/PNX
 fluorinti/TNX
+fluoritas/D
 foksterjeras/D
 formaldehidas/D
 formantas/D
 fosfatazė/D
 fosfatinis/BUN
+fosfidas/D
+fosfinas/D
 fosfogipsas/D
 fosforingumas/D
 fosilija/D
@@ -519,6 +523,7 @@ furanas/D
 gagatas/D
 gaištamumas/D
 gaiviklis/D
+galaktozė/D
 galukiemis/D
 gameta/D
 gamtamokslinis/BUN
@@ -561,6 +566,7 @@ glicerolis/D
 glicinas/D
 glifosatas/D
 glikolis/D
+glikoproteinas/D
 glikozidas/D
 gliseris/D
 gliucitolis/D                    # VLKK terminų bankas: chemija
@@ -583,6 +589,7 @@ grindlentė/D
 grotažymė/D
 gruzdintuvė/D
 hadronas/D
+halogenidas/D
 halogenina/ENX
 halogenino/PNX
 halogeninti/TNX
@@ -593,8 +600,10 @@ hektopaskalis/D
 hematitas/D
 henris/D
 hermetikas/D
+heterociklinis/BUN
 hidratacija/D
 hidrauliškai
+hidrazinas/D
 hidrina/ENX
 hidrino/PNX
 hidrinti/TNX
@@ -602,6 +611,7 @@ hidroagregatas/D
 hidrocheminis/BUN
 hidrochloridas/D
 hidroenergetika/D
+hidrogelis/D
 hidrogeneratorius/D
 hidrogeologija/D
 hidroizoliacija/D
@@ -690,6 +700,7 @@ izotopinis/BUN
 įžuvina/ENX
 įžuvino/PNX
 įžuvinti/TNX
+jodatas/D
 jodavo/PNX
 jodidas/D
 joduoja/ENX
@@ -791,6 +802,7 @@ koreliuoti/TNXkw
 kosmologinis/BUN
 kraftpopieris/D
 krantotvarka/D
+kreatinas/D
 krekingas/D
 kreozotas/D
 krepdešinas/D
@@ -802,6 +814,7 @@ kriogeninis/BUN
 kriptovaliuta/D
 ksilanazė/D
 ksilenas/D
+ksilozė/D
 kubitas/D
 kulonas/D
 kumarinas/D
@@ -880,6 +893,8 @@ metalizuoti/TNX
 metanolis/D
 metavisata/D
 metilbromidas/D
+metilenas/D
+metilesteris/D
 metilinimas/D
 mezofitas/D
 mieliagrybis/D
@@ -930,6 +945,7 @@ moduliatorius/D
 moniliozė/D
 monochrominis/BUN
 monografinis/BUN
+monohidratas/D
 monoksidas/D
 monokuliaras/D
 monokultūra/D
@@ -944,6 +960,7 @@ mutagenas/D
 mutavo/PNXh
 mutuoja/ENXh
 mutuoti/TNXh
+naftalenas/D
 naktužė/D
 nanodalelė/D
 nanoelektronika/D
@@ -976,6 +993,7 @@ neuromokslininkas/D
 neuromokslininkė/D
 neutralizacija/D
 neutralizatorius/D
+nitridas/D
 nitrifikavo/PNX
 nitrifikuoja/ENX
 nitrifikuoti/TNX
@@ -999,13 +1017,18 @@ oksalatas/D
 oksalo
 oksidacinis/BUN
 oksidatorius/D
+oktanas/D
+oktanolis/D
 oleinas/D
+oleumas/D
 oligopolija/D
+oligosacharidas/D
 omikronas/D
 optoelektronika/D
 optoelektroninis/BUN
 organoidas/D
 orimulsija/D
+ortofosfatas/D
 osciliacija/D
 osmosas/D
 ovalbuminas/D
