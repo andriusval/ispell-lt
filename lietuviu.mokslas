@@ -579,6 +579,7 @@ iradijuoja/ENX
 iradijuoti/TNX
 įnulinimas/D
 irbis/D
+įskaitomumas/D
 istoriosofija/D
 iškvieta/D
 išlauka/D
@@ -647,6 +648,7 @@ klimatologas/D
 klimatologė/D
 klimatologija/D
 klinkeris/D
+kodekas/D
 kofermentas/D
 kogeneracija/D
 kogeneracinis/BUN
@@ -654,6 +656,7 @@ kohorta/D
 kokainmedis/D
 kolokacija/D
 komparatyvistika/D
+kompendiumas/D
 kompensatorius/D
 kompiuterizavimas/D
 kompiuterizavo/PNX
@@ -663,11 +666,13 @@ komplektinis/BUN
 kompozitas/D
 kompozitinis/BUN
 komunikatorius/D
+konkordansas/D
 konservacija/D
 konservacinis/BUN
 kontaktorius/D
 kontinuumas/D
 kontraforsas/D
+kontrpriemonė/D
 konvekcinis/BUN
 konvektorius/D
 konvergencija/D
@@ -695,8 +700,10 @@ ksilenas/D
 kubitas/D
 kulonas/D
 kumarinas/D
+kumuliatyvinis/BUN
 kuokštelinis/BUN
 kupolinis/BUN
+kvantilis/D
 kvarcitas/D
 kvarkas/D
 kvazaras/D
@@ -738,6 +745,7 @@ makrosistema/D
 malachitas/D
 maltodekstrinas/D
 maltozė/D
+mandatinis/BUN
 maniokas/D
 marlinas/D
 marsaeigis/D
@@ -792,6 +800,7 @@ mikroreljefas/D
 mikrorobotas/D
 mikrosivertas/D
 mikroteršalas/D
+mikrotinklaraštis/D
 miksavimas/D
 miliamperas/D
 miliampervalandė/D
@@ -799,9 +808,11 @@ milimolis/D
 milisivertas/D
 milivoltas/D
 milžtuvė/D
+mimikrija/D
 miskantas/D
 moniliozė/D
 monochrominis/BUN
+monografinis/BUN
 monoksidas/D
 monokultūra/D
 monomeras/D
@@ -810,6 +821,7 @@ monosacharidas/D
 morfolinas/D
 morfometrija/D
 multiplikatorius/D
+mumifikacija/D
 mutagenas/D
 mutavo/PNXh
 mutuoja/ENXh
@@ -834,6 +846,8 @@ neandertalietė/DL
 neandertalietis/DL
 neapibrėžtis/MI
 nektarinas/D
+neskelbtinumas/D
+nesubalansuotumas/D
 neurobiologas/D
 neurobiologė/D
 neurobiologija/D
@@ -878,6 +892,7 @@ pačiulis/D
 panda/D
 pangasijas/D
 pantografas/D
+paprogramis/D
 paraboloidas/D
 parkomatas/D
 pelėausis/D
@@ -896,6 +911,8 @@ permanganatas/D
 permas/D
 pernaša/D
 peroksidazė/D
+perversija/D
+perversminis/BUN
 petabaitas/D
 petadžaulis/D
 pikofaradas/D
@@ -915,6 +932,7 @@ plokštikalnė/D
 plotinis/BU
 podoktorantūra/D
 pogumburis/D
+poindustrinis/BUN
 poliamidas/D
 poliesteris/D
 poligrafas/D
@@ -932,10 +950,12 @@ polistireninis/BUN
 politologija/D
 polivinilchloridas/D
 pomedis/D
+poprojektinis/BUN
 populiacinis/BUN
 poregistracinis/BUN
 portlandcementis/D
 posritis/D
+postkolonializmas/D
 pošakis/D
 prausiklis/D
 precipitacija/D
@@ -954,6 +974,7 @@ propilenas/D
 propolis/D
 provėžotas/BQ
 provėžuotas/BQ
+prozelitizmas/D
 pseudomorfozė/D
 psichodelika/D
 psichofiziologija/D
@@ -981,7 +1002,9 @@ repelentas/D
 reperis/D
 replikacija/D
 resiveris/D
+restauracinis/BUN
 resveratrolis/D
+retrocesija/D
 ricinas/D
 riedis/D
 riestūnė/D
@@ -1035,6 +1058,7 @@ silikonas/D
 simensas/D
 simondsija/D                     # VLKK 1301: ne jojoba
 sincitinis/BUN
+sinergetika/D
 sinergiklis/D
 sinergiškai
 singuliarumas/G
@@ -1057,6 +1081,7 @@ skriemulinis/BUN
 skujuotis/D
 slėginis/BUN
 sociobiologija/D
+sociolingvistika/D
 sociolingvistinis/BUN
 sociumas/D
 soliarinis/BUN
@@ -1108,18 +1133,21 @@ surikata/D
 švitesys/D
 tachografas/D
 tachometras/D
+taikdarystė/D
 taikomumas/D
 taksacinis/BUN
 taksonas/D
 tanatologija/D
 tarpanas/D
 tarpdiscipliniškumas/D
+tarplaboratorinis/BUN
 tarpsisteminis/BUN
 teflonas/D
 tekamumas/D
 tekstolitas/D
 tektonika/D
 telematika/D
+telerinkodara/D
 telferis/D
 telktuvas/D                      # VLKK 5056: ne koncentratorius
 telmologinis/BUN
@@ -1150,10 +1178,13 @@ titruoja/ENXe
 titruoti/TNXe
 toluenas/D
 trampinis/BUN
+transakcinis/BUN
 transeksualas/D
 transmutacija/D
 transpiracija/D
+transpozicija/D
 travertinas/D
+treniruotumas/D
 trioksidas/D
 trotilas/D
 trumpavaisis/BU
@@ -1189,6 +1220,7 @@ viršįtampis/D
 viršlangis/D
 viršslėgis/D
 virtualizacija/D
+visatekstis/BUN
 vitrifikacija/D
 vizualizacija/D
 vizualizavo/PNX
