@@ -619,6 +619,7 @@ kofermentas/D
 kogeneracija/D
 kogeneracinis/BUN
 kohorta/D
+kokainmedis/D
 kolokacija/D
 komparatyvistika/D
 kompensatorius/D
@@ -641,6 +642,7 @@ konvergencija/D
 kopijuoklis/D
 kopolimeras/D
 kordas/D
+kordicepsas/D
 koreliatas/D
 koreliavo/PNXkw
 koreliuoja/ENXkw
@@ -650,6 +652,7 @@ krantotvarka/D
 krekingas/D
 kreozotas/D
 krepdešinas/D
+krilis/D
 kriminologas/D
 kriminologė/D
 kriminologija/D
@@ -662,16 +665,19 @@ kulonas/D
 kumarinas/D
 kuokštelinis/BUN
 kupolinis/BUN
+kvarcitas/D
 kvarkas/D
 kvazaras/D
 kvercetinas/D
 laboratoriškai
 laidis/D
+lamantinas/D
 laminatas/D
 laminavo/PNX
 laminuoja/ENX
 laminuoti/TNX
 lateksas/D
+lauramedis/D
 legiravo/PNX
 legiruoja/ENX
 legiruoti/TNX
@@ -700,6 +706,8 @@ makrosistema/D
 malachitas/D
 maltodekstrinas/D
 maltozė/D
+maniokas/D
+marlinas/D
 marsaeigis/D
 mašinograma/D
 mažataršis/BUN
@@ -724,6 +732,7 @@ metavisata/D
 metilbromidas/D
 metilinimas/D
 mezofitas/D
+mieliagrybis/D
 mikologas/D
 mikotoksinas/D
 mikroamperas/D
@@ -750,6 +759,7 @@ mikropluoštas/D
 mikroreljefas/D
 mikrorobotas/D
 mikrosivertas/D
+mikroteršalas/D
 miksavimas/D
 miliamperas/D
 miliampervalandė/D
@@ -757,6 +767,7 @@ milimolis/D
 milisivertas/D
 milivoltas/D
 milžtuvė/D
+miskantas/D
 moniliozė/D
 monochrominis/BUN
 monoksidas/D
@@ -831,7 +842,9 @@ orimulsija/D
 osciliacija/D
 osmosas/D
 ovalbuminas/D
+pačiulis/D
 panda/D
+pangasijas/D
 pantografas/D
 paraboloidas/D
 parkomatas/D
@@ -844,6 +857,7 @@ perdirbamumas/D
 perfojuosta/D
 perfokorta/D
 perfuzija/D
+perihelis/D
 perimetrinis/BUN
 perlitas/D
 permanganatas/D
@@ -938,6 +952,7 @@ resiveris/D
 resveratrolis/D
 ricinas/D
 riedis/D
+riestūnė/D
 rinchosporiozė/D
 rinkotyra/D
 rišiklis/D
@@ -951,6 +966,8 @@ robotizuoti/TNX
 rotveileris/D
 rūgtiniai/D
 saldiklis/D
+sanpaulija/D
+sansevjera/D
 sapropelis/D
 sąveikus/BQ
 savigriova/D
@@ -973,9 +990,11 @@ sekvoja/D
 selektyvinis/BUN
 semiotikas/D
 semiotikė/D
+senslėnis/D
 sensorika/D
 septikas/D
 septoriozė/D
+servalas/D
 sicista/D
 sigma/D
 signalizatorius/D
@@ -1030,17 +1049,22 @@ stratifikacija/D
 stratifikavo/PNX
 stratifikuoja/ENX
 stratifikuoti/TNX
+stratigrafija/D
 strobilurinas/D
+subkontinentas/D
 suboksidas/D
 subproduktas/D
 subsistema/D
 sugertis/MI
 sujungiamumas/D
+sukcesija/D
 sulfidas/D
 sulfitas/D
 supernova/D
+surikata/D
 šaldiklis/DJ
 šaltiniotyra/D
+šelfinis/BUN
 šenilinis/BUN
 šilauogynas/D
 šilumnešis/D
@@ -1056,6 +1080,7 @@ taikomumas/D
 taksacinis/BUN
 taksonas/D
 tanatologija/D
+tarpanas/D
 tarpdiscipliniškumas/D
 tarpsisteminis/BUN
 teflonas/D
@@ -1100,6 +1125,7 @@ travertinas/D
 trioksidas/D
 trotilas/D
 trumpavaisis/BU
+tukanas/D
 turbulencija/D
 turgoras/D
 turmalinas/D
@@ -1113,6 +1139,7 @@ vandenvala/D
 vanilinas/D
 varanas/D
 variatorius/D
+varietetas/D
 vatvalandė/D
 vėberis/D
 vėdryniniai/D
@@ -1121,8 +1148,11 @@ videoaparatūra/D
 videomonitorius/D
 videotechnika/D
 viksvuoliniai/D
+vilkešeris/D
+vilnamedis/D
 vinilchloridas/D
 virintinis/BUN
+viroidas/D
 viršįtampis/D
 viršlangis/D
 viršslėgis/D
@@ -1137,5 +1167,6 @@ zarinas/D
 zetabaitas/D
 zizifas/D                        # VLKK 1305: ne jujuba
 zonavimas/D
+zooplanktonas/D
 žėlinys/D
 židininis/BUN
