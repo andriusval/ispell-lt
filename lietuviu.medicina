@@ -427,9 +427,11 @@ kineziterapeutas/D
 kineziterapeutė/D
 klaustrofobija/D
 kliedesinis/BUN
+klirensas/D
 klitoris/D
 koaguliacija/D
 kolagenas/D
+koliforminis/BUN
 kolika/D
 kolonoskopija/D
 kolorektalinis/BUN
@@ -468,6 +470,7 @@ lidokainas/D
 lieknėjimas/D
 limbinis/BUN
 limfoma/D
+lipazė/D
 lipidas/D
 lipolizė/D
 lipoproteinas/D
@@ -534,6 +537,8 @@ mikrotrauma/D
 miokarditas/D
 mioma/D
 mitochondrija/D
+mitochondrinis/BUN
+momeninis/BUN
 monokloninis/BUN
 mononukleozė/D
 monoterapija/D
@@ -547,12 +552,14 @@ narkolepsija/D
 nefrologija/D
 nekrofilas/D
 nekrofilė/D
+nekrozinis/BUN
 neomicinas/D
 neonatologija/D
 neuritas/D
 neurodegeneracinis/BUN
 neuromediatorius/D
 neuropsichologija/D
+neurosensorinis/BUN
 neurotransmiteris/D
 neutrofilas/D
 neutropenija/D
@@ -564,6 +571,7 @@ nozologija/D
 obsesija/D
 obsesinis/BUN
 obstipacija/D
+okliuzija/D
 oksigenacija/D
 oksikodonas/D
 oksitocinas/D
@@ -587,6 +595,7 @@ otorinolaringologas/D
 otorinolaringologė/D
 otorinolaringologija/D
 ovuliacija/D
+pakauškaulis/D
 paliatyvus/BQN
 palpacija/D
 palpavo/PNX
@@ -608,6 +617,7 @@ patogeniškas/BQN
 pedikuliozė/D
 penis/D
 peptidas/D
+perikardas/D
 perimenopauzė/D
 periodontas/D
 periodontitas/D
@@ -620,7 +630,10 @@ pneumokokinis/BUN
 pogimdyvinis/BUN
 poliartritas/D
 policistozė/D
+poliežuvinis/BUN
 polifenolis/D
+polimorfinis/BUN
+polimorfizmas/D
 polineuropatija/D
 polipektomija/D
 politrauma/D
@@ -629,6 +642,7 @@ polivitaminai/D
 prebiotikas/D
 prediabetas/D
 preeklampsija/D
+prienosinis/BUN
 prionas/D
 probiotikas/D
 probiotinis/BUN
@@ -638,8 +652,10 @@ prokreacija/D
 proktologija/D
 prolaktinas/D
 propofolis/D
+prostaglandinas/D
 prostata/D
 prostatitas/D
+proteazė/D
 provitaminas/D
 prozektoriumas/D
 pseudoefedrinas/D
@@ -649,15 +665,18 @@ psichomotorika/D
 psichoneurologinis/BUN
 psichopatologija/D
 psichosomatika/D
+psichozinis/BUN
 psilocibinas/D
 psoriazė/D
 pulmonologija/D
 pulpa/D
 punktatas/D
 radiofarmacinis/BUN
+radiografija/D
 radiologija/D
 radioterapeutas/D
 receptinis/BUN
+recesyvinis/BUN
 recidyvavo/PNX
 recidyvuoja/ENX
 recidyvuoti/TNX
@@ -669,6 +688,7 @@ remdesiviras/D
 remisija/D
 rentgenodiagnostika/D
 replytės/D
+retinoidas/D
 retinolis/D
 retinopatija/D
 reumatologija/D
@@ -694,8 +714,10 @@ sarkoma/D
 savihipnozė/D
 saviizoliacija/D
 savižala/G
+scintigrafija/D
 sedacija/D
 sensibilizacija/D
+septicemija/D
 serologinis/BUN
 serotipas/D
 serotoninas/D
@@ -705,8 +727,11 @@ silantas/D
 sinapsė/D
 sinusitas/D
 sistolė/D
+skeletinis/BUN
+skilvelinis/BUN
 skleroterapija/D
 skoliozė/D
+smilkinkaulis/D
 solaninas/D
 spermicidas/D
 spermijas/D
@@ -735,6 +760,7 @@ surdopedagogas/D
 surdopedagogė/D
 surogacija/D
 šienligė/D
+šizoafektinis/BUN
 šuntavimas/D
 tachikardija/D
 teaninas/D
@@ -748,8 +774,10 @@ testosteronas/D
 tetrahidrokanabinolis/D
 tiaminas/D
 tiflopedagogas/D
+tiroksinas/D
 toksemija/D
 toksikomanija/D
+toksikozė/D
 toksoplazmozė/D
 tomografas/D
 tomografija/D
@@ -758,7 +786,9 @@ tonzilitas/D
 trankvilizatorius/D
 transfuzija/D
 transfuziologija/D
+translokacija/D
 transplantantas/D
+transplantas/D
 transplantologas/D
 transplantologė/D
 transplantologija/D
@@ -774,6 +804,7 @@ trombocitas/D
 tromboembolija/D
 tromboflebitas/D
 trombolizė/D
+troponinas/D
 tuliaremija/D
 turniketas/D
 uodegikaulis/D
@@ -784,6 +815,7 @@ varfarinas/D
 varikozė/D
 vaskulitas/D
 vazektomija/D
+veidinis/BUN
 veloergometrija/D
 venulė/D
 vinpocetinas/D
