@@ -6,6 +6,7 @@
 abliacija/D
 absorbentas/D
 acetilsalicilas/D
+acidozė/D
 adenoidas/D
 adenoma/D
 adenovirusas/D
@@ -15,6 +16,7 @@ agonistas/D
 agorafobija/D
 aknė/D
 akromegalija/D
+aksonas/D
 alergologija/D
 alicinas/D
 alogeninis/BUN
@@ -24,7 +26,9 @@ amenorėja/D
 amilazė/D
 amiloidas/D
 amnezija/D
+amnionas/D
 amoksicilinas/D
+anabolikas/D
 anafilaksija/D
 anamnezė/D
 androgenas/D
@@ -44,11 +48,13 @@ antibiotikoterapija/D
 antidepresantas/D
 antiestrogenas/D
 antikoaguliantas/D
+antipiretikas/D
 antiseptika/D
 antiseptikas/D
 antocianinas/D
 apendektomija/D
 apnėja/D
+apoptozė/D
 aromaterapija/D
 artroskopinis/BUN
 artrozė/D
@@ -58,6 +64,8 @@ aspartamas/D
 astigmatizmas/D
 ataksija/D
 aterosklerotinis/BUN
+audiograma/D
+audiometrija/D
 auskultacija/D
 auskultavo/PNX
 auskultuoja/ENX
@@ -106,6 +114,7 @@ cistinis/BU
 cistitas/D
 citalopramas/D
 citokinas/D
+citokininas/D
 darboholizmas/D
 dedveitas/D
 defekacija/D
@@ -116,6 +125,8 @@ dehidrogenazė/D
 dekompensavo/PNX
 dekompensuoja/ENX
 dekompensuoti/TNX
+delecija/D
+delyras/D
 demencija/D
 dėmėtligė/D
 depresyvus/BQN
@@ -151,6 +162,7 @@ dietologija/D
 digoksinas/D
 diklofenakas/D
 dimeras/D
+disforija/D
 disfunkcija/D
 diskinezija/D
 disleksija/D
@@ -158,6 +170,7 @@ dislipidemija/D
 dismenorėja/D
 dispepsija/D
 displazija/D
+distonija/D
 distrofija/D
 diuretikas/D
 diurezė/D
@@ -166,6 +179,7 @@ donorinis/BUN
 dopaminas/D
 dozuotė/D
 dražetė/D
+dvivalentis/BUN
 echinokokozė/D
 echoskopas/D
 echoskopija/D
@@ -180,6 +194,7 @@ ekstirpacija/D
 eksudatas/D
 elastinas/D
 elektroencefalograma/D
+elektrokardiografas/D
 elektrokardiograma/D
 embolija/D
 emfizema/D
@@ -203,6 +218,7 @@ epidermis/D
 epigenetinis/BUN
 epikrizė/D
 epinefrinas/D
+epitelinis/BUN
 epitelis/D
 epizootija/D
 erekcija/D
@@ -219,13 +235,17 @@ farmakologija/D
 farmakologiškai
 farmakopėja/D
 farmakotechnikas/D
+fascija/D
 fekalijos/D
 fenacetinas/D
+fenotipinis/BUN
 fentanilis/D
 feritinas/D
 feromonas/D
 fibrilė/D
 fibrinas/D
+fibrinogenas/D
+fibroblastas/D
 fibromialgija/D
 fibroskopas/D
 fibrozė/D
@@ -239,14 +259,17 @@ fluorografija/D
 fobija/D
 folatas/D
 folikulas/D
+folikulinis/BUN
 fonendoskopas/D
 fosfolipidas/D
+fotosenėjimas/D
 frustracija/D
 frustravo/PNX
 frustruoja/ENX
 frustruoti/TNX
 furacilinas/D
 fuzariozė/D
+ganglijas/D
 gastroenteritas/D
 gastroenterologija/D
 gastroskopija/D
@@ -285,6 +308,7 @@ hemodializuoja/ENX
 hemodializuoti/TNX
 hemodinamika/D
 hemofilija/D
+hemolizė/D
 heparinas/D
 hepatologija/D
 herpesas/D
@@ -307,6 +331,7 @@ hipertenzinis/BUN
 hipertonikas/D
 hipertonikė/D
 hipertrofija/D
+hipertrofinis/BUN
 hiperventiliacija/D
 hipnoterapija/D
 hipnotikas/D
@@ -332,6 +357,7 @@ homoseksualė/D
 hospisas/D
 hospitalinis/BUN
 hospitalizacija/D
+humoralinis/BUN
 ibuprofenas/D
 ichtiolas/D
 ikiklinikinis/BUN
@@ -353,14 +379,19 @@ infektologas/D
 infektologė/D
 infekuoja/ENX
 infekuoti/TNX
+infiltracinis/BUN
 infiltratas/D
 infuzija/D
 inhibitorinis/BUN
 inhibitorius/D
 inseminacija/D
 interferonas/D
+interleukinas/D
+intersticinis/BUN
+intraepitelinis/BUN
 intubacija/D
 išangė/DF
+jaunatvinis/BUN
 jersiniozė/D
 kampilobakteriozė/D
 kanabidiolis/D
@@ -391,9 +422,11 @@ ketogeninis/BUN
 ketonas/D
 ketozė/D
 kifozė/D
+kinazė/D
 kineziterapeutas/D
 kineziterapeutė/D
 klaustrofobija/D
+kliedesinis/BUN
 klitoris/D
 koaguliacija/D
 kolagenas/D
