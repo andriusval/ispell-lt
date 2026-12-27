@@ -18,6 +18,7 @@ nadruvis/DL
 patrulė/D
 pijoras/DL
 saugė/D
+abaka/D
 abatas/D
 abatė/D
 abdominalinis/BUN
@@ -84,6 +85,7 @@ adventistas/D
 adventistė/D
 advokatas/D
 advokatė/D
+adžika/D
 aerobika/D
 aerobiškai
 aerodinaminis/BU
@@ -237,6 +239,7 @@ akvanautas/D
 akvanautė/D
 akvarelinis/BUN
 akvariumas/D
+akvatlonas/D
 akvedukas/D
 alandietė/DL
 alandietis/DL
@@ -595,6 +598,7 @@ antisocialinis/BUN
 antisocialus/BQN
 antisovietinis/BUN
 antistatinis/BUN
+antistresinis/BUN
 antistrofa/D
 antitarybinis/BUN
 antitezinis/BUN
@@ -1075,6 +1079,7 @@ atrakcija/D
 atrakcionas/D
 atraktyvus/BQN
 atrama/D
+atramėlė/D
 atranka/D
 atributas/D
 atributika/D
@@ -1254,6 +1259,7 @@ automobilistas/D
 automobilistė/D
 automobiliukas/D
 automobilvežis/D
+automodelis/D
 autonominis/BUN
 autonomiškas/BQN
 autoparduotuvė/D
@@ -1274,6 +1280,8 @@ autošaltkalvis/D
 autosportas/D
 autostopas/D
 autostrada/D
+autotechnika/D
+autotechninis/BUN
 autotransportas/D
 autovežis/D
 autsaideris/D
@@ -1367,6 +1375,7 @@ bakalaurinis/BUN
 bakas/D
 bakchantė/D
 bakelis/D
+baklava/D
 baklažanas/D
 bakst
 baktericidas/D
@@ -1543,6 +1552,7 @@ beginklis/BUN
 bėgis/DJ
 bėglys/D
 beglobis/BUN
+bėgtakis/D
 bėgte
 bėgtynės/D
 beigelis/D
@@ -1661,6 +1671,7 @@ besarmatė/D
 besarmatis/D
 bestija/D
 bestiklis/BUN
+bešamelis/D
 beširdė/D
 beširdis/D
 besmegenis/D
@@ -1750,6 +1761,7 @@ bitė/D
 bitinas/D
 bitininkas/D
 bitynas/D
+bitinis/BUN
 bitlas/D
 bitnikas/D
 bituminis/BUN
@@ -1783,6 +1795,7 @@ blauzda/DF
 blauzdelė/D
 blauzdikaulis/D
 blauzdinis/BUN
+bleizeris/D
 blezdinga/D
 blezdingėlė/D
 blindė/D
@@ -1815,6 +1828,8 @@ blužnis/MI
 boba/D
 bobkalniškė/DL
 bobkalniškis/DL
+bobslėjininkas/D
+bobslėjininkė/D
 bobslėjus/D
 bobutė/D
 bocmanas/D
@@ -1835,8 +1850,10 @@ bolivietė/DL                    # vartojamas variantas šalia VLKK bolivė; tek
 bolivietis/DL                   # vartojamas variantas šalia VLKK bolivas; tekstynuose dažnesnis
 bolivinis/BUN
 bolševikiškas/BQN
+bongai/D
 bonistika/D
 bonsas/D
+bordinis/BUN
 bordiūrinis/BUN
 borealinis/BUN
 bortas/D
@@ -1926,6 +1943,7 @@ brunėjietis/DL
 brunetė/D
 bruožas/D
 bruoželis/D
+brusketa/D
 brutalus/BQN
 bruzdesys/D
 brūzgynas/D
@@ -2183,6 +2201,7 @@ citologinis/BUN
 citrina/D
 citrininis/BU
 citrusinis/BUN
+čiorisas/D
 čiukčė/DL
 čiukčis/DL
 čiulbesys/D
@@ -2497,6 +2516,7 @@ dengėja/D
 dengėjas/D
 dendrologas/D
 dendrologė/D
+denimas/D
 dentalinis/BUN
 departamentas/D
 depiliacija/D
@@ -2525,6 +2545,7 @@ dešimtadalis/D
 dešimtainis/BUN
 dešimtbalis/BUN
 dešimtinė/D
+dešimtkovininkas/D
 dešimtmetis/DJ
 dešimtmilijoninis/BUN
 dešimtokas/D
@@ -2663,6 +2684,7 @@ dinozauras/D
 dinozauriškas/BQN
 dioksidas/D
 dioptrija/D
+diorama/D
 diplomantas/D
 diplomantė/D
 diplomas/D
@@ -2701,6 +2723,7 @@ disjunktas/D
 diskas/D
 diskelis/D
 diskgolfas/D
+diskininkas/D
 diskinis/BUN
 diskogeninis/BUN
 diskomfortas/D
@@ -2772,6 +2795,7 @@ dokumentinis/BUN
 dokumentininkas/D
 dolerinis/BUN
 doleris/D
+dolma/D
 dolomitmilčiai/D
 dominikietė/DL
 dominikietis/DL
@@ -2884,6 +2908,7 @@ erchercogas/D
 erinija/D
 erkeris/D
 erotizmas/D
+eršketinis/BUN
 eseistas/D
 eseistė/D
 esesininkas/D
@@ -2942,6 +2967,7 @@ florinas/D
 floristas/D
 floristė/D
 floristika/D
+fokačija/D
 folkas/D
 folkrokas/D
 fondiu
@@ -2982,6 +3008,9 @@ garliavietis/DL
 garliaviškė/DL
 garliaviškis/DL
 garsyn
+gaspačas/D
+gaubtelis/D
+gaurelis/D
 gėjum
 garsovaizdis/D
 gelinis/BUN
@@ -3002,6 +3031,7 @@ gimnazinis/BUN
 gimtakalbis/BUND
 ginėja/D
 ginkdie
+gipiūras/D
 girtyn
 gitarinis/BUN
 glamūras/D
@@ -3015,6 +3045,7 @@ gnostikas/DL
 gnu
 goblinas/D
 godelė/D
+gokartas/D
 golbolininkas/D
 golgota/D
 golistas/D
@@ -3026,6 +3057,7 @@ grafitis/D
 granatinis/BUN
 grandas/D
 granola/D
+grapa/D
 graplingas/D
 grasintojas/D
 gražyn
@@ -3238,6 +3270,7 @@ kaimuos
 kaitlentė/D
 kajutkompanija/D
 kakadu
+kakavinis/BUN
 kalanetika/D
 kalbelė/D
 kalifornietė/DL
