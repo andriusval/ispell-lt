@@ -864,6 +864,7 @@ mikologas/D
 mikotoksinas/D
 mikroamperas/D
 mikroaplinka/D
+mikrobanginis/BUN
 mikroekonomika/D
 mikroekonominis/BUN
 mikroelektronika/D
@@ -885,9 +886,13 @@ mikroplastikas/D
 mikropluoštas/D
 mikroreljefas/D
 mikrorobotas/D
+mikrosistema/D
 mikrosivertas/D
+mikrostruktūra/D
 mikroteršalas/D
 mikrotinklaraštis/D
+mikrovaldiklis/D
+mikrovariklis/D
 miksavimas/D
 miliamperas/D
 miliampervalandė/D
@@ -897,10 +902,13 @@ milivoltas/D
 milžtuvė/D
 mimikrija/D
 miskantas/D
+miuonas/D
+moduliatorius/D
 moniliozė/D
 monochrominis/BUN
 monografinis/BUN
 monoksidas/D
+monokuliaras/D
 monokultūra/D
 monomeras/D
 mononatrio
@@ -952,12 +960,14 @@ nitrina/ENX
 nitrino/PNX
 nitrinti/TNX
 nitritas/D
+niutonmetras/D
 notacija/D
 nukleorūgštis/MI
 nukleotidas/D
 nuklidas/D
 nuokrytis/D
 nuotakynas/D
+nuožulna/D
 ocelotas/D
 odometras/D
 okeanografija/D
@@ -970,6 +980,7 @@ oleinas/D
 oligopolija/D
 omikronas/D
 optoelektronika/D
+optoelektroninis/BUN
 organoidas/D
 orimulsija/D
 osciliacija/D
@@ -981,6 +992,7 @@ pangasijas/D
 pantografas/D
 paprogramis/D
 paraboloidas/D
+parketinis/BUN
 parkomatas/D
 pelėausis/D
 peloidas/D
@@ -1008,6 +1020,7 @@ pinavija/D
 pinčeris/D
 pirenas/D
 pirolizė/D
+pjezoelektrinis/BUN
 plakiravo/PNX
 plakiruoja/ENX
 plakiruoti/TNX
@@ -1021,6 +1034,9 @@ podoktorantūra/D
 pogumburis/D
 poindustrinis/BUN
 poliamidas/D
+poliamidinis/BUN
+poliarizacinis/BUN
+poliesterinis/BUN
 poliesteris/D
 poligrafas/D
 polikarbonatas/D
@@ -1031,6 +1047,7 @@ polimerizuoja/ERSX
 polimerizuoti/TRSX
 polinomas/D
 polipropilenas/D
+polipropileninis/BUN
 polisacharidas/D
 polistirenas/D
 polistireninis/BUN
@@ -1040,6 +1057,7 @@ pomedis/D
 poprojektinis/BUN
 populiacinis/BUN
 poregistracinis/BUN
+porėtumas/D
 portlandcementis/D
 posritis/D
 postkolonializmas/D
@@ -1049,6 +1067,7 @@ precipitacija/D
 prekursorius/D
 premiksas/D
 priekalnė/D
+priešavarinis/BUN
 priešprojektinis/BUN
 prietaika/D
 priimtuvas/D
@@ -1072,13 +1091,18 @@ pulsaras/D
 pusėja/ENX
 pusėjo/PNX
 pusėti/TNX
+radarinis/BUN
 radianas/D
 radioelektronika/D
+radioizotopas/D
 radionuklidas/D
 radiorelinis/BUN
 radiotechninis/BUN
 radiotelefonas/D
+radioteleskopas/D
 rafija/D
+rašytuvas/D
+recirkuliacinis/BUN
 refraktometras/D
 regolitas/D
 regresinis/BUN
@@ -1096,6 +1120,7 @@ ricinas/D
 riedis/D
 riestūnė/D
 rinchosporiozė/D
+rinklė/D
 rinkotyra/D
 rišiklis/D
 robinija/D
