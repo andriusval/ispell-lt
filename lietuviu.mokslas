@@ -11,6 +11,7 @@ absorbcija/D
 absorbcinis/BUN
 absorberis/D
 acetaldehidas/D
+acetalis/D
 adjunktas/D
 adjunktė/D
 adsorbcija/D
@@ -22,6 +23,7 @@ aerobinis/BUN
 aerofotografavo/PNX
 aerofotografuoja/ENX
 aerofotografuoti/TNX
+aerogelis/D
 aerokosminis/BUN
 aerotankas/D
 afalina/D
@@ -42,6 +44,7 @@ akomodacija/D
 akras/D
 akrilamidas/D
 akrilas/D
+akrilnitrilas/D
 aktyvacija/D
 aktyvatorius/D
 aktyviklis/D
@@ -54,12 +57,14 @@ albuminas/D
 aldehidas/D
 alelis/D
 aleuritas/D
+alginatas/D
 alkaloidas/D
 alkenas/D
 alkotesteris/D
 alstremerija/D                   # VLKK 11372: ne alstromerija
 altitudė/D
 amalgamacija/D
+amidas/D
 aminas/D
 amonis/D
 amonitas/D
@@ -72,6 +77,8 @@ analitė/D
 andragogika/D
 anhidridas/D
 anhidritas/D
+anijonas/D
+anijoninis/BUN
 anteninis/BUN
 antiblokavimas/D
 anticiklinis/BUN
@@ -80,6 +87,7 @@ antipirenas/D
 antracenas/D
 antropocenas/D
 antropoidas/D
+apatitas/D
 apdailinis/BUN
 apertūra/D
 apyrubė/D
@@ -92,6 +100,7 @@ arboristika/D
 architektūrologas/D
 ardynas/D
 areometras/D
+argininas/D
 arionas/D
 aritmetiškai
 arkliamėšlis/D
@@ -153,8 +162,10 @@ bepilotis/BUD
 bertoletija/D
 beslėgis/BU
 bešvinis/BU
+betainas/D
 bibliobusas/D
 bifenilas/D
+bikarbonatas/D
 bioalyva/D
 biocenozė/D
 biocidas/D
@@ -221,6 +232,7 @@ butanolis/D
 butilas/D
 centruotė/D
 ceolitas/D
+chelatas/D
 chitinas/D
 chloraminas/D
 chloratas/D
@@ -284,6 +296,7 @@ dekarbonizavo/PNX
 dekarbonizuoja/ENX
 dekarbonizuoti/TNX
 dekompresija/D
+dekstrinas/D
 delfinariumas/D
 demarkavimas/D
 demerkurizacija/D
@@ -305,8 +318,10 @@ deviacija/D
 diakritikas/D
 diaprojektorius/D
 diastazė/D
+dichromatas/D
 didmaišis/D
 dietetika/D
+dietileteris/D
 difrakcija/D
 difuzorius/D
 dykumėjimas/D
@@ -314,11 +329,14 @@ dinamometrinis/BUN
 dinatrio
 diodinis/BUN
 dioksinas/D
+diolis/D
+disacharidas/D
 disgrafija/D
 diskretinis/BUN
 disociacija/D
 dispersija/D
 distiliatas/D
+disulfidas/D
 diukeris/D
 dividendinis/BUN
 dodekaedras/D
@@ -368,6 +386,7 @@ eksponentas/D
 eksponentė/D
 ekstrahavimas/D
 ekstrahavo/PNXd
+ekstrahentas/D
 ekstrahuoja/ENXd
 ekstrahuoti/TNXd
 ekstrakcija/D
@@ -413,13 +432,16 @@ epistemologija/D
 erdvėlaikis/D
 ergonomika/D
 erikiniai/D
+eritritolis/D
 esteris/D
 estuarija/D
 etanas/D
 etanolaminas/D
 etanolis/D
+etilacetatas/D
 etilas/D
 etilenas/D
+etilenglikolis/D
 etnocentrizmas/D
 etnogenezė/D
 etnokosmologija/D
@@ -439,6 +461,7 @@ faktūrinis/BUN
 femtosekundė/D
 fenilalaninas/D
 fenilketonurija/D
+fenolftaleinas/D
 fenolis/D
 fenologinis/BUN
 fenomenologija/D
