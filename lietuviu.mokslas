@@ -39,6 +39,8 @@ akrilamidas/D
 akrilas/D
 aktyvacija/D
 aktyvatorius/D
+aktuarijus/D
+akultūracija/D
 akvakultūra/D
 akvamarinas/D
 albedas/D
@@ -73,6 +75,7 @@ antropocenas/D
 antropoidas/D
 apdailinis/BUN
 apyrubė/D
+apokrifas/D
 apšvieta/D
 arabistika/D
 araukarija/D
@@ -91,6 +94,7 @@ aromatizuoja/ENX
 aromatizuoti/TNX
 asfaltinis/BUN
 askorbo
+asmenvardinis/BUN
 astrofizikas/D
 astrofizikė/D
 aštriašnipis/D
@@ -130,6 +134,7 @@ benzoatas/D
 bepilotis/BUD
 bertoletija/D
 bešvinis/BU
+bibliobusas/D
 bifenilas/D
 bioalyva/D
 biocenozė/D
@@ -149,6 +154,7 @@ biofarmacija/D
 biofiltras/D
 biogeocenozė/D
 biogeografinis/BUN
+biograma/D
 bioinformatika/D
 bioinžinerija/D
 bioįvairovė/D
@@ -179,12 +185,14 @@ bjefas/D
 boilerinis/BUN
 boksitas/D
 boninis/BUN
+bonitetas/D
 boratas/D
 bozonas/D
 briuselinis/BUN
 bromidas/D
 brontozauras/D
 buivolė/D
+bundesveras/D
 bunkeriavimas/D
 butadienas/D
 butanas/D
@@ -223,6 +231,7 @@ daktiloskopinis/BUN
 dalbergija/D
 daltonas/D
 daugiakriteris/BUN               # VLKK 3749: ne daugiakriterinis
+daugialypumas/D
 daugiaprofilis/BUN               # VLKK 3749: ne daugiaprofilinis
 daugiaryžis/D
 deaktyvavo/PNX
@@ -263,9 +272,11 @@ detalizacija/D
 detergentas/D
 deuteris/D
 deviacija/D
+diakritikas/D
 diaprojektorius/D
 diastazė/D
 didmaišis/D
+dietetika/D
 difrakcija/D
 difuzorius/D
 dykumėjimas/D
@@ -276,16 +287,20 @@ disociacija/D
 dispersija/D
 distiliatas/D
 diukeris/D
+dividendinis/BUN
 dolomitinis/BUN
 dozimetrija/D
 dracena/D
 dreifinis/BUN
 dronas/D
 droselis/D
+dualumas/D
 dūmingumas/D
+duomenynas/D
 durklažuvė/D
 dvikelis/BUN
 dvilapis/BUN
+dviveidystė/D
 džeržgesys/D
 echolokacija/D
 echolotas/D
@@ -293,8 +308,11 @@ edukologas/D
 edukologė/D
 edukologija/D
 egiptologija/D
+egodokumentas/D
+egzistencialistinis/BUN
 egzoplaneta/D
 egzosoma/D
+eklektinis/BUN
 ekocidas/D
 ekogeologinis/BUN
 ekoinovacija/D
@@ -308,6 +326,8 @@ eksikatorius/D
 eksplantas/D
 eksplicitinis/BUN
 eksplikacija/D
+eksponentas/D
+eksponentė/D
 ekstrahavimas/D
 ekstrahavo/PNXd
 ekstrahuoja/ENXd
@@ -318,6 +338,7 @@ ekstrapoliavimas/D
 ekstrapoliavo/PNX
 ekstrapoliuoja/ENX
 ekstrapoliuoti/TNX
+ekstrateritorinis/BUN
 ekstruzija/D
 elastanas/D
 elastomeras/D
@@ -354,6 +375,7 @@ etanolaminas/D
 etanolis/D
 etilas/D
 etilenas/D
+etnocentrizmas/D
 etnogenezė/D
 etnokosmologija/D
 etnologija/D
@@ -367,6 +389,7 @@ europidas/D
 eutrofikacija/D
 eutrofinis/BUN
 evoliuciškai
+faktografinis/BUN
 faktūrinis/BUN
 femtosekundė/D
 fenilalaninas/D
@@ -393,12 +416,15 @@ fluorino/PNX
 fluorinti/TNX
 foksterjeras/D
 formaldehidas/D
+formantas/D
 fosfatazė/D
 fosfatinis/BUN
 fosfogipsas/D
 fosforingumas/D
 fosilija/D
+fotoagentūra/D
 fotochemija/D
+fotodokumentas/D
 fotoelementas/D
 fotomedžiaga/D
 fotometrinis/BUN
@@ -407,6 +433,7 @@ fotonika/D
 fotoobjektyvas/D
 frakcionavimas/D
 fraktalas/D
+fraktalinis/BUN
 freonas/D
 ftalatas/D
 fumigacija/D
@@ -503,6 +530,7 @@ hidrometeorologinis/BUN
 hidrosfera/D
 hifas/D
 hipergarsinis/BUN
+hipersaitas/D
 hipocentras/D
 hipochloritas/D
 holocenas/D
@@ -514,6 +542,7 @@ homogenizuoti/TNX
 homologacija/D
 humifikacija/D
 ichtiologinis/BUN
+ikigarsinis/BUN
 ikonografija/D
 ilgavaisis/BU
 imobilizatorius/D
@@ -524,6 +553,7 @@ inaktyvuoja/ENX
 inaktyvuoti/TNX
 indolas/D
 induktorius/D
+infantilizmas/D
 infragarsas/D
 ingredientas/D
 inhaliacinis/BUN
@@ -531,6 +561,7 @@ inkaravimas/D
 inkubavo/POSXd
 inkubuoja/ERSXd
 inkubuoti/TRSXd
+inkunabulas/D
 insoliacija/D
 integrinis/BUN
 interferencija/D
@@ -541,6 +572,7 @@ introdukavo/PNX
 introdukcija/D
 introdukuoja/ENX
 introdukuoti/TNX
+introspekcija/D
 inulinas/D
 iradijavo/PNX
 iradijuoja/ENX
