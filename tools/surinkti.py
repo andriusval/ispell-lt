@@ -105,6 +105,21 @@ def myspell():
         f.write(taisykle)
 
 
+def dic_su_dazniais():
+    # Lauką fr: turi tik paketai, nes unmunch, kurį naudoja patikra, jį palaiko afiksų žymomis.
+    dic = (BUILD / "myspell/lt_LT.dic").read_text(encoding="utf-8")
+    failas = Path("etc/myspell/dazniai.txt")
+    if not failas.exists():
+        return dic.encode("utf-8")
+    eil = failas.read_text(encoding="utf-8").splitlines()
+    klases = dict(e.split("\t") for e in eil if not e.startswith("#"))
+    out = []
+    for e in dic.split("\n"):
+        k = klases.get(e.partition("/")[0])
+        out.append(f"{e} fr:{k}" if k else e)
+    return "\n".join(out).encode("utf-8")
+
+
 def lietuviu_hash():
     need("buildhash")
     lietuviu_dict()
@@ -179,7 +194,7 @@ def dist_src():
 def dist_myspell():
     myspell()
     files = {
-        "lt_LT.dic": BUILD / "myspell/lt_LT.dic",
+        "lt_LT.dic": dic_su_dazniais(),
         "lt_LT.aff": BUILD / "myspell/lt_LT.aff",
         **BENDRI,
         "ChangeLog": "ChangeLog",
@@ -199,7 +214,7 @@ def dist_hyph():
 def dist_xpi():
     myspell()
     zipas(DIST / "mozilla" / f"mozilla-spellcheck-lt-{VERSION}.xpi", {
-        "dictionaries/lt.dic": BUILD / "myspell/lt_LT.dic",
+        "dictionaries/lt.dic": dic_su_dazniais(),
         "dictionaries/lt.aff": BUILD / "myspell/lt_LT.aff",
         "manifest.json": versija("etc/mozilla/manifest.json.in"),
         **BENDRI,
@@ -209,7 +224,7 @@ def dist_xpi():
 def dist_oxt():
     myspell()
     zipas(DIST / "openoffice" / f"openoffice-spellcheck-lt-{VERSION}.oxt", {
-        "lt.dic": BUILD / "myspell/lt_LT.dic",
+        "lt.dic": dic_su_dazniais(),
         "lt.aff": BUILD / "myspell/lt_LT.aff",
         "META-INF/manifest.xml": "etc/openoffice/manifest.xml",
         "dictionaries.xcu": "etc/openoffice/dictionaries.xcu",
