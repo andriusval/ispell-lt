@@ -11,6 +11,14 @@ is available at https://lists.akl.lt/mailman/listinfo/ispell-lt .
 The software is available under the provisions of a BSD-style license.
 The full text of the license is available in the COPYING file.
 
+The word frequency classes (the fr: fields of the Hunspell .dic files) are
+derived from the frequency lists of the Contemporary Corpus of Lithuanian
+Language, licensed under CC BY 4.0: M. Petkevičius, CCLL Lemmatised Frequency
+Lists, 2025, https://hdl.handle.net/20.500.11821/77 and A. Utka, Wordlist of
+the Contemporary Corpus of Lithuanian language, 2016,
+https://hdl.handle.net/20.500.11821/8, and from word counts of Lithuanian books:
+https://huggingface.co/datasets/andriusval/lithuanian-corpora-ci-forms .
+
 The project has been sponsored by the Information Society Development
 Committee of the Government of Republic of Lithuania.
 
