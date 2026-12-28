@@ -54,6 +54,11 @@ utils/  kataloge yra įvairios parankinės, papildomos programėlės, kurios
                         skirtingas afiksų žymas;
 
 
+* dazniai.py    pagal DLKT ir knygų žodžių dažnius sudaro
+                etc/myspell/dazniai.txt; dažnesnį žodį Hunspell pagal jį
+                pasiūlo anksčiau. Reikia tik papildžius žodyną ar gavus
+                naujus dažnius;
+
 * ispell2myspell.py
                 programa skirta konvertuoti afiksų taisykles iš ispell formato
                 į myspell (naudojama OpenOffice ir kt.);
